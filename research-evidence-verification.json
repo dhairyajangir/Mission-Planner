@@ -1514,6 +1514,16 @@
       "name": "original embedded SiK radio setup without a modem",
       "passed": true,
       "detail": "The embedded Radio page rendered both panels. The standalone executable remains unobserved."
+    },
+    {
+      "name": "original Copter motor and parachute setup displays",
+      "passed": true,
+      "detail": "Both pages rendered for the idle simulator. The retained session contains no actuation or parameter writes."
+    },
+    {
+      "name": "original Copter camera mount and embedded antenna tracker displays",
+      "passed": true,
+      "detail": "The disabled mount form and embedded tracker form rendered. No external hardware was connected."
     }
   ],
   "passed": true

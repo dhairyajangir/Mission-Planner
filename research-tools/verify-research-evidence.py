@@ -3153,6 +3153,17 @@ check('original embedded SiK radio setup without a modem',
       sik_view == json.loads((root / 'gui-original-copter-sik-radio/verification.json').read_text()) and
       sik_view['heartbeats'] == 259 and sik_view['outgoing_first_6s'] == {'0': 6, '111': 1},
       'The embedded Radio page rendered both panels. The standalone executable remains unobserved.')
+actuator_views = runpy.run_path(str(root / 'gui-original-copter-actuator-displays/verify.py'))['inspect']()
+check('original Copter motor and parachute setup displays',
+      actuator_views == json.loads((root / 'gui-original-copter-actuator-displays/verification.json').read_text()) and
+      actuator_views['heartbeats'] == 277 and actuator_views['armed_heartbeats'] == 0,
+      'Both pages rendered for the idle simulator. The retained session contains no actuation or parameter writes.')
+mount_views = runpy.run_path(str(root / 'gui-original-copter-mount-tracker-displays/verify.py'))['verify']()
+check('original Copter camera mount and embedded antenna tracker displays',
+      mount_views['vehicle_heartbeats'] == 122 and mount_views['armed_heartbeats'] == 0 and
+      not mount_views['CAM_TRIGG_TYPE_present'] and mount_views['outbound_param_set'] == 0 and
+      mount_views['release_members'] == 1317,
+      'The disabled mount form and embedded tracker form rendered. No external hardware was connected.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

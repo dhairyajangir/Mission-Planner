@@ -1,0 +1,45 @@
+{
+  "release_members": 1317,
+  "vehicle_heartbeats": 122,
+  "armed_heartbeats": 0,
+  "parameter_count": 1431,
+  "CAM_TRIGG_TYPE_present": false,
+  "CAM1_TYPE": [
+    0,
+    0
+  ],
+  "capture_brackets": {
+    "mount": [
+      "2026-11-21T23:00:46.955030+00:00",
+      "2026-11-21T23:00:47+00:00",
+      "2026-11-21T23:00:53.965978+00:00"
+    ],
+    "tracker": [
+      "2026-11-21T23:01:40.450664+00:00",
+      "2026-11-21T23:01:41+00:00",
+      "2026-11-21T23:01:47.726375+00:00"
+    ]
+  },
+  "outbound_param_set": 0,
+  "gcs_message_counts_after_mount_selection": {
+    "0": 70,
+    "66": 4,
+    "76": 8,
+    "111": 7
+  },
+  "gcs_command_counts_after_mount_selection": {
+    "511": 2,
+    "512": 6
+  },
+  "tlog_sha256": "139758321ffb7d9ab5d75a5dae1aff5b78c81d0645796d2cfe30ea00d97f78ee",
+  "files_sha256": {
+    "release.log": "77a91d302d5f6d1427c110090cb2f1996f2bae27476278bcc4c8d487be420132",
+    "observation.log": "fa47ac72deaf570ba38625fe1a9214bfeb9bd345a9052c8291d158f4e1c52fa1",
+    "mount-menu.png": "3a55ca4970b0c2d63d029ed388c6ebb678f3597f548805e7f2da71d0864b294b",
+    "tracker-menu.png": "2d62bbcbd52b3c99a91e3fcf0dcc0b68cdc6a3885d50ae6841a522537958bf1d",
+    "mount.png": "8738f8169754a1d14d92681d5fe6b9ab63bdf5dd738929a311de50f82e9ea6e5",
+    "tracker.png": "51ad8ef96741de382da7981fdad816f5e7adc1531c567f90a68fdf2e066474ed",
+    "mount-tree.txt": "c6a97e40a31bfdc30b9847af54618cd2e7434859cf9b428a9590d7734a3a9c5a",
+    "tracker-tree.txt": "332e23319000cb162933b8c496d73998ebf8d750a65334844e5b0ea111cc0326"
+  }
+}
