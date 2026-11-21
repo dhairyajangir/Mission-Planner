@@ -19,13 +19,13 @@ REVIEWS = "coverage/copter-menu-capture-review.csv"
 OTHER_FIRMWARE = {"ConfigArduplane", "ConfigArdurover", "ConfigAntennaTracker", "ConfigAteryxSensors", "ConfigAteryx"}
 SPECIAL = {
     "ConfigTradHeli4": "Helicopter only",
-    "ConfigFrameType": "Legacy Copter frame selector",
+    "ConfigFrameType": "[Legacy selector, Copter below 3.5](../gui-original-copter-frame-calibration/README.md)",
     "ConfigHWCompass": "Alternate compass parameter set",
     "ConfigParamLoading": "Parameter download in progress",
-    "ConfigFirmware": "Disconnected firmware installer",
-    "ConfigFirmwareManifest": "Disconnected firmware installer",
+    "ConfigFirmware": "[Disconnected Install Firmware Legacy entry](../gui-original-copter-firmware-menu/README.md)",
+    "ConfigFirmwareManifest": "[Disconnected Install Firmware entry](../gui-original-copter-firmware-menu/README.md)",
     "ConfigSecureAP": "Disconnected setup",
-    "ConfigFirmwareDisabled": "Connected installer placeholder",
+    "ConfigFirmwareDisabled": "[Connected firmware disconnect notice](../gui-original-copter-firmware-menu/firmware.png)",
 }
 CORE_MODULES = {
     "MainV2": "Connection and top-level navigation",

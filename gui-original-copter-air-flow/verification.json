@@ -1,0 +1,46 @@
+{
+  "release_files": 1317,
+  "screenshots": {
+    "airspeed.png": "b609a2dbd0abb0ca6691f1ea24302ae1516bd6568852e59a1dff7933096938bb",
+    "connected.png": "4c7cfb9a9cb7bd9b88bd04139a406aa3f958e047802ea562cdfe80c8b7728a0e",
+    "optional.png": "85a4fc7aa66ea278a56b39400464fa032c70abae2ba09e5944d4624995b076b5",
+    "px4flow.png": "da3a49082819127d621d75bd5d20099ecc2de31144cea04fa8034f93e21664f5",
+    "setup-ready.png": "313f76c2a70d6b5ebf20ce2f5f07d496609ecb7e09e8d037676fe05e15998f9a",
+    "startup.png": "cb17ed81ac4ecdb6ffd5600652361b14bf157d8380d7160ddf707442790b0993"
+  },
+  "tlog_sha256": "28be5ec9e7245f5bd468011bb66accb91523089ab01591b43aa781e962f483ce",
+  "source_records": {
+    "release.log": "e46f1fd03645095183517655c99e6a4630059a2035f3b9037df5da21cf460fca",
+    "observation.log": "d8823a87631174aea35fec6c008f92b6bc2d98e093b31d8465f835f0cc5c789a",
+    "airspeed-tree.txt": "ffcdc40ab3f9d6e4c502ddfe8112467b21b38fd91f9744ab1e58960246404b22",
+    "px4flow-tree.txt": "d6e787b7a9c6894564cf606f9d4370fe59f6e62cf903b7c70aa9289baf6bf8f4"
+  },
+  "target_heartbeats": 52,
+  "armed_heartbeats": 0,
+  "capture_brackets": {
+    "airspeed": [
+      "2026-11-21T22:18:30.680036+00:00",
+      "2026-11-21T22:18:31+00:00",
+      "2026-11-21T22:18:37.681009+00:00"
+    ],
+    "px4flow": [
+      "2026-11-21T22:18:36.680958+00:00",
+      "2026-11-21T22:18:37+00:00",
+      "2026-11-21T22:18:43.688909+00:00"
+    ]
+  },
+  "outbound_param_set": [],
+  "incoming_image_messages": {
+    "DATA_TRANSMISSION_HANDSHAKE": 0,
+    "ENCAPSULATED_DATA": 0
+  },
+  "airspeed_bindings": {
+    "ARSPD_ENABLE": [
+      0,
+      0
+    ],
+    "ARSPD_USE": null,
+    "ARSPD_PIN": null,
+    "ARSPD_TYPE": null
+  }
+}

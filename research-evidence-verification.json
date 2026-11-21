@@ -1469,6 +1469,21 @@
       "name": "released parameter file exchange with a full prototype backup",
       "passed": true,
       "detail": "Six entries were filtered, retained values round-tripped, and the duplicate produced different parser outcomes."
+    },
+    {
+      "name": "original connected firmware notice and disconnected menu entries",
+      "passed": true,
+      "detail": "The connected menu opened the disconnect notice. Two distinct firmware entries were visible when disconnected."
+    },
+    {
+      "name": "original simulator selection page and launch defaults",
+      "passed": true,
+      "detail": "The Simulation page rendered its defaults, and process and cache evidence confirmed no simulator launch or download."
+    },
+    {
+      "name": "original Airspeed and PX4 Flow pages on the connected Copter",
+      "passed": true,
+      "detail": "The pin control displayed a choice without a corresponding vehicle parameter. The PX4 Flow viewer had no image stream."
     }
   ],
   "passed": true

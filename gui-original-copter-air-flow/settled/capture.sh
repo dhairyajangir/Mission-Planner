@@ -1,0 +1,134 @@
+#!/usr/bin/env bash
+set -euo pipefail
+exec > /evidence/observation.log 2>&1
+date -u
+cat /proc/net/dev
+ls -l /dev
+mono --version
+sha256sum MissionPlanner.exe MissionPlanner.Utilities.dll MissionPlanner.Comms.dll MissionPlanner.Controls.dll
+mkdir -p "$HOME/.config" "$HOME/.local/share" /tmp/.X11-unix
+chmod 1777 /tmp/.X11-unix
+Xvfb "$DISPLAY" -screen 0 1280x800x24 -nolisten tcp > /evidence/xvfb.log 2>&1 &
+display_pid=$!
+trap 'kill "$display_pid" 2>/dev/null || true' EXIT
+for ((i=0;i<30;i++)); do
+    if xdpyinfo >/dev/null 2>&1; then break; fi
+    sleep 0.2
+done
+xdpyinfo >/evidence/display.txt
+if [[ "${USE_COPTER:-0}" == 1 ]]; then
+    sha256sum /sim/arducopter
+    (cd /sim && exec ./arducopter --model +) > /evidence/copter.log 2>&1 &
+    sitl_pid=$!
+fi
+if [[ "${SKIP_STARTUP_PLUGINS:-0}" == 1 ]]; then
+    xdotool keydown Shift_L
+    echo 'Holding Shift during startup (built-in skip-plugin path).'
+elif [[ "${SKIP_STARTUP_PLUGINS:-0}" == 2 ]]; then
+    profile="$XDG_DATA_HOME/Mission Planner"
+    mkdir -p "$profile"
+    plugins=$(find /opt/mp/plugins -maxdepth 1 -type f \( -iname '*.cs' -o -iname '*.dll' \) -printf '%f\n' | tr '[:upper:]' '[:lower:]' | sort | paste -sd ';')
+    {
+        printf '<?xml version="1.0" encoding="utf-8"?>\n<Config><DisabledPlugins>%s</DisabledPlugins>\n' "$plugins"
+        if [[ "${USE_COPTER:-0}" == 1 ]]; then
+            printf '<fw_check>%s</fw_check><update_check>%s</update_check><beta_updates>false</beta_updates>\n' "$(date +%m/%d/%Y)" "$(date +%m/%d/%Y)"
+        fi
+        printf '<AutoConnect>[]</AutoConnect><comport>TCP</comport></Config>\n'
+    } >"$profile/config.xml"
+    cp "$profile/config.xml" /evidence/initial-user-config.xml
+    echo 'Saved the exact test user profile as initial-user-config.xml.'
+fi
+mono MissionPlanner.exe >/evidence/release.log 2>&1 &
+app_pid=$!
+trap 'kill "$app_pid" "$display_pid" ${sitl_pid:+"$sitl_pid"} ${observer_pid:+"$observer_pid"} 2>/dev/null || true' EXIT
+snapshot() {
+    xwininfo -root -tree > "/evidence/windows-$1.txt"
+    xwd -silent -root -out "/evidence/screen-$1.xwd"
+}
+if [[ "${SKIP_STARTUP_PLUGINS:-0}" == 1 ]]; then
+    sleep 38
+    xdotool keyup Shift_L
+    echo 'Released Shift.'
+elif [[ "${SKIP_STARTUP_PLUGINS:-0}" == 2 ]]; then
+    for ((i=0;i<100;i++)); do
+        if grep -Fq 'appload time' /evidence/release.log; then break; fi
+        sleep 1
+    done
+else
+for ((i=0;i<120;i++)); do
+    if xdotool search --onlyvisible --name 'Restart Mission Planner to enable Drone ID Tab' >/dev/null 2>&1; then
+        snapshot drone-id
+        xdotool mousemove 523 94 click 1
+        echo "Dismissed observed Drone ID informational message at (523,94)."
+        break
+    fi
+    sleep 1
+done
+fi
+sleep 6
+snapshot startup
+MANUAL=1
+wait_id() {
+    local title="$1" found
+    for ((i=0;i<150;i++)); do
+        found=$(xdotool search --onlyvisible --name "$title" 2>/dev/null | tail -1) || true
+        if [[ "$found" =~ ^[0-9]+$ ]]; then return 0; fi
+        kill -0 "$app_pid" || break
+        sleep 1
+    done
+    snapshot blocked
+    return 1
+}
+wait_log() {
+    for ((i=0;i<90;i++)); do
+        if grep -Fq "$1" /evidence/release.log; then return 0; fi
+        kill -0 "$app_pid" || break
+        sleep 1
+    done
+    snapshot blocked
+    return 1
+}
+act() {
+    printf '%s click %s %s %s\n' "$(date -u +%FT%TZ)" "$1" "$2" "$3"
+    xdotool mousemove "$1" "$2" click 1
+    sleep 3
+}
+if [[ "${MANUAL:-0}" == 1 ]]; then
+    wait_id '^TCP$'
+    act 1140 122 connect
+    wait_id '^remote host$'
+    xdotool key ctrl+a
+    xdotool type '127.0.0.1'
+    xdotool key Return
+    wait_id '^remote Port$'
+    xdotool key ctrl+a
+    xdotool type '5760'
+    xdotool key Return
+fi
+wait_id 'ArduCopter V4.8.0-dev'
+# The completed packed parameter download precedes setup-page registration.
+wait_log 'Done 0 15968'
+snapshot connected
+act 207 116 setup
+wait_log 'Open MissionPlanner.GCSViews.InitialSetup'
+sleep 8
+snapshot setup-ready
+for attempt in 1 2 3; do
+    act 160 224 optional-$attempt
+    sleep 5
+    if grep -Fq 'Open MissionPlanner.GCSViews.ConfigurationView.ConfigOptional' /evidence/release.log; then break; fi
+done
+wait_log 'Open MissionPlanner.GCSViews.ConfigurationView.ConfigOptional'
+snapshot optional
+act 145 552 airspeed
+wait_log 'Open MissionPlanner.GCSViews.ConfigurationView.ConfigHWAirspeed Airspeed'
+sleep 3
+xdotool mousemove 1250 775
+snapshot airspeed
+act 145 583 px4flow
+wait_log 'Open MissionPlanner.GCSViews.ConfigurationView.ConfigHWPX4Flow PX4Flow'
+sleep 3
+xdotool mousemove 1250 775
+snapshot px4flow
+sleep 7
+date -u

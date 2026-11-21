@@ -3105,6 +3105,22 @@ check('released parameter file exchange with a full prototype backup',
       backup['runs']['en-US/base']['exported_count'] == 1425 and
       backup['prototype_duplicate'] == 'line 1433: NTF_LED_BRIGHT appears twice',
       'Six entries were filtered, retained values round-tripped, and the duplicate produced different parser outcomes.')
+firmware_folder = root / 'gui-original-copter-firmware-menu'
+firmware_menu = runpy.run_path(str(firmware_folder / 'verify.py'))['verify']()
+check('original connected firmware notice and disconnected menu entries',
+      firmware_menu == json.loads((firmware_folder / 'verification.json').read_text()) and
+      firmware_menu['heartbeats'] == 196 and firmware_menu['armed_heartbeats'] == 0,
+      'The connected menu opened the disconnect notice. Two distinct firmware entries were visible when disconnected.')
+sim_picker = runpy.run_path(str(root / 'gui-original-simulator-selection/verify.py'))['verify']()
+check('original simulator selection page and launch defaults',
+      sim_picker['firmware_choices'] == ['Plane', 'Rover', 'Multirotor', 'Helicopter'] and
+      not sim_picker['simulator_launched'] and sim_picker['downloaded_simulator_files'] == 0,
+      'The Simulation page rendered its defaults, and process and cache evidence confirmed no simulator launch or download.')
+air_flow = runpy.run_path(str(root / 'gui-original-copter-air-flow/verify.py'))['verify']()
+check('original Airspeed and PX4 Flow pages on the connected Copter',
+      air_flow['target_heartbeats'] == 52 and air_flow['armed_heartbeats'] == 0 and not air_flow['outbound_param_set'] and
+      air_flow['airspeed_bindings']['ARSPD_PIN'] is None,
+      'The pin control displayed a choice without a corresponding vehicle parameter. The PX4 Flow viewer had no image stream.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:
