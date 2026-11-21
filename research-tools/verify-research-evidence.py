@@ -3130,6 +3130,29 @@ check('original connected CubeID and DroneCAN setup pages',
       can_ident == json.loads((root / 'gui-original-copter-can-identification/verification.json').read_text()) and
       can_ident['heartbeats'] == 333 and can_ident['matching_release_files'] == 1317,
       'Both original pages rendered. The six seconds after each selection contained no device command.')
+adsb_display = runpy.run_path(str(root / 'gui-original-copter-adsb-display/verify.py'))['verify']()
+check('original ADS-B blank pane across a window resize',
+      adsb_display['pane_colors'] == {'mandatory': 198, 'adsb': 1, 'resized': 1} and
+      adsb_display['pane_pixels'] == 476560 and adsb_display['disarmed_heartbeats'] == 77 and
+      adsb_display['decoded_tlog_records'] == 6461 and adsb_display['positive_control_ADSB_VEHICLE_reports'] == 1 and
+      adsb_display['ADSB_VEHICLE_reports'] == 0,
+      'The control tree contained labels while the private framebuffer contained a single color across the pane.')
+link_devices = runpy.run_path(str(root / 'gui-original-copter-link-peripherals/verify.py'))['verify']()
+check('original Bluetooth and ESP8266 setup without attached peripherals',
+      link_devices['target_heartbeats'] == 85 and link_devices['armed_heartbeats'] == 0 and
+      len(link_devices['bridge_list_requests_utc']) == 1 and not link_devices['bridge_parameter_replies'] and
+      not link_devices['outbound_param_set'] and link_devices['release_files'] == 1317,
+      'Bluetooth rendered setup controls. ESP8266 rendered disabled controls and requested the absent bridge once.')
+wire_grid = runpy.run_path(str(root / 'copter-parameter-compare-wire/replay.py'))['verify']()
+check('original comparison grid against captured Copter parameter values',
+      wire_grid['counts'] == [1431, 1425, 103] and wire_grid['representation_only'] == 102 and
+      wire_grid['prototype_differences'] == [{'name': 'STAT_RUNTIME', 'old': 0.0, 'new': 154.0}],
+      'The release selected 103 rows. Only STAT_RUNTIME differed at wire precision.')
+sik_view = runpy.run_path(str(root / 'gui-original-copter-sik-radio/verify.py'))['inspect']()
+check('original embedded SiK radio setup without a modem',
+      sik_view == json.loads((root / 'gui-original-copter-sik-radio/verification.json').read_text()) and
+      sik_view['heartbeats'] == 259 and sik_view['outgoing_first_6s'] == {'0': 6, '111': 1},
+      'The embedded Radio page rendered both panels. The standalone executable remains unobserved.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

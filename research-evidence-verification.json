@@ -1494,6 +1494,26 @@
       "name": "original connected CubeID and DroneCAN setup pages",
       "passed": true,
       "detail": "Both original pages rendered. The six seconds after each selection contained no device command."
+    },
+    {
+      "name": "original ADS-B blank pane across a window resize",
+      "passed": true,
+      "detail": "The control tree contained labels while the private framebuffer contained a single color across the pane."
+    },
+    {
+      "name": "original Bluetooth and ESP8266 setup without attached peripherals",
+      "passed": true,
+      "detail": "Bluetooth rendered setup controls. ESP8266 rendered disabled controls and requested the absent bridge once."
+    },
+    {
+      "name": "original comparison grid against captured Copter parameter values",
+      "passed": true,
+      "detail": "The release selected 103 rows. Only STAT_RUNTIME differed at wire precision."
+    },
+    {
+      "name": "original embedded SiK radio setup without a modem",
+      "passed": true,
+      "detail": "The embedded Radio page rendered both panels. The standalone executable remains unobserved."
     }
   ],
   "passed": true

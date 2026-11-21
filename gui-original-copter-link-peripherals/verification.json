@@ -1,0 +1,33 @@
+{
+  "release_files": 1317,
+  "target_heartbeats": 85,
+  "armed_heartbeats": 0,
+  "capture_brackets": {
+    "bluetooth": [
+      "2026-11-21T22:46:38.745312+00:00",
+      "2026-11-21T22:46:39+00:00",
+      "2026-11-21T22:46:45.777057+00:00"
+    ],
+    "esp8266": [
+      "2026-11-21T22:47:06.891902+00:00",
+      "2026-11-21T22:47:07+00:00",
+      "2026-11-21T22:47:13.891443+00:00"
+    ]
+  },
+  "bridge_list_requests_utc": [
+    "2026-11-21T22:47:07.874630+00:00"
+  ],
+  "bridge_heartbeats": 0,
+  "bridge_parameter_replies": 0,
+  "outbound_param_set": 0,
+  "tlog_sha256": "eb42f0b901e54eb23d71a01742d803d3cf970edc57156938dec04880acb49f55",
+  "sha256": {
+    "release.log": "65bfd48649baf4c7bbb9b9ac47bf3baec44aa2131e473947b140dfa08409e611",
+    "observation.log": "00146dfed158d29381b4591191aec69da524ffa5b5f931905eb1a1fbc6a40145",
+    "link-menu.png": "faddd324485a10c2abb610e27f538584327c1b4378ccac49978f8c8af71ddd06",
+    "bluetooth.png": "b6a69423de2bb0a8f2e03058497d6bb179b2f907a4f8385b90f069953f7f1265",
+    "bluetooth-tree.txt": "5cd5a34a21bd6e646e5d1aa839843639e183469d3a060779d0584346fb29a964",
+    "esp8266.png": "8647b98361af26b73fa9c5da6d495f29fc168c957a256b1aab53ff6ed31e486d",
+    "esp8266-tree.txt": "c79eea0d906c4ff8beb489a152213c0a51a3753d1261b4eda3d199e681f025c3"
+  }
+}

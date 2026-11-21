@@ -1,0 +1,54 @@
+{
+  "matching_release_files": 1317,
+  "archive_sha256": "ff3694f7a9038caf756545049dd7aef74e3d0d8fe3586e87aa881045704dd6f9",
+  "startup_complete_log": true,
+  "sitl_waited_for_tcp": true,
+  "telemetry_retained": true,
+  "pages": {},
+  "startup_evidence_sha256": {
+    "startup.png": "f354f1d2e10c25c28d3d4c9948bd73a2b775d0b08bff684447c174ff3913ccfe",
+    "windows-startup.txt": "d0c086527fc96b515503acdf048eefb94aee56ee0706d994308db452a2208038",
+    "release.log": "bb7738e7d64f7daf912ac3732ad4edb1af5a958b48efeed30de83aec3ff0f5e5",
+    "observation.log": "a5845d4423a538e3bf240160a8278a7e42f21a40bf1f08786b5d73f2bdd1b9fd",
+    "copter.log": "8c6b81261b40d3c49936a13da6b46a52d9ff5f8dca4321efa838177165521577"
+  },
+  "application_logged_tcp_open": true,
+  "application_logged_autoconnect_start": true,
+  "heartbeats": 259,
+  "armed_heartbeats": 0,
+  "tlog_gz_sha256": "7394918dce0f54bc4a4f8ad7d75c23f72764c934b583d1df0bf4d3ea11f4978d",
+  "all_gcs_ids": {
+    "0": 261,
+    "110": 3,
+    "111": 25,
+    "183": 1,
+    "253": 3,
+    "66": 84,
+    "76": 34
+  },
+  "selected_gcs_messages": {
+    "COMMAND_LONG": 34,
+    "FILE_TRANSFER_PROTOCOL": 3,
+    "HEARTBEAT": 261,
+    "REQUEST_DATA_STREAM": 84
+  },
+  "gcs_commands": {
+    "42428": 2,
+    "511": 6,
+    "512": 25,
+    "520": 1
+  },
+  "outgoing_first_6s": {
+    "0": 6,
+    "111": 1
+  },
+  "archive_sik_named_executables_or_dlls": [],
+  "reviewed_sha256": {
+    "sik.png": "786d73679dbc6015ca11c71ee82f10ff31055bd52c3eb70df841418664f07de0",
+    "windows-sik.txt": "f64e72c148e94824ae745aedfb9e50d62201f2aac8e629fb0a40375d40801eb6",
+    "sik-settled.png": "628ddb28b668ef2fdc019a89cdbfba47e67dee4d9dc6979ad267ef40088d9907",
+    "windows-sik-settled.txt": "f64e72c148e94824ae745aedfb9e50d62201f2aac8e629fb0a40375d40801eb6",
+    "optional.png": "d213f5b577be20bf4629a861b1aac164edf6aec3256042c0a8bff00c69d0f713",
+    "windows-optional.txt": "fc0407aac8617dccf2c9b2dd76511768183b309472af4f01176a0e7cad8632b6"
+  }
+}
