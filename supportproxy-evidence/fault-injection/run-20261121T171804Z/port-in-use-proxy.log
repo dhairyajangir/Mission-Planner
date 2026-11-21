@@ -1,0 +1,11 @@
+ 155.765 Opening sockets
+ 155.828 Added port 24552/24553
+ 155.828 [24553] Failed to open UDP port 24553 - Address already in use
+ 155.828 [24553] Failed to open TCP port 24553 - Address already in use
+ 155.828 Added 1 ports
+ 155.965 log cleanup child 795 started
+ 169.713 [24553] New child 818
+ 169.713 [24553] 2026-11-21 17:20:54 have TCP conn2[1] for from 127.0.0.1
+ 169.764 [24553] 2026-11-21 17:20:54 have UDP conn1 for from 127.0.0.1
+ 169.764 [24553] Got good signature
+ 171.803 [24553] 2026-11-21 17:20:56 EOF TCP conn2[1]

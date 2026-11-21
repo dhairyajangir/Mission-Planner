@@ -39,3 +39,21 @@ Driver output, pan range 360 degrees (plus or minus 180), tilt range 90, 1000 mi
 ## Not established
 
 Behaviour on a real Maestro, servos or the receiving firmware of the other two drivers, serial timing and failure handling beyond the in-memory port, the dialog, and use of the Maestro "get position" paths. The comparison with great-circle values shows the library's flat-earth approximation; it does not show the tracker points at the vehicle.
+
+## ArduPilot AntennaTracker SERVO_TEST mode in SITL (21 November 2026)
+
+This section is about the ArduPilot AntennaTracker firmware, not Mission Planner's serial tracker above. It ran on a disposable source-built SITL (`~/ap-snapshot/build/sitl/bin/antennatracker`, snapshot `72b23820`, model `tracker`, instance `-I 9`, tcp 5850). No servo, tracker or vehicle hardware.
+
+Source (`AntennaTracker/GCS_MAVLink_Tracker.cpp`, `mode_servotest.cpp`, `system.cpp`): the `MAV_CMD_DO_SET_SERVO` case of `handle_command_int_packet` calls `tracker.set_mode(mode_servotest)` **before** `ModeServoTest::set_servo(param1, param2)`. `set_servo` takes a `uint8_t` servo number (1 yaw, 2 pitch; anything else returns false and the command is acked `FAILED`) and a `uint16_t` PWM, writes it to the `k_tracker_yaw`/`k_tracker_pitch` function and calls `SRV_Channels::constrain_pwm`, which is `constrain_int16(output_pwm, SERVOn_MIN, SERVOn_MAX)`. SERVO_TEST `requires_armed_servos()`, so entering it soft-arms the servos; its `update()` is empty, so the last value holds. COMMAND_LONG reaches the same handler through the common long-to-int conversion.
+
+Script `research-tools/sitl-tracker-servotest.py`; evidence `sitl-evidence/tracker-servotest/` (`tracker-servotest.csv`, `tracker-servotest.json`, raw incoming MAVLink `mavlink.tlog`, simulator stdout `sitl-stdout.log`, `console.txt`). Parameters read back: `SERVO1_FUNCTION` 71 (yaw), `SERVO2_FUNCTION` 72 (pitch), both MIN 1100, MAX 1900, TRIM 1500; `INITIAL_MODE` 10 (AUTO).
+
+- `DO_SET_MODE` custom 3 was accepted; the heartbeat showed mode 3 and the armed flag set. Servo outputs read 0 until the first `DO_SET_SERVO`.
+- Valid commands: yaw 1300 and 1700, pitch 1200 and pitch 1800 (that one sent as COMMAND_INT) were all `ACCEPTED` and `SERVO_OUTPUT_RAW` showed exactly that value on servo 1 or 2; the other servo did not change. Yaw 1250 then held at 1250 for five one-second samples with no further commands.
+- Invalid servo numbers 0, 3, 9 and -1 (PWM 1600): all acked `FAILED`, outputs unchanged, mode stayed SERVO_TEST. -1 is a float converted to `uint8_t` (result platform-defined); it still ended up invalid here.
+- Out-of-range PWM, each preceded by setting that servo to 1500: 900 gave 1100 and 2500 gave 1900 (clamped to MIN/MAX, acked `ACCEPTED`); pitch 0 gave 1100; 65535 gave 1100 and 40000 gave 1100. The last two are above 32767, so `constrain_int16` sees a negative number and clamps to MIN, not MAX; source and output agree. Every out-of-range PWM is acked `ACCEPTED`, so the ack does not show that the value was clamped.
+- Mode side effect: from AUTO, `DO_SET_SERVO` with servo 3 was acked `FAILED` **and the tracker still switched to SERVO_TEST** (heartbeat AUTO then SERVO_TEST). From MANUAL, a valid pitch 1650 switched to SERVO_TEST and set 1650. In other words a rejected servo command still stops tracking.
+
+Run history: the first run requested every stream at 10 Hz. Under host load (two other sessions' simulators) the client read its backlog late and matched acks and servo samples to the wrong command (missing acks, values one command late). That capture was overwritten and is not retained; its console output showed the same values, shifted. The kept run asks for 4 Hz streams, waits up to 30 s for the ack of each command and logs ack latency (0.0 to 1.7 s) and simulated-to-wall time (0.6 to 1.4).
+
+Not established: real servos or their response time, PWM written to a real output, `SERVOn_REVERSED` and other output-scaling parameters, the Mission Planner side of this command, and RC input in this mode.

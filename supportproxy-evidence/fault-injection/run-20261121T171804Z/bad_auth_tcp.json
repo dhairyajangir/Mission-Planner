@@ -1,0 +1,189 @@
+{
+ "engineers": [
+  {
+   "label": "good_key",
+   "connect_at": 395.662,
+   "connect_error": null,
+   "eof": null,
+   "counts": {
+    "HEARTBEAT": 86,
+    "SYSTEM_TIME": 85
+   },
+   "markers": [
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186
+   ],
+   "statustext": [],
+   "signed_frames_rx": 0
+  },
+  {
+   "label": "wrong_key",
+   "connect_at": 395.664,
+   "connect_error": null,
+   "eof": [
+    401.062,
+    "EOF"
+   ],
+   "counts": {
+    "HEARTBEAT": 50,
+    "STATUSTEXT": 2
+   },
+   "markers": [],
+   "statustext": [
+    "Bad support signing key",
+    "Bad support signing key"
+   ],
+   "signed_frames_rx": 0
+  },
+  {
+   "label": "unsigned",
+   "connect_at": 395.665,
+   "connect_error": null,
+   "eof": [
+    401.062,
+    "EOF"
+   ],
+   "counts": {
+    "HEARTBEAT": 50,
+    "STATUSTEXT": 6
+   },
+   "markers": [],
+   "statustext": [
+    "Need to use support signing key",
+    "Need to use support signing key",
+    "Need to use support signing key",
+    "Need to use support signing key",
+    "Need to use support signing key",
+    "Need to use support signing key"
+   ],
+   "signed_frames_rx": 0
+  },
+  {
+   "label": "silent_no_data",
+   "connect_at": 395.714,
+   "connect_error": null,
+   "eof": [
+    402.267,
+    "EOF"
+   ],
+   "counts": {
+    "HEARTBEAT": 59
+   },
+   "markers": [],
+   "statustext": [],
+   "signed_frames_rx": 0
+  }
+ ],
+ "proxy_alive": true,
+ "session_end": {
+  "child_exit_seen": true,
+  "tcp_listen_user": [
+   "tcp:0100007F"
+  ],
+  "tcp_listen_eng": [
+   "tcp:0100007F"
+  ]
+ },
+ "log": [
+  "[24553] New child 908",
+  "[24553] 2026-11-21 17:24:40 have UDP conn1 for from 127.0.0.1",
+  "[24553] 2026-11-21 17:24:40 have TCP conn2[1] for from 127.0.0.1",
+  "[24553] 2026-11-21 17:24:40 have TCP conn2[2] for from 127.0.0.1",
+  "[24553] 2026-11-21 17:24:40 have TCP conn2[3] for from 127.0.0.1",
+  "[24553] 2026-11-21 17:24:41 have TCP conn2[4] for from 127.0.0.1",
+  "[24553] Got good signature",
+  "[24553]: Need to use support signing key",
+  "[24553]: Need to use support signing key",
+  "[24553]: Need to use support signing key",
+  "[24553]: Bad support signing key",
+  "[24553] 2026-11-21 17:24:46 closing TCP conn2[1] (pre-auth deadline)",
+  "[24553] 2026-11-21 17:24:46 closing TCP conn2[2] (pre-auth deadline)",
+  "[24553] 2026-11-21 17:24:47 closing TCP conn2[3] (pre-auth deadline)",
+  "[24553] 2026-11-21 17:24:59 Closed connection count1=175 count2=37",
+  "[24553] Child 908 exited"
+ ],
+ "elapsed_s": 23.08
+}

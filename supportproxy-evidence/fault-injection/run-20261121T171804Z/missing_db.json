@@ -1,0 +1,17 @@
+{
+ "stop": {
+  "exit_before_stop": null,
+  "session_pids_at_stop": [
+   755,
+   761
+  ],
+  "session_pids_after_stop": [],
+  "returncode": -15
+ },
+ "log": [
+  "Opening sockets",
+  "Added 0 ports",
+  "log cleanup child 761 started"
+ ],
+ "elapsed_s": 9.35
+}

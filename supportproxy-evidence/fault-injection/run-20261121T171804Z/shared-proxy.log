@@ -1,0 +1,171 @@
+ 356.718 Opening sockets
+ 356.896 Added port 24552/24553
+ 356.896 Added 1 ports
+ 356.997 log cleanup child 870 started
+ 358.007 [24553] New child 872
+ 358.008 [24553] 2026-11-21 17:24:03 have UDP conn1 for from 127.0.0.1
+ 358.008 [24553] 2026-11-21 17:24:03 have TCP conn2[1] for from 127.0.0.1
+ 358.136 [24553] Got good signature
+ 370.012 [24553] 2026-11-21 17:24:15 Closed connection count1=14 count2=5
+ 371.027 [24553] Child 872 exited
+ 373.007 [24553] New child 877
+ 373.008 [24553] 2026-11-21 17:24:18 have TCP conn2[1] for from 127.0.0.1
+ 373.009 [24553] 2026-11-21 17:24:18 have UDP conn1 for from 127.0.0.1
+ 373.024 [24553] 2026-11-21 17:24:18 have TCP conn2[2] for from 127.0.0.1
+ 373.379 [24553] Got good signature
+ 373.425 [24553] Got good signature
+ 386.027 [24553] 2026-11-21 17:24:31 Closed connection count1=4 count2=13
+ 387.035 [24553] Child 877 exited
+ 389.524 [24553] New child 904
+ 389.524 [24553] 2026-11-21 17:24:34 have TCP conn2[1] for from 127.0.0.1
+ 389.545 [24553] 2026-11-21 17:24:34 have TCP conn1 for from 127.0.0.1
+ 389.545 [24553] Got good signature
+ 392.063 [24553] 2026-11-21 17:24:37 EOF TCP conn1
+ 392.063 [24553] 2026-11-21 17:24:37 Closed connection count1=15 count2=5
+ 393.789 [24553] Child 904 exited
+ 395.358 [24553] New child 908
+ 395.393 [24553] 2026-11-21 17:24:40 have UDP conn1 for from 127.0.0.1
+ 395.713 [24553] 2026-11-21 17:24:40 have TCP conn2[1] for from 127.0.0.1
+ 395.713 [24553] 2026-11-21 17:24:40 have TCP conn2[2] for from 127.0.0.1
+ 395.718 [24553] 2026-11-21 17:24:40 have TCP conn2[3] for from 127.0.0.1
+ 396.066 [24553] 2026-11-21 17:24:41 have TCP conn2[4] for from 127.0.0.1
+ 396.350 [24553] Got good signature
+ 396.350 [24553]: Need to use support signing key
+ 398.757 [24553]: Need to use support signing key
+ 400.765 [24553]: Need to use support signing key
+ 400.892 [24553]: Bad support signing key
+ 401.062 [24553] 2026-11-21 17:24:46 closing TCP conn2[1] (pre-auth deadline)
+ 401.062 [24553] 2026-11-21 17:24:46 closing TCP conn2[2] (pre-auth deadline)
+ 402.101 [24553] 2026-11-21 17:24:47 closing TCP conn2[3] (pre-auth deadline)
+ 414.677 [24553] 2026-11-21 17:24:59 Closed connection count1=175 count2=37
+ 417.406 [24553] Child 908 exited
+ 420.048 [24553] New child 924
+ 420.251 [24553] 2026-11-21 17:25:05 have UDP conn1 for from 127.0.0.1
+ 420.487 [24553] 2026-11-21 17:25:05 have TCP conn2[1] for from 127.0.0.1
+ 420.907 [24553] 2026-11-21 17:25:05 have TCP conn2[2] for from 127.0.0.1
+ 421.040 [24553] Got good signature
+ 421.753 [24553] Got good signature
+ 425.055 [24553] 2026-11-21 17:25:10 have TCP conn2[1] for from 127.0.0.1
+ 425.056 [24553] Got good signature
+ 436.565 [24553] 2026-11-21 17:25:21 Closed connection count1=239 count2=17
+ 438.068 [24553] Child 924 exited
+ 439.100 [24553] New child 952
+ 439.100 [24553] 2026-11-21 17:25:24 have TCP conn1 for from 127.0.0.1
+ 439.100 [24553] 2026-11-21 17:25:24 have TCP conn2[1] for from 127.0.0.1
+ 439.102 [24553] Got good signature
+ 440.167 [24553] 2026-11-21 17:25:25 EOF TCP conn1
+ 440.167 [24553] 2026-11-21 17:25:25 Closed connection count1=22 count2=3
+ 442.103 [24553] Child 952 exited
+ 443.136 [24553] New child 961
+ 443.139 [24553] 2026-11-21 17:25:28 have TCP conn1 for from 127.0.0.1
+ 443.139 [24553] 2026-11-21 17:25:28 have TCP conn2[1] for from 127.0.0.1
+ 443.140 [24553] Got good signature
+ 444.709 [24553] 2026-11-21 17:25:29 EOF TCP conn1
+ 444.709 [24553] 2026-11-21 17:25:29 Closed connection count1=11 count2=4
+ 445.139 [24553] Child 961 exited
+ 446.536 [24553] New child 973
+ 446.537 [24553] 2026-11-21 17:25:31 have UDP conn1 for from 127.0.0.1
+ 446.836 [24553] 2026-11-21 17:25:31 have TCP conn2[1] for from 127.0.0.1
+ 446.845 [24553] Got good signature
+ 447.893 [24553] 2026-11-21 17:25:32 have TCP conn2[2] for from 127.0.0.1
+ 447.894 [24553] 2026-11-21 17:25:32 have TCP conn2[3] for from 127.0.0.1
+ 448.739 [24553] 2026-11-21 17:25:33 have TCP conn2[4] for from 127.0.0.1
+ 449.242 [24553] 2026-11-21 17:25:34 have TCP conn2[5] for from 127.0.0.1
+ 449.771 [24553] 2026-11-21 17:25:34 have TCP conn2[6] for from 127.0.0.1
+ 449.772 [24553] 2026-11-21 17:25:34 have TCP conn2[7] for from 127.0.0.1
+ 449.774 [24553] 2026-11-21 17:25:34 have TCP conn2[8] for from 127.0.0.1
+ 449.775 [24553] 2026-11-21 17:25:34 have TCP conn2[9] for from 127.0.0.1
+ 449.813 [24553] 2026-11-21 17:25:34 have TCP conn2[10] for from 127.0.0.1
+ 449.824 [24553] 2026-11-21 17:25:34 have TCP conn2[11] for from 127.0.0.1
+ 449.824 [24553] 2026-11-21 17:25:34 have TCP conn2[12] for from 127.0.0.1
+ 449.824 [24553] 2026-11-21 17:25:34 have TCP conn2[13] for from 127.0.0.1
+ 449.824 [24553] 2026-11-21 17:25:34 have TCP conn2[14] for from 127.0.0.1
+ 449.829 [24553] 2026-11-21 17:25:34 have TCP conn2[15] for from 127.0.0.1
+ 449.834 [24553] 2026-11-21 17:25:34 have TCP conn2[16] for from 127.0.0.1
+ 449.835 [24553] 2026-11-21 17:25:34 have TCP conn2[17] for from 127.0.0.1
+ 449.848 [24553] 2026-11-21 17:25:34 have TCP conn2[18] for from 127.0.0.1
+ 449.849 [24553] 2026-11-21 17:25:34 have TCP conn2[19] for from 127.0.0.1
+ 449.861 [24553] 2026-11-21 17:25:34 have TCP conn2[20] for from 127.0.0.1
+ 449.873 [24553] 2026-11-21 17:25:34 have TCP conn2[21] for from 127.0.0.1
+ 449.890 [24553] 2026-11-21 17:25:34 have TCP conn2[22] for from 127.0.0.1
+ 449.890 [24553] 2026-11-21 17:25:34 have TCP conn2[23] for from 127.0.0.1
+ 449.920 [24553] 2026-11-21 17:25:34 have TCP conn2[24] for from 127.0.0.1
+ 449.922 [24553] 2026-11-21 17:25:34 have TCP conn2[25] for from 127.0.0.1
+ 449.922 [24553] 2026-11-21 17:25:34 have TCP conn2[26] for from 127.0.0.1
+ 449.922 [24553] 2026-11-21 17:25:34 have TCP conn2[27] for from 127.0.0.1
+ 449.924 [24553] 2026-11-21 17:25:34 have TCP conn2[28] for from 127.0.0.1
+ 449.980 [24553] 2026-11-21 17:25:34 have TCP conn2[29] for from 127.0.0.1
+ 450.025 [24553] 2026-11-21 17:25:34 have TCP conn2[30] for from 127.0.0.1
+ 450.026 [24553] 2026-11-21 17:25:34 have TCP conn2[31] for from 127.0.0.1
+ 450.026 [24553] 2026-11-21 17:25:34 have TCP conn2[32] for from 127.0.0.1
+ 450.026 [24553] 2026-11-21 17:25:34 have TCP conn2[33] for from 127.0.0.1
+ 450.026 [24553] 2026-11-21 17:25:34 have TCP conn2[34] for from 127.0.0.1
+ 450.423 [24553] 2026-11-21 17:25:35 have TCP conn2[35] for from 127.0.0.1
+ 450.435 [24553] 2026-11-21 17:25:35 have TCP conn2[36] for from 127.0.0.1
+ 450.440 [24553] 2026-11-21 17:25:35 have TCP conn2[37] for from 127.0.0.1
+ 450.451 [24553] 2026-11-21 17:25:35 have TCP conn2[38] for from 127.0.0.1
+ 450.457 [24553] 2026-11-21 17:25:35 have TCP conn2[39] for from 127.0.0.1
+ 450.488 [24553] 2026-11-21 17:25:35 have TCP conn2[40] for from 127.0.0.1
+ 450.488 [24553] 2026-11-21 17:25:35 have TCP conn2[41] for from 127.0.0.1
+ 450.498 [24553] 2026-11-21 17:25:35 have TCP conn2[42] for from 127.0.0.1
+ 450.499 [24553] 2026-11-21 17:25:35 have TCP conn2[43] for from 127.0.0.1
+ 450.544 [24553] 2026-11-21 17:25:35 have TCP conn2[44] for from 127.0.0.1
+ 450.559 [24553] 2026-11-21 17:25:35 have TCP conn2[45] for from 127.0.0.1
+ 450.585 [24553] 2026-11-21 17:25:35 have TCP conn2[46] for from 127.0.0.1
+ 450.585 [24553] 2026-11-21 17:25:35 have TCP conn2[47] for from 127.0.0.1
+ 450.632 [24553] 2026-11-21 17:25:35 have TCP conn2[48] for from 127.0.0.1
+ 450.665 [24553] 2026-11-21 17:25:35 have TCP conn2[49] for from 127.0.0.1
+ 450.706 [24553] 2026-11-21 17:25:35 have TCP conn2[50] for from 127.0.0.1
+ 450.706 [24553] 2026-11-21 17:25:35 have TCP conn2[51] for from 127.0.0.1
+ 453.102 [24553] 2026-11-21 17:25:38 closing TCP conn2[1] (pre-auth deadline)
+ 453.102 [24553] 2026-11-21 17:25:38 closing TCP conn2[2] (pre-auth deadline)
+ 454.028 [24553] 2026-11-21 17:25:39 closing TCP conn2[3] (pre-auth deadline)
+ 455.016 [24553] 2026-11-21 17:25:40 closing TCP conn2[4] (pre-auth deadline)
+ 455.017 [24553] 2026-11-21 17:25:40 closing TCP conn2[5] (pre-auth deadline)
+ 455.017 [24553] 2026-11-21 17:25:40 closing TCP conn2[6] (pre-auth deadline)
+ 455.019 [24553] 2026-11-21 17:25:40 closing TCP conn2[7] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[8] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[9] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[10] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[11] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[12] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[13] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[14] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[15] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[16] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[17] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[18] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[19] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[20] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[21] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[22] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[23] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[24] (pre-auth deadline)
+ 455.020 [24553] 2026-11-21 17:25:40 closing TCP conn2[25] (pre-auth deadline)
+ 455.034 [24553] 2026-11-21 17:25:40 closing TCP conn2[26] (pre-auth deadline)
+ 455.034 [24553] 2026-11-21 17:25:40 closing TCP conn2[27] (pre-auth deadline)
+ 455.034 [24553] 2026-11-21 17:25:40 closing TCP conn2[28] (pre-auth deadline)
+ 455.034 [24553] 2026-11-21 17:25:40 closing TCP conn2[29] (pre-auth deadline)
+ 455.034 [24553] 2026-11-21 17:25:40 closing TCP conn2[30] (pre-auth deadline)
+ 455.035 [24553] 2026-11-21 17:25:40 closing TCP conn2[31] (pre-auth deadline)
+ 455.035 [24553] 2026-11-21 17:25:40 closing TCP conn2[32] (pre-auth deadline)
+ 455.035 [24553] 2026-11-21 17:25:40 closing TCP conn2[33] (pre-auth deadline)
+ 456.027 [24553] 2026-11-21 17:25:41 closing TCP conn2[34] (pre-auth deadline)
+ 456.028 [24553] 2026-11-21 17:25:41 closing TCP conn2[35] (pre-auth deadline)
+ 456.028 [24553] 2026-11-21 17:25:41 closing TCP conn2[36] (pre-auth deadline)
+ 456.028 [24553] 2026-11-21 17:25:41 closing TCP conn2[37] (pre-auth deadline)
+ 456.032 [24553] 2026-11-21 17:25:41 closing TCP conn2[38] (pre-auth deadline)
+ 456.032 [24553] 2026-11-21 17:25:41 closing TCP conn2[39] (pre-auth deadline)
+ 456.032 [24553] 2026-11-21 17:25:41 closing TCP conn2[40] (pre-auth deadline)
+ 456.032 [24553] 2026-11-21 17:25:41 closing TCP conn2[41] (pre-auth deadline)
+ 456.032 [24553] 2026-11-21 17:25:41 closing TCP conn2[42] (pre-auth deadline)
+ 456.032 [24553] 2026-11-21 17:25:41 closing TCP conn2[43] (pre-auth deadline)
+ 456.032 [24553] 2026-11-21 17:25:41 closing TCP conn2[44] (pre-auth deadline)
+ 456.032 [24553] 2026-11-21 17:25:41 closing TCP conn2[45] (pre-auth deadline)
+ 456.032 [24553] 2026-11-21 17:25:41 closing TCP conn2[46] (pre-auth deadline)
+ 456.032 [24553] 2026-11-21 17:25:41 closing TCP conn2[47] (pre-auth deadline)
+ 456.032 [24553] 2026-11-21 17:25:41 closing TCP conn2[48] (pre-auth deadline)
+ 456.032 [24553] 2026-11-21 17:25:41 closing TCP conn2[49] (pre-auth deadline)
+ 456.032 [24553] 2026-11-21 17:25:41 closing TCP conn2[50] (pre-auth deadline)
+ 472.570 [24553] 2026-11-21 17:25:57 Closed connection count1=2303 count2=28
+ 473.579 [24553] Child 973 exited
