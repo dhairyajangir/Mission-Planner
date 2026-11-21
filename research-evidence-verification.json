@@ -1454,6 +1454,21 @@
       "name": "default Copter CONFIG menu, directory listing and partial Extended Tuning render",
       "passed": true,
       "detail": "MAVFtp displayed the directory listing and Extended Tuning painted numeric controls. The friendly parameter pages were absent."
+    },
+    {
+      "name": "connected ESC and compass/motor calibration page displays",
+      "passed": true,
+      "detail": "The settled views show both calibration pages. Frame Type opened the modern selector."
+    },
+    {
+      "name": "sparse altitude samples in Copter tracking reports",
+      "passed": true,
+      "detail": "Two heights kept the entire roll interval. Removing all heights left only the battery row."
+    },
+    {
+      "name": "released parameter file exchange with a full prototype backup",
+      "passed": true,
+      "detail": "Six entries were filtered, retained values round-tripped, and the duplicate produced different parser outcomes."
     }
   ],
   "passed": true

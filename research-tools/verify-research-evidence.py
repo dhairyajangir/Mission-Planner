@@ -3089,6 +3089,22 @@ check('default Copter CONFIG menu, directory listing and partial Extended Tuning
       config_runs == json.loads((config_menu_folder / 'verification.json').read_text()) and
       directory_requests == [{'opcode': 3, 'path': '/'}] * 2 + [{'opcode': 3, 'path': '@SYS'}] * 4,
       'MAVFtp displayed the directory listing and Extended Tuning painted numeric controls. The friendly parameter pages were absent.')
+calibration_folder = root / 'gui-original-copter-frame-calibration'
+calibration = runpy.run_path(str(calibration_folder / 'verify.py'))['verify']()
+check('connected ESC and compass/motor calibration page displays',
+      calibration == json.loads((calibration_folder / 'verification.json').read_text()) and
+      calibration['heartbeats'] == 657 and calibration['armed_heartbeats'] == 0,
+      'The settled views show both calibration pages. Frame Type opened the modern selector.')
+tracking_drop = runpy.run_path(str(root / 'copter-tracking-log-dropout/replay.py'))['verify']()
+check('sparse altitude samples in Copter tracking reports',
+      tracking_drop['two_airborne_heights']['input_summary']['roll'] == [32121, 0.0523, 0.1203, 0.2602, 1.0225] and
+      len(tracking_drop['no_heights']['reported_rows']) == 1,
+      'Two heights kept the entire roll interval. Removing all heights left only the battery row.')
+backup = runpy.run_path(str(root / 'copter-parameter-backup-interop/replay.py'))['retained']()
+check('released parameter file exchange with a full prototype backup',
+      backup['runs']['en-US/base']['exported_count'] == 1425 and
+      backup['prototype_duplicate'] == 'line 1433: NTF_LED_BRIGHT appears twice',
+      'Six entries were filtered, retained values round-tripped, and the duplicate produced different parser outcomes.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

@@ -1,0 +1,114 @@
+{
+  "matching_release_files": 1317,
+  "archive_sha256": "ff3694f7a9038caf756545049dd7aef74e3d0d8fe3586e87aa881045704dd6f9",
+  "startup_complete_log": true,
+  "sitl_waited_for_tcp": true,
+  "telemetry_retained": true,
+  "pages": {
+    "esc": {
+      "image_sha256": "c1a9529165e0dce6de7e741d1a8cd44897b4477a5d5d0d7fe6fd87ef35627295",
+      "tree_sha256": "6e8f1d5ebd916dccc3ca1f01a9a986ab7b670d384d3d1729976ab4605093e199",
+      "ftp_first_6s": [],
+      "all_gcs_ids_first_6s": {
+        "0": 6,
+        "111": 1
+      },
+      "selected_gcs_messages_first_6s": {
+        "HEARTBEAT": 6
+      },
+      "gcs_commands_first_6s": {}
+    },
+    "frame": {
+      "image_sha256": "2ff7edb8a05472fa84f7a923c7dc6afdb136bf1a96de3d77d33b13d8f63f4089",
+      "tree_sha256": "7e3d491ae7b945a217d71bdce9f32788918a12198c45aae44813a87ee95b7937",
+      "ftp_first_6s": [],
+      "all_gcs_ids_first_6s": {
+        "0": 6,
+        "111": 1
+      },
+      "selected_gcs_messages_first_6s": {
+        "HEARTBEAT": 6
+      },
+      "gcs_commands_first_6s": {}
+    },
+    "compass-mot": {
+      "image_sha256": "39684509f1c57802ab48eae43ea59f21331290b5b6d6bf713ccd32fc2289ae30",
+      "tree_sha256": "3b84303b2a10df5f66089f3eb4a0c65a4755443d4a374b9746f9bc5b3b922906",
+      "ftp_first_6s": [],
+      "all_gcs_ids_first_6s": {
+        "0": 6
+      },
+      "selected_gcs_messages_first_6s": {
+        "HEARTBEAT": 6
+      },
+      "gcs_commands_first_6s": {}
+    }
+  },
+  "startup_evidence_sha256": {
+    "startup.png": "24d870e4c9bd57868ca3b421409ebc0dccffcdbd2de8ad176f5a0abdbec3a8fd",
+    "windows-startup.txt": "336afcefb687f5d691190fb0694108d2b845565f221296a914ebcdadada40f15",
+    "release.log": "ac06ac71a81883c3eea5d24727937d119c04ae0a5e04dae2619244d99e571220",
+    "observation.log": "8417ea70f0732f8351dc6c812338c5687653b9f8ac95547dfb6ffddae1365146",
+    "copter.log": "8c6b81261b40d3c49936a13da6b46a52d9ff5f8dca4321efa838177165521577"
+  },
+  "application_logged_tcp_open": true,
+  "application_logged_autoconnect_start": true,
+  "heartbeats": 657,
+  "armed_heartbeats": 0,
+  "tlog_gz_sha256": "4125dc2b12b57289b0043e3cbdb020c4796750b239a9fadb0077fd529b8032e1",
+  "all_gcs_ids": {
+    "0": 658,
+    "110": 3,
+    "111": 65,
+    "183": 1,
+    "253": 3,
+    "66": 234,
+    "76": 79
+  },
+  "selected_gcs_messages": {
+    "COMMAND_LONG": 79,
+    "FILE_TRANSFER_PROTOCOL": 3,
+    "HEARTBEAT": 658,
+    "REQUEST_DATA_STREAM": 234
+  },
+  "gcs_commands": {
+    "42428": 2,
+    "511": 17,
+    "512": 59,
+    "520": 1
+  },
+  "opened_configuration_pages": [
+    "ConfigMandatory Mandatory Hardware",
+    "ConfigESCCalibration ESC Calibration",
+    "ConfigFrameClassType Frame Type",
+    "ConfigOptional Optional Hardware",
+    "ConfigCompassMot Compass/Motor Calib"
+  ],
+  "frame_rows_in_mandatory_menu": 1,
+  "confirmed_renders": {
+    "esc": {
+      "controls": [
+        "ESC Calibration (AC3.3+)",
+        "Calibrate ESCs"
+      ],
+      "image_sha256": "c1a9529165e0dce6de7e741d1a8cd44897b4477a5d5d0d7fe6fd87ef35627295",
+      "tree_sha256": "6e8f1d5ebd916dccc3ca1f01a9a986ab7b670d384d3d1729976ab4605093e199"
+    },
+    "frame": {
+      "controls": [
+        "Frame Class",
+        "Other"
+      ],
+      "image_sha256": "2ff7edb8a05472fa84f7a923c7dc6afdb136bf1a96de3d77d33b13d8f63f4089",
+      "tree_sha256": "7e3d491ae7b945a217d71bdce9f32788918a12198c45aae44813a87ee95b7937"
+    },
+    "compass-settled": {
+      "controls": [
+        "Compass Motor Calibration",
+        "Start"
+      ],
+      "image_sha256": "d87a3c36bea8ff8d582fca394420fae595282b11f2d7e9d41c8352a218aae3e9",
+      "tree_sha256": "d387512a8c78bf745a6f18b071056034ff4a49710df53bc740a845f2b7dc380c"
+    }
+  }
+}

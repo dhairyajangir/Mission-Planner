@@ -1,0 +1,172 @@
+{
+  "control": {
+    "input_summary": {
+      "attitude_records_in_file": 38636,
+      "altitude_records_in_file": 966,
+      "battery_records_in_file": 966,
+      "airborne_altitudes": 804,
+      "longest_gap_between_above_threshold_heights_s": 0.100793,
+      "roll": [
+        32121,
+        0.0523,
+        0.1203,
+        0.2602,
+        1.0225
+      ],
+      "altitude": [
+        804,
+        0.0127,
+        0.0191,
+        0.048,
+        0.0746
+      ]
+    },
+    "reported_rows": [
+      {
+        "log": "copter-logged-flight",
+        "metric": "roll: desired - actual (ANG)",
+        "unit": "deg",
+        "n": "32121",
+        "mean_abs": "0.0523",
+        "rms": "0.1203",
+        "p95": "0.2602",
+        "max": "1.0225"
+      },
+      {
+        "log": "copter-logged-flight",
+        "metric": "pitch: desired - actual (ANG)",
+        "unit": "deg",
+        "n": "32121",
+        "mean_abs": "0.0544",
+        "rms": "0.2145",
+        "p95": "0.0879",
+        "max": "2.2763"
+      },
+      {
+        "log": "copter-logged-flight",
+        "metric": "yaw: desired - actual (ANG)",
+        "unit": "deg",
+        "n": "32121",
+        "mean_abs": "0.2242",
+        "rms": "0.732",
+        "p95": "0.5627",
+        "max": "6.681"
+      },
+      {
+        "log": "copter-logged-flight",
+        "metric": "altitude: desired - actual (CTUN DAlt - Alt)",
+        "unit": "m",
+        "n": "804",
+        "mean_abs": "0.0127",
+        "rms": "0.0191",
+        "p95": "0.048",
+        "max": "0.0746"
+      },
+      {
+        "log": "copter-logged-flight",
+        "metric": "battery (BAT): voltage min / max, current mean / max, remaining first -> last",
+        "unit": "V, A, %",
+        "n": "966",
+        "mean_abs": "12.196",
+        "rms": "12.6",
+        "p95": "25.82 / 40.75",
+        "max": "100 -> 79"
+      }
+    ]
+  },
+  "two_airborne_heights": {
+    "input_summary": {
+      "attitude_records_in_file": 38636,
+      "altitude_records_in_file": 164,
+      "battery_records_in_file": 966,
+      "airborne_altitudes": 2,
+      "longest_gap_between_above_threshold_heights_s": 80.299534,
+      "roll": [
+        32121,
+        0.0523,
+        0.1203,
+        0.2602,
+        1.0225
+      ],
+      "altitude": [
+        2,
+        0.0028,
+        0.0029,
+        0.0034,
+        0.0034
+      ]
+    },
+    "reported_rows": [
+      {
+        "log": "copter-logged-flight",
+        "metric": "roll: desired - actual (ANG)",
+        "unit": "deg",
+        "n": "32121",
+        "mean_abs": "0.0523",
+        "rms": "0.1203",
+        "p95": "0.2602",
+        "max": "1.0225"
+      },
+      {
+        "log": "copter-logged-flight",
+        "metric": "pitch: desired - actual (ANG)",
+        "unit": "deg",
+        "n": "32121",
+        "mean_abs": "0.0544",
+        "rms": "0.2145",
+        "p95": "0.0879",
+        "max": "2.2763"
+      },
+      {
+        "log": "copter-logged-flight",
+        "metric": "yaw: desired - actual (ANG)",
+        "unit": "deg",
+        "n": "32121",
+        "mean_abs": "0.2242",
+        "rms": "0.732",
+        "p95": "0.5627",
+        "max": "6.681"
+      },
+      {
+        "log": "copter-logged-flight",
+        "metric": "altitude: desired - actual (CTUN DAlt - Alt)",
+        "unit": "m",
+        "n": "2",
+        "mean_abs": "0.0028",
+        "rms": "0.0029",
+        "p95": "0.0034",
+        "max": "0.0034"
+      },
+      {
+        "log": "copter-logged-flight",
+        "metric": "battery (BAT): voltage min / max, current mean / max, remaining first -> last",
+        "unit": "V, A, %",
+        "n": "966",
+        "mean_abs": "12.196",
+        "rms": "12.6",
+        "p95": "25.82 / 40.75",
+        "max": "100 -> 79"
+      }
+    ]
+  },
+  "no_heights": {
+    "input_summary": {
+      "attitude_records_in_file": 38636,
+      "altitude_records_in_file": 0,
+      "battery_records_in_file": 966,
+      "airborne_altitudes": 0
+    },
+    "reported_rows": [
+      {
+        "log": "copter-logged-flight",
+        "metric": "battery (BAT): voltage min / max, current mean / max, remaining first -> last",
+        "unit": "V, A, %",
+        "n": "966",
+        "mean_abs": "12.196",
+        "rms": "12.6",
+        "p95": "25.82 / 40.75",
+        "max": "100 -> 79"
+      }
+    ]
+  }
+}
