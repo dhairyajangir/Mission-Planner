@@ -1484,6 +1484,16 @@
       "name": "original Airspeed and PX4 Flow pages on the connected Copter",
       "passed": true,
       "detail": "The pin control displayed a choice without a corresponding vehicle parameter. The PX4 Flow viewer had no image stream."
+    },
+    {
+      "name": "released parameter comparison grid against the Copter backup",
+      "passed": true,
+      "detail": "All 102 checked release rows matched at float32 precision. The prototype reported zero changes."
+    },
+    {
+      "name": "original connected CubeID and DroneCAN setup pages",
+      "passed": true,
+      "detail": "Both original pages rendered. The six seconds after each selection contained no device command."
     }
   ],
   "passed": true

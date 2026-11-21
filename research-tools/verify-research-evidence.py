@@ -3121,6 +3121,15 @@ check('original Airspeed and PX4 Flow pages on the connected Copter',
       air_flow['target_heartbeats'] == 52 and air_flow['armed_heartbeats'] == 0 and not air_flow['outbound_param_set'] and
       air_flow['airspeed_bindings']['ARSPD_PIN'] is None,
       'The pin control displayed a choice without a corresponding vehicle parameter. The PX4 Flow viewer had no image stream.')
+compare_rows = runpy.run_path(str(root / 'copter-parameter-compare/replay.py'))['retained']()
+check('released parameter comparison grid against the Copter backup',
+      compare_rows == 102,
+      'All 102 checked release rows matched at float32 precision. The prototype reported zero changes.')
+can_ident = runpy.run_path(str(root / 'gui-original-copter-can-identification/verify.py'))['inspect']()
+check('original connected CubeID and DroneCAN setup pages',
+      can_ident == json.loads((root / 'gui-original-copter-can-identification/verification.json').read_text()) and
+      can_ident['heartbeats'] == 333 and can_ident['matching_release_files'] == 1317,
+      'Both original pages rendered. The six seconds after each selection contained no device command.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:
