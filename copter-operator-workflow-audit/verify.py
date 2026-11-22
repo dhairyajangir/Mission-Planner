@@ -99,6 +99,9 @@ def check_results():
 
     manager = saved("gui-original-advanced-warnings-route")
     assert manager["release_files"] == 1317
+    reopened = saved("gui-original-offline-warning-rule")
+    assert reopened["saved_and_reopened_xml_equal"] and reopened["condition"] == "NONE"
+    assert reopened["rule_count"] == 1 and reopened["message"] == "Offline rule test"
     load = (ROOT / "warnings-persistence-evidence/load.txt").read_text(encoding="utf8")
     assert "PASS fresh engine loaded one rule automatically" in load
     with (ROOT / "coverage/golden/warnings-threshold.csv").open(encoding="utf8") as src:

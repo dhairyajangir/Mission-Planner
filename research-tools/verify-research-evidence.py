@@ -3328,6 +3328,86 @@ check('Legacy Copter frame page gate on fresh and reused release components',
       legacy_frame_gate['fresh_missing_enabled_radios'] == legacy_frame_gate['reused_enabled_radios'] == 0 and
       legacy_frame_gate['fresh_present_enabled_radios'] == 6 and legacy_frame_gate['packets_sent'] == 0,
       'Restoring the legacy FRAME key selected X on the reused page while all six frame selectors remained disabled.')
+pause_altitude = runpy.run_path(str(root / 'copter-mission-pause-log-review/verify.py'))['verify']()
+check('Onboard Copter altitudes and event ordering during two archived mission pauses',
+      pause_altitude['rejected']['samples'] == 53 and pause_altitude['resumed']['samples'] == 52 and
+      pause_altitude['rejected']['ground_contact_us'] < pause_altitude['rejected']['end_us'] and
+      pause_altitude['resumed']['ground_contact_us'] > pause_altitude['resumed']['end_us'],
+      'The rejected run reached ground before the resume request was rejected. The comparison remained near five metres and resumed.')
+firmware_faces = runpy.run_path(str(root / 'gui-original-firmware-page-faces/verify.py'))['verify']()
+check('Original disconnected firmware catalogue and legacy page windows',
+      firmware_faces['disconnected_pages'] == ['ConfigFirmwareManifest', 'ConfigFirmware'] and
+      firmware_faces['menu_clicks'] == 3 and firmware_faces['matching_release_files'] == 1317,
+      'Both pages showed their own controls offline. The Legacy catalogue lookup error was visible.')
+advanced_reg_dir = root / 'copter-advanced-menu-registration'
+advanced_probe = runpy.run_path(str(advanced_reg_dir / 'verify.py'))
+advanced_conditions = advanced_probe['check']((advanced_reg_dir / 'release-il.txt').read_text())
+check('Advanced menu Terminal and Script REPL registration in the released assembly',
+      advanced_conditions == {'terminal_disconnected_menu': True, 'repl_disconnected_menu': False},
+      'Both registrations are present. The disconnected stock Advanced menu contained Terminal only of the two.')
+terminal_face = runpy.run_path(str(root / 'gui-original-offline-terminal-page/verify.py'))['verify']()
+check('Original disconnected Terminal setup page before opening a port',
+      terminal_face['page'] == 'ConfigurationView.ConfigTerminal' and terminal_face['matching_terminal_screens'] == 2
+      and terminal_face['navigation_clicks'] == 3 and terminal_face['release_members'] == 1317,
+      'The initial page face stayed unchanged for six seconds. The preset text was present before any command or port input.')
+secure_face = runpy.run_path(str(root / 'gui-original-offline-secure-page/verify.py'))['verify']()
+check('Disconnected original Secure setup display',
+      secure_face == {'page': 'ConfigSecureAP', 'navigation_clicks': 2, 'reviewed_screens': 2, 'release_files': 1317},
+      'The stock release displayed three empty file fields and Generate Key. Only navigation was exercised.')
+mode_depth = runpy.run_path(str(root / 'copter-mode-evidence-audit/verify.py'))['verify']()
+check('Strength of recorded simulator evidence for each pinned Copter mode file',
+      mode_depth['source_files'] == 28 and mode_depth['public_modes_reported'] == 26
+      and mode_depth['evidence_groups'] == {'scenario outcome': 11, 'measured window': 8, 'entry or execution': 9},
+      'The audit distinguishes ground requests from measured windows and retained scenario outcomes.')
+workflow_audit = runpy.run_path(str(root / 'copter-operator-workflow-audit/verify.py'))
+workflow_audit['check_results']()
+check('Eleven Copter operator workflows and controls traced to retained evidence',
+      workflow_audit['check_mapping']() == 11,
+      'Each workflow identifies an operator action, fault or limitation, independent evidence and outstanding work.')
+grid_preview = runpy.run_path(str(root / 'gui-original-offline-grid-settings/verify.py'))['verify']()
+check('Original disconnected Survey Grid settings and three visible preview strips',
+      grid_preview['vertices'] == 4 and grid_preview['observed_strips'] == 3 and grid_preview['release_members'] == 1317,
+      'The stock application rendered the locally loaded polygon in its built-in settings dialog.')
+friendly_profile = runpy.run_path(str(root / 'copter-friendly-custom-profile/verify.py'))['verify']()
+check('Friendly-page switches in release display presets and local custom profiles',
+      friendly_profile == {'fixtures': 6, 'custom_standard': 'True', 'custom_advanced': 'True'},
+      'Valid Custom XML enabled both flags. Missing and incomplete files left both off.')
+offline_warning = runpy.run_path(str(root / 'gui-original-offline-warning-rule/verify.py'))['verify']()
+check('Warning saved and reopened through the original application in a fresh process',
+      offline_warning['rule_count'] == 1 and offline_warning['condition'] == 'NONE' and offline_warning['saved_and_reopened_xml_equal'],
+      'The original release displayed the saved message after a process restart using the same disposable profile.')
+report_component_dir = root / 'copter-offline-log-report-audit'
+report_colors = runpy.run_path(str(report_component_dir / 'verify.py'))['verify'](report_component_dir, False)
+check('Rendered log report text with and without the release theme on standalone Mono',
+      report_colors == {'top': 0, 'bottom': 0, 'selected': 0, 'plain': 28186},
+      'The form contained 16 test lines. Its themed text and background were both white.')
+frame_audit = runpy.run_path(str(root / 'copter-frame-evidence-audit/verify.py'))['verify']()
+check('Individual Copter frame suites and dedicated DataFlash hashes and build identities',
+      frame_audit['catalog_names'] == 44 and frame_audit['distinct_names_flown'] == 38 and
+      frame_audit['raw_hashes_and_versions'] == 38 and frame_audit['helicopter_flights'] == 7,
+      'The six unmatched catalog names remain open. The archived recordings identify firmware revision 15a10bb4.')
+adsb_samples = runpy.run_path(str(root / 'gui-original-copter-adsb-thread-samples/verify.py'))['verify']()
+check('Stock ADS-B window during sampled UI thread execution on a disarmed loopback link',
+      adsb_samples['phase_samples']['adsb']['states'] == {'R': 32} and
+      adsb_samples['content_panes']['late']['distinct_colors'] == 1 and adsb_samples['disarmed_heartbeats'] == 82,
+      'Base Thread ran for 5.385 of 5.63 seconds on the blank pane. Mandatory Hardware painted in the same process.')
+secondary_archive = runpy.run_path(str(root / 'secondary-vehicle-evidence-index/verify.py'))
+secondary_count = secondary_archive['builds_and_smokes']()
+secondary_archive['family_records']()
+secondary_archive['software_records']()
+check('Archived vehicle builds, family differences and shared client behavior',
+      secondary_count == 6,
+      'Six executable hashes and smoke results were matched. Family-specific comparisons and software results were checked separately.')
+adsb_long = runpy.run_path(str(root / 'gui-original-copter-adsb-thread-samples/long-window/verify.py'))['verify']()
+check('Original ADS-B setup displayed in the timed 90-second framebuffer and X capture',
+      [adsb_long['panes']['adsb-' + str(t)]['colors'] for t in (15, 45, 90)] == [1, 1, 980] and
+      adsb_long['disarmed_heartbeats'] == 145 and adsb_long['archive_matches'] == 1317,
+      'Both dropdowns and identification fields appeared by the final observation. The 45-second pane was still blank.')
+adsb_stack_attempt = runpy.run_path(str(root / 'gui-original-copter-adsb-managed-stacks/verify.py'))['verify']()
+check('Startup boundary of the ADS-B managed-stack diagnostic',
+      adsb_stack_attempt['release_files'] == 1317 and not adsb_stack_attempt['startup_marker']
+      and adsb_stack_attempt['requested_page_openings'] == adsb_stack_attempt['samples'] == 0,
+      'This opt-in debugger run stopped at the splash screen before connecting and provided no stack attribution.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

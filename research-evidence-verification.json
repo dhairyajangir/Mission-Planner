@@ -1659,6 +1659,86 @@
       "name": "Legacy Copter frame page gate on fresh and reused release components",
       "passed": true,
       "detail": "Restoring the legacy FRAME key selected X on the reused page while all six frame selectors remained disabled."
+    },
+    {
+      "name": "Onboard Copter altitudes and event ordering during two archived mission pauses",
+      "passed": true,
+      "detail": "The rejected run reached ground before the resume request was rejected. The comparison remained near five metres and resumed."
+    },
+    {
+      "name": "Original disconnected firmware catalogue and legacy page windows",
+      "passed": true,
+      "detail": "Both pages showed their own controls offline. The Legacy catalogue lookup error was visible."
+    },
+    {
+      "name": "Advanced menu Terminal and Script REPL registration in the released assembly",
+      "passed": true,
+      "detail": "Both registrations are present. The disconnected stock Advanced menu contained Terminal only of the two."
+    },
+    {
+      "name": "Original disconnected Terminal setup page before opening a port",
+      "passed": true,
+      "detail": "The initial page face stayed unchanged for six seconds. The preset text was present before any command or port input."
+    },
+    {
+      "name": "Disconnected original Secure setup display",
+      "passed": true,
+      "detail": "The stock release displayed three empty file fields and Generate Key. Only navigation was exercised."
+    },
+    {
+      "name": "Strength of recorded simulator evidence for each pinned Copter mode file",
+      "passed": true,
+      "detail": "The audit distinguishes ground requests from measured windows and retained scenario outcomes."
+    },
+    {
+      "name": "Eleven Copter operator workflows and controls traced to retained evidence",
+      "passed": true,
+      "detail": "Each workflow identifies an operator action, fault or limitation, independent evidence and outstanding work."
+    },
+    {
+      "name": "Original disconnected Survey Grid settings and three visible preview strips",
+      "passed": true,
+      "detail": "The stock application rendered the locally loaded polygon in its built-in settings dialog."
+    },
+    {
+      "name": "Friendly-page switches in release display presets and local custom profiles",
+      "passed": true,
+      "detail": "Valid Custom XML enabled both flags. Missing and incomplete files left both off."
+    },
+    {
+      "name": "Warning saved and reopened through the original application in a fresh process",
+      "passed": true,
+      "detail": "The original release displayed the saved message after a process restart using the same disposable profile."
+    },
+    {
+      "name": "Rendered log report text with and without the release theme on standalone Mono",
+      "passed": true,
+      "detail": "The form contained 16 test lines. Its themed text and background were both white."
+    },
+    {
+      "name": "Individual Copter frame suites and dedicated DataFlash hashes and build identities",
+      "passed": true,
+      "detail": "The six unmatched catalog names remain open. The archived recordings identify firmware revision 15a10bb4."
+    },
+    {
+      "name": "Stock ADS-B window during sampled UI thread execution on a disarmed loopback link",
+      "passed": true,
+      "detail": "Base Thread ran for 5.385 of 5.63 seconds on the blank pane. Mandatory Hardware painted in the same process."
+    },
+    {
+      "name": "Archived vehicle builds, family differences and shared client behavior",
+      "passed": true,
+      "detail": "Six executable hashes and smoke results were matched. Family-specific comparisons and software results were checked separately."
+    },
+    {
+      "name": "Original ADS-B setup displayed in the timed 90-second framebuffer and X capture",
+      "passed": true,
+      "detail": "Both dropdowns and identification fields appeared by the final observation. The 45-second pane was still blank."
+    },
+    {
+      "name": "Startup boundary of the ADS-B managed-stack diagnostic",
+      "passed": true,
+      "detail": "This opt-in debugger run stopped at the splash screen before connecting and provided no stack attribution."
     }
   ],
   "passed": true
