@@ -1,0 +1,205 @@
+{
+  "archive_matches": 1317,
+  "main_thread_pid": "30",
+  "capture_markers": [
+    [
+      "2026-11-22T08:44:11Z",
+      "15",
+      "15"
+    ],
+    [
+      "2026-11-22T08:44:41Z",
+      "45",
+      "45"
+    ],
+    [
+      "2026-11-22T08:45:26Z",
+      "90",
+      "90"
+    ]
+  ],
+  "thread": {
+    "mandatory": {
+      "seconds": 5.31,
+      "runtime_ns": 3135799530,
+      "cpu_percent": 59.05,
+      "states": {
+        "R": 19,
+        "S": 13
+      },
+      "wait_channels": {
+        "0": 17,
+        "do_sys_poll": 15
+      }
+    },
+    "transition": {
+      "seconds": 5.39,
+      "runtime_ns": 5159912924,
+      "cpu_percent": 95.73,
+      "states": {
+        "R": 30,
+        "S": 2
+      },
+      "wait_channels": {
+        "0": 32
+      }
+    },
+    "adsb-15": {
+      "seconds": 5.22,
+      "runtime_ns": 5165268182,
+      "cpu_percent": 98.95,
+      "states": {
+        "R": 31,
+        "S": 1
+      },
+      "wait_channels": {
+        "0": 31,
+        "futex_wait_queue": 1
+      }
+    },
+    "adsb-45": {
+      "seconds": 5.04,
+      "runtime_ns": 5016744409,
+      "cpu_percent": 99.54,
+      "states": {
+        "R": 32
+      },
+      "wait_channels": {
+        "0": 32
+      }
+    },
+    "adsb-90": {
+      "seconds": 5.35,
+      "runtime_ns": 5319889975,
+      "cpu_percent": 99.44,
+      "states": {
+        "R": 32
+      },
+      "wait_channels": {
+        "0": 31,
+        "futex_wait_queue": 1
+      }
+    }
+  },
+  "panes": {
+    "mandatory": {
+      "colors": 198,
+      "most_common": [
+        473639,
+        [
+          38,
+          39,
+          40
+        ]
+      ]
+    },
+    "adsb-15": {
+      "colors": 1,
+      "most_common": [
+        476560,
+        [
+          38,
+          39,
+          40
+        ]
+      ]
+    },
+    "adsb-45": {
+      "colors": 1,
+      "most_common": [
+        476560,
+        [
+          38,
+          39,
+          40
+        ]
+      ]
+    },
+    "adsb-90": {
+      "colors": 980,
+      "most_common": [
+        443551,
+        [
+          38,
+          39,
+          40
+        ]
+      ]
+    }
+  },
+  "menu_onpaint_entries": [
+    21,
+    32
+  ],
+  "paint_timing": {
+    "first_menu_paint_line": 3273,
+    "seconds_since_adsb_activate_enter": 50.06926,
+    "seconds_since_switch_return": 37.84214
+  },
+  "visible_regions": {
+    "navigation": 317,
+    "toolbar": 330,
+    "hardware_description": 225,
+    "hardware_value": 112,
+    "avoidance_value": 112
+  },
+  "trace_edges": {
+    "ConfigADSB:Activate": [
+      [
+        2584,
+        "ENTER"
+      ],
+      [
+        2724,
+        "LEAVE"
+      ]
+    ],
+    "ConfigADSB:BindParamList": [
+      [
+        2586,
+        "ENTER"
+      ],
+      [
+        2722,
+        "LEAVE"
+      ]
+    ],
+    "BackstageView:ActivatePage": [
+      [
+        2728,
+        "LEAVE"
+      ]
+    ]
+  },
+  "decoded_records": 11107,
+  "disarmed_heartbeats": 145,
+  "interval_heartbeats": [
+    15,
+    30,
+    45
+  ],
+  "outgoing_types": {
+    "REQUEST_DATA_STREAM": 54,
+    "COMMAND_LONG": 22,
+    "HEARTBEAT": 148,
+    "STATUSTEXT": 3,
+    "AUTOPILOT_VERSION_REQUEST": 1,
+    "FILE_TRANSFER_PROTOCOL": 3,
+    "TIMESYNC": 14
+  },
+  "command_messages_and_acks": {
+    "255/190 COMMAND_LONG 512 MAV_CMD_REQUEST_MESSAGE": 16,
+    "1/1 COMMAND_ACK 512 MAV_CMD_REQUEST_MESSAGE": 16,
+    "255/190 COMMAND_LONG 520 MAV_CMD_REQUEST_AUTOPILOT_CAPABILITIES": 1,
+    "1/1 COMMAND_ACK 520 MAV_CMD_REQUEST_AUTOPILOT_CAPABILITIES": 1,
+    "255/190 COMMAND_LONG 42428 MAV_CMD_DO_SEND_BANNER": 2,
+    "1/1 COMMAND_ACK 42428 MAV_CMD_DO_SEND_BANNER": 2,
+    "255/190 COMMAND_LONG 511 MAV_CMD_SET_MESSAGE_INTERVAL": 3,
+    "1/1 COMMAND_ACK 511 MAV_CMD_SET_MESSAGE_INTERVAL": 3
+  },
+  "ftp_opcodes": {
+    "2": 1,
+    "4": 1,
+    "15": 1
+  }
+}

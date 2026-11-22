@@ -1,0 +1,24 @@
+
+xwininfo: Window id: 0x200872 ">> Mandatory Hardware"
+
+  Absolute upper-left X:  86
+  Absolute upper-left Y:  179
+  Relative upper-left X:  0
+  Relative upper-left Y:  30
+  Width: 172
+  Height: 30
+  Depth: 24
+  Visual: 0x1cb
+  Visual Class: TrueColor
+  Border width: 0
+  Class: InputOutput
+  Colormap: 0x20017b (not installed)
+  Bit Gravity State: NorthWestGravity
+  Window Gravity State: NorthWestGravity
+  Backing Store State: NotUseful
+  Save Under State: no
+  Map State: IsViewable
+  Override Redirect State: no
+  Corners:  +86+179  -1022+179  -1022-591  +86-591
+  -geometry 172x30+86+98
+
