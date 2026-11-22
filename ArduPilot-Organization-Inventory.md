@@ -96,3 +96,7 @@ Public repositories in capture: 86; archived: 5; forks: 33.
 | [wolfssl](https://github.com/ArduPilot/wolfssl) | The wolfSSL library is a small, fast, portable implementation of TLS/SSL for embedded devices to the cloud.  wolfSSL supports up to TLS 1.3! |  | fork |
 
 The supplied source archive is the `ardupilot` firmware repository snapshot; Mission Planner has a separate repository. Other entries have not been reverse engineered merely by appearing here.
+
+## Copter parameter documentation across two repositories
+
+All 86 inventory names match the saved API response. The pinned ArduPilot generator produced a Copter XML file that MAVProxy indexed under 5,799 parameter names. A direct lookup of `OSD_TYPE` worked even after file removal in a reader that had cached the document. A fresh reader reported the missing file and recovered on restoration. This run covers the documentation exchange between these two repositories. [Inputs, results and verifier](copter-mavproxy-parameter-help/README.md)

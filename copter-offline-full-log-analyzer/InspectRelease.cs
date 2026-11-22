@@ -5,6 +5,11 @@ class InspectRelease
 {
     public static void Main(string[] args)
     {
+        if (args.Length == 2 && args[0] == "--report-references")
+        {
+            ReportReferences.Inspect(args[1]);
+            return;
+        }
         using (var app = AssemblyDefinition.ReadAssembly(args[0]))
         {
             Console.WriteLine("MVID " + app.MainModule.Mvid);

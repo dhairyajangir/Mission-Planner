@@ -3569,6 +3569,9 @@ check('Ordinary ADS-B pane before and after a measured foreground cover',
       adsb_expose.returncode == 0, adsb_expose.stderr.strip() or
       'The pane first painted during an untouched interval. It was already populated before the cover.')
 for folder, title in (
+    ('copter-mavproxy-parameter-help', 'Copter metadata generator and MAVProxy cached, missing and restored help lookup'),
+    ('copter-passive-census-replay', 'Passive Copter message count with original and deliberately withheld file input'),
+    ('copter-library-execution-availability', 'Pinned ROMFS reads an independent file when the Copter defaults member is absent'),
     ('copter-simulator-image-unavailable', 'Released offline Multirotor selector reports a firmware options error and returns on OK'),
     ('copter-offline-swarm-form-display', 'Disconnected original Swarm form opens from Tools and closes'),
     ('copter-json-file-availability', 'Pinned JSON loader reads, reports missing file, and recovers after restoration'),

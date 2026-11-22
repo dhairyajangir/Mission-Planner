@@ -1,0 +1,5 @@
+MissionPlanner.exe | System.Void MissionPlanner.GCSViews.FlightData::BUT_loganalysis_Click(System.Object,System.EventArgs) | IL_009c | System.String MissionPlanner.Utilities.LogAnalyzer::CheckLogFile(System.String)
+MissionPlanner.exe | System.Void MissionPlanner.GCSViews.FlightData::BUT_loganalysis_Click(System.Object,System.EventArgs) | IL_00b0 | MissionPlanner.Utilities.LogAnalyzer/analysis MissionPlanner.Utilities.LogAnalyzer::Results(System.String)
+MissionPlanner.exe | System.Void MissionPlanner.GCSViews.FlightData::BUT_loganalysis_Click(System.Object,System.EventArgs) | IL_00b5 | System.Void MissionPlanner.Controls.LogAnalyzer::.ctor(MissionPlanner.Utilities.LogAnalyzer/analysis)
+Managed archive entries: 260
+Entries without readable managed metadata: 70

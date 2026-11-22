@@ -22,6 +22,7 @@ def verify(replay):
     with ZipFile(archive) as zipped:
         names = [entry.filename.lower() for entry in zipped.infolist() if not entry.is_dir()]
         assert len(names) == 1317
+        assert sum(name.endswith((".exe", ".dll")) for name in names) == 330
         assert not any("loganalyzer" in name or Path(name).name == "runner.exe" for name in names)
         assert hashlib.sha256(zipped.read("MissionPlanner.exe")).hexdigest() == APP
 
@@ -29,6 +30,18 @@ def verify(replay):
     if replay:
         assert inspect() == methods
     caller, helper = methods.split("\nSystem.String MissionPlanner.Utilities.LogAnalyzer::CheckLogFile(System.String)\n")
+    references = (HERE / "report-references.txt").read_text(encoding="utf-8")
+    if replay:
+        assert inspect(scan_references=True) == references
+    target = "System.Void MissionPlanner.GCSViews.FlightData::BUT_loganalysis_Click(System.Object,System.EventArgs)"
+    expected = []
+    for line in caller.splitlines():
+        if line.startswith(("IL_009c:", "IL_00b0:", "IL_00b5:")):
+            offset, _, member = line.split(" ", 2)
+            expected.append(f"MissionPlanner.exe | {target} | {offset[:-1]} | {member}")
+    assert len(expected) == 3
+    assert references.splitlines() == expected + [
+        "Managed archive entries: 260", "Entries without readable managed metadata: 70"]
     for instruction in [
         "IL_009c: call System.String MissionPlanner.Utilities.LogAnalyzer::CheckLogFile",
         "IL_00a8: call System.Boolean System.IO.File::Exists(System.String)\nIL_00ad: brfalse.s IL_00e2",
@@ -58,6 +71,8 @@ def verify(replay):
     assert capture["file_picker"] and capture["local_input_bytes"] == 8267692
     assert capture["download_error"] == "Failed to download LogAnalyzer"
     assert capture["follow_up"] == "Bad input file" and not capture["analysis_report_observed"]
+    capture.update(managed_archive_entries=260, archive_entries_without_managed_metadata=70,
+                   direct_report_api_references=len(expected), direct_report_callers=1)
     return capture
 
 
@@ -65,4 +80,5 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--replay-il", action="store_true")
     verify(parser.parse_args().replay_il)
-    print("Confirmed archive, stock method branches and retained full-app feedback. Report display remains open.")
+    print("Confirmed archive, stock method branches, three direct report API references in one handler, "
+          "and retained full-app feedback. Report display remains open.")

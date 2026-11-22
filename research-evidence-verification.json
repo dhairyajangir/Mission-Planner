@@ -1886,6 +1886,21 @@
       "detail": "The pane first painted during an untouched interval. It was already populated before the cover."
     },
     {
+      "name": "Copter metadata generator and MAVProxy cached, missing and restored help lookup",
+      "passed": true,
+      "detail": "{\"selected_parameter\": \"OSD_TYPE\", \"metadata_entries\": 5799, \"present_heading\": \"OSD_TYPE: OSD type\", \"warm_after_removal\": \"identical help body\", \"fresh_after_removal\": \"Param XML (<local path>) does not exist\", \"same_fresh_reader_after_restoration\": \"identical complete output\"}"
+    },
+    {
+      "name": "Passive Copter message count with original and deliberately withheld file input",
+      "passed": true,
+      "detail": "before_gap 327 packets, 2 timeouts, 5999999 us\ninside_gap 0 packets, 5 timeouts, 5000000 us\nafter_gap 657 packets, 0 timeouts, 5061328 us\nmatched_complete 328 packets, 0 timeouts, 5151267 us\nmatched_withheld 0 packets, 5 timeouts, 5000000 us\nnext_complete 331 packets, 0 timeouts, 5221085 us\nnext_received 331 packets, 0 timeouts, 5221085 us\nPASS 327 known records withheld in matched trial"
+    },
+    {
+      "name": "Pinned ROMFS reads an independent file when the Copter defaults member is absent",
+      "passed": true,
+      "detail": "default_params/copter.parm found=1 stat_size=1957 data=present read_size=1957\nlabel.txt found=1 stat_size=14 data=present read_size=14\ndefault_params/copter.parm found=0 stat_size=123456 data=null read_size=123456\nlabel.txt found=1 stat_size=14 data=present read_size=14\ndefault_params/copter.parm found=1 stat_size=1957 data=present read_size=1957"
+    },
+    {
       "name": "Released offline Multirotor selector reports a firmware options error and returns on OK",
       "passed": true,
       "detail": "Stock Multirotor selector, handled options lookup error, and return to selector verified."
