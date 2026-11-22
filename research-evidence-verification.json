@@ -1769,6 +1769,36 @@
       "name": "Original connected Standard Params and Advanced Params screens under an in-session Custom layout",
       "passed": true,
       "detail": "The two original pages showed distinct readable parameter rows; Advanced still showed a blank pane at the 45-second capture."
+    },
+    {
+      "name": "Bundled HUD Items plugin in enabled and disabled stock GUI profiles",
+      "passed": true,
+      "detail": "The enabled plugin added thirteen checked display items in the disconnected release."
+    },
+    {
+      "name": "Window observations during a release updater run with an empty update directory",
+      "passed": true,
+      "detail": "The X display showed the positive control. The updater console helper exited after its relaunch attempt."
+    },
+    {
+      "name": "Quad/Plus motor layout component before, during and after layout file removal",
+      "passed": true,
+      "detail": "Four number and rotation labels disappeared in the missing-file case. Restoring the file recovered the original pixels."
+    },
+    {
+      "name": "Stock DATA Scripts selection, reported error and completing control",
+      "passed": true,
+      "detail": "The trace names the failing statement. The control completed in a separate disconnected run."
+    },
+    {
+      "name": "Shipped INF inventory and read-only MSI and SetupAPI results",
+      "passed": true,
+      "detail": "The Windows parser read twelve AMD64 entries. Installer execution and device binding remain open."
+    },
+    {
+      "name": "ArduPilot RTC pre-epoch inputs, boundary and valid conversions",
+      "passed": true,
+      "detail": "Two named tests passed in the Linux suite and in a separate hashed SITL-board unit executable."
     }
   ],
   "passed": true

@@ -1,0 +1,27 @@
+{
+  "enabled": {
+    "hud-menu": "ff7d20b3143bcf70aa70ea909dbba907b03e5b7e147ba6c630afa37154462bb1",
+    "hud-items": "e95458bc6a784b3ca594ca4663c015a84f863d2b273ed92bd73122040c4863a8",
+    "hud-settled": "d7a9195ca0525c7b5c5db945f0049d0142926d662831da1b407dfaeb00d52fa2",
+    "row_checkmark_pixels": [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+    ]
+  },
+  "disabled": {
+    "hud-menu": "ff7d20b3143bcf70aa70ea909dbba907b03e5b7e147ba6c630afa37154462bb1",
+    "hud-items": "e95458bc6a784b3ca594ca4663c015a84f863d2b273ed92bd73122040c4863a8",
+    "hud-settled": "e95458bc6a784b3ca594ca4663c015a84f863d2b273ed92bd73122040c4863a8"
+  }
+}

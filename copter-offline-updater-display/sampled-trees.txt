@@ -1,0 +1,297 @@
+
+SAMPLE 0 2026-11-22T09:54:15.322571775Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 1 2026-11-22T09:54:15.531230763Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 2 2026-11-22T09:54:15.698628998Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 3 2026-11-22T09:54:15.865290311Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 4 2026-11-22T09:54:16.030407464Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 5 2026-11-22T09:54:16.195312693Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 6 2026-11-22T09:54:16.358452274Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 7 2026-11-22T09:54:16.522089793Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 8 2026-11-22T09:54:16.683515356Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 9 2026-11-22T09:54:16.845396401Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 10 2026-11-22T09:54:17.006362972Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 11 2026-11-22T09:54:17.165421142Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 12 2026-11-22T09:54:17.324007796Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 13 2026-11-22T09:54:17.482999155Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 14 2026-11-22T09:54:17.641453203Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 15 2026-11-22T09:54:17.798495414Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 16 2026-11-22T09:54:17.956876925Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 17 2026-11-22T09:54:18.115060506Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 18 2026-11-22T09:54:18.274504239Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 19 2026-11-22T09:54:18.432270429Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 20 2026-11-22T09:54:18.589938421Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 21 2026-11-22T09:54:18.750053380Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 22 2026-11-22T09:54:18.910314143Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 23 2026-11-22T09:54:19.070647324Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 24 2026-11-22T09:54:19.230893396Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 25 2026-11-22T09:54:19.392422665Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 26 2026-11-22T09:54:19.554485481Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 27 2026-11-22T09:54:19.715807745Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 28 2026-11-22T09:54:19.876136034Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 29 2026-11-22T09:54:20.037017161Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 30 2026-11-22T09:54:20.198936356Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 31 2026-11-22T09:54:20.359739925Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+
+
+SAMPLE 32 2026-11-22T09:54:20.519900344Z
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     0 children.
+

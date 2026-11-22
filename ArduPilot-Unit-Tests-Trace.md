@@ -31,3 +31,7 @@ These tests exercise a library's own functions (math, parsing, filters, paramete
 ## Not covered
 
 The libraries that have no unit tests in the snapshot at all, and the unit tests that need other boards or options (this run built only the default `tests` target for the linux board).
+
+## UTC date boundary
+
+The recorded Linux suite passed both AP_RTC date tests. A separate replay used the archived SITL-board test executable for the same source. Three pre-1970 dates and the exact epoch returned zero. One second after the epoch returned one, and seven valid dates round-tripped. Both cases passed. [Inputs, executable identity and output](copter-firmware-unit-fault-evidence/README.md)

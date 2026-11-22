@@ -1,0 +1,13 @@
+SHA256 a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a
+MVID b0e70e19-ad56-4dc7-bb0b-8e33a4ca21c0
+System.Windows.Forms.ContextMenuStrip MissionPlanner.Plugin.PluginHost::get_FDMenuHud()
+IL_0000: ldsfld MissionPlanner.MainV2 MissionPlanner.MainV2::instance
+IL_0005: ldfld MissionPlanner.GCSViews.FlightData MissionPlanner.MainV2::FlightData
+IL_000a: ldfld System.Windows.Forms.ContextMenuStrip MissionPlanner.GCSViews.FlightData::contextMenuStripHud
+IL_000f: ret
+System.Void MissionPlanner.Plugin.PluginLoader::InitPlugin(System.Reflection.Assembly,System.String)
+IL_0095: callvirt System.Boolean MissionPlanner.Plugin.Plugin::Init()
+System.Void MissionPlanner.Plugin.PluginLoader::PluginInit()
+IL_0045: callvirt System.Boolean MissionPlanner.Plugin.Plugin::Loaded()
+System.Void MissionPlanner.Plugin.PluginLoader/<>c__DisplayClass11_0::<LoadAll>b__0()
+IL_0102: call System.Reflection.Assembly MissionPlanner.CodeGenRoslyn::BuildCode(System.String)

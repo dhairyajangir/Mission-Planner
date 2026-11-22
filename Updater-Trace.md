@@ -16,8 +16,10 @@ After a fixed 5 s pause the updater walks its own directory and every subdirecto
 
 The test used fake file contents and no real update package. Whether Mission Planner's real update flow can produce these states (locked DLLs are the normal reason it needs the updater) was not tested.
 
-## Inventory only (not run)
+A separate empty-directory run of the release helper exited 0 after attempting to relaunch the application. Over 5.362 seconds the observer sampled the working X display 33 times and saw no updater window. [Capture and positive control](copter-offline-updater-display/README.md)
 
-- `Drivers/`: 25 `.inf` and 25 `.cat` driver packages (Arduino, ChibiOS and others), four DLLs, three executables, two `.sys` files and two batch files. Nothing was installed or run.
-- `Scripts/`: 19 Python scripts for Mission Planner's built-in Python console (examples, `cubeorange.py`, `debugenv.py`, `datetime.py`). They use objects (`cs`, `MAV`, `Script`) that exist only inside the application, so they were not run.
+## Related packages and subsequent checks
+
+- `Drivers/`: 25 `.inf` and 25 `.cat` driver packages (Arduino, ChibiOS and others), four DLLs, three executables, two `.sys` files and two batch files. Windows SetupAPI read three shipped INF files in a later package audit. The MSI tables describe when its architecture-specific actions run. Device binding and installer presentation remain open. [Driver audit](copter-offline-driver-package-audit/README.md)
+- `Scripts/`: 19 Python scripts for Mission Planner's built-in Python console (examples, `cubeorange.py`, `debugenv.py`, `datetime.py`). In the disconnected stock application, the bundled datetime.py produced a line 8 syntax error. A one-line control script completed. [DATA Scripts comparison](copter-offline-scripts-display/README.md)
 - `SikRadio/`: 23 C# files of the SiK radio configuration tool (serial AT-command interface to radio hardware), plus firmware `.bin` files. Not read in detail and not run; it needs radio hardware or a simulated serial device.

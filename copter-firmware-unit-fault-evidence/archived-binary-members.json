@@ -1,0 +1,16 @@
+[
+  {
+    "archive_name": "home-sync.tar",
+    "member": "ap-snapshot/build/sitl/tests/test_rtc",
+    "data_offset": 3189028352,
+    "bytes": 2574824,
+    "member_sha256": "490bb3428162812b018c2e659380505c7dd75d9c07dc192bf149587590272218"
+  },
+  {
+    "archive_name": "ubuntu-2026-11-08.tar",
+    "member": "./home/think/ap-snapshot/build/sitl/tests/test_rtc",
+    "data_offset": 12086732288,
+    "bytes": 2574824,
+    "member_sha256": "490bb3428162812b018c2e659380505c7dd75d9c07dc192bf149587590272218"
+  }
+]

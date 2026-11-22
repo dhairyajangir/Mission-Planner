@@ -3441,6 +3441,40 @@ check('Original connected Standard Params and Advanced Params screens under an i
       and all(name in friendly_gui['menu_after'] for name in ['Standard Params', 'Advanced Params'])
       and all(page['final_body_light_pixels'] > 5000 for page in friendly_gui['pages'].values()),
       'The two original pages showed distinct readable parameter rows; Advanced still showed a blank pane at the 45-second capture.')
+plugin_dir = root / 'copter-offline-bundled-plugin-display'
+plugin_views = runpy.run_path(str(plugin_dir / 'verify.py'))['inspect'](plugin_dir, False)
+check('Bundled HUD Items plugin in enabled and disabled stock GUI profiles',
+      plugin_views == json.loads((plugin_dir / 'observations.json').read_text()) and
+      len(plugin_views['enabled']['row_checkmark_pixels']) == 13,
+      'The enabled plugin added thirteen checked display items in the disconnected release.')
+updater_view = runpy.run_path(str(root / 'copter-offline-updater-display/verify.py'))['verify']()
+check('Window observations during a release updater run with an empty update directory',
+      updater_view['helper_exit'] == 0 and updater_view['sampled_trees'] == 33 and
+      updater_view['updater_windows_seen'] == 0 and updater_view['visible_positive_control'],
+      'The X display showed the positive control. The updater console helper exited after its relaunch attempt.')
+layout_fault = runpy.run_path(str(root / 'copter-motor-layout-file-fault/verify.py'))['verify']()
+check('Quad/Plus motor layout component before, during and after layout file removal',
+      len(layout_fault['checked_rectangles']) == layout_fault['button_count_each'] == 4 and
+      layout_fault['restored_framebuffer_matches_baseline'] and layout_fault['release_files_restored'] == 1317,
+      'Four number and rotation labels disappeared in the missing-file case. Restoring the file recovered the original pixels.')
+script_result = runpy.run_path(str(root / 'copter-offline-scripts-display/verify.py'))['verify']()
+check('Stock DATA Scripts selection, reported error and completing control',
+      script_result['runs'] == 3 and script_result['release_files_matching_each'] == 1317 and
+      script_result['stock_exception'] == 'line 8: print st -- SyntaxError: invalid syntax',
+      'The trace names the failing statement. The control completed in a separate disconnected run.')
+driver_dir = root / 'copter-offline-driver-package-audit'
+driver_audit = runpy.run_path(str(driver_dir / 'audit.py'))
+driver_capture = json.loads((driver_dir / 'observations.json').read_bytes())
+driver_audit['verify'](driver_capture)
+check('Shipped INF inventory and read-only MSI and SetupAPI results',
+      driver_audit['inventory']() == driver_capture['package'] and
+      len(driver_capture['native']['inf']) == 3,
+      'The Windows parser read twelve AMD64 entries. Installer execution and device binding remain open.')
+rtc_cases = runpy.run_path(str(root / 'copter-firmware-unit-fault-evidence/verify.py'))['verify']()
+check('ArduPilot RTC pre-epoch inputs, boundary and valid conversions',
+      rtc_cases['pre_epoch_inputs'] == 3 and rtc_cases['valid_roundtrips'] == 7 and
+      rtc_cases['filtered_replay_cases'] == 2 and rtc_cases['epoch_boundary_inputs'] == 2,
+      'Two named tests passed in the Linux suite and in a separate hashed SITL-board unit executable.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

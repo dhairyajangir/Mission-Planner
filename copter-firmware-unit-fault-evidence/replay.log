@@ -1,0 +1,13 @@
+Note: Google Test filter = AP_RTC.date_field_conversions:AP_RTC.pre_epoch_rejected
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from AP_RTC
+[ RUN      ] AP_RTC.date_field_conversions
+[       OK ] AP_RTC.date_field_conversions (15 ms)
+[ RUN      ] AP_RTC.pre_epoch_rejected
+[       OK ] AP_RTC.pre_epoch_rejected (0 ms)
+[----------] 2 tests from AP_RTC (16 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (25 ms total)
+[  PASSED  ] 2 tests.

@@ -1,0 +1,1 @@
+Cannot open assembly '/opt/mp/MissionPlanner.exe': No such file or directory.

@@ -1,0 +1,13 @@
+{
+  "binary_path": "/home/think/ap-snapshot/build/sitl/tests/test_rtc",
+  "board": "sitl",
+  "executable_bytes": 2574824,
+  "executable_sha256": "490bb3428162812b018c2e659380505c7dd75d9c07dc192bf149587590272218",
+  "elf_build_id": "ebbc50e805a6ed98299dfbf6a3b254af5c4d26fc",
+  "source_sha256": {
+    "libraries/AP_RTC/AP_RTC.cpp": "b544dc3a9476d4cf3684e9a4426ca8bf994505da2b57bc0b2749c6402d37d5f4",
+    "libraries/AP_RTC/tests/test_rtc.cpp": "be0efeac7214ecda29d031cb11a1b7267fc79f2f28e893c502de92a01d8f4728"
+  },
+  "filter": "AP_RTC.date_field_conversions:AP_RTC.pre_epoch_rejected",
+  "exit_code": 0
+}

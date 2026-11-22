@@ -96,6 +96,8 @@ The original `ConfigMotorTest` page (`GCSViews/ConfigurationView/ConfigMotorTest
 
 The 56 shared layouts and 19 tricopter entries were compared using the static tables. In a separate stock Quad/Plus window, all four visible labels match the layout selected by the recorded frame parameters. Component runs cover the three fallback layouts. [Display audit](copter-motor-layout-display-audit/README.md)
 
+In a disconnected Quad/Plus release-component test, removing the layout file erased the four number and rotation labels. The class and type captions and the four button controls remained. Restoring the same file reproduced the baseline framebuffer pixel for pixel. [File removal and recovery](copter-motor-layout-file-fault/README.md)
+
 Parser notes (kept because they changed results): my first version of the comparison reported 4 differences (quad V, V-tail, A-tail, octa-quad V) that were parser mistakes: V frames use numeric yaw factors, and V-tail/A-tail are written with `add_motor(...)` calls rather than a table, so a stale label list gave them the PLUSREV table. After fixing the parser there are no differences. `sitl-frame-motor-sweep.py` has the same stale-label weakness for V-tail and A-tail, but none of the frames I swept use those types, so the swept results are not affected.
 
 ## 5. Helicopter frames: ArduPilot's own `Helicopter` autotest suite

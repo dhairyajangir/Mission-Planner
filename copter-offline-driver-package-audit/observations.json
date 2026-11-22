@@ -1,0 +1,340 @@
+{
+  "package": {
+    "source_file_count": 64,
+    "zip_file_count": 63,
+    "identical_common_files": 61,
+    "source_only": [
+      "inf2cat.bat",
+      "uninstall_drivers.bat",
+      "yourconf.cnf"
+    ],
+    "zip_only": [
+      "drivercleanup.exe",
+      "drivercleanup.exe.config"
+    ],
+    "zip_suffix_counts": {
+      ".dll": 4,
+      ".cat": 25,
+      ".inf": 25,
+      ".exe": 4,
+      ".xml": 1,
+      ".config": 1,
+      ".cer": 1,
+      ".sys": 2
+    },
+    "zip_member_sha256": {
+      "amd64/wdfcoinstaller01009.dll": "56af50768ee1095db0fec866a8e545d13e2e43ef108f0a4dbd12aff1de962f11",
+      "amd64/winusbcoinstaller2.dll": "6a3cdfd1c28a5e7c242b6824ed6f4281519079c632453734c4ac03d387048f3f",
+      "arduino.cat": "b560e4188ad3aa51f85ae699da831775ab79ae49c9d12ecb437b27b515663c69",
+      "arduino.inf": "3b7abac3fe17607bc6504d9254dfc702505e2a88ce8fa718eb0d6417f71cc9d4",
+      "chibios.cat": "866e1eb67a4b82a95f339bc661f6f4990caa258d4d41a6defaba0f0807c2e646",
+      "chibios.inf": "520cebf526dfe06c58644ea9bfd1d9cb212fbaadd8ed1dda6956f161545c5cbc",
+      "chibioscomp.cat": "633b06791c6e87bc93fd84d82fb19703067b34e5f815fe268d5bddc33a04e969",
+      "chibioscomp.inf": "9031ddabbe820e80cc4a6afb12a770cb698ab3cbe3a5e64cf826784a7073d049",
+      "cube.cat": "bd62694dc51cd927c1aed4152b9d1244bf728d9ddc790f6ec2cdd4d3cb4c0e3e",
+      "cube.inf": "2ccc351545976450348ec89736e10a27f90a97884a7731a2c0b3a051ea2997bb",
+      "cubecomp.cat": "177161d8a26c93c24a156943cec381928713d1bf9a832704813e36d3f45b2958",
+      "cubecomp.inf": "2eb73ce003e3e905deb2d88c6126b229967d83acdb3e8777b472b48e63664dc6",
+      "cubeorangeplus.cat": "5482cf00c0f11b2d923373165e862694819a4181188ef78fef0eac92cc30be3d",
+      "cubeorangeplus.inf": "5c24fa2572bc877a3a8cce06a46162aedfbee407d5a6715fc5a63986621f1cb7",
+      "devcon.exe": "24f585e58a7c4fd289dc9ff782eb3d82c125aefdafab11aafbb877d0282304bd",
+      "dpinst.xml": "eb54c71a3c61ace8d34022e4c9239547ed9c3d350327df98c5bbe661e188d920",
+      "dpinstx64.exe": "c20a5d3f5be543a8e73cd25f9dbf14aa0fc4ba1fdc249ee4ff91d159d174d0ea",
+      "dpinstx86.exe": "4478f6fcfd2fc9be012668592bfbf6838a115d983f9d30171669b20cafe529b9",
+      "drivercleanup.exe": "7d647a1b6028f69d3f4b5fa500adf2eed5eb112772129be117c05bb2eab05900",
+      "drivercleanup.exe.config": "c17f391d07fc4bd47047c494de42e80b9fdbad4a0024bdc7caba4733e339296e",
+      "holybro.cat": "2adae71762f45e190e3c0cda8dd978520d58d3e58f2bc06002007721306b7a9a",
+      "holybro.inf": "95b7775ddd1f11a859f54d7db5d41091dd1c6ff5588f9d2a6fd49e5de9c69de0",
+      "mindpx.cat": "af4950d1bffeb4abb3670b6fe4118178bdf742d395ada78046cf1959bd14bf2d",
+      "mindpx.inf": "cda38562dedcfbc350405f79229d9eef9657c274280c675c085af0f17567749f",
+      "nxp.cat": "376c83662a398e779af7691d5c53b160e96978d43dcc8f063bac77f532498141",
+      "nxp.inf": "be3b311da2f6422e8e9c1d9946fd6a37886cf7e4758a2d5e1bdb461ae2dde831",
+      "px4flow.cat": "f5328977fd11abe3bbd514cd14ec78971910c1af8af9afe46da896165dce2e21",
+      "px4flow.inf": "a51f05c40d6ef722c64745575e018d746512155280b112d533d9d36c464ce06d",
+      "px4fmu.cat": "be1c963ac486a873545d09da4454b2a824071fae8aa3b5ea90d939e77819601b",
+      "px4fmu.inf": "fd9ec167b88c10cb7065de8b4f71cd593aab1ecd9e7d2e7a1fb41db6ffdd9767",
+      "px4mav.cat": "511edb17cee4a14218c744e2b62243e467f38791208f11e207ed45e29951fa5e",
+      "px4mav.inf": "de8ab1b622851ff9c91fd2260fd2626ae8cdaf23c07125a0a0fd4b281f65a984",
+      "signed.cer": "b18fc1030a9c39243272f1320ff438b559b2b160a13d5be752d25a632d8df67d",
+      "stm32bootloader.cat": "2f597c783b5e169acb426f13da0107a020ab1e2084fd63e94c953e30c3aade38",
+      "stm32bootloader.inf": "e57fac78c1caee0d3a671410d083047fbbaa1f92b41a794a734f33c78ef377ce",
+      "stmcdc.cat": "d37a34ea7ed5edcf56c980134cb6abde889bd52865cc90a6d8bef231dfe1a894",
+      "stmcdc.inf": "2b981c2bc3af920c598e8a4141c353de78e1c68047c3f09f226f6e1cef863b46",
+      "ubloxusb.cat": "8a47d6788495e793b295010c1a148c35a0224c23a8ca129110bb206c8dbdb907",
+      "ubloxusb.inf": "6a647d27111d742d24edc86de191ae8bcadec9280c5ac1f06409d4bd7003cd96",
+      "ubloxusb.sys": "e95ef8ab30ea382b8eaebddad2a688cc703042b2db5e76802f165188d433b150",
+      "ubloxusb64.sys": "0b063f538248650344ceea4c590ae80a7c5b6756dfacc44492ee2b43b729c75b",
+      "vrbrain.cat": "5bfbdace2d0f5d3f2ad90ce42c2d8ec96f6f42808d74b6fe7b154af8c9491d96",
+      "vrbrain.inf": "f58d5d29d65f398a94ad4d02c6603aa33ebd946c3d61bd3d4abc2843e497b57e",
+      "vrcore.cat": "539328570b509cefa665cb2f0dd103aa8f37e2ac13d3fcbc77a950c4fabb2e8a",
+      "vrcore.inf": "9b43eace1c55d2d68634a7a797e34d1eaaa857d22df617d5449694508800db49",
+      "vrflightstop.cat": "da8e65145e2ae8ee8e91fe7f55f9e58f03f831a77ae49da2aafdde2b74f2c25b",
+      "vrflightstop.inf": "0dba9e970abdfb38d1afaa0089f1404792100bb49fef09f40d0ba46c31fc481a",
+      "vrgimbal.cat": "9fd7473f3a6a3c9587865d87cdc8b6e7c5c6c0a96b924d584914a899cf244b53",
+      "vrgimbal.inf": "fa4166fc5b70388746de09d4aa624b335269202b428868b4d36801eb41fb0c2c",
+      "vrhero.cat": "4129dbb87e9eb69dbe43006909ea5b312ef11d7d4c428bbf089a9480a9a1291e",
+      "vrhero.inf": "19530cd201b8904f9f165d06c4c8b1884349448d9940c0075fdd257354743e33",
+      "vrmapper.cat": "70fce56ce5965949f65afd2b7ad0bd025c050765c13ec9209a8c9029eb8607b9",
+      "vrmapper.inf": "65705c95b3b75520fb9813b3a45da69d504a81f6daa5989ae0e556e27c3af5fa",
+      "vrspark.cat": "a915d794d7d98294368ea2277e51d7c687bb69d679e2461bcdbaaed52e3f862a",
+      "vrspark.inf": "38f252e973a99a72944293d3707572209d779850449052fd89fd65d9ab139c8e",
+      "vrthermal.cat": "40c2247479739f90f9534027f7b58f4d4dedd29070d2f70ba69827d862fd1d79",
+      "vrthermal.inf": "2ae7409a7a98e62bbc625b5e94b17e6f163565a28c01f1a492d0f04a6b20c1a4",
+      "vrubrain.cat": "0ab6889360c791005f3a25ccd26e5adba4e93a5f74905286a774de133b558f6e",
+      "vrubrain.inf": "31bb3ef9d70b0054417c22906c0d56d0098ce906dc5433b1ad362982f833f5b7",
+      "vrugimbal.cat": "2bab528c0f753dc961c631d4ef216b4731a438f92f161e6b903c0127b30c3acb",
+      "vrugimbal.inf": "02eb6d7871a4a52b14fb912a01f202869990db3fe78070b88f40f20da77a877a",
+      "x86/wdfcoinstaller01009.dll": "bb7d3c9d5390edb179154296516b5ef0be6684ff8018795518ad39d18022aab3",
+      "x86/winusbcoinstaller2.dll": "c3b92d5028e20de8ca386256ab93b3f6d811f837af7e9ed617745dca5513ff3a"
+    },
+    "portable_sha256": "ff3694f7a9038caf756545049dd7aef74e3d0d8fe3586e87aa881045704dd6f9",
+    "msi_sha256": "b3ac2f65196629514b2059344da37c1e9ccd3fe85a46c3ff88ba67a55b65e4d5"
+  },
+  "native": {
+    "inf": {
+      "CubeOrangePlus.inf": {
+        "version": {
+          "Signature": [
+            "$Windows NT$"
+          ],
+          "Class": [
+            "Ports"
+          ],
+          "ClassGuid": [
+            "{4D36E978-E325-11CE-BFC1-08002BE10318}"
+          ],
+          "Provider": [
+            "CubePilot Pty Ltd"
+          ],
+          "LayoutFile": [
+            "layout.inf"
+          ],
+          "CatalogFile": [
+            "CubeOrangePlus.cat"
+          ],
+          "DriverVer": [
+            "04/05/2022",
+            "2.0.0.11"
+          ]
+        },
+        "manufacturer": [
+          "CubePilot Pty Ltd",
+          "DeviceList",
+          "NTamd64"
+        ],
+        "model_section": "DeviceList.NTamd64",
+        "model_rows": [
+          [
+            "Cube Orange+ Bootloader",
+            "DriverInstall",
+            "USB\\VID_2DAE&PID_1058&MI_01"
+          ],
+          [
+            "Cube Orange+ Mavlink",
+            "DriverInstall",
+            "USB\\VID_2DAE&PID_1058&MI_00"
+          ],
+          [
+            "%DESCRIPTIONORANGEMAVPX4%",
+            "DriverInstall",
+            "USB\\VID_2DAE&PID_1058&REV_0101"
+          ],
+          [
+            "Cube Orange+ SLCAN",
+            "DriverInstall",
+            "USB\\VID_2DAE&PID_1058&MI_02"
+          ]
+        ],
+        "requested_primary_id": "USB\\VID_2DAE&PID_1058&MI_00",
+        "matching_row": [
+          "Cube Orange+ Mavlink",
+          "DriverInstall",
+          "USB\\VID_2DAE&PID_1058&MI_00"
+        ],
+        "missing_id": "RESEARCH_FIXTURE\\NO_SUCH_IDENTIFIER",
+        "missing_id_matches": 0,
+        "missing_section": "ResearchFixture.NoSuchModelSection",
+        "missing_section_count": -1,
+        "missing_section_first_line": false,
+        "missing_section_first_line_error_hex": "0xe0000102"
+      },
+      "ubloxusb.inf": {
+        "version": {
+          "Signature": [
+            "$CHICAGO$"
+          ],
+          "Class": [
+            "Ports"
+          ],
+          "ClassGuid": [
+            "{4D36E978-E325-11CE-BFC1-08002BE10318}"
+          ],
+          "Provider": [
+            "u-blox AG"
+          ],
+          "CatalogFile": [
+            "ubloxusb.cat"
+          ],
+          "DriverVer": [
+            "07/03/2013",
+            "1.2.0.8"
+          ]
+        },
+        "manufacturer": [
+          "u-blox AG",
+          "DeviceList",
+          "ntx86",
+          "ntamd64"
+        ],
+        "model_section": "DeviceList.NTamd64",
+        "model_rows": [
+          [
+            "u-blox GNSS Receiver",
+            "DriverInstallU5",
+            "USB\\VID_1546&PID_03A8&MI_00"
+          ],
+          [
+            "u-blox 7 GPS/GNSS Receiver",
+            "DriverInstallU5",
+            "USB\\VID_1546&PID_03A7&MI_00"
+          ],
+          [
+            "u-blox GNSS Receiver",
+            "DriverInstallU5",
+            "USB\\VID_1546&PID_01A8"
+          ],
+          [
+            "u-blox 7 GPS/GNSS Receiver",
+            "DriverInstallU5",
+            "USB\\VID_1546&PID_01A7"
+          ],
+          [
+            "u-blox 6 GPS Receiver",
+            "DriverInstallU5",
+            "USB\\VID_1546&PID_01A6"
+          ],
+          [
+            "u-blox 5 GPS and GALILEO Receiver",
+            "DriverInstallU5",
+            "USB\\VID_1546&PID_01A5"
+          ],
+          [
+            "u-blox ANTARIS 4 GPS Receiver",
+            "DriverInstallA4",
+            "USB\\VID_1546&PID_01A4"
+          ]
+        ],
+        "requested_primary_id": "USB\\VID_1546&PID_01A7",
+        "matching_row": [
+          "u-blox 7 GPS/GNSS Receiver",
+          "DriverInstallU5",
+          "USB\\VID_1546&PID_01A7"
+        ],
+        "missing_id": "RESEARCH_FIXTURE\\NO_SUCH_IDENTIFIER",
+        "missing_id_matches": 0,
+        "missing_section": "ResearchFixture.NoSuchModelSection",
+        "missing_section_count": -1,
+        "missing_section_first_line": false,
+        "missing_section_first_line_error_hex": "0xe0000102"
+      },
+      "CubeComp.inf": {
+        "version": {
+          "Signature": [
+            "$Windows NT$"
+          ],
+          "Class": [
+            "USB"
+          ],
+          "ClassGUID": [
+            "{36FC9E60-C465-11CF-8056-444553540000}"
+          ],
+          "Provider": [
+            "Hex Technology Limited"
+          ],
+          "LayoutFile": [
+            "layout.inf"
+          ],
+          "CatalogFile": [
+            "cubecomp.cat"
+          ],
+          "DriverVer": [
+            "12/26/2019",
+            "2.0.0.11"
+          ]
+        },
+        "manufacturer": [
+          "Hex Technology Limited",
+          "DeviceList",
+          "NTamd64"
+        ],
+        "model_section": "DeviceList.NTamd64",
+        "model_rows": [
+          [
+            "Cube Composite Device",
+            "CCGPDriverInstall",
+            "USB\\VID_2DAE&PID_1016&REV_0200",
+            "USB\\VID_2DAE&PID_1026&REV_0200"
+          ]
+        ],
+        "requested_primary_id": "USB\\VID_2DAE&PID_1016&REV_0200",
+        "matching_row": [
+          "Cube Composite Device",
+          "CCGPDriverInstall",
+          "USB\\VID_2DAE&PID_1016&REV_0200",
+          "USB\\VID_2DAE&PID_1026&REV_0200"
+        ],
+        "missing_id": "RESEARCH_FIXTURE\\NO_SUCH_IDENTIFIER",
+        "missing_id_matches": 0,
+        "missing_section": "ResearchFixture.NoSuchModelSection",
+        "missing_section_count": -1,
+        "missing_section_first_line": false,
+        "missing_section_first_line_error_hex": "0xe0000102"
+      }
+    },
+    "msi": {
+      "custom_actions": [
+        {
+          "Action": "Drivercleanup",
+          "Type": "3170",
+          "Source": "Drivers",
+          "Target": "[Drivers]DriverCleanup.exe"
+        },
+        {
+          "Action": "Install_signed_Driver64",
+          "Type": "3170",
+          "Source": "Drivers",
+          "Target": "[Drivers]DPInstx64.exe"
+        },
+        {
+          "Action": "Install_signed_Driver86",
+          "Type": "3170",
+          "Source": "Drivers",
+          "Target": "[Drivers]DPInstx86.exe"
+        }
+      ],
+      "execute_sequence": [
+        {
+          "Action": "CreateShortcuts",
+          "Condition": "",
+          "Sequence": "4500"
+        },
+        {
+          "Action": "Drivercleanup",
+          "Condition": "NOT Installed",
+          "Sequence": "4503"
+        },
+        {
+          "Action": "Install_signed_Driver64",
+          "Condition": "NOT       Installed AND VersionNT64",
+          "Sequence": "4504"
+        },
+        {
+          "Action": "Install_signed_Driver86",
+          "Condition": "NOT       Installed AND NOT VersionNT64",
+          "Sequence": "4505"
+        }
+      ]
+    }
+  },
+  "host": "Windows-10-10.0.26300-SP0"
+}
