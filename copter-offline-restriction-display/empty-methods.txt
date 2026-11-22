@@ -1,0 +1,8 @@
+[0x7b7569dcbbc0: 0.00000 0] ENTER: GMap.NET.WindowsForms.GMapPolygon:.ctor (System.Collections.Generic.List`1<GMap.NET.PointLatLng>,string)(this:0x7b756944a4b8[GMap.NET.WindowsForms.GMapPolygon MissionPlanner.exe], XX, [STRING:0x7b755f2b9fd0:geofence])
+[0x7b7569dcbbc0: 0.01623 0] LEAVE: GMap.NET.WindowsForms.GMapPolygon:.ctor (System.Collections.Generic.List`1<GMap.NET.PointLatLng>,string)
+[0x7b7569dcbbc0: 0.01644 0] ENTER: GMap.NET.WindowsForms.GMapPolygon:.ctor (System.Collections.Generic.List`1<GMap.NET.PointLatLng>,string)(this:0x7b756944a740[GMap.NET.WindowsForms.GMapPolygon MissionPlanner.exe], XX, [STRING:0x7b755d098b80:drawnpoly])
+[0x7b7569dcbbc0: 0.01647 0] LEAVE: GMap.NET.WindowsForms.GMapPolygon:.ctor (System.Collections.Generic.List`1<GMap.NET.PointLatLng>,string)
+[0x7b755dbff6c0: 8.64035 0] ENTER: MissionPlanner.NoFly.NoFly:Scan ()()
+[0x7b755dbff6c0: 24.88171 1] ENTER: MissionPlanner.GCSViews.FlightData:NoFly_NoFlyEvent (object,MissionPlanner.NoFly.NoFly/NoFlyEventArgs)(this:0x7b755ddd2090[MissionPlanner.GCSViews.FlightData MissionPlanner.exe], (nil), [.NoFlyEventArgs:0x7b75697b7290])
+[0x7b755dbff6c0: 24.88233 1] LEAVE: MissionPlanner.GCSViews.FlightData:NoFly_NoFlyEvent (object,MissionPlanner.NoFly.NoFly/NoFlyEventArgs)
+[0x7b755dbff6c0: 24.88236 0] LEAVE: MissionPlanner.NoFly.NoFly:Scan ()

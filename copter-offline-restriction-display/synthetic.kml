@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><Placemark>
+<name>Fictional display test</name>
+<Polygon id="fictional-triangle"><outerBoundaryIs><LinearRing><coordinates>
+0.170,0.208,0 0.292,0.208,0 0.216,0.283,0 0.170,0.208,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark></Document></kml>
