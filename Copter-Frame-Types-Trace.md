@@ -333,3 +333,5 @@ So this page writes a parameter immediately when the box is pressed (no save but
 - Flying any of these frames. The motor test checks the output mapping, not mixing, yaw direction, motor direction (`SERVO_BLH_RVMASK` and similar) or flight behaviour. I did not check which autotests set a frame other than quad plus.
 - Scripting matrix frames (class 15 to 17) and the 32-motor frame.
 - Helicopter frames in the motor test page and in the frame-class page's pictures (the page probe only read the helicopter state); `RotorRunup` is explained in section 5 (timing margin of the test).
+
+The disconnected Hexa/Plus and Octa/Plus component kept all button controls when one layout entry was omitted. Only the affected frame lost its six or eight labels. Restoring the entry recovered the original image for each frame. [Cross-frame comparison](copter-cross-frame-layout-display/README.md)

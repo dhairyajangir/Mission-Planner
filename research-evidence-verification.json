@@ -1829,6 +1829,26 @@
       "name": "Copter surface-distance library attribution for the six archived scenario names",
       "passed": true,
       "detail": "Three Copter tests match the library path. The three Sub tests exercised separate implementations."
+    },
+    {
+      "name": "Helicopter suite startup calibration error and recovery in two archived runs",
+      "passed": true,
+      "detail": "Both cases recovered after restoring the simulated inputs. The complete unmodified suite passed 36 of 37 cases."
+    },
+    {
+      "name": "Missing layouts on the disconnected Hexa and Octa motor pages",
+      "passed": true,
+      "detail": "Each single-entry omission removed only its own frame labels. The other frame and both restored displays matched their originals."
+    },
+    {
+      "name": "Copter suite terminal results, feature skip and sensor error restoration",
+      "passed": true,
+      "detail": "The final count covers 424 named cases. The transcript distinguishes the OSD skip from the sensor fault comparison."
+    },
+    {
+      "name": "Pinned leak detector logic with simulated wet, dry and unavailable input",
+      "passed": true,
+      "detail": "The host component exercised the analog and digital implementations with controlled inputs and elapsed time."
     }
   ],
   "passed": true

@@ -1,0 +1,9 @@
+log,closed_cases,passed,failed,sha256
+Helicopter-killed-partial.log.gz,16,15,1,e84d9e1653df7f5143e4336d3344a20b31f456a5e73572fc54f372329eed8561
+Helicopter-rerun1-clobbered.log.gz,0,0,0,1d49b815ee619e9cc13bbe11b666c7be7f76b80fae0cf6148f270f7cb409cdae
+Helicopter-rerun2.log.gz,37,36,1,f5fa14732600b2239c982bb27a20cce3e773fd018cee60bf5907c8856e279954
+Helicopter-rotorrunup-patched-timeout60.log.gz,1,1,0,345d06a1a8ca1c7763c693311f8a172d3b3afd4106e0ca509da22e6fa72a010f
+Helicopter-rotorrunup-speed100.log.gz,1,0,1,6b00af19c5568d896bb2e8a17c4a732cf4baccb28bc6fb18ccfdce8e1a1d0aad
+Helicopter-rotorrunup-speed50.log.gz,1,0,1,6cb6725718c8e9da52b5f01beb8f66d7fc65bc4e8d90dfa041345158f9c1b63a
+Helicopter-rotorrunup1.log.gz,1,0,1,a8ced7c2b65a3729bddebea9b2dd56b5b98831ef054ed0c396c65288c11f69cc
+Helicopter-rotorrunup2-speed1.log.gz,1,0,1,91783858acdad415013a6f00e7a814aa6648682291a8030b7768a7df77a47d28

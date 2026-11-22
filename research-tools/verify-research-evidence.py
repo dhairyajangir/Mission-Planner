@@ -3513,6 +3513,18 @@ surface_cases = subprocess.run(
 check('Copter surface-distance library attribution for the six archived scenario names',
       surface_cases.returncode == 0, surface_cases.stderr.strip() or
       'Three Copter tests match the library path. The three Sub tests exercised separate implementations.')
+for package, check_name, finding in (
+    ('copter-heli-suite-outcomes', 'Helicopter suite startup calibration error and recovery in two archived runs',
+     'Both cases recovered after restoring the simulated inputs. The complete unmodified suite passed 36 of 37 cases.'),
+    ('copter-cross-frame-layout-display', 'Missing layouts on the disconnected Hexa and Octa motor pages',
+     'Each single-entry omission removed only its own frame labels. The other frame and both restored displays matched their originals.'),
+    ('copter-autotest-suite-outcomes', 'Copter suite terminal results, feature skip and sensor error restoration',
+     'The final count covers 424 named cases. The transcript distinguishes the OSD skip from the sensor fault comparison.'),
+    ('leak-detector-component-evidence', 'Pinned leak detector logic with simulated wet, dry and unavailable input',
+     'The host component exercised the analog and digital implementations with controlled inputs and elapsed time.'),
+):
+    replay = subprocess.run([sys.executable, '-B', str(root / package / 'verify.py')], capture_output=True, text=True)
+    check(check_name, replay.returncode == 0, replay.stderr.strip() or finding)
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

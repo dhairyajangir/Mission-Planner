@@ -1,0 +1,161 @@
+{
+  "source_pin": "72b238201f5ea3b556e3809b2ec704fcf701474a",
+  "first_and_second_transcript_firmware": "ArduCopter V4.8.0-dev (15a10bb4)",
+  "terminal_records": 430,
+  "unique_cases": 424,
+  "final_counts": {
+    "PASSED": 421,
+    "FAILED": 3
+  },
+  "runs": [
+    {
+      "label": "Copter-speedup8-run1",
+      "passed": 199,
+      "failed": 0
+    },
+    {
+      "label": "Copter-speedup8-rerun1",
+      "passed": 221,
+      "failed": 4
+    },
+    {
+      "label": "Copter-speed1-rerun2",
+      "passed": 0,
+      "failed": 2
+    },
+    {
+      "label": "Copter-speed1-rerun3",
+      "passed": 0,
+      "failed": 1
+    },
+    {
+      "label": "Copter-nodebug-speed1-rerun4",
+      "passed": 1,
+      "failed": 2
+    }
+  ],
+  "retry_histories": {
+    "FlyMissionTwice": [
+      "Copter-speedup8-rerun1:FAILED",
+      "Copter-speed1-rerun2:FAILED",
+      "Copter-nodebug-speed1-rerun4:FAILED"
+    ],
+    "SMART_RTL_EnterLeave": [
+      "Copter-speedup8-rerun1:FAILED",
+      "Copter-speed1-rerun2:FAILED",
+      "Copter-nodebug-speed1-rerun4:PASSED"
+    ],
+    "SMART_RTL_Repeat": [
+      "Copter-speedup8-rerun1:FAILED",
+      "Copter-speed1-rerun3:FAILED",
+      "Copter-nodebug-speed1-rerun4:FAILED"
+    ]
+  },
+  "final_failed": [
+    "FlyMissionTwice",
+    "PeriphMultiUARTTunnel",
+    "SMART_RTL_Repeat"
+  ],
+  "first_run_opened_without_terminal_result": "ArmSwitchAfterReboot",
+  "listed_disabled": {
+    "FlyMissionTwice": "FAILED",
+    "GroundEffectCompensation_takeOffExpected": "PASSED",
+    "GroundEffectCompensation_touchDownExpected": "PASSED",
+    "RTLStoppingDistanceSpeed": "PASSED",
+    "SMART_RTL_EnterLeave": "PASSED",
+    "SMART_RTL_Repeat": "FAILED",
+    "ScriptingOSD": "PASSED"
+  },
+  "scripting_osd_reported_skip_line": 214454,
+  "peripheral_build_failure_lines": [
+    161981,
+    162094
+  ],
+  "sensor_case": {
+    "case": "SensorErrorFlags",
+    "start": 214736,
+    "pass": 215031,
+    "stages": [
+      {
+        "source_expected_subsystem": 18,
+        "source_expected_error": 4,
+        "source_expected_state": "unhealthy",
+        "previous_value": 0,
+        "confirmed_value": 1,
+        "previous_value_lines": {
+          "SIM_BARO_DISABLE": 214806,
+          "SIM_BAR2_DISABLE": 214807
+        },
+        "confirmed_value_lines": {
+          "SIM_BARO_DISABLE": 214815,
+          "SIM_BAR2_DISABLE": 214817
+        },
+        "log_list_line": 214822
+      },
+      {
+        "source_expected_subsystem": 18,
+        "source_expected_error": 0,
+        "source_expected_state": "healthy",
+        "previous_value": 1,
+        "confirmed_value": 0,
+        "previous_value_lines": {
+          "SIM_BARO_DISABLE": 214828,
+          "SIM_BAR2_DISABLE": 214829
+        },
+        "confirmed_value_lines": {
+          "SIM_BARO_DISABLE": 214837,
+          "SIM_BAR2_DISABLE": 214839
+        },
+        "log_list_line": 214845
+      },
+      {
+        "source_expected_subsystem": 3,
+        "source_expected_error": 4,
+        "source_expected_state": "unhealthy",
+        "previous_value": 0,
+        "confirmed_value": 1,
+        "previous_value_lines": {
+          "SIM_MAG1_FAIL": 214853,
+          "SIM_MAG2_FAIL": 214854,
+          "SIM_MAG3_FAIL": 214855
+        },
+        "confirmed_value_lines": {
+          "SIM_MAG1_FAIL": 214866,
+          "SIM_MAG2_FAIL": 214868,
+          "SIM_MAG3_FAIL": 214870
+        },
+        "log_list_line": 214872
+      },
+      {
+        "source_expected_subsystem": 3,
+        "source_expected_error": 0,
+        "source_expected_state": "healthy",
+        "previous_value": 1,
+        "confirmed_value": 0,
+        "previous_value_lines": {
+          "SIM_MAG1_FAIL": 214882,
+          "SIM_MAG2_FAIL": 214883,
+          "SIM_MAG3_FAIL": 214884
+        },
+        "confirmed_value_lines": {
+          "SIM_MAG1_FAIL": 214895,
+          "SIM_MAG2_FAIL": 214897,
+          "SIM_MAG3_FAIL": 214899
+        },
+        "log_list_line": 214901
+      }
+    ]
+  },
+  "input_sha256": {
+    "sitl-evidence/autotest/autotest-results.csv": "d07df4f1f0b516dc791e7452194f9152dec77045c4266e998fcd9f0fce77c0c3",
+    "sitl-evidence/autotest/autotest-final.csv": "8f2b4f084f58b775b0bac90f06ae464a89d9cd72486920a0680d2e0085b06fda",
+    "ardupilot-source/ardupilot-master/Tools/autotest/arducopter.py": "db6cd5b1fcc0aeb1614a6034ab0a998c9bba9e966f6cae8a20adff94ea19f614",
+    "sitl-evidence/autotest/Copter.log.gz": "7c8924813084a1dabc3da69beaf4ee5c6877a740e1cc78480713ae765930ae13",
+    "sitl-evidence/autotest/Copter.progress": "e4a95e2209dc99a736e422d70870ef138be2d1468d261afc0fe698ac8ee71105",
+    "sitl-evidence/autotest/Copter-rerun1.log.gz": "2d83cea11a741ab1d10c91f9592cbd076ffd1960f21103e279bf6fd8e69fc461",
+    "sitl-evidence/autotest/Copter-rerun1.progress": "b7117faba72f7ee50c43232fd40884e535f86c5b73dcadda2467b7a095c2175c",
+    "sitl-evidence/autotest/Copter-rerun2-speed1.log.gz": "4db870179692bce4cbd6141ca9a767cda05607dfbb5b9977935d9bfd7d64ed42",
+    "sitl-evidence/autotest/Copter-rerun3-speed1.log.gz": "715befbcc211dd01fe3494dd8a20a4f95ebe9aef0b8af42cc3a3b90d66e02dc9",
+    "sitl-evidence/autotest/Copter-rerun4-nodebug-speed1.log.gz": "8b71c651f897131e0a6985bb6b3f9af7199a22cf2807f6928041dd12bc57104f"
+  }
+}
