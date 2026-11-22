@@ -1,0 +1,24 @@
+{
+  "before": [
+    "0",
+    "0"
+  ],
+  "after": [
+    "1",
+    "1"
+  ],
+  "marker": [
+    "GMarkerGoogle",
+    "12.5",
+    "-7.25",
+    "True"
+  ],
+  "constructor": [
+    "12.5",
+    "-7.25"
+  ],
+  "implicit_array": [
+    "-7.25",
+    "12.5"
+  ]
+}

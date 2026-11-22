@@ -3581,6 +3581,8 @@ for folder, title in (
                             capture_output=True, text=True)
     check(title, result.returncode == 0, result.stderr.strip() or result.stdout.strip())
 for script, title, detail in (
+    ('copter-offline-vector-import/point_callback.py', 'Original PLAN point callback assigns the same GeoPackage marker to two overlays',
+     'The array constructor used X as latitude and Y as longitude. The implicit array operator gave the opposite order.'),
     ('copter-official-log-analyzer-full-app/verify.py', 'Original Wine-hosted Auto Analysis creates a fresh Copter report and displays 16 results',
      'All 1,317 release files matched. The official runner generated 17 tests and the visible stock window ended with VCC.'),
     ('copter-official-log-analyzer/verify.py', 'Official Windows analyzer XML and release parser on the stock picker input',

@@ -1921,6 +1921,11 @@
       "detail": "PASS: archived Copter update 962 hits; host reproduced all 8 temperature rows."
     },
     {
+      "name": "Original PLAN point callback assigns the same GeoPackage marker to two overlays",
+      "passed": true,
+      "detail": "The array constructor used X as latitude and Y as longitude. The implicit array operator gave the opposite order."
+    },
+    {
       "name": "Original Wine-hosted Auto Analysis creates a fresh Copter report and displays 16 results",
       "passed": true,
       "detail": "All 1,317 release files matched. The official runner generated 17 tests and the visible stock window ended with VCC."
