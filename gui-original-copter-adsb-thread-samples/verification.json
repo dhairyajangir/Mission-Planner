@@ -1,0 +1,162 @@
+{
+  "release_matched": 1317,
+  "leader_name": "Base Thread",
+  "phase_samples": {
+    "mandatory": {
+      "samples": 32,
+      "elapsed_s": 5.3,
+      "states": {
+        "R": 17,
+        "S": 15
+      },
+      "wchan": {
+        "0": 17,
+        "do_sys_poll": 14,
+        "futex_wait_queue": 1
+      },
+      "cpu_percent": 60.48,
+      "runtime_ns": 3205364343,
+      "runqueue_ns": 1316311,
+      "slices": 172,
+      "utime_ticks": 318,
+      "stime_ticks": 3
+    },
+    "transition": {
+      "samples": 32,
+      "elapsed_s": 5.71,
+      "states": {
+        "R": 30,
+        "S": 2
+      },
+      "wchan": {
+        "0": 29,
+        "futex_wait_queue": 3
+      },
+      "cpu_percent": 95.03,
+      "runtime_ns": 5426068840,
+      "runqueue_ns": 19261137,
+      "slices": 325,
+      "utime_ticks": 503,
+      "stime_ticks": 41
+    },
+    "adsb": {
+      "samples": 32,
+      "elapsed_s": 5.63,
+      "states": {
+        "R": 32
+      },
+      "wchan": {
+        "0": 32
+      },
+      "cpu_percent": 95.64,
+      "runtime_ns": 5384780873,
+      "runqueue_ns": 8426410,
+      "slices": 57,
+      "utime_ticks": 496,
+      "stime_ticks": 45
+    }
+  },
+  "content_panes": {
+    "mandatory": {
+      "distinct_colors": 198,
+      "most_common": [
+        473639,
+        [
+          38,
+          39,
+          40
+        ]
+      ]
+    },
+    "adsb": {
+      "distinct_colors": 1,
+      "most_common": [
+        476560,
+        [
+          38,
+          39,
+          40
+        ]
+      ]
+    },
+    "late": {
+      "distinct_colors": 1,
+      "most_common": [
+        476560,
+        [
+          38,
+          39,
+          40
+        ]
+      ]
+    }
+  },
+  "menu_paints": [
+    21,
+    0
+  ],
+  "activate_binding_edges": [
+    [
+      2424,
+      "0x7bcd19155bc0",
+      "ENTER",
+      "ConfigMandatory:Activate"
+    ],
+    [
+      2425,
+      "0x7bcd19155bc0",
+      "LEAVE",
+      "ConfigMandatory:Activate"
+    ],
+    [
+      2614,
+      "0x7bcd19155bc0",
+      "ENTER",
+      "ConfigADSB:Activate"
+    ],
+    [
+      2616,
+      "0x7bcd19155bc0",
+      "ENTER",
+      "ConfigADSB:BindParamList"
+    ],
+    [
+      2858,
+      "0x7bcd19155bc0",
+      "LEAVE",
+      "ConfigADSB:BindParamList"
+    ],
+    [
+      2860,
+      "0x7bcd19155bc0",
+      "LEAVE",
+      "ConfigADSB:Activate"
+    ]
+  ],
+  "complete_wire_records": 6798,
+  "disarmed_heartbeats": 82,
+  "mandatory_and_postclick_heartbeats": [
+    5,
+    16
+  ],
+  "outbound_types": {
+    "REQUEST_DATA_STREAM": 38,
+    "COMMAND_LONG": 16,
+    "HEARTBEAT": 83,
+    "STATUSTEXT": 3,
+    "AUTOPILOT_VERSION_REQUEST": 1,
+    "TIMESYNC": 8,
+    "FILE_TRANSFER_PROTOCOL": 3
+  },
+  "outbound_commands": {
+    "512 MAV_CMD_REQUEST_MESSAGE": 11,
+    "520 MAV_CMD_REQUEST_AUTOPILOT_CAPABILITIES": 1,
+    "42428 MAV_CMD_DO_SEND_BANNER": 2,
+    "511 MAV_CMD_SET_MESSAGE_INTERVAL": 2
+  },
+  "ftp_opcodes": {
+    "2": 1,
+    "4": 1,
+    "15": 1
+  }
+}

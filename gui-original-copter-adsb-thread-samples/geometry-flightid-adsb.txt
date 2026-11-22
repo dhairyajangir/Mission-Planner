@@ -1,0 +1,24 @@
+
+xwininfo: Window id: 0x200911 "Flight Identification:"
+
+  Absolute upper-left X:  275
+  Absolute upper-left Y:  189
+  Relative upper-left X:  5
+  Relative upper-left Y:  4
+  Width: 112
+  Height: 17
+  Depth: 24
+  Visual: 0x1cb
+  Visual Class: TrueColor
+  Border width: 0
+  Class: InputOutput
+  Colormap: 0x20017b (not installed)
+  Bit Gravity State: NorthWestGravity
+  Window Gravity State: NorthWestGravity
+  Backing Store State: NotUseful
+  Save Under State: no
+  Map State: IsViewable
+  Override Redirect State: no
+  Corners:  +275+189  -893+189  -893-594  +275-594
+  -geometry 112x17+86+98
+
