@@ -1,0 +1,21 @@
+{
+  "archive-comparison.json": "12770062118423fd4e5b1d0a511b444eb616db0534915b03bbbf13919da8304c",
+  "capture.sh": "7c11ed91e92dd0f86ef0b2c1876ecd609355d23987706489c35f5d4364a2fca2",
+  "initial-user-config.xml": "128fcb8a0831008de922d53f22baee22d6247c0590080d97f521a9c183b33917",
+  "observation.log": "332fc6a70278052c1d3077a313f9cf0189c6ed08a2b0b926c83573924f59839d",
+  "release.log": "8ac78270833f78feedf8fddcec394cdff5a69ddd6e09d921c973d77cacff5986",
+  "screen-legacy-early.png": "c14e90405813bd5ef952a88128c1467dffe565e31b1257933c0598ef06e58c94",
+  "screen-legacy-settled.png": "c14e90405813bd5ef952a88128c1467dffe565e31b1257933c0598ef06e58c94",
+  "screen-legacy.png": "c14e90405813bd5ef952a88128c1467dffe565e31b1257933c0598ef06e58c94",
+  "screen-manifest-early.png": "d1a348593bacf678059896ca86da1a3cc4c292a4556cf9be9b886a851faf64fa",
+  "screen-manifest.png": "d1a348593bacf678059896ca86da1a3cc4c292a4556cf9be9b886a851faf64fa",
+  "screen-setup.png": "cceafb835749ae3ad888740eeb05d91f5d61eba4357f24c070252c54b18b5b43",
+  "screen-startup.png": "6d5dde2619bd843cf990241480febc9d0b429b39d2a4e690960d82c84e611579",
+  "windows-legacy-early.txt": "55a47cb487517179b3320a94334ba64ebc93987a5f6361b634a1c29a8ceb5014",
+  "windows-legacy-settled.txt": "55a47cb487517179b3320a94334ba64ebc93987a5f6361b634a1c29a8ceb5014",
+  "windows-legacy.txt": "55a47cb487517179b3320a94334ba64ebc93987a5f6361b634a1c29a8ceb5014",
+  "windows-manifest-early.txt": "6ff9d0407c424d17be51b803233ca3f3bf45cfccfc98e7c2709a4961beb83001",
+  "windows-manifest.txt": "6ff9d0407c424d17be51b803233ca3f3bf45cfccfc98e7c2709a4961beb83001",
+  "windows-setup.txt": "1a8702771f25f1ec474339d47ee1571ba536a972df9154e556b54043efa42809",
+  "windows-startup.txt": "98f203391972bda35f5bc9da3bafd8c91aaf10ccdd5f98c13ba95268120d1b33"
+}
