@@ -11,6 +11,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 MAP = ROOT / "coverage/config-page-params.csv"
+DECLARATIONS = ROOT / "coverage/ardupilot-param-names.csv"
 BACKUP = ROOT / "sitl-evidence/custom-gcs-functions/params-baseline.param"
 WIRE = ROOT / "sitl-evidence/archive-param-repeat-loss/to_client_output.bin"
 COMBO = ROOT / "copter-setup-combo-availability/results.json"
@@ -26,6 +27,9 @@ def inspect():
     literal = [r for r in refs if r["declared_in_snapshot"] != "partial"]
     unique = {r["name"] for r in literal}
     declared = {r["name"] for r in literal if r["declared_in_snapshot"] == "yes"}
+    with DECLARATIONS.open(encoding="utf-8", newline="") as f:
+        copter_names = {r["name"] for r in csv.DictReader(f) if r["ArduCopter"] == "1"}
+    declared_absent = declared - names
     groups = defaultdict(list)
     for r in refs:
         if r["kind"] == "setup-alias":
@@ -63,9 +67,12 @@ def inspect():
                    unique_literal_names=len(unique), runtime_names=len(names), present=len(names & unique),
                    declared_but_absent=len(declared - names), absent_and_undeclared=len(unique - names - declared),
                    present_and_undeclared=len((unique & names) - declared), dynamic_rows=len(refs)-len(literal),
-                   setup_calls=len(groups), setup_outcomes=dict(outcomes),
+                   matched_setup_locations=len(groups), page_control_pairs=len({(p, c) for p, c, _ in groups}),
+                   declared_absent_copter=len(declared_absent & copter_names),
+                   declared_absent_only_other_vehicles=len(declared_absent - copter_names),
+                   setup_outcomes=dict(outcomes),
                    inputs={p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
-                           for p in (MAP, WIRE, BACKUP, COMBO)})
+                           for p in (MAP, DECLARATIONS, WIRE, BACKUP, COMBO)})
     return summary, stream.getvalue()
 
 

@@ -24,3 +24,7 @@ Notes:
 ## Not covered
 
 What any page does when used (only flight modes, failsafe and tuning were exercised, see `Setup-Page-Actions-Trace.md`), the disabled pages' reasons beyond ConfigFrameType, the exceptions' causes, other vehicle types, and the unmodified GUI driven by a person.
+
+## Serial Ports activation
+
+The original Mono window displayed seven serial port rows. Nine read replies returned 712 bytes from `@SYS/uarts.txt` and reached end of file. The archived Windows component run reports a null reference in `ConfigSerial.Activate()` after loading 1,431 parameters. Its single frame has no source line or IL offset, and its archive has no matching traffic capture. The operation that failed remains unknown. [Captures and replay](copter-serial-page-activation/README.md)

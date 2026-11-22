@@ -3212,6 +3212,8 @@ check('original raw parameter grid edit with independent Copter readback',
 setup_presence = runpy.run_path(str(root / 'copter-setup-parameter-presence/verify.py'))['verify']()
 check('Copter setup source names against independent runtime parameter lists',
       setup_presence['present'] == 142 and setup_presence['unique_literal_names'] == 575 and
+      (setup_presence['matched_setup_locations'], setup_presence['page_control_pairs']) == (323, 312) and
+      (setup_presence['declared_absent_copter'], setup_presence['declared_absent_only_other_vehicles']) == (50, 110) and
       setup_presence['setup_outcomes'] == {'all': 56, 'some': 53, 'none': 192, 'dynamic': 22},
       'Both lists contained 1,431 names. A controlled missing Airspeed pin binding links the map to observed widget behavior.')
 survey_area = runpy.run_path(str(root / 'copter-survey-area-validation/replay.py'))['verify']()
@@ -3246,6 +3248,10 @@ check('Copter Save Modes feedback after a closed-link save',
       mode_feedback['changed']['writes'] == 0 and mode_feedback['changed']['timeout'] and
       not mode_feedback['unchanged']['timeout'],
       'Only the changed-slot case requested an error dialog. The completed caption alone did not establish a write.')
+serial_activation = runpy.run_path(str(root / 'copter-serial-page-activation/verify.py'))['verify']()
+check('Copter Serial Ports visible rows and complete UART read against the component exception',
+      serial_activation == {'uart_bytes': 712, 'read_replies': 9, 'visible_rows': 7, 'bitmask_controls': 7},
+      'The release showed seven rows. The separate Windows component record identified only Activate.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

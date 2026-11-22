@@ -1594,6 +1594,11 @@
       "name": "Copter Save Modes feedback after a closed-link save",
       "passed": true,
       "detail": "Only the changed-slot case requested an error dialog. The completed caption alone did not establish a write."
+    },
+    {
+      "name": "Copter Serial Ports visible rows and complete UART read against the component exception",
+      "passed": true,
+      "detail": "The release showed seven rows. The separate Windows component record identified only Activate."
     }
   ],
   "passed": true
