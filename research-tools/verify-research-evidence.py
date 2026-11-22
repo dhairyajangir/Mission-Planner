@@ -3581,6 +3581,16 @@ for folder, title in (
                             capture_output=True, text=True)
     check(title, result.returncode == 0, result.stderr.strip() or result.stdout.strip())
 for script, title, detail in (
+    ('copter-downlink-prefix-attribution/verify.py', 'Archived Copter downlink separates 106 frames from four startup text spans',
+     'Four non-frame spans account for all 53 bytes logged as bad prefixes when fed individually.'),
+    ('copter-official-log-analyzer/matched-input/verify.py', 'Two analyzers read the same Copter log and return five different statuses',
+     'Both reported zero skipped lines and identical values for 1,431 parameters.'),
+    ('copter-frame-output-selector-audit/verify.py', 'Independent output samples for supported and invalid selections on two Copter frames',
+     'Eight observation windows matched across the two archived simulator sessions.'),
+    ('copter-playback-hud-speed/verify.py', 'Recorded HUD tape and decimal speeds agree with the archived Copter telemetry',
+     'The retained frames distinguish airspeed from groundspeed on the stock playback display.'),
+    ('copter-playback-hud-speed/component/verify.py', 'Released HUD selects groundspeed at zero airspeed',
+     'At 0.01 m/s airspeed the primary tape displayed zero with a distinct nonzero groundspeed.'),
     ('copter-stock-warning-display/verify.py', 'Stock DATA altitude warning colors the bound Quick tile',
      'The equality and greater-than rules produced different tile colors in matched disconnected sessions.'),
     ('copter-stock-warning-display/playback/verify.py', 'Stock DATA warning appears and clears during archived Copter log playback',

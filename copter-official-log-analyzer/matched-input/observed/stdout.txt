@@ -1,0 +1,37 @@
+Dataflash log analysis report for file: copter.log
+Log size: 7.88mb (140847 lines)
+Log duration: 0:01:17.979629
+
+Vehicle Type: ArduCopter
+Firmware Version: V4.8.0-dev (72b23820)
+Hardware: 
+Free RAM: 0
+
+
+Test Results:
+              Autotune:  UNKNOWN    name 'VehicleType' is not defined                      
+              Brownout:  GOOD                                                              
+               Compass:  UNKNOWN    '<' not supported between instances of 'float' and 'NoneType'
+         Dupe Log Data:  UNKNOWN    'float' object cannot be interpreted as an integer     
+                 Empty:  FAIL       Empty log? Throttle never above 20%                        [GRAPH]
+        Event/Failsafe:  GOOD                                                              
+                   GPS:  FAIL       Min satellites: 3, Max HDop: 1.21                          [GRAPH]
+         Motor Balance:  UNKNOWN    object of type 'zip' has no len()                      
+                  NaNs:  FAIL       Found NaN in CTUN.DSAlt                                    [GRAPH]
+                                    Found NaN in CTUN.TAlt
+                                    Found NaN in AHR2.Alt
+           OpticalFlow:  FAIL       'FLOW_FXSCALER' not found                                  [GRAPH]
+            Parameters:  UNKNOWN    name 'VehicleType' is not defined                      
+                    PM:  UNKNOWN    name 'VehicleType' is not defined                      
+            Pitch/Roll:  UNKNOWN    name 'VehicleType' is not defined                      
+                Thrust:  UNKNOWN    name 'VehicleType' is not defined                      
+                   VCC:  UNKNOWN    No CURR log data                                       
+             Vibration:  UNKNOWN    name 'VehicleType' is not defined                      
+
+
+The Log Analyzer is currently BETA code.
+For any support or feedback on the log analyzer please email Andrew Chapman (amchapman@gmail.com)
+
+
+XML output written to file: report.xml
+

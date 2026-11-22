@@ -12,6 +12,8 @@ The Windows runner selected by Mission Planner 1.3.83 produced an XML report on 
 
 Both reports name ArduCopter V4.8.0-dev and firmware hash `72b23820`. They cover the same 17 test names on different recordings. The earlier analysis used the project's Python 3 changes and a separate binary-to-text converter. The difference in results cannot be attributed to the analyzer alone. The grades are the analyzer's interpretation of simulator data. [Earlier XML](../sitl-evidence/loganalyzer-run/analysis.xml) · [Earlier edits and input](../sitl-evidence/loganalyzer-run/EDITS.md)
 
+A subsequent comparison used the same input for both analyzers. Five of 17 statuses changed, with identical values for all 1,431 parameters. [Matched-input reports](matched-input/README.md)
+
 The official XML header matches the archived text's byte size, line count and firmware identity. Its 1,431 parameter names and numeric values match the last recorded value for every name across 1,436 PARM lines. Mission Planner produced this text from a 5,660,672-byte BIN. The earlier conversion audit found one more MAG and one fewer UNIT record in its text than in the independent binary decode. The current checks use the retained conversion as the analyzer input. [Input text](../sitl-evidence/nonempty-log-probe/converted.log) · [Conversion check](../sitl-evidence/nonempty-log-probe/conversion-verification.json) · [BIN identity](../sitl-evidence/nonempty-log-probe/download-verification.json)
 
 ## What the release reader returned

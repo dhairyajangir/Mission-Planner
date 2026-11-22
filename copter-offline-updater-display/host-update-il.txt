@@ -1,0 +1,10 @@
+SHA256 a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a
+MVID b0e70e19-ad56-4dc7-bb0b-8e33a4ca21c0
+System.Void MissionPlanner.Utilities.Update::DoUpdate()
+IL_001a: newobj System.Void MissionPlanner.Controls.ProgressReporterDialogue::.ctor()
+IL_0020: ldstr "Check for Updates"
+IL_009c: callvirt System.Void MissionPlanner.Utilities.IProgressReporterDialogue::RunBackgroundOperationAsync()
+System.Void MissionPlanner.Utilities.Update::updateCheckMain(MissionPlanner.Utilities.IProgressReporterDialogue)
+IL_0142: ldstr "Updater.exe"
+IL_01ba: ldstr "Starting Updater"
+IL_01f4: callvirt System.Boolean System.Diagnostics.Process::Start()
