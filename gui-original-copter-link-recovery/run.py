@@ -29,6 +29,18 @@ def visible_quality(frame):
     return sum(pixels[i:i+3] == bytes((0, 128, 0)) for i in range(0, len(pixels), 3)) >= 30
 
 
+def retain_release_log(scratch, destination):
+    path = scratch / "release.log"
+    data = path.read_bytes() if path.is_file() else b""
+    if path.is_file():
+        (destination / "full-release.log.gz").write_bytes(gzip.compress(data, mtime=0))
+    markers = ("appload time", "MAVFtp - GetFile ", "MAVFtp - Done ", "kCmdBurstReadFile kErrEOF",
+               "Not Open", "TCP", "Connecting", "Disconnect", "HB Selection", "lost connection", "Closed")
+    lines = (line for line in data.decode("utf-8", errors="replace").splitlines()
+             if any(marker in line for marker in markers))
+    (destination / "release-excerpt.log").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
 def run(destination, autoconnect=False):
     if destination.exists():
         raise FileExistsError(destination)
@@ -98,9 +110,7 @@ def run(destination, autoconnect=False):
     for raw in scratch.glob("*.bin"):
         with raw.open("rb") as source, gzip.open(destination / (raw.name + ".gz"), "wb") as target:
             shutil.copyfileobj(source, target)
-    log = (scratch / "release.log").read_text(errors="replace") if (scratch / "release.log").exists() else ""
-    (destination / "release-excerpt.log").write_text("\n".join(s for s in log.splitlines() if any(k in s for k in
-        ("appload time", "Done 0 15968", "Not Open", "TCP", "Connecting", "Disconnect", "HB Selection", "lost connection", "Closed"))) + "\n")
+    retain_release_log(scratch, destination)
     subprocess.run([sys.executable, ROOT / "gui-original-mono-evidence-20261122/runtime/compare_archive.py",
                     ROOT / "mission-planner-portable.zip", (scratch / "extracted-path.txt").read_text().strip(),
                     destination / "archive-comparison.json"], check=True)

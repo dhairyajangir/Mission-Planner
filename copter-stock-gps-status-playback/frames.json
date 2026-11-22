@@ -1,0 +1,29 @@
+[
+  {
+    "frame": 26,
+    "image": "before.png",
+    "displayed_utc": "18:07:36",
+    "fix": 6,
+    "capture_epoch": "1795375806.987802712",
+    "rgb_sha256": "805c6c249e0c8aaddb8c010c72ffde4b1abea44cbf09c186ca60a9a4b99deebd",
+    "xwd_sha256": "4302fc2c4dd8303ced0c9bdc125a403f8862b3a2e2ebac4b7aebe5794260e5ee"
+  },
+  {
+    "frame": 34,
+    "image": "during.png",
+    "displayed_utc": "18:07:53",
+    "fix": 1,
+    "capture_epoch": "1795375823.870328870",
+    "rgb_sha256": "c94509e14d686e425189be52d96e8bee58fc7d67b6a8fbb85bef505d0b722e17",
+    "xwd_sha256": "9dbf5fcca3fcc7de5b45611d19b66a57f40dbdc783a1f7af6f1a416d700192ed"
+  },
+  {
+    "frame": 40,
+    "image": "after.png",
+    "displayed_utc": "18:08:06",
+    "fix": 6,
+    "capture_epoch": "1795375837.044878095",
+    "rgb_sha256": "7976dfd43ca27d9694af628ed7888daddad0cdddfbdb1b4700b079c6f00e16dc",
+    "xwd_sha256": "d6d5d9a604e30df55e6d7c76d1e268bf8e50653e60e2aaa2b75954143730add1"
+  }
+]

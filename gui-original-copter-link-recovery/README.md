@@ -24,6 +24,8 @@ All 76 decoded vehicle heartbeats were disarmed. The retained first downlink als
 
 The original archive comparison matched all 1,317 distribution files. The simulator executable had SHA-256 `24afb2e186bcdf66c66d7cb5b88fb7afeaa2a0b89bf63c9d58e4fb2029ac2b54`. The disposable profile selected outbound MAVLink over private loopback. A residual X child title can differ from the painted toolbar label. The five original framebuffer captures above show the operator-visible state. The verifier checks their hashes, the green and red indicator pixels, clock-region changes, traffic and event ordering. [Release identity](visible-hud/archive-comparison.json) · [Simulator identity](visible-hud/observation.log) · [Profile](visible-hud/initial-user-config.xml)
 
+The [full stock application log](visible-hud/full-release.log.gz) was recovered from the original capture directory. Its observation, action and relay logs matched the retained files byte for byte. The uncompressed application log has SHA-256 `60151ec15520716b7bc800307260438b169865f88cce6f4b828cd278fb406021`. The historical excerpt filtered on the first transfer's byte count and omitted the second completion. The full log records both completions at lines 1790 and 2596. [Packed parameter downloads](../copter-stock-reconnect-parameter-files/README.md)
+
 ## Earlier observations
 
 | Guest | Last verified result |

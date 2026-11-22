@@ -1986,6 +1986,16 @@
       "detail": "Compare ordinary output behavior and a deliberate fault within each sampled workflow."
     },
     {
+      "name": "Stock client completed two packed parameter downloads across manual reconnect",
+      "passed": true,
+      "detail": "Checks both byte counts, contiguous reads, parameter names, defaults and current-value differences against the saved stock application log."
+    },
+    {
+      "name": "Stock Copter GPS playback displayed loss and recovery against source packet time",
+      "passed": true,
+      "detail": "Checks the retained before, loss and recovery HUD frames against timestamped archived telemetry."
+    },
+    {
       "name": "Archived Copter downlink separates 106 frames from four startup text spans",
       "passed": true,
       "detail": "Four non-frame spans account for all 53 bytes logged as bad prefixes when fed individually."

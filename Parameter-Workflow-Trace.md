@@ -57,3 +57,7 @@ A byte-for-byte recheck found four text spans among 106 valid MAVLink frames. Th
 ## Retrying an incomplete Copter parameter list
 
 With 12 of 1,431 parameters delivered, Mission Planner had already issued three whole-list requests in the background. Clicking Retry Now opened a foreground download. Another list request reached the simulator while the remaining parameters were still withheld. After the link delivered them, Mission Planner counted all 1,431 and reopened SETUP without another click. [Screen captures, request timing and replay](gui-original-copter-param-retry/README.md)
+
+## Packed parameter reads after reconnecting
+
+In the stock GUI link-recovery capture, each connection requested the packed parameter file from offset zero. The client logged 15,968 bytes on the initial connection and 15,972 after the manual reconnect. Both files contained 1,431 distinct names with the same defaults. Four current values differed. The file size reported when opening each transfer was an estimate of 17,172 bytes. The archived wire and application log establish two completed downloads. An enumeration of the GUI cache after reconnection is still missing. [Wire reconstruction and stock log](./copter-stock-reconnect-parameter-files/README.md)

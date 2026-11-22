@@ -1,0 +1,32 @@
+2026-11-22T19:27:58Z
+Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+core
+fd
+full
+null
+ptmx
+pts
+random
+shm
+stderr
+stdin
+stdout
+tty
+urandom
+zero
+bf409790cf6d352557d4368c71ec36449730259cebdeba695f31c52168cc3186  /evidence/archive.tlog
+a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a  /opt/mp/MissionPlanner.exe
+INFO MissionPlanner.GCSViews.FlightData - Open logfile ../../evidence/archive.tlog
+Initial Quick tile BGR=282726
+xwininfo: can not set locale properly
+xwininfo: can not set locale properly
+xwininfo: can not set locale properly
+xwininfo: can not set locale properly
+xwininfo: can not set locale properly
+xwininfo: can not set locale properly
+Window names on selected Telemetry Logs tab: Play= Pause=2098115
+Playback already reports Pause
+xwininfo: can not set locale properly
+xwininfo: can not set locale properly
