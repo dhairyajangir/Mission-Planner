@@ -1,0 +1,38 @@
+Dataflash log analysis report for file: C:\Users\think\AppData\Local\Temp\mp-analyzer-fxy7cbld\copter.log
+Log size: 7.88mb (140847 lines)
+Log duration: 0:01:17
+
+Vehicle Type: ArduCopter
+Firmware Version: V4.8.0-dev (72b23820)
+Hardware: 
+Free RAM: 0
+
+
+Test Results:
+              Autotune:  UNKNOWN    No ATUN log data                                       
+              Brownout:  GOOD                                                              
+               Compass:  GOOD       mag_field interference within limits (0.00%)           
+                                    Max mag field length (579.06) > recommended (550.00)
+         Dupe Log Data:  GOOD                                                              
+                 Empty:  FAIL       Empty log? Throttle never above 20%                        [GRAPH]
+        Event/Failsafe:  GOOD                                                              
+                   GPS:  FAIL       Min satellites: 3, Max HDop: 1.21                          [GRAPH]
+         Motor Balance:  UNKNOWN    'QUAD/PLUS'                                            
+                  NaNs:  FAIL       Found NaN in AHR2.Alt                                      [GRAPH]
+                                    Found NaN in CTUN.TAlt
+                                    Found NaN in CTUN.DSAlt
+           OpticalFlow:  FAIL       'FLOW_FXSCALER' not found                                  [GRAPH]
+            Parameters:  FAIL       'MAG_ENABLE' not found                                     [GRAPH]
+                    PM:  UNKNOWN    'NLoop'                                                
+            Pitch/Roll:  GOOD                                                              
+                Thrust:  GOOD                                                              
+                   VCC:  UNKNOWN    No CURR log data                                       
+             Vibration:  UNKNOWN    No stable LOITER log data found                        
+
+
+The Log Analyzer is currently BETA code.
+For any support or feedback on the log analyzer please email Andrew Chapman (amchapman@gmail.com)
+
+
+XML output written to file: C:\Users\think\AppData\Local\Temp\mp-analyzer-fxy7cbld\copter.log.xml
+

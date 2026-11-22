@@ -3581,6 +3581,8 @@ for folder, title in (
                             capture_output=True, text=True)
     check(title, result.returncode == 0, result.stderr.strip() or result.stdout.strip())
 for script, title, detail in (
+    ('copter-official-log-analyzer/verify.py', 'Official Windows analyzer XML and release parser on the stock picker input',
+     'The official runner reported 17 tests and 1,431 final parameter values. The released reader exposed the first 16 results.'),
     ('copter-adsb-rendered-headings/verify.py', 'Stock ADS-B heading rectangles and adjacent rendered descriptions',
      'Four rendered observations pair blank parameter headings with visible descriptions.'),
     ('copter-log-error-annotation/verify.py', 'Released Log Browser error annotation with original and renamed column',

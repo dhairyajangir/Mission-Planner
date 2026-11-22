@@ -28,7 +28,7 @@ The [matrix](matrix.csv) has 27 open targets across all vehicles. The groups bel
 - **Onboard OSD page (1)**. `mp-page:ConfigOSD`. Registration needs a non-Mono runtime, an open connection, a complete cache containing OSD parameters, and the OSD display setting.
 - **Shared Mission Planner modules (4)**. `mp-module:Drivers`, `mp-module:LogAnalyzer`, `mp-module:SikRadio`, `mp-module:Updater`.
   - Drivers. The Tools entry starts driver cleanup. The inspected installer tables show no driver-specific confirmation. [Installer audit](../copter-driver-entry-attribution/README.md)
-  - LogAnalyzer. The release defines a report form. Its offline analysis runner is missing. [Report entry and error](../copter-offline-full-log-analyzer/README.md)
+  - LogAnalyzer. The release defines a report form. The portable archive omits its runner. The [official external runner and release reader](../copter-official-log-analyzer/README.md) were exercised separately. [Report entry and error](../copter-offline-full-log-analyzer/README.md)
   - SikRadio. The embedded radio page rendered. Both release packages lack the standalone form assembly. [Distribution audit](../copter-sikradio-distribution-audit/README.md)
   - Updater. The helper is a console executable. All 33 window samples were empty. Mission Planner owns the host progress window. [Process observations](../copter-offline-updater-display/README.md)
 - **Multicopter workflows (6)**. `ledger:copter-fence-backup-recovery`, `ledger:copter-fence-giveup-distance`, `ledger:copter-fly-each-frame`, `ledger:copter-frame-motor-sweep`, `ledger:copter-frame-variants-flown-logged`, `ledger:copter-zigzag-auto-flight`.

@@ -1,0 +1,86 @@
+{
+  "analysis_type": "MissionPlanner.Utilities.LogAnalyzer+analysis",
+  "public_instance_fields": [
+    "duration",
+    "firmwarehash",
+    "firmwareversion",
+    "freemem",
+    "hardwaretype",
+    "logfile",
+    "results",
+    "sizekb",
+    "sizelines",
+    "skippedlines",
+    "vehicletype"
+  ],
+  "size_lines": "140847",
+  "firmware_hash": "72b23820",
+  "rows": [
+    {
+      "name": "Autotune",
+      "status": "UNKNOWN"
+    },
+    {
+      "name": "Brownout",
+      "status": "GOOD"
+    },
+    {
+      "name": "Compass",
+      "status": "GOOD"
+    },
+    {
+      "name": "Dupe Log Data",
+      "status": "GOOD"
+    },
+    {
+      "name": "Empty",
+      "status": "FAIL"
+    },
+    {
+      "name": "Event/Failsafe",
+      "status": "GOOD"
+    },
+    {
+      "name": "GPS",
+      "status": "FAIL"
+    },
+    {
+      "name": "IMU Mismatch",
+      "status": "NA"
+    },
+    {
+      "name": "Motor Balance",
+      "status": "UNKNOWN"
+    },
+    {
+      "name": "NaNs",
+      "status": "FAIL"
+    },
+    {
+      "name": "OpticalFlow",
+      "status": "FAIL"
+    },
+    {
+      "name": "Parameters",
+      "status": "FAIL"
+    },
+    {
+      "name": "PM",
+      "status": "UNKNOWN"
+    },
+    {
+      "name": "Pitch/Roll",
+      "status": "GOOD"
+    },
+    {
+      "name": "Thrust",
+      "status": "GOOD"
+    },
+    {
+      "name": "VCC",
+      "status": "UNKNOWN"
+    }
+  ],
+  "report_sha256": "d41bf8881256f7f70967c8aefd20614935ac64424c298b7f0496d7a743aa789b",
+  "assembly_sha256": "a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a"
+}

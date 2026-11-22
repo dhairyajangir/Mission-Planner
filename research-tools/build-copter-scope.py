@@ -226,7 +226,7 @@ def remaining_scope(matrix):
     groups = defaultdict(list)
     modules = {
         "Drivers": "The Tools entry starts driver cleanup. The inspected installer tables show no driver-specific confirmation. [Installer audit](../copter-driver-entry-attribution/README.md)",
-        "LogAnalyzer": "The release defines a report form. Its offline analysis runner is missing. [Report entry and error](../copter-offline-full-log-analyzer/README.md)",
+        "LogAnalyzer": "The release defines a report form. The portable archive omits its runner. The [official external runner and release reader](../copter-official-log-analyzer/README.md) were exercised separately. [Report entry and error](../copter-offline-full-log-analyzer/README.md)",
         "SikRadio": "The embedded radio page rendered. Both release packages lack the standalone form assembly. [Distribution audit](../copter-sikradio-distribution-audit/README.md)",
         "Updater": "The helper is a console executable. All 33 window samples were empty. Mission Planner owns the host progress window. [Process observations](../copter-offline-updater-display/README.md)",
     }

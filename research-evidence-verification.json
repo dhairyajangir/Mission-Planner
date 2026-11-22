@@ -1921,6 +1921,11 @@
       "detail": "PASS: archived Copter update 962 hits; host reproduced all 8 temperature rows."
     },
     {
+      "name": "Official Windows analyzer XML and release parser on the stock picker input",
+      "passed": true,
+      "detail": "The official runner reported 17 tests and 1,431 final parameter values. The released reader exposed the first 16 results."
+    },
+    {
       "name": "Stock ADS-B heading rectangles and adjacent rendered descriptions",
       "passed": true,
       "detail": "Four rendered observations pair blank parameter headings with visible descriptions."
