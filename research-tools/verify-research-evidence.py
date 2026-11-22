@@ -3423,6 +3423,24 @@ check('Release predicates for twelve page types outside the original Copter disp
       page_audit['audited_types'] == 12 and page_audit['registration_sites'] == 13
       and page_audit['named_roster'] == 33 and page_audit['page_rows'] == 61,
       'The release contains thirteen registration sites. The audit distinguishes profile, runtime, firmware, parameter and vehicle gates.')
+script_repl_view = runpy.run_path(str(root / 'gui-original-copter-script-repl-display/verify.py'))['verify']()
+check('Original connected Script REPL page before starting a scripting session',
+      script_repl_view['release_matched'] == 1317 and script_repl_view['disarmed_heartbeats'] == 98
+      and script_repl_view['wire_records'] == 7912 and script_repl_view['disarmed_from_repl_selection'] == 63,
+      'The rendered initial prompt and both buttons remained visible with the page selected through termination.')
+mag_log_screen = runpy.run_path(str(root / 'copter-offline-magcalib-display/verify.py'))['verify']()
+check('Original log-based compass calibration utility reports missing magnetometer data',
+      mag_log_screen['release_files'] == 1317 and mag_log_screen['extracted_points'] == 0 and
+      mag_log_screen['framebuffer_label_bright_pixels'] == 250 and mag_log_screen['result'] == 'Log does not contain enough data',
+      'The framebuffer showed the error message; the separately read X root had a black modal region.')
+friendly_gui_dir = root / 'gui-original-copter-custom-friendly-pages'
+friendly_gui = runpy.run_path(str(friendly_gui_dir / 'verify.py'))['inspect']()
+friendly_saved = json.loads((friendly_gui_dir / 'verification.json').read_text(encoding='utf8'))
+check('Original connected Standard Params and Advanced Params screens under an in-session Custom layout',
+      json.loads(json.dumps(friendly_gui)) == friendly_saved and friendly_gui['wire']['disarmed_heartbeats'] == 381
+      and all(name in friendly_gui['menu_after'] for name in ['Standard Params', 'Advanced Params'])
+      and all(page['final_body_light_pixels'] > 5000 for page in friendly_gui['pages'].values()),
+      'The two original pages showed distinct readable parameter rows; Advanced still showed a blank pane at the 45-second capture.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

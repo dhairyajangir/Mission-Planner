@@ -1754,6 +1754,21 @@
       "name": "Release predicates for twelve page types outside the original Copter display sweep",
       "passed": true,
       "detail": "The release contains thirteen registration sites. The audit distinguishes profile, runtime, firmware, parameter and vehicle gates."
+    },
+    {
+      "name": "Original connected Script REPL page before starting a scripting session",
+      "passed": true,
+      "detail": "The rendered initial prompt and both buttons remained visible with the page selected through termination."
+    },
+    {
+      "name": "Original log-based compass calibration utility reports missing magnetometer data",
+      "passed": true,
+      "detail": "The framebuffer showed the error message; the separately read X root had a black modal region."
+    },
+    {
+      "name": "Original connected Standard Params and Advanced Params screens under an in-session Custom layout",
+      "passed": true,
+      "detail": "The two original pages showed distinct readable parameter rows; Advanced still showed a blank pane at the 45-second capture."
     }
   ],
   "passed": true
