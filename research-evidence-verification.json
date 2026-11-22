@@ -1864,6 +1864,26 @@
       "name": "Named WinForms UI thread stack in the guest debugger positive control",
       "passed": true,
       "detail": "The ordered callback chain was recovered from the control process."
+    },
+    {
+      "name": "Four original UI stacks and parameter sorting intervals on the approved multicopter build",
+      "passed": true,
+      "detail": "The first ADS-B sample was in metadata lookup. The later samples were in Flight Data bindings."
+    },
+    {
+      "name": "Legacy Copter parameter data and original offline registration gates",
+      "passed": true,
+      "detail": "The archived parameter set has 491 entries. Normal log playback leaves the transport closed."
+    },
+    {
+      "name": "AP_DAL replay origin accounting in an archived Copter run",
+      "passed": true,
+      "detail": "The original scanner reported three origin records and zero inside an open replay frame."
+    },
+    {
+      "name": "Ordinary ADS-B pane before and after a measured foreground cover",
+      "passed": true,
+      "detail": "The pane first painted during an untouched interval. It was already populated before the cover."
     }
   ],
   "passed": true

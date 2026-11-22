@@ -1,0 +1,131 @@
+#!/usr/bin/env bash
+set -euo pipefail
+exec > /evidence/observation.log 2>&1
+date -u
+cat /proc/net/dev
+ls -l /dev
+mono --version
+sha256sum MissionPlanner.exe MissionPlanner.Utilities.dll MissionPlanner.Comms.dll MissionPlanner.Controls.dll
+mkdir -p "$HOME/.config" "$HOME/.local/share" /tmp/.X11-unix
+chmod 1777 /tmp/.X11-unix
+mkdir -p /tmp/framebuffer
+Xvfb "$DISPLAY" -fbdir /tmp/framebuffer -screen 0 1280x800x24 -nolisten tcp > /evidence/xvfb.log 2>&1 &
+display_pid=$!
+trap 'kill "$display_pid" 2>/dev/null || true' EXIT
+for ((i=0;i<30;i++)); do
+    if xdpyinfo >/dev/null 2>&1; then break; fi
+    sleep 0.2
+done
+xdpyinfo >/evidence/display.txt
+if [[ "${USE_COPTER:-0}" == 1 ]]; then
+    sha256sum /sim/arducopter
+    (cd /sim && exec ./arducopter --model +) > /evidence/copter.log 2>&1 &
+    sitl_pid=$!
+fi
+if [[ "${SKIP_STARTUP_PLUGINS:-0}" == 1 ]]; then
+    xdotool keydown Shift_L
+    echo 'Holding Shift during startup (built-in skip-plugin path).'
+elif [[ "${SKIP_STARTUP_PLUGINS:-0}" == 2 ]]; then
+    profile="$XDG_DATA_HOME/Mission Planner"
+    mkdir -p "$profile"
+    plugins=$(find /opt/mp/plugins -maxdepth 1 -type f \( -iname '*.cs' -o -iname '*.dll' \) -printf '%f\n' | tr '[:upper:]' '[:lower:]' | sort | paste -sd ';')
+    {
+        printf '<?xml version="1.0" encoding="utf-8"?>\n<Config><DisabledPlugins>%s</DisabledPlugins>\n' "$plugins"
+        if [[ "${USE_COPTER:-0}" == 1 ]]; then
+            printf '<AutoConnect>[]</AutoConnect><comport>TCP</comport>\n'
+            printf '<fw_check>%s</fw_check><update_check>%s</update_check><beta_updates>false</beta_updates>\n' "$(date +%m/%d/%Y)" "$(date +%m/%d/%Y)"
+        fi
+        printf '</Config>\n'
+    } >"$profile/config.xml"
+    cp "$profile/config.xml" /evidence/initial-user-config.xml
+    echo 'Saved the exact test user profile as initial-user-config.xml.'
+fi
+mcs -r:Mono.Debugger.Soft -out:/tmp/Reader.exe /evidence/Reader.cs
+mono --interp --debug --debugger-agent=transport=dt_socket,address=127.0.0.1:55873,server=y,suspend=y --trace=M:MissionPlanner.Controls.BackstageView.BackstageView:ActivatePage,M:MissionPlanner.Controls.BackstageView.BackstageViewButton:set_IsSelected,M:MissionPlanner.Controls.BackstageView.BackstageViewButton:OnPaint,M:MissionPlanner.GCSViews.ConfigurationView.ConfigMandatory:Activate,M:MissionPlanner.GCSViews.ConfigurationView.ConfigADSB:Activate,M:MissionPlanner.GCSViews.ConfigurationView.ConfigADSB:BindParamList,M:MissionPlanner.Controls.BackstageView.BackstageView:lnkButton_DoubleClick MissionPlanner.exe >/evidence/release.log 2>&1 &
+app_pid=$!
+mono /tmp/Reader.exe >/evidence/client.tsv 2>&1 &
+reader_pid=$!
+trap 'kill "$app_pid" "$display_pid" ${sitl_pid:+"$sitl_pid"} ${observer_pid:+"$observer_pid"} 2>/dev/null || true' EXIT
+snapshot() {
+    for attempt in {1..6}; do xwininfo -root -tree > "/evidence/windows-$1.txt" && break; sleep 1; done
+    cp /tmp/framebuffer/Xvfb_screen0 "/evidence/screen-$1.xwd"
+}
+stamp() { date -u +%FT%T.%NZ; }
+finish() {
+    printf '%s %s\n' "$(stamp)" "$1" | tee /evidence/outcome.txt
+    touch /evidence/stop-reader
+    for n in {1..25}; do kill -0 "$reader_pid" 2>/dev/null || break; sleep 0.1; done
+    mkdir -p /evidence/telemetry
+    find "$HOME" -name '*.tlog' -type f -exec cp {} /evidence/telemetry/ \;
+}
+waiting() {
+    local title="$1" pattern="$2" limit="$3"
+    for ((n=0;n<limit;n++)); do
+        if [[ "$title" == log ]]; then
+            grep -Fq "$pattern" /evidence/release.log && return 0
+        else
+            xdotool search --onlyvisible --name "$pattern" >/dev/null 2>&1 && return 0
+        fi
+        kill -0 "$app_pid" 2>/dev/null || break
+        sleep 1
+    done
+    return 1
+}
+require_marker() {
+    if ! waiting "$1" "$2" "$3"; then
+        snapshot "$4"
+        finish "stopped at $4"
+        exit 0
+    fi
+    echo "$(stamp) observed $2"
+}
+get_sample() {
+    stamp > "/evidence/request-$1"
+    echo "$(stamp) requested $1"
+    for ((n=0;n<60;n++)); do
+        [[ -f "/evidence/done-$1" ]] && return 0
+        sleep 0.15
+    done
+    snapshot "$1-sample-wait"
+    finish "no completed stack at $1"
+    exit 0
+}
+sleep 10
+snapshot startup
+require_marker log 'appload time' 115 startup-deadline
+snapshot loaded
+require_marker window '^TCP$' 20 no-tcp-selection
+xdotool mousemove 1140 122 click 1
+require_marker window '^remote host$' 20 no-host-prompt
+snapshot host-prompt
+xdotool key ctrl+a
+xdotool type '127.0.0.1'
+xdotool key Return
+require_marker window '^remote Port$' 20 no-port-prompt
+snapshot port-prompt
+xdotool key ctrl+a
+xdotool type '5760'
+xdotool key Return
+require_marker window 'ArduCopter V4.8.0-dev' 60 no-vehicle-title
+require_marker log 'Done 0 15968' 60 no-packed-list
+snapshot connected
+xdotool mousemove 207 116 click 1
+require_marker log 'Open MissionPlanner.GCSViews.InitialSetup' 45 no-setup
+xdotool mousemove 159 193 click 1
+require_marker log 'Open MissionPlanner.GCSViews.ConfigurationView.ConfigMandatory' 45 no-mandatory
+sleep 5
+xdotool mousemove 1230 750
+snapshot mandatory
+get_sample mandatory
+click_second=$SECONDS
+echo "$(stamp) click ADSB"
+xdotool mousemove 154 552 click 1
+require_marker log 'ConfigADSB ADSB' 60 no-adsb
+xdotool mousemove 1230 750
+for delay in 15 45 90; do
+    while ((SECONDS < click_second + delay)); do sleep 0.25; done
+    echo "$(stamp) elapsed=$((SECONDS-click_second)) adsb-$delay"
+    snapshot "adsb-$delay"
+    get_sample "adsb-$delay"
+done
+finish 'display and samples finished'

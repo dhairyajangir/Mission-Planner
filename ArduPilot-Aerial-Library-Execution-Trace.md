@@ -1087,3 +1087,7 @@ Limits: simulator only, one quad frame, one 30 m GUIDED motor-failure fall per c
 ## Battery warning values in the Copter log
 
 In the archived low-voltage threshold test, the monitor sample at the exact onboard warning timestamp rounded to the voltage and charge printed in the warning. The client retained the same text without a receipt timestamp. The monitor stayed healthy in all 415 samples. [Copter logs, comparison flight and verifier](copter-battery-warning-evidence/README.md)
+
+### AP_DAL replay origin records
+
+The Copter suite scanner counted two EKF2 origin records and one EKF3 origin record, all outside an open replay frame, when the primary GPS was unavailable and an external origin was supplied. Its transcript records restoration of the configuration. The case-specific BIN is unavailable for an independent count. [Archived lines, source comparison and verifier](copter-aerial-library-fault-attribution/README.md)

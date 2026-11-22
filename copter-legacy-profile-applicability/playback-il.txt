@@ -1,0 +1,193 @@
+MissionPlanner.exe SHA256 a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a
+MissionPlanner MVID b0e70e19-ad56-4dc7-bb0b-8e33a4ca21c0
+METHOD System.Void MissionPlanner.GCSViews.FlightData::BUT_loadtelem_Click(System.Object,System.EventArgs)
+IL_0000: ldarg.0
+IL_0001: ldfld System.Windows.Forms.Label MissionPlanner.GCSViews.FlightData::LBL_logfn
+IL_0006: ldstr ""
+IL_000b: callvirt System.Void System.Windows.Forms.Control::set_Text(System.String)
+IL_0010: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_0015: callvirt System.IO.BinaryReader MissionPlanner.MAVLinkInterface::get_logplaybackfile()
+IL_001a: brfalse.s IL_003b
+IL_001c: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_0021: callvirt System.IO.BinaryReader MissionPlanner.MAVLinkInterface::get_logplaybackfile()
+IL_0026: callvirt System.Void System.IO.BinaryReader::Close()
+IL_002b: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_0030: ldnull
+IL_0031: callvirt System.Void MissionPlanner.MAVLinkInterface::set_logplaybackfile(System.IO.BinaryReader)
+IL_0036: leave.s IL_003b
+IL_0038: pop
+IL_0039: leave.s IL_003b
+IL_003b: newobj System.Void System.Windows.Forms.OpenFileDialog::.ctor()
+IL_0040: stloc.0
+IL_0041: ldloc.0
+IL_0042: ldc.i4.1
+IL_0043: callvirt System.Void System.Windows.Forms.FileDialog::set_AddExtension(System.Boolean)
+IL_0048: ldloc.0
+IL_0049: ldstr "Telemetry log (*.tlog)|*.tlog;*.tlog.*|Mavlink Log (*.mavlog)|*.mavlog"
+IL_004e: callvirt System.Void System.Windows.Forms.FileDialog::set_Filter(System.String)
+IL_0053: ldloc.0
+IL_0054: ldarg.0
+IL_0055: ldfld System.String MissionPlanner.GCSViews.FlightData::tlogdir
+IL_005a: callvirt System.Void System.Windows.Forms.FileDialog::set_InitialDirectory(System.String)
+IL_005f: ldloc.0
+IL_0060: ldstr ".tlog"
+IL_0065: callvirt System.Void System.Windows.Forms.FileDialog::set_DefaultExt(System.String)
+IL_006a: ldloc.0
+IL_006b: callvirt System.Windows.Forms.DialogResult System.Windows.Forms.CommonDialog::ShowDialog()
+IL_0070: pop
+IL_0071: ldloc.0
+IL_0072: callvirt System.String System.Windows.Forms.FileDialog::get_FileName()
+IL_0077: stloc.1
+IL_0078: ldarg.0
+IL_0079: ldloc.1
+IL_007a: call System.Void MissionPlanner.GCSViews.FlightData::LoadLogFile(System.String)
+IL_007f: leave.s IL_008b
+IL_0081: ldloc.0
+IL_0082: brfalse.s IL_008a
+IL_0084: ldloc.0
+IL_0085: callvirt System.Void System.IDisposable::Dispose()
+IL_008a: endfinally
+IL_008b: ret
+METHOD System.Void MissionPlanner.GCSViews.FlightData::LoadLogFile(System.String)
+IL_0000: ldarg.1
+IL_0001: ldstr ""
+IL_0006: call System.Boolean System.String::op_Inequality(System.String,System.String)
+IL_000b: brfalse IL_00be
+IL_0010: ldarg.0
+IL_0011: ldarg.1
+IL_0012: call System.String System.IO.Path::GetDirectoryName(System.String)
+IL_0017: stfld System.String MissionPlanner.GCSViews.FlightData::tlogdir
+IL_001c: ldarg.0
+IL_001d: ldnull
+IL_001e: ldnull
+IL_001f: call System.Void MissionPlanner.GCSViews.FlightData::BUT_clear_track_Click(System.Object,System.EventArgs)
+IL_0024: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_0029: ldc.i4.1
+IL_002a: callvirt System.Void MissionPlanner.MAVLinkInterface::set_logreadmode(System.Boolean)
+IL_002f: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_0034: ldarg.1
+IL_0035: call System.IO.FileStream System.IO.File::OpenRead(System.String)
+IL_003a: newobj System.Void System.IO.BinaryReader::.ctor(System.IO.Stream)
+IL_003f: callvirt System.Void MissionPlanner.MAVLinkInterface::set_logplaybackfile(System.IO.BinaryReader)
+IL_0044: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_0049: ldsfld System.DateTime System.DateTime::MinValue
+IL_004e: callvirt System.Void MissionPlanner.MAVLinkInterface::set_lastlogread(System.DateTime)
+IL_0053: ldarg.0
+IL_0054: ldfld System.Windows.Forms.Label MissionPlanner.GCSViews.FlightData::LBL_logfn
+IL_0059: ldarg.1
+IL_005a: call System.String System.IO.Path::GetFileName(System.String)
+IL_005f: callvirt System.Void System.Windows.Forms.Control::set_Text(System.String)
+IL_0064: ldsfld log4net.ILog MissionPlanner.GCSViews.FlightData::log
+IL_0069: ldstr "Open logfile "
+IL_006e: ldarg.1
+IL_006f: call System.String System.String::Concat(System.String,System.String)
+IL_0074: callvirt System.Void log4net.ILog::Info(System.Object)
+IL_0079: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_007e: callvirt MAVLink/MAVLinkMessage MissionPlanner.MAVLinkInterface::getHeartBeat()
+IL_0083: pop
+IL_0084: ldarg.0
+IL_0085: ldfld System.Windows.Forms.TrackBar MissionPlanner.GCSViews.FlightData::tracklog
+IL_008a: ldc.i4.0
+IL_008b: callvirt System.Void System.Windows.Forms.TrackBar::set_Value(System.Int32)
+IL_0090: ldarg.0
+IL_0091: ldfld System.Windows.Forms.TrackBar MissionPlanner.GCSViews.FlightData::tracklog
+IL_0096: ldc.i4.0
+IL_0097: callvirt System.Void System.Windows.Forms.TrackBar::set_Minimum(System.Int32)
+IL_009c: ldarg.0
+IL_009d: ldfld System.Windows.Forms.TrackBar MissionPlanner.GCSViews.FlightData::tracklog
+IL_00a2: ldc.i4.s 100
+IL_00a4: callvirt System.Void System.Windows.Forms.TrackBar::set_Maximum(System.Int32)
+IL_00a9: leave.s IL_00be
+IL_00ab: pop
+IL_00ac: call System.String MissionPlanner.Strings::get_PleaseLoadValidFile()
+IL_00b1: call System.String MissionPlanner.Strings::get_ERROR()
+IL_00b6: call System.CustomMessageBox/DialogResult System.CustomMessageBox::Show(System.String,System.String)
+IL_00bb: pop
+IL_00bc: leave.s IL_00be
+IL_00be: ret
+METHOD System.Boolean MissionPlanner.GCSViews.InitialSetup::get_isConnected()
+IL_0000: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_0005: callvirt MissionPlanner.Comms.ICommsSerial MissionPlanner.MAVLinkInterface::get_BaseStream()
+IL_000a: callvirt System.Boolean MissionPlanner.Comms.ICommsSerial::get_IsOpen()
+IL_000f: ret
+METHOD System.Boolean MissionPlanner.GCSViews.InitialSetup::get_isCopter()
+IL_0000: ldarg.0
+IL_0001: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_isConnected()
+IL_0006: brfalse.s IL_0020
+IL_0008: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_000d: callvirt MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+IL_0012: ldfld MissionPlanner.CurrentState MissionPlanner.MAVState::cs
+IL_0017: ldfld MissionPlanner.ArduPilot.Firmwares MissionPlanner.CurrentState::firmware
+IL_001c: ldc.i4.1
+IL_001d: ceq
+IL_001f: ret
+IL_0020: ldc.i4.0
+IL_0021: ret
+METHOD System.Boolean MissionPlanner.GCSViews.InitialSetup::get_isCopter35plus()
+IL_0000: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_0005: callvirt MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+IL_000a: ldfld MissionPlanner.CurrentState MissionPlanner.MAVState::cs
+IL_000f: callvirt System.Version MissionPlanner.CurrentState::get_version()
+IL_0014: ldstr "3.5"
+IL_0019: call System.Version System.Version::Parse(System.String)
+IL_001e: call System.Boolean System.Version::op_GreaterThanOrEqual(System.Version,System.Version)
+IL_0023: ret
+METHOD System.Boolean MissionPlanner.GCSViews.InitialSetup::get_gotAllParams()
+IL_0000: ldsfld log4net.ILog MissionPlanner.GCSViews.InitialSetup::log
+IL_0005: ldstr "TotalReceived {0} TotalReported {1}"
+IL_000a: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_000f: callvirt MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+IL_0014: callvirt MAVLink/MAVLinkParamList MissionPlanner.MAVState::get_param()
+IL_0019: callvirt System.Int32 MAVLink/MAVLinkParamList::get_TotalReceived()
+IL_001e: box System.Int32
+IL_0023: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_0028: callvirt MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+IL_002d: callvirt MAVLink/MAVLinkParamList MissionPlanner.MAVState::get_param()
+IL_0032: callvirt System.Int32 MAVLink/MAVLinkParamList::get_TotalReported()
+IL_0037: box System.Int32
+IL_003c: callvirt System.Void log4net.ILog::InfoFormat(System.String,System.Object,System.Object)
+IL_0041: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_0046: callvirt MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+IL_004b: callvirt MAVLink/MAVLinkParamList MissionPlanner.MAVState::get_param()
+IL_0050: callvirt System.Int32 MAVLink/MAVLinkParamList::get_TotalReceived()
+IL_0055: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_005a: callvirt MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+IL_005f: callvirt MAVLink/MAVLinkParamList MissionPlanner.MAVState::get_param()
+IL_0064: callvirt System.Int32 MAVLink/MAVLinkParamList::get_TotalReported()
+IL_0069: bge.s IL_006d
+IL_006b: ldc.i4.0
+IL_006c: ret
+IL_006d: ldc.i4.1
+IL_006e: ret
+MissionPlanner.ArduPilot.dll SHA256 107fa88e20dbf4c6b2e23f4a71d79030867b61cfe7b596cbc9f63b7f86187c8c
+MissionPlanner.ArduPilot MVID 3f469290-027b-4f4f-9b9c-ce6b6c47604d
+METHOD System.Void MissionPlanner.MAVLinkInterface::set_logreadmode(System.Boolean)
+IL_0000: ldarg.0
+IL_0001: ldarg.1
+IL_0002: stfld System.Boolean MissionPlanner.MAVLinkInterface::_logreadmode
+IL_0007: ret
+METHOD System.Void MissionPlanner.MAVLinkInterface::set_logplaybackfile(System.IO.BinaryReader)
+IL_0000: ldarg.0
+IL_0001: ldarg.1
+IL_0002: stfld System.IO.BinaryReader MissionPlanner.MAVLinkInterface::_logplaybackfile
+IL_0007: ldarg.0
+IL_0008: ldfld System.IO.BinaryReader MissionPlanner.MAVLinkInterface::_logplaybackfile
+IL_000d: brfalse.s IL_004a
+IL_000f: ldarg.0
+IL_0010: ldfld System.IO.BinaryReader MissionPlanner.MAVLinkInterface::_logplaybackfile
+IL_0015: callvirt System.IO.Stream System.IO.BinaryReader::get_BaseStream()
+IL_001a: isinst System.IO.FileStream
+IL_001f: brfalse.s IL_004a
+IL_0021: ldsfld log4net.ILog MissionPlanner.MAVLinkInterface::log
+IL_0026: ldstr "Logplaybackfile set "
+IL_002b: ldarg.0
+IL_002c: ldfld System.IO.BinaryReader MissionPlanner.MAVLinkInterface::_logplaybackfile
+IL_0031: callvirt System.IO.Stream System.IO.BinaryReader::get_BaseStream()
+IL_0036: castclass System.IO.FileStream
+IL_003b: callvirt System.String System.IO.FileStream::get_Name()
+IL_0040: call System.String System.String::Concat(System.String,System.String)
+IL_0045: callvirt System.Void log4net.ILog::Info(System.Object)
+IL_004a: ldarg.0
+IL_004b: ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+IL_0050: callvirt System.Void MissionPlanner.Mavlink.MAVList::Clear()
+IL_0055: ret

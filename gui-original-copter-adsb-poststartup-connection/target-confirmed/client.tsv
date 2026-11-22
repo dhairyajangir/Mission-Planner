@@ -1,0 +1,425 @@
+2026-11-22T11:25:27.5491430Z	connect begin
+2026-11-22T11:25:28.0053120Z	connect returned
+2026-11-22T11:25:28.0053750Z	vmstart get event begin
+2026-11-22T11:25:28.0077160Z	event VMStart
+2026-11-22T11:25:28.0077620Z	vmstart resume begin
+2026-11-22T11:25:28.0107830Z	vmstart resume returned
+2026-11-22T11:26:42.3291020Z	sample-ready mandatory
+2026-11-22T11:26:42.3292990Z	suspend begin
+2026-11-22T11:26:42.3807230Z	suspend returned
+2026-11-22T11:26:42.3808110Z	getthreads begin
+2026-11-22T11:26:42.5239660Z	getthreads returned 29
+2026-11-22T11:26:42.5363310Z	thread name begin
+2026-11-22T11:26:42.5376510Z	thread name Thread Pool Worker
+2026-11-22T11:26:42.5377150Z	thread name begin
+2026-11-22T11:26:42.5383420Z	thread name Thread Pool Worker
+2026-11-22T11:26:42.5383880Z	thread name begin
+2026-11-22T11:26:42.5390530Z	thread name Thread Pool Worker
+2026-11-22T11:26:42.5391000Z	thread name begin
+2026-11-22T11:26:42.5399780Z	thread name motion jpg stream-network kml
+2026-11-22T11:26:42.5400500Z	thread name begin
+2026-11-22T11:26:42.5406700Z	thread name Thread Pool Worker
+2026-11-22T11:26:42.5407100Z	thread name begin
+2026-11-22T11:26:42.5414770Z	thread name Thread Pool Worker
+2026-11-22T11:26:42.5415910Z	thread name begin
+2026-11-22T11:26:42.5421820Z	thread name Thread Pool Worker
+2026-11-22T11:26:42.5422200Z	thread name begin
+2026-11-22T11:26:42.5427560Z	thread name FD Mainloop
+2026-11-22T11:26:42.5428030Z	thread name begin
+2026-11-22T11:26:42.5434720Z	thread name Thread Pool Worker
+2026-11-22T11:26:42.5435370Z	thread name begin
+2026-11-22T11:26:42.5441560Z	thread name Thread Pool Worker
+2026-11-22T11:26:42.5442060Z	thread name begin
+2026-11-22T11:26:42.5447850Z	thread name Thread Pool Worker
+2026-11-22T11:26:42.5448290Z	thread name begin
+2026-11-22T11:26:42.5454600Z	thread name TileLoader: 4
+2026-11-22T11:26:42.5455070Z	thread name begin
+2026-11-22T11:26:42.5461100Z	thread name Thread Pool Worker
+2026-11-22T11:26:42.5461660Z	thread name begin
+2026-11-22T11:26:42.5467370Z	thread name TileLoader: 3
+2026-11-22T11:26:42.5467810Z	thread name begin
+2026-11-22T11:26:42.5475440Z	thread name TileLoader: 2
+2026-11-22T11:26:42.5476140Z	thread name begin
+2026-11-22T11:26:42.5483020Z	thread name Base Thread
+2026-11-22T11:26:42.5621430Z	thread id 138427782775088
+2026-11-22T11:26:42.5622320Z	getframes begin
+2026-11-22T11:26:42.5896940Z	getframes returned 40
+2026-11-22T11:26:42.6332460Z	thread name begin
+2026-11-22T11:26:42.6380820Z	thread name TileLoader: 1
+2026-11-22T11:26:42.6382160Z	thread name begin
+2026-11-22T11:26:42.6418610Z	thread name Thread Pool Worker
+2026-11-22T11:26:42.6419300Z	thread name begin
+2026-11-22T11:26:42.6425820Z	thread name TileLoader: 0
+2026-11-22T11:26:42.6426260Z	thread name begin
+2026-11-22T11:26:42.6431300Z	thread name Thread Pool Worker
+2026-11-22T11:26:42.6431730Z	thread name begin
+2026-11-22T11:26:42.6437030Z	thread name Thread Pool Worker
+2026-11-22T11:26:42.6437440Z	thread name begin
+2026-11-22T11:26:42.6442390Z	thread name Thread Pool Worker
+2026-11-22T11:26:42.6442890Z	thread name begin
+2026-11-22T11:26:42.6448870Z	thread name plugin runner thread
+2026-11-22T11:26:42.6450270Z	thread name begin
+2026-11-22T11:26:42.6455690Z	thread name Thread Pool Worker
+2026-11-22T11:26:42.6456140Z	thread name begin
+2026-11-22T11:26:42.6462200Z	thread name Thread Pool Worker
+2026-11-22T11:26:42.6462660Z	thread name begin
+2026-11-22T11:26:42.6471990Z	thread name 
+2026-11-22T11:26:42.6472610Z	thread name begin
+2026-11-22T11:26:42.6478830Z	thread name Thread Pool Worker
+2026-11-22T11:26:42.6479300Z	thread name begin
+2026-11-22T11:26:42.6485380Z	thread name Thread Pool I/O Selector
+2026-11-22T11:26:42.6485830Z	thread name begin
+2026-11-22T11:26:42.6493110Z	thread name Timer-Scheduler
+2026-11-22T11:26:42.6496440Z	resume begin
+2026-11-22T11:26:42.6507910Z	resume returned
+2026-11-22T11:26:42.6551680Z	frame	29	MAVLink+MAVLinkParamList::ContainsKey
+2026-11-22T11:26:42.6568520Z	frame	26	MissionPlanner.CurrentState::get_crit_AOA
+2026-11-22T11:26:42.6592640Z	frame	130	System.Reflection.RuntimeMethodInfo::Invoke
+2026-11-22T11:26:42.6607640Z	frame	6	System.Reflection.MethodBase::Invoke
+2026-11-22T11:26:42.6623620Z	frame	104	System.SecurityUtils::MethodInfoInvoke
+2026-11-22T11:26:42.6703510Z	frame	42	System.ComponentModel.ReflectPropertyDescriptor::GetValue
+2026-11-22T11:26:42.6721130Z	frame	212	System.Windows.Forms.Binding::PushData
+2026-11-22T11:26:42.6732740Z	frame	2	System.Windows.Forms.Binding::PushData
+2026-11-22T11:26:42.6743240Z	frame	392	System.Windows.Forms.Binding::Check
+2026-11-22T11:26:42.6753570Z	frame	1	System.Windows.Forms.Binding::PositionChangedHandler
+2026-11-22T11:26:42.6770200Z	frame	19	System.Windows.Forms.CurrencyManager::OnPositionChanged
+2026-11-22T11:26:42.6781780Z	frame	110	System.Windows.Forms.CurrencyManager::ChangeRecordState
+2026-11-22T11:26:42.6793950Z	frame	88	System.Windows.Forms.CurrencyManager::UpdateIsBinding
+2026-11-22T11:26:42.6804810Z	frame	433	System.Windows.Forms.CurrencyManager::ListChangedHandler
+2026-11-22T11:26:42.6823760Z	frame	31	System.Windows.Forms.BindingSource::OnListChanged
+2026-11-22T11:26:42.6834090Z	frame	28	System.Windows.Forms.BindingSource::ResetBindings
+2026-11-22T11:26:42.6867100Z	frame	53	MissionPlanner.Utilities.ExtensionsMP+<>c__DisplayClass0_0`1[[MissionPlanner.CurrentState, MissionPlanner.ArduPilot, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]::<UpdateDataSource>b__0
+2026-11-22T11:26:42.6967250Z	frame	1067	MissionPlanner.CurrentState::UpdateCurrentSettings
+2026-11-22T11:26:42.6978730Z	frame	30	MissionPlanner.CurrentState::UpdateCurrentSettings
+2026-11-22T11:26:42.6997480Z	frame	510	MissionPlanner.GCSViews.FlightData::updateBindingSourceWork
+2026-11-22T11:26:42.7041490Z	frame	1	MissionPlanner.GCSViews.FlightData::<updateBindingSource>b__255_0
+2026-11-22T11:26:42.7059820Z	frame	12	MissionPlanner.Controls.ControlHelpers+<>c__DisplayClass6_0`1[[MissionPlanner.GCSViews.FlightData, MissionPlanner, Version=1.3.9384.38250, Culture=neutral, PublicKeyToken=null]]::<BeginInvokeIfRequired>b__0
+2026-11-22T11:26:42.7060350Z	frame	130	System.Reflection.RuntimeMethodInfo::Invoke
+2026-11-22T11:26:42.7060640Z	frame	6	System.Reflection.MethodBase::Invoke
+2026-11-22T11:26:42.7076910Z	frame	271	System.Delegate::DynamicInvokeImpl
+2026-11-22T11:26:42.7092840Z	frame	13	System.MulticastDelegate::DynamicInvokeImpl
+2026-11-22T11:26:42.7103680Z	frame	2	System.Delegate::DynamicInvoke
+2026-11-22T11:26:42.7167000Z	frame	19	System.Windows.Forms.XplatUIDriverSupport::ExecutionCallback
+2026-11-22T11:26:42.7179340Z	frame	43	System.Windows.Forms.XplatUIDriverSupport::ExecutionCallbackInContext
+2026-11-22T11:26:42.7325130Z	frame	143	System.Threading.ExecutionContext::RunInternal
+2026-11-22T11:26:42.7366140Z	frame	4	System.Threading.ExecutionContext::Run
+2026-11-22T11:26:42.7378090Z	frame	53	System.Threading.ExecutionContext::Run
+2026-11-22T11:26:42.7388280Z	frame	65	System.Windows.Forms.XplatUIDriverSupport::ExecuteClientMessage
+2026-11-22T11:26:42.7403950Z	frame	6517	System.Windows.Forms.XplatUIX11::GetMessage
+2026-11-22T11:26:42.7492860Z	frame	11	System.Windows.Forms.XplatUI::GetMessage
+2026-11-22T11:26:42.7512170Z	frame	1024	System.Windows.Forms.Application::RunLoop
+2026-11-22T11:26:42.7526770Z	frame	22	System.Windows.Forms.Application::Run
+2026-11-22T11:26:42.7540730Z	frame	6	System.Windows.Forms.Application::Run
+2026-11-22T11:26:42.7558190Z	frame	2995	MissionPlanner.Program::Start
+2026-11-22T11:26:42.7568760Z	frame	1	MissionPlanner.Program::Main
+2026-11-22T11:26:42.7573460Z	complete mandatory frames 40
+2026-11-22T11:26:57.3779550Z	sample-ready adsb-15
+2026-11-22T11:26:57.3782310Z	suspend begin
+2026-11-22T11:26:57.4154230Z	suspend returned
+2026-11-22T11:26:57.4155080Z	getthreads begin
+2026-11-22T11:26:57.4175500Z	getthreads returned 29
+2026-11-22T11:26:57.4176330Z	thread name begin
+2026-11-22T11:26:57.4176540Z	thread name Thread Pool Worker
+2026-11-22T11:26:57.4176660Z	thread name begin
+2026-11-22T11:26:57.4177080Z	thread name Thread Pool Worker
+2026-11-22T11:26:57.4177200Z	thread name begin
+2026-11-22T11:26:57.4177390Z	thread name Thread Pool Worker
+2026-11-22T11:26:57.4177500Z	thread name begin
+2026-11-22T11:26:57.4177620Z	thread name motion jpg stream-network kml
+2026-11-22T11:26:57.4178300Z	thread name begin
+2026-11-22T11:26:57.4178390Z	thread name Thread Pool Worker
+2026-11-22T11:26:57.4178480Z	thread name begin
+2026-11-22T11:26:57.4178570Z	thread name Thread Pool Worker
+2026-11-22T11:26:57.4178650Z	thread name begin
+2026-11-22T11:26:57.4178730Z	thread name Thread Pool Worker
+2026-11-22T11:26:57.4178810Z	thread name begin
+2026-11-22T11:26:57.4178890Z	thread name FD Mainloop
+2026-11-22T11:26:57.4178980Z	thread name begin
+2026-11-22T11:26:57.4179050Z	thread name Thread Pool Worker
+2026-11-22T11:26:57.4179130Z	thread name begin
+2026-11-22T11:26:57.4179340Z	thread name Thread Pool Worker
+2026-11-22T11:26:57.4179420Z	thread name begin
+2026-11-22T11:26:57.4179510Z	thread name Thread Pool Worker
+2026-11-22T11:26:57.4179590Z	thread name begin
+2026-11-22T11:26:57.4179680Z	thread name TileLoader: 4
+2026-11-22T11:26:57.4179760Z	thread name begin
+2026-11-22T11:26:57.4179850Z	thread name Thread Pool Worker
+2026-11-22T11:26:57.4179920Z	thread name begin
+2026-11-22T11:26:57.4180090Z	thread name TileLoader: 3
+2026-11-22T11:26:57.4180210Z	thread name begin
+2026-11-22T11:26:57.4180290Z	thread name TileLoader: 2
+2026-11-22T11:26:57.4180360Z	thread name begin
+2026-11-22T11:26:57.4180440Z	thread name Base Thread
+2026-11-22T11:26:57.4180570Z	thread id 138427782775088
+2026-11-22T11:26:57.4180640Z	getframes begin
+2026-11-22T11:26:57.4196890Z	getframes returned 23
+2026-11-22T11:26:57.4316210Z	thread name begin
+2026-11-22T11:26:57.4317050Z	thread name TileLoader: 1
+2026-11-22T11:26:57.4317170Z	thread name begin
+2026-11-22T11:26:57.4317260Z	thread name Thread Pool Worker
+2026-11-22T11:26:57.4317340Z	thread name begin
+2026-11-22T11:26:57.4317420Z	thread name TileLoader: 0
+2026-11-22T11:26:57.4317510Z	thread name begin
+2026-11-22T11:26:57.4317590Z	thread name Thread Pool Worker
+2026-11-22T11:26:57.4317670Z	thread name begin
+2026-11-22T11:26:57.4317760Z	thread name Thread Pool Worker
+2026-11-22T11:26:57.4317830Z	thread name begin
+2026-11-22T11:26:57.4317910Z	thread name Thread Pool Worker
+2026-11-22T11:26:57.4318000Z	thread name begin
+2026-11-22T11:26:57.4318080Z	thread name plugin runner thread
+2026-11-22T11:26:57.4318170Z	thread name begin
+2026-11-22T11:26:57.4318260Z	thread name Thread Pool Worker
+2026-11-22T11:26:57.4318450Z	thread name begin
+2026-11-22T11:26:57.4318530Z	thread name Thread Pool Worker
+2026-11-22T11:26:57.4318620Z	thread name begin
+2026-11-22T11:26:57.4318710Z	thread name 
+2026-11-22T11:26:57.4318790Z	thread name begin
+2026-11-22T11:26:57.4318880Z	thread name Thread Pool Worker
+2026-11-22T11:26:57.4318960Z	thread name begin
+2026-11-22T11:26:57.4319050Z	thread name Thread Pool I/O Selector
+2026-11-22T11:26:57.4319140Z	thread name begin
+2026-11-22T11:26:57.4319230Z	thread name Timer-Scheduler
+2026-11-22T11:26:57.4319310Z	resume begin
+2026-11-22T11:26:57.4331720Z	resume returned
+2026-11-22T11:26:57.4390060Z	frame	158	MissionPlanner.Utilities.ParameterMetaDataRepositoryAPM::GetParameterMetaData
+2026-11-22T11:26:57.4412550Z	frame	167	MissionPlanner.Utilities.ParameterMetaDataRepository::GetParameterMetaData
+2026-11-22T11:26:57.4435830Z	frame	42	MissionPlanner.GCSViews.ConfigurationView.ConfigADSB::<SortParamList>b__23_0
+2026-11-22T11:26:57.4497930Z	frame	18	MissionPlanner.Utilities.CollectionExtensions::ForEach
+2026-11-22T11:26:57.4584730Z	frame	43	MissionPlanner.GCSViews.ConfigurationView.ConfigADSB::SortParamList
+2026-11-22T11:26:57.4600970Z	frame	105	MissionPlanner.GCSViews.ConfigurationView.ConfigADSB::BindParamList
+2026-11-22T11:26:57.4694490Z	frame	42	MissionPlanner.GCSViews.ConfigurationView.ConfigADSB::Activate
+2026-11-22T11:26:57.4721980Z	frame	432	MissionPlanner.Controls.BackstageView.BackstageView::ActivatePage
+2026-11-22T11:26:57.4733880Z	frame	19	MissionPlanner.Controls.BackstageView.BackstageView::ButtonClick
+2026-11-22T11:26:57.4752550Z	frame	31	System.Windows.Forms.Control::OnClick
+2026-11-22T11:26:57.4770560Z	frame	88	System.Windows.Forms.Control::HandleClick
+2026-11-22T11:26:57.4981640Z	frame	121	System.Windows.Forms.Control::WmLButtonUp
+2026-11-22T11:26:57.4995920Z	frame	369	System.Windows.Forms.Control::WndProc
+2026-11-22T11:26:57.5014280Z	frame	7	System.Windows.Forms.Control+ControlWindowTarget::OnMessage
+2026-11-22T11:26:57.5096920Z	frame	12	System.Windows.Forms.Control+ControlNativeWindow::WndProc
+2026-11-22T11:26:57.5184700Z	frame	145	System.Windows.Forms.NativeWindow::WndProc
+2026-11-22T11:26:57.5199060Z	frame	24	System.Windows.Forms.XplatUIX11::DispatchMessage
+2026-11-22T11:26:57.5214270Z	frame	6	System.Windows.Forms.XplatUI::DispatchMessage
+2026-11-22T11:26:57.5215100Z	frame	893	System.Windows.Forms.Application::RunLoop
+2026-11-22T11:26:57.5215280Z	frame	22	System.Windows.Forms.Application::Run
+2026-11-22T11:26:57.5215400Z	frame	6	System.Windows.Forms.Application::Run
+2026-11-22T11:26:57.5230420Z	frame	2995	MissionPlanner.Program::Start
+2026-11-22T11:26:57.5232040Z	frame	1	MissionPlanner.Program::Main
+2026-11-22T11:26:57.5232400Z	complete adsb-15 frames 23
+2026-11-22T11:27:27.5554690Z	sample-ready adsb-45
+2026-11-22T11:27:27.5558900Z	suspend begin
+2026-11-22T11:27:27.5785830Z	suspend returned
+2026-11-22T11:27:27.5786600Z	getthreads begin
+2026-11-22T11:27:27.5821540Z	getthreads returned 29
+2026-11-22T11:27:27.5822310Z	thread name begin
+2026-11-22T11:27:27.5822450Z	thread name Thread Pool Worker
+2026-11-22T11:27:27.5822550Z	thread name begin
+2026-11-22T11:27:27.5822660Z	thread name Thread Pool Worker
+2026-11-22T11:27:27.5822760Z	thread name begin
+2026-11-22T11:27:27.5822860Z	thread name Thread Pool Worker
+2026-11-22T11:27:27.5822950Z	thread name begin
+2026-11-22T11:27:27.5823060Z	thread name motion jpg stream-network kml
+2026-11-22T11:27:27.5823170Z	thread name begin
+2026-11-22T11:27:27.5823500Z	thread name Thread Pool Worker
+2026-11-22T11:27:27.5823600Z	thread name begin
+2026-11-22T11:27:27.5823710Z	thread name Thread Pool Worker
+2026-11-22T11:27:27.5823800Z	thread name begin
+2026-11-22T11:27:27.5823900Z	thread name Thread Pool Worker
+2026-11-22T11:27:27.5824000Z	thread name begin
+2026-11-22T11:27:27.5824110Z	thread name FD Mainloop
+2026-11-22T11:27:27.5824210Z	thread name begin
+2026-11-22T11:27:27.5824320Z	thread name Thread Pool Worker
+2026-11-22T11:27:27.5824430Z	thread name begin
+2026-11-22T11:27:27.5824530Z	thread name Thread Pool Worker
+2026-11-22T11:27:27.5824630Z	thread name begin
+2026-11-22T11:27:27.5824740Z	thread name Thread Pool Worker
+2026-11-22T11:27:27.5824840Z	thread name begin
+2026-11-22T11:27:27.5825650Z	thread name TileLoader: 4
+2026-11-22T11:27:27.5825930Z	thread name begin
+2026-11-22T11:27:27.5826220Z	thread name Thread Pool Worker
+2026-11-22T11:27:27.5826330Z	thread name begin
+2026-11-22T11:27:27.5826440Z	thread name TileLoader: 3
+2026-11-22T11:27:27.5826540Z	thread name begin
+2026-11-22T11:27:27.5826650Z	thread name TileLoader: 2
+2026-11-22T11:27:27.5826750Z	thread name begin
+2026-11-22T11:27:27.5827520Z	thread name Base Thread
+2026-11-22T11:27:27.5829850Z	thread id 138427782775088
+2026-11-22T11:27:27.5830210Z	getframes begin
+2026-11-22T11:27:27.5864170Z	getframes returned 37
+2026-11-22T11:27:27.5895090Z	thread name begin
+2026-11-22T11:27:27.5896030Z	thread name TileLoader: 1
+2026-11-22T11:27:27.5896200Z	thread name begin
+2026-11-22T11:27:27.5896310Z	thread name Thread Pool Worker
+2026-11-22T11:27:27.5896410Z	thread name begin
+2026-11-22T11:27:27.5896510Z	thread name TileLoader: 0
+2026-11-22T11:27:27.5896610Z	thread name begin
+2026-11-22T11:27:27.5896710Z	thread name Thread Pool Worker
+2026-11-22T11:27:27.5896810Z	thread name begin
+2026-11-22T11:27:27.5896910Z	thread name Thread Pool Worker
+2026-11-22T11:27:27.5897130Z	thread name begin
+2026-11-22T11:27:27.5897240Z	thread name Thread Pool Worker
+2026-11-22T11:27:27.5897340Z	thread name begin
+2026-11-22T11:27:27.5897450Z	thread name plugin runner thread
+2026-11-22T11:27:27.5897550Z	thread name begin
+2026-11-22T11:27:27.5897650Z	thread name Thread Pool Worker
+2026-11-22T11:27:27.5897750Z	thread name begin
+2026-11-22T11:27:27.5897850Z	thread name Thread Pool Worker
+2026-11-22T11:27:27.5897950Z	thread name begin
+2026-11-22T11:27:27.5898060Z	thread name 
+2026-11-22T11:27:27.5898160Z	thread name begin
+2026-11-22T11:27:27.5898460Z	thread name Thread Pool Worker
+2026-11-22T11:27:27.5898530Z	thread name begin
+2026-11-22T11:27:27.5898610Z	thread name Thread Pool I/O Selector
+2026-11-22T11:27:27.5898680Z	thread name begin
+2026-11-22T11:27:27.5899420Z	thread name Timer-Scheduler
+2026-11-22T11:27:27.5899730Z	resume begin
+2026-11-22T11:27:27.5915900Z	resume returned
+2026-11-22T11:27:27.5950470Z	frame	0	MissionPlanner.CurrentState::get_yaw
+2026-11-22T11:27:27.5951730Z	frame	130	System.Reflection.RuntimeMethodInfo::Invoke
+2026-11-22T11:27:27.5951890Z	frame	6	System.Reflection.MethodBase::Invoke
+2026-11-22T11:27:27.5951980Z	frame	104	System.SecurityUtils::MethodInfoInvoke
+2026-11-22T11:27:27.5952080Z	frame	42	System.ComponentModel.ReflectPropertyDescriptor::GetValue
+2026-11-22T11:27:27.5952170Z	frame	212	System.Windows.Forms.Binding::PushData
+2026-11-22T11:27:27.5953420Z	frame	2	System.Windows.Forms.Binding::PushData
+2026-11-22T11:27:27.5963740Z	frame	64	System.Windows.Forms.Binding::UpdateIsBinding
+2026-11-22T11:27:27.5964930Z	frame	36	System.Windows.Forms.CurrencyManager::UpdateIsBinding
+2026-11-22T11:27:27.5979830Z	frame	19	System.Windows.Forms.BindingManagerBase::PushData
+2026-11-22T11:27:27.5980470Z	frame	427	System.Windows.Forms.CurrencyManager::ListChangedHandler
+2026-11-22T11:27:27.5981340Z	frame	31	System.Windows.Forms.BindingSource::OnListChanged
+2026-11-22T11:27:27.5981540Z	frame	28	System.Windows.Forms.BindingSource::ResetBindings
+2026-11-22T11:27:27.5981650Z	frame	53	MissionPlanner.Utilities.ExtensionsMP+<>c__DisplayClass0_0`1[[MissionPlanner.CurrentState, MissionPlanner.ArduPilot, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]::<UpdateDataSource>b__0
+2026-11-22T11:27:27.5981870Z	frame	1067	MissionPlanner.CurrentState::UpdateCurrentSettings
+2026-11-22T11:27:27.5981960Z	frame	30	MissionPlanner.CurrentState::UpdateCurrentSettings
+2026-11-22T11:27:27.5982060Z	frame	510	MissionPlanner.GCSViews.FlightData::updateBindingSourceWork
+2026-11-22T11:27:27.5982160Z	frame	1	MissionPlanner.GCSViews.FlightData::<updateBindingSource>b__255_0
+2026-11-22T11:27:27.5982940Z	frame	12	MissionPlanner.Controls.ControlHelpers+<>c__DisplayClass6_0`1[[MissionPlanner.GCSViews.FlightData, MissionPlanner, Version=1.3.9384.38250, Culture=neutral, PublicKeyToken=null]]::<BeginInvokeIfRequired>b__0
+2026-11-22T11:27:27.5983150Z	frame	130	System.Reflection.RuntimeMethodInfo::Invoke
+2026-11-22T11:27:27.5983260Z	frame	6	System.Reflection.MethodBase::Invoke
+2026-11-22T11:27:27.5983360Z	frame	271	System.Delegate::DynamicInvokeImpl
+2026-11-22T11:27:27.5983460Z	frame	13	System.MulticastDelegate::DynamicInvokeImpl
+2026-11-22T11:27:27.5983560Z	frame	2	System.Delegate::DynamicInvoke
+2026-11-22T11:27:27.5983710Z	frame	19	System.Windows.Forms.XplatUIDriverSupport::ExecutionCallback
+2026-11-22T11:27:27.5983810Z	frame	43	System.Windows.Forms.XplatUIDriverSupport::ExecutionCallbackInContext
+2026-11-22T11:27:27.5983910Z	frame	143	System.Threading.ExecutionContext::RunInternal
+2026-11-22T11:27:27.5984010Z	frame	4	System.Threading.ExecutionContext::Run
+2026-11-22T11:27:27.5984100Z	frame	53	System.Threading.ExecutionContext::Run
+2026-11-22T11:27:27.5984250Z	frame	65	System.Windows.Forms.XplatUIDriverSupport::ExecuteClientMessage
+2026-11-22T11:27:27.5984430Z	frame	6517	System.Windows.Forms.XplatUIX11::GetMessage
+2026-11-22T11:27:27.5985080Z	frame	11	System.Windows.Forms.XplatUI::GetMessage
+2026-11-22T11:27:27.5985780Z	frame	1024	System.Windows.Forms.Application::RunLoop
+2026-11-22T11:27:27.5985970Z	frame	22	System.Windows.Forms.Application::Run
+2026-11-22T11:27:27.5986070Z	frame	6	System.Windows.Forms.Application::Run
+2026-11-22T11:27:27.5987920Z	frame	2995	MissionPlanner.Program::Start
+2026-11-22T11:27:27.5988140Z	frame	1	MissionPlanner.Program::Main
+2026-11-22T11:27:27.5988270Z	complete adsb-45 frames 37
+2026-11-22T11:28:12.3383290Z	sample-ready adsb-90
+2026-11-22T11:28:12.3384660Z	suspend begin
+2026-11-22T11:28:12.3685110Z	suspend returned
+2026-11-22T11:28:12.3686160Z	getthreads begin
+2026-11-22T11:28:12.3732560Z	getthreads returned 29
+2026-11-22T11:28:12.3733800Z	thread name begin
+2026-11-22T11:28:12.3734010Z	thread name Thread Pool Worker
+2026-11-22T11:28:12.3734120Z	thread name begin
+2026-11-22T11:28:12.3734220Z	thread name Thread Pool Worker
+2026-11-22T11:28:12.3734310Z	thread name begin
+2026-11-22T11:28:12.3734410Z	thread name Thread Pool Worker
+2026-11-22T11:28:12.3734500Z	thread name begin
+2026-11-22T11:28:12.3734590Z	thread name motion jpg stream-network kml
+2026-11-22T11:28:12.3734690Z	thread name begin
+2026-11-22T11:28:12.3735160Z	thread name Thread Pool Worker
+2026-11-22T11:28:12.3735260Z	thread name begin
+2026-11-22T11:28:12.3735360Z	thread name Thread Pool Worker
+2026-11-22T11:28:12.3735450Z	thread name begin
+2026-11-22T11:28:12.3735540Z	thread name Thread Pool Worker
+2026-11-22T11:28:12.3735630Z	thread name begin
+2026-11-22T11:28:12.3735730Z	thread name FD Mainloop
+2026-11-22T11:28:12.3735830Z	thread name begin
+2026-11-22T11:28:12.3735930Z	thread name Thread Pool Worker
+2026-11-22T11:28:12.3736030Z	thread name begin
+2026-11-22T11:28:12.3736110Z	thread name Thread Pool Worker
+2026-11-22T11:28:12.3736200Z	thread name begin
+2026-11-22T11:28:12.3736290Z	thread name Thread Pool Worker
+2026-11-22T11:28:12.3736380Z	thread name begin
+2026-11-22T11:28:12.3737430Z	thread name TileLoader: 4
+2026-11-22T11:28:12.3737690Z	thread name begin
+2026-11-22T11:28:12.3738000Z	thread name Thread Pool Worker
+2026-11-22T11:28:12.3738100Z	thread name begin
+2026-11-22T11:28:12.3738210Z	thread name TileLoader: 3
+2026-11-22T11:28:12.3738300Z	thread name begin
+2026-11-22T11:28:12.3738400Z	thread name TileLoader: 2
+2026-11-22T11:28:12.3738490Z	thread name begin
+2026-11-22T11:28:12.3739470Z	thread name Base Thread
+2026-11-22T11:28:12.3741240Z	thread id 138427782775088
+2026-11-22T11:28:12.3741510Z	getframes begin
+2026-11-22T11:28:12.3771640Z	getframes returned 41
+2026-11-22T11:28:12.3804790Z	thread name begin
+2026-11-22T11:28:12.3805540Z	thread name TileLoader: 1
+2026-11-22T11:28:12.3805680Z	thread name begin
+2026-11-22T11:28:12.3805780Z	thread name Thread Pool Worker
+2026-11-22T11:28:12.3805870Z	thread name begin
+2026-11-22T11:28:12.3805970Z	thread name TileLoader: 0
+2026-11-22T11:28:12.3806150Z	thread name begin
+2026-11-22T11:28:12.3808250Z	thread name Thread Pool Worker
+2026-11-22T11:28:12.3808970Z	thread name begin
+2026-11-22T11:28:12.3810300Z	thread name Thread Pool Worker
+2026-11-22T11:28:12.3810810Z	thread name begin
+2026-11-22T11:28:12.3810940Z	thread name Thread Pool Worker
+2026-11-22T11:28:12.3811030Z	thread name begin
+2026-11-22T11:28:12.3811130Z	thread name plugin runner thread
+2026-11-22T11:28:12.3811220Z	thread name begin
+2026-11-22T11:28:12.3811320Z	thread name Thread Pool Worker
+2026-11-22T11:28:12.3811420Z	thread name begin
+2026-11-22T11:28:12.3811520Z	thread name Thread Pool Worker
+2026-11-22T11:28:12.3811610Z	thread name begin
+2026-11-22T11:28:12.3811700Z	thread name 
+2026-11-22T11:28:12.3811800Z	thread name begin
+2026-11-22T11:28:12.3811890Z	thread name Thread Pool Worker
+2026-11-22T11:28:12.3812070Z	thread name begin
+2026-11-22T11:28:12.3812230Z	thread name Thread Pool I/O Selector
+2026-11-22T11:28:12.3812480Z	thread name begin
+2026-11-22T11:28:12.3813760Z	thread name Timer-Scheduler
+2026-11-22T11:28:12.3814030Z	resume begin
+2026-11-22T11:28:12.3825630Z	resume returned
+2026-11-22T11:28:12.3852110Z	frame	0	MissionPlanner.Controls.HUD::set_airspeed
+2026-11-22T11:28:12.3853550Z	frame	130	System.Reflection.RuntimeMethodInfo::Invoke
+2026-11-22T11:28:12.3853770Z	frame	6	System.Reflection.MethodBase::Invoke
+2026-11-22T11:28:12.3853890Z	frame	104	System.SecurityUtils::MethodInfoInvoke
+2026-11-22T11:28:12.3865610Z	frame	142	System.ComponentModel.ReflectPropertyDescriptor::SetValue
+2026-11-22T11:28:12.3877420Z	frame	13	System.Windows.Forms.Binding::SetControlValue
+2026-11-22T11:28:12.3878430Z	frame	297	System.Windows.Forms.Binding::PushData
+2026-11-22T11:28:12.3878630Z	frame	2	System.Windows.Forms.Binding::PushData
+2026-11-22T11:28:12.3878740Z	frame	392	System.Windows.Forms.Binding::Check
+2026-11-22T11:28:12.3880410Z	frame	1	System.Windows.Forms.Binding::PositionChangedHandler
+2026-11-22T11:28:12.3881130Z	frame	19	System.Windows.Forms.CurrencyManager::OnPositionChanged
+2026-11-22T11:28:12.3881340Z	frame	110	System.Windows.Forms.CurrencyManager::ChangeRecordState
+2026-11-22T11:28:12.3881460Z	frame	88	System.Windows.Forms.CurrencyManager::UpdateIsBinding
+2026-11-22T11:28:12.3881600Z	frame	19	System.Windows.Forms.BindingManagerBase::PushData
+2026-11-22T11:28:12.3881830Z	frame	427	System.Windows.Forms.CurrencyManager::ListChangedHandler
+2026-11-22T11:28:12.3881970Z	frame	31	System.Windows.Forms.BindingSource::OnListChanged
+2026-11-22T11:28:12.3882100Z	frame	28	System.Windows.Forms.BindingSource::ResetBindings
+2026-11-22T11:28:12.3882230Z	frame	53	MissionPlanner.Utilities.ExtensionsMP+<>c__DisplayClass0_0`1[[MissionPlanner.CurrentState, MissionPlanner.ArduPilot, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]::<UpdateDataSource>b__0
+2026-11-22T11:28:12.3882370Z	frame	1067	MissionPlanner.CurrentState::UpdateCurrentSettings
+2026-11-22T11:28:12.3882790Z	frame	30	MissionPlanner.CurrentState::UpdateCurrentSettings
+2026-11-22T11:28:12.3882920Z	frame	510	MissionPlanner.GCSViews.FlightData::updateBindingSourceWork
+2026-11-22T11:28:12.3883050Z	frame	1	MissionPlanner.GCSViews.FlightData::<updateBindingSource>b__255_0
+2026-11-22T11:28:12.3884060Z	frame	12	MissionPlanner.Controls.ControlHelpers+<>c__DisplayClass6_0`1[[MissionPlanner.GCSViews.FlightData, MissionPlanner, Version=1.3.9384.38250, Culture=neutral, PublicKeyToken=null]]::<BeginInvokeIfRequired>b__0
+2026-11-22T11:28:12.3884890Z	frame	130	System.Reflection.RuntimeMethodInfo::Invoke
+2026-11-22T11:28:12.3885140Z	frame	6	System.Reflection.MethodBase::Invoke
+2026-11-22T11:28:12.3885280Z	frame	271	System.Delegate::DynamicInvokeImpl
+2026-11-22T11:28:12.3885400Z	frame	13	System.MulticastDelegate::DynamicInvokeImpl
+2026-11-22T11:28:12.3885530Z	frame	2	System.Delegate::DynamicInvoke
+2026-11-22T11:28:12.3885780Z	frame	19	System.Windows.Forms.XplatUIDriverSupport::ExecutionCallback
+2026-11-22T11:28:12.3885900Z	frame	43	System.Windows.Forms.XplatUIDriverSupport::ExecutionCallbackInContext
+2026-11-22T11:28:12.3886030Z	frame	143	System.Threading.ExecutionContext::RunInternal
+2026-11-22T11:28:12.3886160Z	frame	4	System.Threading.ExecutionContext::Run
+2026-11-22T11:28:12.3886280Z	frame	53	System.Threading.ExecutionContext::Run
+2026-11-22T11:28:12.3886410Z	frame	65	System.Windows.Forms.XplatUIDriverSupport::ExecuteClientMessage
+2026-11-22T11:28:12.3886610Z	frame	6517	System.Windows.Forms.XplatUIX11::GetMessage
+2026-11-22T11:28:12.3886730Z	frame	11	System.Windows.Forms.XplatUI::GetMessage
+2026-11-22T11:28:12.3887660Z	frame	1024	System.Windows.Forms.Application::RunLoop
+2026-11-22T11:28:12.3887930Z	frame	22	System.Windows.Forms.Application::Run
+2026-11-22T11:28:12.3888070Z	frame	6	System.Windows.Forms.Application::Run
+2026-11-22T11:28:12.3888210Z	frame	2995	MissionPlanner.Program::Start
+2026-11-22T11:28:12.3888630Z	frame	1	MissionPlanner.Program::Main
+2026-11-22T11:28:12.3888760Z	complete adsb-90 frames 41
+2026-11-22T11:28:12.3894060Z	detach begin
+2026-11-22T11:28:12.3938470Z	detach returned

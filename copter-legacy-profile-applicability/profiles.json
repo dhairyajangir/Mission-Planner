@@ -1,0 +1,159 @@
+{
+  "legacy": {
+    "file": "ardupilot-source/ardupilot-master/modules/mavlink/pymavlink/generator/swift/Tests/MAVLinkTests/Testdata/flight.tlog",
+    "file_bytes": 5865472,
+    "file_sha256": "16c79fedb900a61e9f67bca6133dd49a40a66f6b431e75138c8d9023c9a31523",
+    "raw_bytes": 5865472,
+    "raw_sha256": "16c79fedb900a61e9f67bca6133dd49a40a66f6b431e75138c8d9023c9a31523",
+    "complete_packets": 163851,
+    "incomplete_tail": {
+      "offset": 5865441,
+      "message": 241,
+      "available": 31,
+      "missing": 17
+    },
+    "crc_checked_counts": {
+      "0": 4710,
+      "22": 491,
+      "253": 66
+    },
+    "heartbeats": [
+      {
+        "source": "1/1",
+        "vehicle_type": 2,
+        "autopilot": 3,
+        "armed_bit": false,
+        "count": 1624
+      },
+      {
+        "source": "1/1",
+        "vehicle_type": 2,
+        "autopilot": 3,
+        "armed_bit": true,
+        "count": 649
+      },
+      {
+        "source": "255/0",
+        "vehicle_type": 6,
+        "autopilot": 8,
+        "armed_bit": false,
+        "count": 2437
+      }
+    ],
+    "version_text": [
+      {
+        "source": "1/1",
+        "text": "APM:Copter V3.4-dev (bdddfae5)",
+        "count": 1
+      }
+    ],
+    "version_messages": [],
+    "parameters": {
+      "1/1": {
+        "records": 491,
+        "reported_totals": [
+          491
+        ],
+        "unique_indices": 491,
+        "first_index": 0,
+        "last_index": 490,
+        "missing_index_count": 0,
+        "unindexed_records": 0,
+        "repeated_index_records": 0,
+        "conflicting_index_name_counts": {},
+        "unique_names": 491,
+        "repeated_name_records": 0,
+        "selected_values": {
+          "FRAME": [
+            1.0
+          ],
+          "FRAME_CLASS": [],
+          "FRAME_TYPE": [],
+          "COMPASS_PRIO1_ID": [],
+          "OSD_TYPE": []
+        },
+        "osd_key_count": 0
+      }
+    }
+  },
+  "modern": {
+    "file": "gui-original-copter-frame-calibration/vehicle.tlog.gz",
+    "file_bytes": 865812,
+    "file_sha256": "4125dc2b12b57289b0043e3cbdb020c4796750b239a9fadb0077fd529b8032e1",
+    "raw_bytes": 2000555,
+    "raw_sha256": "bdcd32595954d29553fc9780c76fe2ea81ef355a7862ac5c27b10b94fe008d34",
+    "complete_packets": 45455,
+    "incomplete_tail": null,
+    "crc_checked_counts": {
+      "0": 1315,
+      "148": 2,
+      "22": 1470,
+      "253": 28
+    },
+    "heartbeats": [
+      {
+        "source": "1/1",
+        "vehicle_type": 2,
+        "autopilot": 3,
+        "armed_bit": false,
+        "count": 657
+      },
+      {
+        "source": "255/190",
+        "vehicle_type": 6,
+        "autopilot": 8,
+        "armed_bit": false,
+        "count": 658
+      }
+    ],
+    "version_text": [
+      {
+        "source": "1/1",
+        "text": "ArduCopter V4.8.0-dev (15a10bb4)",
+        "count": 3
+      }
+    ],
+    "version_messages": [
+      {
+        "source": "1/1",
+        "version": "4.8.0.0",
+        "count": 2
+      }
+    ],
+    "parameters": {
+      "1/1": {
+        "records": 1470,
+        "reported_totals": [
+          1431
+        ],
+        "unique_indices": 1,
+        "first_index": 0,
+        "last_index": 0,
+        "missing_index_count": 1430,
+        "unindexed_records": 39,
+        "repeated_index_records": 1430,
+        "conflicting_index_name_counts": {
+          "0": 1431
+        },
+        "unique_names": 1431,
+        "repeated_name_records": 39,
+        "selected_values": {
+          "FRAME": [],
+          "FRAME_CLASS": [
+            1.0
+          ],
+          "FRAME_TYPE": [
+            0.0
+          ],
+          "COMPASS_PRIO1_ID": [
+            97539.0
+          ],
+          "OSD_TYPE": [
+            0.0
+          ]
+        },
+        "osd_key_count": 1
+      }
+    }
+  }
+}

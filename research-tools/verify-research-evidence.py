@@ -3547,6 +3547,27 @@ stack_control = subprocess.run([sys.executable, '-B', str(early_stacks_dir / 'po
 check('Named WinForms UI thread stack in the guest debugger positive control',
       stack_control.returncode == 0 and '21 frames' in stack_control.stdout,
       stack_control.stderr.strip() or 'The ordered callback chain was recovered from the control process.')
+adsb_stack_run = runpy.run_path(str(root / 'gui-original-copter-adsb-poststartup-connection/verify.py'))['verify']()
+adsb_stack_target = adsb_stack_run['target-confirmed']
+check('Four original UI stacks and parameter sorting intervals on the approved multicopter build',
+      adsb_stack_target['wire']['disarmed_heartbeats'] == 132 and
+      adsb_stack_run['sort_timings']['ordinary']['sort_interval_s'] == '11.932' and
+      adsb_stack_run['sort_timings']['with_debugger']['sort_interval_s'] == '15.129',
+      'The first ADS-B sample was in metadata lookup. The later samples were in Flight Data bindings.')
+for folder, title, detail in (
+    ('copter-legacy-profile-applicability', 'Legacy Copter parameter data and original offline registration gates',
+     'The archived parameter set has 491 entries. Normal log playback leaves the transport closed.'),
+    ('copter-aerial-library-fault-attribution', 'AP_DAL replay origin accounting in an archived Copter run',
+     'The original scanner reported three origin records and zero inside an open replay frame.'),
+):
+    comparison = subprocess.run([sys.executable, '-B', str(root / folder / 'verify.py')], capture_output=True, text=True)
+    check(title, comparison.returncode == 0, comparison.stderr.strip() or detail)
+adsb_expose = subprocess.run(
+    [sys.executable, '-B', str(root / 'gui-original-copter-adsb-expose-comparison/verify.py')],
+    capture_output=True, text=True)
+check('Ordinary ADS-B pane before and after a measured foreground cover',
+      adsb_expose.returncode == 0, adsb_expose.stderr.strip() or
+      'The pane first painted during an untouched interval. It was already populated before the cover.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:
