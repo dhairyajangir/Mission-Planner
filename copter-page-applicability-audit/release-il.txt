@@ -1,0 +1,325 @@
+MissionPlanner.exe MVID b0e70e19-ad56-4dc7-bb0b-8e33a4ca21c0
+PAGE ConfigTradHeli4 System.Void MissionPlanner.GCSViews.InitialSetup::HardwareConfig_Load(System.Object,System.EventArgs) IL_011d
+IL_00f4: ldarg.0
+IL_00f5: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_isConnected()
+IL_00fa: brfalse.s IL_0104
+IL_00fc: ldarg.0
+IL_00fd: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_gotAllParams()
+IL_0102: br.s IL_0105
+IL_0104: ldc.i4.0
+IL_0105: ldnull
+IL_0106: ldc.i4.0
+IL_0107: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.InitialSetup::AddBackstageViewPage(System.Type,System.String,System.Boolean,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_010c: stloc.1
+IL_010d: call MissionPlanner.Utilities.DisplayView MissionPlanner.MainV2::get_DisplayConfiguration()
+IL_0112: callvirt System.Boolean MissionPlanner.Utilities.DisplayView::get_displayFrameType()
+IL_0117: brfalse IL_01da
+IL_011c: ldarg.0
+IL_011d: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigTradHeli4
+IL_0122: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_0127: ldloc.0
+IL_0128: ldstr "backstageViewPagetradheli.Text"
+IL_012d: callvirt System.String System.Resources.ResourceManager::GetString(System.String)
+IL_0132: ldarg.0
+IL_0133: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_isHeli()
+IL_0138: brfalse.s IL_0142
+IL_013a: ldarg.0
+IL_013b: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_gotAllParams()
+IL_0140: br.s IL_0143
+IL_0142: ldc.i4.0
+IL_0143: ldloc.1
+IL_0144: ldc.i4.0
+IL_0145: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.InitialSetup::AddBackstageViewPage(System.Type,System.String,System.Boolean,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+PAGE ConfigFrameType System.Void MissionPlanner.GCSViews.InitialSetup::HardwareConfig_Load(System.Object,System.EventArgs) IL_014c
+IL_0127: ldloc.0
+IL_0128: ldstr "backstageViewPagetradheli.Text"
+IL_012d: callvirt System.String System.Resources.ResourceManager::GetString(System.String)
+IL_0132: ldarg.0
+IL_0133: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_isHeli()
+IL_0138: brfalse.s IL_0142
+IL_013a: ldarg.0
+IL_013b: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_gotAllParams()
+IL_0140: br.s IL_0143
+IL_0142: ldc.i4.0
+IL_0143: ldloc.1
+IL_0144: ldc.i4.0
+IL_0145: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.InitialSetup::AddBackstageViewPage(System.Type,System.String,System.Boolean,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_014a: pop
+IL_014b: ldarg.0
+IL_014c: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigFrameType
+IL_0151: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_0156: ldloc.0
+IL_0157: ldstr "backstageViewPageframetype.Text"
+IL_015c: callvirt System.String System.Resources.ResourceManager::GetString(System.String)
+IL_0161: ldarg.0
+IL_0162: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_isCopter()
+IL_0167: brfalse.s IL_017c
+IL_0169: ldarg.0
+IL_016a: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_gotAllParams()
+IL_016f: brfalse.s IL_017c
+IL_0171: ldarg.0
+IL_0172: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_isCopter35plus()
+IL_0177: ldc.i4.0
+IL_0178: ceq
+IL_017a: br.s IL_017d
+IL_017c: ldc.i4.0
+IL_017d: ldloc.1
+IL_017e: ldc.i4.0
+IL_017f: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.InitialSetup::AddBackstageViewPage(System.Type,System.String,System.Boolean,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+PAGE ConfigHWCompass System.Void MissionPlanner.GCSViews.InitialSetup::HardwareConfig_Load(System.Object,System.EventArgs) IL_026e
+IL_0248: ldstr "backstageViewPagecompass.Text"
+IL_024d: callvirt System.String System.Resources.ResourceManager::GetString(System.String)
+IL_0252: ldarg.0
+IL_0253: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_isConnected()
+IL_0258: brfalse.s IL_0262
+IL_025a: ldarg.0
+IL_025b: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_gotAllParams()
+IL_0260: br.s IL_0263
+IL_0262: ldc.i4.0
+IL_0263: ldloc.1
+IL_0264: ldc.i4.0
+IL_0265: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.InitialSetup::AddBackstageViewPage(System.Type,System.String,System.Boolean,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_026a: pop
+IL_026b: br.s IL_029c
+IL_026d: ldarg.0
+IL_026e: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigHWCompass
+IL_0273: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_0278: ldloc.0
+IL_0279: ldstr "backstageViewPagecompass.Text"
+IL_027e: callvirt System.String System.Resources.ResourceManager::GetString(System.String)
+IL_0283: ldarg.0
+IL_0284: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_isConnected()
+IL_0289: brfalse.s IL_0293
+IL_028b: ldarg.0
+IL_028c: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_gotAllParams()
+IL_0291: br.s IL_0294
+IL_0293: ldc.i4.0
+IL_0294: ldloc.1
+IL_0295: ldc.i4.0
+IL_0296: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.InitialSetup::AddBackstageViewPage(System.Type,System.String,System.Boolean,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+PAGE ConfigAntennaTracker System.Void MissionPlanner.GCSViews.InitialSetup::HardwareConfig_Load(System.Object,System.EventArgs) IL_07c8
+IL_07a2: ldarg.0
+IL_07a3: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_isConnected()
+IL_07a8: brfalse.s IL_07b2
+IL_07aa: ldarg.0
+IL_07ab: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_gotAllParams()
+IL_07b0: br.s IL_07b3
+IL_07b2: ldc.i4.0
+IL_07b3: ldloc.2
+IL_07b4: ldc.i4.0
+IL_07b5: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.InitialSetup::AddBackstageViewPage(System.Type,System.String,System.Boolean,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_07ba: pop
+IL_07bb: call MissionPlanner.Utilities.DisplayView MissionPlanner.MainV2::get_DisplayConfiguration()
+IL_07c0: callvirt System.Boolean MissionPlanner.Utilities.DisplayView::get_displayAntennaTracker()
+IL_07c5: brfalse.s IL_07eb
+IL_07c7: ldarg.0
+IL_07c8: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigAntennaTracker
+IL_07cd: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_07d2: ldloc.0
+IL_07d3: ldstr "backstageViewPageAntTrack.Text"
+IL_07d8: callvirt System.String System.Resources.ResourceManager::GetString(System.String)
+IL_07dd: ldarg.0
+IL_07de: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_isTracker()
+IL_07e3: ldloc.2
+IL_07e4: ldc.i4.0
+IL_07e5: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.InitialSetup::AddBackstageViewPage(System.Type,System.String,System.Boolean,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+PAGE ConfigREPL System.Void MissionPlanner.GCSViews.InitialSetup::HardwareConfig_Load(System.Object,System.EventArgs) IL_097a
+IL_094c: callvirt System.Boolean MissionPlanner.Utilities.DisplayView::get_displayTerminal()
+IL_0951: brfalse.s IL_096d
+IL_0953: ldarg.0
+IL_0954: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal
+IL_0959: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_095e: ldstr "Terminal"
+IL_0963: ldc.i4.1
+IL_0964: ldloc.s V_4
+IL_0966: ldc.i4.0
+IL_0967: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.InitialSetup::AddBackstageViewPage(System.Type,System.String,System.Boolean,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_096c: pop
+IL_096d: call MissionPlanner.Utilities.DisplayView MissionPlanner.MainV2::get_DisplayConfiguration()
+IL_0972: callvirt System.Boolean MissionPlanner.Utilities.DisplayView::get_displayREPL()
+IL_0977: brfalse.s IL_0998
+IL_0979: ldarg.0
+IL_097a: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigREPL
+IL_097f: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_0984: ldstr "Script REPL"
+IL_0989: ldarg.0
+IL_098a: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_isConnected()
+IL_098f: ldloc.s V_4
+IL_0991: ldc.i4.0
+IL_0992: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.InitialSetup::AddBackstageViewPage(System.Type,System.String,System.Boolean,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+PAGE ConfigArduplane System.Void MissionPlanner.GCSViews.SoftwareConfig::SoftwareConfig_Load(System.Object,System.EventArgs) IL_00f6
+IL_00c5: call System.String MissionPlanner.Strings::get_ExtendedTuning()
+IL_00ca: ldnull
+IL_00cb: ldc.i4.0
+IL_00cc: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig::AddBackstageViewPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_00d1: pop
+IL_00d2: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_00d7: callvirt MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+IL_00dc: ldfld MissionPlanner.CurrentState MissionPlanner.MAVState::cs
+IL_00e1: ldfld MissionPlanner.ArduPilot.Firmwares MissionPlanner.CurrentState::firmware
+IL_00e6: brtrue.s IL_013f
+IL_00e8: call MissionPlanner.Utilities.DisplayView MissionPlanner.MainV2::get_DisplayConfiguration()
+IL_00ed: callvirt System.Boolean MissionPlanner.Utilities.DisplayView::get_displayBasicTuning()
+IL_00f2: brfalse.s IL_0111
+IL_00f4: ldloc.0
+IL_00f5: ldarg.0
+IL_00f6: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigArduplane
+IL_00fb: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_0100: call System.String MissionPlanner.Strings::get_BasicTuning()
+IL_0105: ldnull
+IL_0106: ldc.i4.0
+IL_0107: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig::AddBackstageViewPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+PAGE ConfigArdurover System.Void MissionPlanner.GCSViews.SoftwareConfig::SoftwareConfig_Load(System.Object,System.EventArgs) IL_0158
+IL_0128: ldstr "QP "
+IL_012d: call System.String MissionPlanner.Strings::get_ExtendedTuning()
+IL_0132: call System.String System.String::Concat(System.String,System.String)
+IL_0137: ldnull
+IL_0138: ldc.i4.0
+IL_0139: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig::AddBackstageViewPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_013e: pop
+IL_013f: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_0144: callvirt MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+IL_0149: ldfld MissionPlanner.CurrentState MissionPlanner.MAVState::cs
+IL_014e: ldfld MissionPlanner.ArduPilot.Firmwares MissionPlanner.CurrentState::firmware
+IL_0153: ldc.i4.2
+IL_0154: bne.un.s IL_0173
+IL_0156: ldloc.0
+IL_0157: ldarg.0
+IL_0158: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigArdurover
+IL_015d: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_0162: call System.String MissionPlanner.Strings::get_BasicTuning()
+IL_0167: ldnull
+IL_0168: ldc.i4.0
+IL_0169: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig::AddBackstageViewPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+PAGE ConfigAntennaTracker System.Void MissionPlanner.GCSViews.SoftwareConfig::SoftwareConfig_Load(System.Object,System.EventArgs) IL_018c
+IL_0158: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigArdurover
+IL_015d: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_0162: call System.String MissionPlanner.Strings::get_BasicTuning()
+IL_0167: ldnull
+IL_0168: ldc.i4.0
+IL_0169: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig::AddBackstageViewPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_016e: stfld MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig/<>c__DisplayClass27_0::start
+IL_0173: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_0178: callvirt MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+IL_017d: ldfld MissionPlanner.CurrentState MissionPlanner.MAVState::cs
+IL_0182: ldfld MissionPlanner.ArduPilot.Firmwares MissionPlanner.CurrentState::firmware
+IL_0187: ldc.i4.5
+IL_0188: bne.un.s IL_01a7
+IL_018a: ldloc.0
+IL_018b: ldarg.0
+IL_018c: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigAntennaTracker
+IL_0191: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_0196: call System.String MissionPlanner.Strings::get_ExtendedTuning()
+IL_019b: ldnull
+IL_019c: ldc.i4.0
+IL_019d: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig::AddBackstageViewPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+PAGE ConfigFriendlyParams System.Void MissionPlanner.GCSViews.SoftwareConfig::SoftwareConfig_Load(System.Object,System.EventArgs) IL_01b4
+IL_0187: ldc.i4.5
+IL_0188: bne.un.s IL_01a7
+IL_018a: ldloc.0
+IL_018b: ldarg.0
+IL_018c: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigAntennaTracker
+IL_0191: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_0196: call System.String MissionPlanner.Strings::get_ExtendedTuning()
+IL_019b: ldnull
+IL_019c: ldc.i4.0
+IL_019d: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig::AddBackstageViewPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_01a2: stfld MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig/<>c__DisplayClass27_0::start
+IL_01a7: call MissionPlanner.Utilities.DisplayView MissionPlanner.MainV2::get_DisplayConfiguration()
+IL_01ac: callvirt System.Boolean MissionPlanner.Utilities.DisplayView::get_displayStandardParams()
+IL_01b1: brfalse.s IL_01cb
+IL_01b3: ldarg.0
+IL_01b4: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigFriendlyParams
+IL_01b9: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_01be: call System.String MissionPlanner.Strings::get_StandardParams()
+IL_01c3: ldnull
+IL_01c4: ldc.i4.0
+IL_01c5: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig::AddBackstageViewPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+PAGE ConfigFriendlyParamsAdv System.Void MissionPlanner.GCSViews.SoftwareConfig::SoftwareConfig_Load(System.Object,System.EventArgs) IL_01d8
+IL_01a7: call MissionPlanner.Utilities.DisplayView MissionPlanner.MainV2::get_DisplayConfiguration()
+IL_01ac: callvirt System.Boolean MissionPlanner.Utilities.DisplayView::get_displayStandardParams()
+IL_01b1: brfalse.s IL_01cb
+IL_01b3: ldarg.0
+IL_01b4: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigFriendlyParams
+IL_01b9: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_01be: call System.String MissionPlanner.Strings::get_StandardParams()
+IL_01c3: ldnull
+IL_01c4: ldc.i4.0
+IL_01c5: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig::AddBackstageViewPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_01ca: pop
+IL_01cb: call MissionPlanner.Utilities.DisplayView MissionPlanner.MainV2::get_DisplayConfiguration()
+IL_01d0: callvirt System.Boolean MissionPlanner.Utilities.DisplayView::get_displayAdvancedParams()
+IL_01d5: brfalse.s IL_01ef
+IL_01d7: ldarg.0
+IL_01d8: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigFriendlyParamsAdv
+IL_01dd: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_01e2: call System.String MissionPlanner.Strings::get_AdvancedParams()
+IL_01e7: ldnull
+IL_01e8: ldc.i4.1
+IL_01e9: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig::AddBackstageViewPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+PAGE ConfigOSD System.Void MissionPlanner.GCSViews.SoftwareConfig::SoftwareConfig_Load(System.Object,System.EventArgs) IL_020a
+IL_01d8: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigFriendlyParamsAdv
+IL_01dd: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_01e2: call System.String MissionPlanner.Strings::get_AdvancedParams()
+IL_01e7: ldnull
+IL_01e8: ldc.i4.1
+IL_01e9: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig::AddBackstageViewPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_01ee: pop
+IL_01ef: ldsfld System.Boolean MissionPlanner.Program::MONO
+IL_01f4: brtrue.s IL_0221
+IL_01f6: call System.Boolean MissionPlanner.GCSViews.ConfigurationView.ConfigOSD::IsApplicable()
+IL_01fb: brfalse.s IL_0221
+IL_01fd: call MissionPlanner.Utilities.DisplayView MissionPlanner.MainV2::get_DisplayConfiguration()
+IL_0202: callvirt System.Boolean MissionPlanner.Utilities.DisplayView::get_displayOSD()
+IL_0207: brfalse.s IL_0221
+IL_0209: ldarg.0
+IL_020a: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigOSD
+IL_020f: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_0214: call System.String MissionPlanner.Strings::get_OnboardOSD()
+IL_0219: ldnull
+IL_021a: ldc.i4.0
+IL_021b: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig::AddBackstageViewPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+PAGE ConfigAteryxSensors System.Void MissionPlanner.GCSViews.SoftwareConfig::SoftwareConfig_Load(System.Object,System.EventArgs) IL_0309
+IL_02d9: callvirt MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+IL_02de: ldfld MissionPlanner.CurrentState MissionPlanner.MAVState::cs
+IL_02e3: ldfld MissionPlanner.ArduPilot.Firmwares MissionPlanner.CurrentState::firmware
+IL_02e8: ldc.i4.4
+IL_02e9: bne.un.s IL_0338
+IL_02eb: ldloc.0
+IL_02ec: ldarg.0
+IL_02ed: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigFlightModes
+IL_02f2: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_02f7: call System.String MissionPlanner.Strings::get_FlightModes()
+IL_02fc: ldnull
+IL_02fd: ldc.i4.0
+IL_02fe: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig::AddBackstageViewPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_0303: stfld MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig/<>c__DisplayClass27_0::start
+IL_0308: ldarg.0
+IL_0309: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigAteryxSensors
+IL_030e: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_0313: ldstr "Ateryx Zero Sensors"
+IL_0318: ldnull
+IL_0319: ldc.i4.0
+IL_031a: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig::AddBackstageViewPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+PAGE ConfigAteryx System.Void MissionPlanner.GCSViews.SoftwareConfig::SoftwareConfig_Load(System.Object,System.EventArgs) IL_0321
+IL_02f2: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_02f7: call System.String MissionPlanner.Strings::get_FlightModes()
+IL_02fc: ldnull
+IL_02fd: ldc.i4.0
+IL_02fe: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig::AddBackstageViewPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_0303: stfld MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig/<>c__DisplayClass27_0::start
+IL_0308: ldarg.0
+IL_0309: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigAteryxSensors
+IL_030e: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_0313: ldstr "Ateryx Zero Sensors"
+IL_0318: ldnull
+IL_0319: ldc.i4.0
+IL_031a: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig::AddBackstageViewPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_031f: pop
+IL_0320: ldarg.0
+IL_0321: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigAteryx
+IL_0326: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_032b: ldstr "Ateryx Pids"
+IL_0330: ldnull
+IL_0331: ldc.i4.0
+IL_0332: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.SoftwareConfig::AddBackstageViewPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
