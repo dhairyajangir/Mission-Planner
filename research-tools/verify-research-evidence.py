@@ -3581,6 +3581,10 @@ for folder, title in (
                             capture_output=True, text=True)
     check(title, result.returncode == 0, result.stderr.strip() or result.stdout.strip())
 for script, title, detail in (
+    ('copter-adsb-rendered-headings/verify.py', 'Stock ADS-B heading rectangles and adjacent rendered descriptions',
+     'Four rendered observations pair blank parameter headings with visible descriptions.'),
+    ('copter-log-error-annotation/verify.py', 'Released Log Browser error annotation with original and renamed column',
+     'The original graph gained one red annotation. The same error record with renamed schema produced none.'),
     ('plane-archived-workflow-fault-audit/verify.py', 'Archived protected write in the Plane suite and paired QuadPlane transition outcomes',
      'The protected value was retained. The QuadPlane onboard records identify ordinary completion and a protective timeout.'),
     ('copter-mode-abort-notifications/verify.py', 'Copter interrupted and ordinary mode exits in archived observations',
@@ -3614,6 +3618,10 @@ for script, title, detail in (
 ):
     result = subprocess.run([sys.executable, '-B', str(root / script)], capture_output=True, text=True)
     check(title, result.returncode == 0, result.stderr.strip() or detail)
+vector = subprocess.run([sys.executable, '-B', str(root / 'copter-offline-vector-import/verify.py'), '--retained'],
+                        capture_output=True, text=True)
+check('Released PLAN vector import on x86 and x64 with matching native libraries',
+      vector.returncode == 0, vector.stderr.strip() or vector.stdout.strip())
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

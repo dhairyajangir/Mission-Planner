@@ -1921,6 +1921,16 @@
       "detail": "PASS: archived Copter update 962 hits; host reproduced all 8 temperature rows."
     },
     {
+      "name": "Stock ADS-B heading rectangles and adjacent rendered descriptions",
+      "passed": true,
+      "detail": "Four rendered observations pair blank parameter headings with visible descriptions."
+    },
+    {
+      "name": "Released Log Browser error annotation with original and renamed column",
+      "passed": true,
+      "detail": "The original graph gained one red annotation. The same error record with renamed schema produced none."
+    },
+    {
       "name": "Archived protected write in the Plane suite and paired QuadPlane transition outcomes",
       "passed": true,
       "detail": "The protected value was retained. The QuadPlane onboard records identify ordinary completion and a protective timeout."
@@ -1994,6 +2004,11 @@
       "name": "Released driver-cleanup entry and MSI display boundary",
       "passed": true,
       "detail": "The Tools handler invokes cleanup. Driver actions are scheduled in the installer execute sequence."
+    },
+    {
+      "name": "Released PLAN vector import on x86 and x64 with matching native libraries",
+      "passed": true,
+      "detail": "Retained evidence verified for x64 and x86, 14 release DLLs, five PLAN call sites, portable ZIP digest verified."
     }
   ],
   "passed": true

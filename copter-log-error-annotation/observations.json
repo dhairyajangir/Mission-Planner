@@ -1,0 +1,42 @@
+{
+  "inputs": {
+    "original": "80f2d22edb979b0e9fc219da3c2dbc3a0ff4b86a7d8611728276bc5732041d6d",
+    "renamed": "9e7e65539bf3e3f8484acf540c8235a5be8eea0d8ee516a5c0f40a8aed7c027b",
+    "column_byte_offset": 14191,
+    "error": {
+      "offset": 82180,
+      "index": 1926,
+      "time_us": 2549813,
+      "subsystem": 3,
+      "code": 0,
+      "record_sha256": "fdbcfd9ce9770ef653255d9438caeb6bde26b4b57bdef8b168aec16db4f606cf"
+    }
+  },
+  "release": {
+    "MissionPlanner.exe": "a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a",
+    "MissionPlanner.Utilities.dll": "0ca12a6f602ec54f7ed087cd16f125db33b6f64b57a7108fbb151851c3168a71",
+    "MissionPlanner.exe.config": "19363792acd6a1e4b7c6ae980fb5450f57387e910f74dac1dd51ac91f783e9ef",
+    "GMap.NET.Core.dll": "c3fc6cc387a0e3c2bb756847d1c5826f76c4a93a7976868e3ef8f5fde0715431",
+    "ZedGraph.dll": "5b1c254d4e1dbb767870272231664a0ea57f33e401b677abb2bcb2129a86efd5"
+  },
+  "cases": {
+    "original": {
+      "before": 0,
+      "after": 1,
+      "cache": 1,
+      "labels": [
+        [
+          "Err: COMPASS-0",
+          "1926",
+          "Red"
+        ]
+      ]
+    },
+    "renamed": {
+      "before": 0,
+      "after": 0,
+      "cache": 0,
+      "labels": []
+    }
+  }
+}

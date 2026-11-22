@@ -1,0 +1,11 @@
+# When the Log Browser draws a compass error annotation
+
+Mission Planner 1.3.83 created a red-filled graph annotation reading `Err: COMPASS-0` at record index 1926 in the archived Copter log. The graph started empty. A fresh browser loaded a copy with the same error record and created zero annotations when the column name `Subsys` was changed to `Source`. Both files contain exactly one complete ERR record, with subsystem 3 and code 0. A log reviewer can therefore have an ERR record in the file and still see no corresponding object in the graph model. [Recorded results](observations.json) · [Copter input](../sitl-evidence/nonempty-log-probe/downloaded.bin)
+
+Only a six-byte field name in the format definition starting at byte 14191 was replaced. The error record starts at byte 82180 and retains the same timestamp, bytes and position. The verifier resolves the record type and length from the file’s format records and counts the preceding records independently. Both input files retain the same incomplete final MAG record. [Fixture construction and checks](verify.py)
+
+In the pinned source, the Log Browser’s zoom handler calls `DrawErrors` when the Errors checkbox is checked. The method looks up both `Subsys` and `ECode` by name and skips the record if either lookup fails. The two observations exercise the `Subsys` lookup. They do not establish the health of a compass or the meaning of code 0 in the firmware. [Graph handler and label builder](../mission-planner-1.3.83-source/Log/LogBrowse.cs)
+
+The probe opened the shipped Windows log-browser component offscreen, used the release parser and called `DrawErrors` directly. It recorded the graph-object list and annotation cache after pending UI callbacks completed. Each input ran in a fresh process with the line-number axis. The five release files listed in the observations matched the portable ZIP. No screenshot was captured for this comparison. The separate stock Linux/Mono capture of this same file records the GPS altitude graph. [Component probe](AnnotationProbe.cs) · [Original application capture](../gui-original-copter-log-browser/README.md)
+
+Run `python -B copter-log-error-annotation/verify.py` from the repository root to check the retained observations. On Windows, adding `--capture` repeats the component comparison using the extracted portable release and .NET Framework compiler.

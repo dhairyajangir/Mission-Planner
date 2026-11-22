@@ -1,0 +1,49 @@
+{
+  "portable_zip_sha256": "ff3694f7a9038caf756545049dd7aef74e3d0d8fe3586e87aa881045704dd6f9",
+  "architectures": {
+    "x64": {
+      "observations": {
+        "bits": "64",
+        "missing_returns_null": "True",
+        "point": "12.5,-7.25,0",
+        "events": "1,0,0",
+        "gml": "POINT\t7.25,-3.5,0"
+      },
+      "driver": "GPKG",
+      "without_startup": "Unable to load DLL 'gdal_wrap'",
+      "loaded_binary_sha256": {
+        "GDAL.NET.dll": "b435a537b1bc1d70d55235e648e28a11c67d8b67a71f16fb9791061b3a864165",
+        "gdal/x64/gdal203.dll": "df17ebd757ae16f624c3af56d042b6c38c6cfdaf92d662f89a57d6640910eb74",
+        "gdal/x64/gdal_wrap.dll": "41d432d871095888e56161b36b560b3df1427c1606389026c7578c8545aa6bf6",
+        "gdal/x64/ogr_wrap.dll": "c6837ea97c4d9e19ee33d2d3edaad2e68229626abac289a8e612c26bdb9a1656",
+        "gdal/x64/osr_wrap.dll": "caade96331142c58d8adfcd5d3e804a4b89d10f171ebe13fcc387d6189dc9cf2",
+        "gdal/x64/sqlite3.dll": "81432a0d658122a398b6342850d8b0130c4eef36c576ec7ebffa8d4753b0ec25",
+        "gdal_csharp.dll": "0596b046c29fd5db88f9853c8a09e957332c9c7e7caec3c8a690c2c18358596c",
+        "ogr_csharp.dll": "48c275f1b26f0c7d157410698c0246aece07052c95da31c70a926820f87d6a86",
+        "osr_csharp.dll": "8a41651ffb53279e6e70bf3d4e294adb00558483327659b693e8cb6406ba356f"
+      }
+    },
+    "x86": {
+      "observations": {
+        "bits": "32",
+        "missing_returns_null": "True",
+        "point": "12.5,-7.25,0",
+        "events": "1,0,0",
+        "gml": "POINT\t7.25,-3.5,0"
+      },
+      "driver": "GPKG",
+      "without_startup": "Unable to load DLL 'gdal_wrap'",
+      "loaded_binary_sha256": {
+        "GDAL.NET.dll": "b435a537b1bc1d70d55235e648e28a11c67d8b67a71f16fb9791061b3a864165",
+        "gdal/x86/gdal203.dll": "5f12cd952a4162de0cf8557c994c31235561489dda3d25f8be77f1a3d781d36a",
+        "gdal/x86/gdal_wrap.dll": "1631e37e2ff43eaef9917b3031c55a6ab74a03f87fff3a9d9b89072d6ec916fb",
+        "gdal/x86/ogr_wrap.dll": "2c21beb5bf1c0b3e5735e40182225a72f358823091ee647fa0c2ff2b047bbe49",
+        "gdal/x86/osr_wrap.dll": "0c49012fe0c14ebe56b6d7c731bc1aeb37f13a3ba2cb21536d2535d804b9d119",
+        "gdal/x86/sqlite3.dll": "e3553ae3754ba294f560d1060e09701ee96b3522d1ddec923b44dd1bb1eaf39a",
+        "gdal_csharp.dll": "0596b046c29fd5db88f9853c8a09e957332c9c7e7caec3c8a690c2c18358596c",
+        "ogr_csharp.dll": "48c275f1b26f0c7d157410698c0246aece07052c95da31c70a926820f87d6a86",
+        "osr_csharp.dll": "8a41651ffb53279e6e70bf3d4e294adb00558483327659b693e8cb6406ba356f"
+      }
+    }
+  }
+}
