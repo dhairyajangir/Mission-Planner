@@ -3525,6 +3525,28 @@ for package, check_name, finding in (
 ):
     replay = subprocess.run([sys.executable, '-B', str(root / package / 'verify.py')], capture_output=True, text=True)
     check(check_name, replay.returncode == 0, replay.stderr.strip() or finding)
+with (root / 'sitl-evidence/mavlink-census/mavlink-census.csv').open(newline='') as census_file:
+    census_rows = list(csv.DictReader(census_file))
+copter_census = [row for row in census_rows if row['vehicle'] == 'copter']
+census_heart = next(row for row in copter_census if row['message'] == 'HEARTBEAT')
+census_collector = (root / 'research-tools/sitl-mavlink-census.py').read_text()
+check('Copter no-request receive windows and pre-count sleeps',
+      len({row['message'] for row in copter_census}) == 7 and
+      (int(census_heart['ground_count_60s']), int(census_heart['flight_count_30s'])) == (108, 70) and
+      'time.sleep(45)\n        ground = count(conn, 60.0)' in census_collector and
+      'time.sleep(40)\n            air = count(conn, 30.0)' in census_collector,
+      'The collector saved aggregate receive counts. Neither packet-level source rates nor a matched fault interval can be reconstructed.')
+early_stacks_dir = root / 'gui-original-copter-adsb-early-stacks'
+early_stacks = runpy.run_path(str(early_stacks_dir / 'verify.py'))['verify']()
+check('Two debugger handshakes during original stock startup',
+      early_stacks['debugger_handshakes'] == 2 and early_stacks['matching_splash_frames'] == 4 and
+      early_stacks['managed_frames'] == 0 and early_stacks['observed_page_openings'] == 0,
+      'Both app instances stopped before the TCP-open marker. No UI-thread sample completed in either run.')
+stack_control = subprocess.run([sys.executable, '-B', str(early_stacks_dir / 'positive-control/verify.py')],
+                               capture_output=True, text=True)
+check('Named WinForms UI thread stack in the guest debugger positive control',
+      stack_control.returncode == 0 and '21 frames' in stack_control.stdout,
+      stack_control.stderr.strip() or 'The ordered callback chain was recovered from the control process.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

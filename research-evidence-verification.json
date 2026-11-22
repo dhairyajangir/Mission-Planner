@@ -1849,6 +1849,21 @@
       "name": "Pinned leak detector logic with simulated wet, dry and unavailable input",
       "passed": true,
       "detail": "The host component exercised the analog and digital implementations with controlled inputs and elapsed time."
+    },
+    {
+      "name": "Copter no-request receive windows and pre-count sleeps",
+      "passed": true,
+      "detail": "The collector saved aggregate receive counts. Neither packet-level source rates nor a matched fault interval can be reconstructed."
+    },
+    {
+      "name": "Two debugger handshakes during original stock startup",
+      "passed": true,
+      "detail": "Both app instances stopped before the TCP-open marker. No UI-thread sample completed in either run."
+    },
+    {
+      "name": "Named WinForms UI thread stack in the guest debugger positive control",
+      "passed": true,
+      "detail": "The ordered callback chain was recovered from the control process."
     }
   ],
   "passed": true

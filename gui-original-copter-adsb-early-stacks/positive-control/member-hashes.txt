@@ -1,0 +1,2 @@
+694bbbe53b678d374cff2d41c5ce6dd06987314e5127606ac3052c85ca1cb041  /usr/bin/mono-sgen
+808bcc4acb4e6362597a785be0fe6d0a6596fc40e6b342323ff306336d4a5a75  /usr/lib/mono/4.5/Mono.Debugger.Soft.dll

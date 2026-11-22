@@ -1,0 +1,41 @@
+2026-11-22T11:12:10.0885810Z	connect begin
+2026-11-22T11:12:10.4537580Z	connect returned
+2026-11-22T11:12:10.4543250Z	vmstart get event begin
+2026-11-22T11:12:10.4564180Z	event VMStart
+2026-11-22T11:12:10.4568880Z	vmstart resume begin
+2026-11-22T11:12:10.4590820Z	vmstart resume returned
+2026-11-22T11:12:12.6717800Z	sample-ready
+2026-11-22T11:12:12.6724250Z	suspend begin
+2026-11-22T11:12:12.6743380Z	suspend returned
+2026-11-22T11:12:12.6749350Z	getthreads begin
+2026-11-22T11:12:12.7107250Z	getthreads returned 1
+2026-11-22T11:12:12.7126590Z	thread name begin
+2026-11-22T11:12:12.7143070Z	thread name Base Thread
+2026-11-22T11:12:12.7218170Z	thread id 136653267976496
+2026-11-22T11:12:12.7225820Z	getframes begin
+2026-11-22T11:12:12.7323540Z	getframes returned 21
+2026-11-22T11:12:12.7437100Z	resume begin
+2026-11-22T11:12:12.7447310Z	resume returned
+2026-11-22T11:12:12.7531490Z	frame	51	KnownUI::SpinOnUI
+2026-11-22T11:12:12.7546900Z	frame	1	KnownUI::MiddleFrame
+2026-11-22T11:12:12.7559680Z	frame	1	KnownUI::EnterKnownChain
+2026-11-22T11:12:12.7578660Z	frame	1	KnownUI+<Main>c__AnonStorey0::<>m__1
+2026-11-22T11:12:12.7602680Z	frame	130	System.Reflection.RuntimeMethodInfo::Invoke
+2026-11-22T11:12:12.7621170Z	frame	6	System.Reflection.MethodBase::Invoke
+2026-11-22T11:12:12.7636450Z	frame	271	System.Delegate::DynamicInvokeImpl
+2026-11-22T11:12:12.7651280Z	frame	13	System.MulticastDelegate::DynamicInvokeImpl
+2026-11-22T11:12:12.7666530Z	frame	2	System.Delegate::DynamicInvoke
+2026-11-22T11:12:12.7685160Z	frame	19	System.Windows.Forms.XplatUIDriverSupport::ExecutionCallback
+2026-11-22T11:12:12.7701800Z	frame	43	System.Windows.Forms.XplatUIDriverSupport::ExecutionCallbackInContext
+2026-11-22T11:12:12.7721440Z	frame	143	System.Threading.ExecutionContext::RunInternal
+2026-11-22T11:12:12.7733450Z	frame	4	System.Threading.ExecutionContext::Run
+2026-11-22T11:12:12.7746780Z	frame	53	System.Threading.ExecutionContext::Run
+2026-11-22T11:12:12.7759610Z	frame	65	System.Windows.Forms.XplatUIDriverSupport::ExecuteClientMessage
+2026-11-22T11:12:12.7774880Z	frame	6517	System.Windows.Forms.XplatUIX11::GetMessage
+2026-11-22T11:12:12.7789410Z	frame	11	System.Windows.Forms.XplatUI::GetMessage
+2026-11-22T11:12:12.7804980Z	frame	1024	System.Windows.Forms.Application::RunLoop
+2026-11-22T11:12:12.7817760Z	frame	22	System.Windows.Forms.Application::Run
+2026-11-22T11:12:12.7831060Z	frame	6	System.Windows.Forms.Application::Run
+2026-11-22T11:12:12.7844970Z	frame	79	KnownUI::Main
+2026-11-22T11:12:12.7873060Z	detach begin
+2026-11-22T11:12:12.7903460Z	detach returned

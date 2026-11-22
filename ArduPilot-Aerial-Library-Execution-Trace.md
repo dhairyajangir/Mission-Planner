@@ -519,14 +519,16 @@ Reading these: for the 24 regular layouts (quad, hexa, octa, octa-quad, deca, tr
 
 `research-tools/sitl-mavlink-census.py`: a fresh simulator per vehicle, no `REQUEST_DATA_STREAM` and no ground-station heartbeat sent, messages counted by name for 60 s on the ground and 30 s during a mission flight (`sitl-evidence/mavlink-census/mavlink-census.csv`).
 
-| Vehicle | Message types | Ground (combined Hz) | Flight (combined Hz) |
+| Vehicle | Distinct types across both windows | Ground messages per nominal second | Flight messages per nominal second |
 |---|---|---|---|
 | Copter | 7 | 2.0 | 2.9 |
 | Helicopter | 7 | 2.0 | 3.0 |
 | Plane | 38 | 52.8 | 74.6 |
 | QuadPlane | 38 | 55.8 | 73.3 |
 
-Copter and the helicopter build send only `HEARTBEAT`, `HOME_POSITION`, `GPS_GLOBAL_ORIGIN`, `TIMESYNC`, `PARAM_VALUE`, `MISSION_ITEM_REACHED` and `STATUSTEXT` on a bare connection; a ground station has to request every other stream from them. Plane and QuadPlane send attitude, position, GPS, battery, airspeed, RC channels, EKF status, vibration, wind and more without being asked. The firmware source (`libraries/GCS_MAVLink/GCS_MAVLink_Parameters.cpp`) sets the compiled-in default stream rate to 1 Hz per group for `APM_BUILD_ArduPlane` and 0 for `APM_BUILD_COPTER_OR_HELI`, which matches what was measured and shows this is deliberate firmware behaviour, not a quirk of the simulator. The measured rates (about 1.7 Hz on the ground, 2.3 Hz in flight) are higher than the nominal 1 Hz; why was not investigated.
+The Copter and helicopter runs each received seven types across both windows: `HEARTBEAT`, `HOME_POSITION`, `GPS_GLOBAL_ORIGIN`, `TIMESYNC`, `PARAM_VALUE`, `MISSION_ITEM_REACHED` and `STATUSTEXT`. Plane and QuadPlane each received 38. The source defines default stream group rates of 1 Hz for Plane and 0 for Copter and helicopter.
+
+The Copter counter received 108 heartbeats in the nominal 60-second ground window and 70 in the 30-second flight window. The collector slept for 45 and 40 seconds before counting and did not drain queued messages first. The archive contains aggregate counts without individual packet timestamps, so the source transmission rate and any period of stream loss remain unresolved. A separate GPS fault recording used explicitly requested streams and measured a change in fix status while GPS messages continued arriving. [Census data](sitl-evidence/mavlink-census/mavlink-census.csv) · [Collector](research-tools/sitl-mavlink-census.py#L67) · [GPS comparison](sitl-evidence/archive-copter-gps-short-loss/results.json)
 
 ### Command sweep: every MAV_CMD, zero parameters
 
