@@ -21,6 +21,7 @@ SPECIAL = {
     "ConfigTradHeli4": "Helicopter only",
     "ConfigFrameType": "[Legacy selector, Copter below 3.5](../gui-original-copter-frame-calibration/README.md)",
     "ConfigHWCompass": "Alternate compass parameter set",
+    "ConfigOSD": "Non-Mono Onboard OSD editor with connected OSD parameters",
     "ConfigParamLoading": "Parameter download in progress",
     "ConfigFirmware": "[Disconnected Install Firmware Legacy entry](../gui-original-copter-firmware-menu/README.md)",
     "ConfigFirmwareManifest": "[Disconnected Install Firmware entry](../gui-original-copter-firmware-menu/README.md)",
@@ -220,6 +221,61 @@ def mode_observations():
     return lines
 
 
+def remaining_scope(matrix):
+    """List every open row once, using the observed firmware for legacy ledger IDs."""
+    groups = defaultdict(list)
+    modules = {
+        "Drivers": "The Tools entry starts driver cleanup. The inspected installer tables show no driver-specific confirmation. [Installer audit](../copter-driver-entry-attribution/README.md)",
+        "LogAnalyzer": "The release defines a report form. Its offline analysis runner is missing. [Report entry and error](../copter-offline-full-log-analyzer/README.md)",
+        "SikRadio": "The embedded radio page rendered. Both release packages lack the standalone form assembly. [Distribution audit](../copter-sikradio-distribution-audit/README.md)",
+        "Updater": "The helper is a console executable. All 33 window samples were empty. Mission Planner owns the host progress window. [Process observations](../copter-offline-updater-display/README.md)",
+    }
+    for row in matrix.values():
+        if target(row) == "met":
+            continue
+        area, name = row["area"], row["item"]
+        if area == "mp-page":
+            if name in OTHER_FIRMWARE:
+                group = "Other firmware pages"
+            elif name == "ConfigTradHeli4":
+                group = "Helicopter page"
+            elif name in {"ConfigFrameType", "ConfigHWCompass"}:
+                group = "Legacy Copter pages"
+            elif name == "ConfigOSD":
+                group = "Onboard OSD page"
+            else:
+                group = "Additional configuration pages"
+        elif area == "mp-module":
+            group = "Shared Mission Planner modules"
+        elif area == "ledger":
+            slug = row["row_id"].split(":", 1)[1]
+            family = "plane" if slug == "copter-tailsitter-reboot" else slug.split("-", 1)[0]
+            group = {"copter": "Multicopter workflows", "heli": "Helicopter workflows",
+                     "plane": "Plane and QuadPlane workflows", "rover": "Rover workflows",
+                     "sub": "Sub workflows", "blimp": "Blimp workflows"}.get(family, "Shared or other workflows")
+        else:
+            group = area
+        groups[group].append(row)
+    lines = ["## Remaining evidence by vehicle and environment", "",
+             f"The [matrix](matrix.csv) has {sum(map(len, groups.values()))} open targets across all vehicles. "
+             "The groups below retain each row's original target. The connected display checks use the existing disarmed multicopter build.", ""]
+    gates = {
+        "Other firmware pages": "The stock menu checks the Tracker, Plane, Rover or Ateryx firmware identity.",
+        "Helicopter page": "The menu needs a helicopter identity and a complete parameter cache.",
+        "Legacy Copter pages": "Frame Type needs connected Copter below 3.5. Legacy Compass needs a complete cache without COMPASS_PRIO1_ID. The archived 491-key profile plays back with the transport closed.",
+        "Onboard OSD page": "Registration needs a non-Mono runtime, an open connection, a complete cache containing OSD parameters, and the OSD display setting.",
+    }
+    for group, rows in groups.items():
+        ids = ", ".join(f"`{r['row_id']}`" for r in sorted(rows, key=lambda r: r["row_id"]))
+        lines.append(f"- **{group} ({len(rows)})**. {ids}.")
+        if group in gates:
+            lines[-1] += " " + gates[group]
+        if group == "Shared Mission Planner modules":
+            lines.extend(f"  - {r['item']}. {modules[r['item']]}" for r in sorted(rows, key=lambda r: r["item"]) if r["item"] in modules)
+    lines.extend(["", "Page conditions come from the [release registration audit](../copter-page-applicability-audit/README.md) and the [legacy profile comparison](../copter-legacy-profile-applicability/README.md). The [tailsitter collector](../research-tools/sitl-plane-variants.py) ran ArduPlane for the reboot study despite its Copter ledger prefix.", ""])
+    return lines
+
+
 def generate():
     matrix = unique(read_csv("coverage/matrix.csv"), "row_id")
     pages = {r["item"]: r for r in matrix.values() if r["area"] == "mp-page"}
@@ -250,11 +306,12 @@ def generate():
         f"The pinned ArduCopter directory contributes {len(modes)} mode source files. "
         f"{sum(target(r) == 'met' for r in modes)} meet the matrix’s execution target. A mode request refused by the simulator can qualify as execution evidence. Successful entry and behavior require separate observations. "
         "[Coverage definitions](README.md) · [Matrix](matrix.csv)", "",
-        "## Work in priority order", "",
+        "## Display and workflow evidence", "",
         "1. Capture the original release on native Windows when an isolated Windows guest is available. The [host inspection](../native-windows-gui-feasibility/README.md) records the current account's visibility and the disabled Windows Sandbox feature. The Linux/Mono captures document connected Copter DATA, SETUP and CONFIG, including the [parameter list and its tree selection](../Copter-Original-Parameter-Views-Trace.md).",
-        "2. The [stock ADS-B page](../gui-original-copter-adsb-thread-samples/long-window/screen-adsb-90.png) rendered by the 90-second capture after selection. Both the 15- and 45-second captures were blank. [Timed observation](../gui-original-copter-adsb-thread-samples/long-window/README.md). Earlier [short captures](../gui-original-copter-adsb-display/README.md) and the [pop-out test](../gui-original-copter-adsb-drawables/README.md) explain why a window tree alone was insufficient. The [component comparison](../copter-adsb-mono-page-paint/README.md) records the distinct standalone behavior. Display is verified for this Linux/Mono build. The exact delay on native Windows, live traffic and control writes have separate evidence requirements.",
+        "2. The [first-paint comparison](../copter-adsb-first-paint/README.md) identifies the selected navigation button paint and sampled pane contents. In the earlier timed run, the [stock ADS-B page](../gui-original-copter-adsb-thread-samples/long-window/screen-adsb-90.png) rendered by the 90-second capture after selection. Both the 15- and 45-second captures were blank. [Timed observation](../gui-original-copter-adsb-thread-samples/long-window/README.md). Earlier [short captures](../gui-original-copter-adsb-display/README.md) and the [pop-out test](../gui-original-copter-adsb-drawables/README.md) explain why a window tree alone was insufficient. The [component comparison](../copter-adsb-mono-page-paint/README.md) records the distinct standalone behavior. Display is verified for this Linux/Mono build. The exact delay on native Windows, live traffic and control writes have separate evidence requirements.",
         "3. Use the workflow table to distinguish page display from completed operations. The [Flight Modes save and restore](../gui-original-mono-flight-modes-save-restore-20261122/README.md) and the [raw-grid LED edit](../gui-original-copter-led-readback/README.md) both include independent simulator readback and a reopened page. The disconnected PLAN import/export establishes local file handling. A [connected PLAN download](../gui-original-copter-plan-download/README.md) matched two records returned to an independent client. The [ordinary PLAN Write](../gui-original-copter-plan-upload-readback/README.md) received an accepted acknowledgement. A separate client read back home and the waypoint with every returned field unchanged.",
         "4. The [page-applicability audit](../copter-page-applicability-audit/README.md) traces 13 release registrations for the 12 stock page targets that were open at commit `67aebd36`. It identifies which pages depend on the connected profile, operating system, firmware, airframe or parameter schema. Stock [Script REPL](../gui-original-copter-script-repl-display/README.md) and [both friendly parameter pages](../gui-original-copter-custom-friendly-pages/README.md) have since rendered on a disarmed Copter. The [two friendly parameter pages](../gui-original-copter-friendly-params/README.md) were absent from the default Copter profile. The [Onboard OSD editor](../gui-original-copter-osd/README.md) has a compiled Mono gate separate from the SETUP hardware OSD page. The [Loading page](../gui-original-copter-param-loading/README.md) appeared while Mission Planner had received 12 of 1,431 parameters. In a [separate Retry Now run](../gui-original-copter-param-retry/README.md), a foreground request followed the click and SETUP reopened automatically at 1,431 of 1,431. Both [disconnected firmware pages](../gui-original-firmware-page-faces/README.md) displayed without a device. In the [disconnected Advanced menu](../copter-advanced-menu-registration/README.md), the [initial Terminal page](../gui-original-offline-terminal-page/README.md) rendered before a port was opened. Script REPL required an open stream. Prioritize quadcopter pages before helicopter-only pages.", "",
+        *remaining_scope(matrix),
         "## Setup and configuration pages", "",
         "Each source link identifies an explicit registration. Each menu link opens its saved screenshot. The review checked visible controls inside the page pane, excluding the navigation bar. All but HW ID had identifying control text. Its screenshot shows a device table with BARO1_DEVID 65540 and BARO2_DEVID 65796. CAN GPS Order showed a title and hint. FailSafe showed its controls after a warning dialog was dismissed. The two battery pages showed different controls. This establishes the page face in each capture; loading data and changing settings require their own evidence. [Per-page review and capture hashes](copter-menu-capture-review.csv) The component column records a separate harness run on Copter SITL. The harness can construct a type which the menu gates out. An enabled root control can still contain disabled children. The final column gives the current matrix level and original-GUI target status for the page across all research.",
         f"[Window capture](../{MENU}) · [Component activation](../{HARNESS}) · [Harness exception follow-up](../sitl-evidence/page-state-exceptions/page-state.csv)", "",
@@ -290,7 +347,7 @@ def generate():
               "Regenerate from the repository root with `python research-tools/build-copter-scope.py` after rebuilding the coverage matrix. Use `--check` to compare the checked-in report with current inputs.", ""]
     insertion = lines.index("## Modules and workflows")
     lines[insertion:insertion] = mode_observations()
-    insertion = lines.index("## Work in priority order")
+    insertion = lines.index("## Display and workflow evidence")
     lines[insertion:insertion] = platform_summary(matrix)
     return "\n".join(lines)
 

@@ -3581,6 +3581,10 @@ for folder, title in (
                             capture_output=True, text=True)
     check(title, result.returncode == 0, result.stderr.strip() or result.stdout.strip())
 for script, title, detail in (
+    ('copter-mode-abort-notifications/verify.py', 'Copter interrupted and ordinary mode exits in archived observations',
+     'Two ordinary entries, an earlier return in the interrupted trial and an explicit vehicle refusal in the negative control.'),
+    ('copter-autotune-refusal-attribution/verify.py', 'Copter AutoTune matched ordinary and adverse requests',
+     'The two unsuitable inputs were refused and both corresponding ordinary requests were accepted.'),
     ('copter-prototype-info-partial/verify.py', 'Prototype identity output with an incomplete Copter parameter list',
      'The CLI returned success for 1431, 12 and 1430 names. Missing frame fields printed as None.'),
     ('copter-prototype-rally-list-read/verify.py', 'Rally list receiver preserves the previous file after incomplete reads',

@@ -1921,6 +1921,16 @@
       "detail": "PASS: archived Copter update 962 hits; host reproduced all 8 temperature rows."
     },
     {
+      "name": "Copter interrupted and ordinary mode exits in archived observations",
+      "passed": true,
+      "detail": "Two ordinary entries, an earlier return in the interrupted trial and an explicit vehicle refusal in the negative control."
+    },
+    {
+      "name": "Copter AutoTune matched ordinary and adverse requests",
+      "passed": true,
+      "detail": "The two unsuitable inputs were refused and both corresponding ordinary requests were accepted."
+    },
+    {
       "name": "Prototype identity output with an incomplete Copter parameter list",
       "passed": true,
       "detail": "The CLI returned success for 1431, 12 and 1430 names. Missing frame fields printed as None."
