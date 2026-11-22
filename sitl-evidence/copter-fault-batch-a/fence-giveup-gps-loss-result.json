@@ -1,0 +1,183 @@
+{
+ "case": "fence-giveup-gps-loss",
+ "instance": 13,
+ "tcp": 5890,
+ "rc_udp": 5631,
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/arducopter",
+  "-w",
+  "--model",
+  "+",
+  "-I",
+  "13",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.16523,584.0,0",
+  "--defaults",
+  "/mnt/e/DroneProject/The Drone Project/mission-planner-rea-upload/sitl-evidence/copter-fault-batch-a/fence-giveup-gps-loss-defaults.parm"
+ ],
+ "pid": 852,
+ "defaults": {
+  "FLTMODE_CH": 0,
+  "AVOID_ENABLE": 0,
+  "FENCE_TYPE": 2,
+  "FENCE_RADIUS": 50,
+  "FENCE_ACTION": 1,
+  "FENCE_MARGIN": 2,
+  "FENCE_OPTIONS": 0,
+  "FENCE_ENABLE": 0,
+  "FS_EKF_ACTION": 2
+ },
+ "readback": {
+  "FLTMODE_CH": 0.0,
+  "FS_THR_ENABLE": 1.0,
+  "FS_THR_VALUE": 975.0,
+  "RC_FS_TIMEOUT": 1.0,
+  "FS_EKF_ACTION": 2.0,
+  "FS_EKF_THRESH": 0.800000011920929,
+  "FS_GCS_ENABLE": 0.0,
+  "FS_GCS_TIMEOUT": 5.0,
+  "FS_OPTIONS": 16.0,
+  "AVOID_ENABLE": 0.0,
+  "FENCE_ENABLE": 0.0,
+  "FENCE_TYPE": 2.0,
+  "FENCE_RADIUS": 50.0,
+  "FENCE_ACTION": 1.0,
+  "FENCE_MARGIN": 2.0,
+  "ZIGZ_AUTO_ENABLE": 0.0,
+  "ZIGZ_SIDE_DIST": null,
+  "RC8_OPTION": 0.0,
+  "RC9_OPTION": 0.0,
+  "SIM_GPS1_ENABLE": 1.0,
+  "SIM_RC_FAIL": 0.0,
+  "MIS_RESTART": 0.0,
+  "AUTOTUNE_AXES": 7.0,
+  "FLIP_RATE": 400.0,
+  "EK3_ENABLE": 1.0,
+  "AHRS_EKF_TYPE": 3.0
+ },
+ "reached": true,
+ "dist_before_fault": 170.5,
+ "t_fault": 83.96,
+ "before_enable": {
+  "mode": "ALT_HOLD",
+  "ekf_flags": 37,
+  "est_dist": 170.0,
+  "true_dist": 170.6,
+  "s_since_fault": 11.19,
+  "fence_status": null
+ },
+ "fence_enable_ack": 0,
+ "after_enable_15s": {
+  "mode": "ALT_HOLD",
+  "fence_status": [
+   0,
+   0,
+   0
+  ],
+  "texts": [
+   [
+    99.2,
+    "EKF3 IMU0 stopped aiding"
+   ],
+   [
+    99.21,
+    "EKF3 IMU1 stopped aiding"
+   ],
+   [
+    106.37,
+    "SmartRTL deactivated: bad position"
+   ]
+  ]
+ },
+ "t_gps_restore": 110.22,
+ "after_gps_restore": {
+  "mode": "LAND",
+  "s_restore_to_mode_change": 0.44,
+  "fence_status": [
+   1,
+   1,
+   3
+  ],
+  "est_dist": 173.8,
+  "true_dist": 173.8,
+  "texts": [
+   [
+    110.62,
+    "EKF3 IMU1 is using GPS"
+   ],
+   [
+    110.62,
+    "EKF3 IMU0 is using GPS"
+   ],
+   [
+    110.65,
+    "Circle fence breached"
+   ],
+   [
+    110.65,
+    "Manual recovery started"
+   ],
+   [
+    111.54,
+    "EKF Failsafe Cleared"
+   ]
+  ],
+  "ekf_flags": 831
+ },
+ "final_true_dist": 175.7,
+ "sitl_exit_code": 0,
+ "acks": [
+  [
+   15.815460920333862,
+   511,
+   0
+  ],
+  [
+   15.819413661956787,
+   511,
+   0
+  ],
+  [
+   15.823782920837402,
+   511,
+   0
+  ],
+  [
+   15.827459573745728,
+   511,
+   0
+  ],
+  [
+   15.829944133758545,
+   511,
+   0
+  ],
+  [
+   15.831159353256226,
+   511,
+   0
+  ],
+  [
+   15.833014011383057,
+   511,
+   0
+  ],
+  [
+   15.83517336845398,
+   511,
+   0
+  ],
+  [
+   44.03306198120117,
+   22,
+   0
+  ],
+  [
+   95.1547532081604,
+   207,
+   0
+  ]
+ ]
+}

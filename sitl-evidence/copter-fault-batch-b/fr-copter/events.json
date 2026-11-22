@@ -1,0 +1,2819 @@
+{
+ "session": "fr-copter",
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/arducopter",
+  "-w",
+  "--model",
+  "X",
+  "--defaults",
+  "/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm",
+  "-I",
+  "15",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.165230,584.000000,0"
+ ],
+ "instance": 15,
+ "dataflash": [],
+ "events": [
+  {
+   "t": 0.02,
+   "phase": "boot",
+   "event": "started",
+   "cmd": [
+    "/home/think/ap-snapshot/build/sitl/bin/arducopter",
+    "-w",
+    "--model",
+    "X",
+    "--defaults",
+    "/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm",
+    "-I",
+    "15",
+    "-s",
+    "1",
+    "--home",
+    "-35.363261,149.165230,584.000000,0"
+   ],
+   "pid": 809
+  },
+  {
+   "t": 1.96,
+   "phase": "boot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 1.98,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 1.98,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 1.98,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 1.98,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 1.98,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 1.99,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 1.99,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.0,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 2.0,
+   "phase": "boot",
+   "event": "disarmed"
+  },
+  {
+   "t": 2.88,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 2.88,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 3.41,
+   "phase": "boot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 3.7,
+   "phase": "boot",
+   "event": "text",
+   "text": "RC7: SaveWaypoint LOW"
+  },
+  {
+   "t": 5.4,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 5.49,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 5.71,
+   "phase": "boot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 6.75,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 6.81,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 6.87,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 6.88,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 10.76,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 10.78,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 21.15,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 21.22,
+   "phase": "boot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 21.22,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 31.4,
+   "phase": "boot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 31.4,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 4
+  },
+  {
+   "t": 31.42,
+   "phase": "boot",
+   "event": "text",
+   "text": "PreArm: Need Position Estimate"
+  },
+  {
+   "t": 32.49,
+   "phase": "boot",
+   "event": "set_mode",
+   "name": "GUIDED",
+   "ack": 0,
+   "now": 4
+  },
+  {
+   "t": 32.49,
+   "phase": "baseline arm (FRAME_CLASS 1 FRAME_TYPE 1)",
+   "event": "phase"
+  },
+  {
+   "t": 32.5,
+   "phase": "baseline arm (FRAME_CLASS 1 FRAME_TYPE 1)",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 32.5,
+   "phase": "baseline arm (FRAME_CLASS 1 FRAME_TYPE 1)",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 36.41,
+   "phase": "baseline arm (FRAME_CLASS 1 FRAME_TYPE 1)",
+   "event": "text",
+   "text": "PreArm: Need Position Estimate"
+  },
+  {
+   "t": 36.6,
+   "phase": "baseline arm (FRAME_CLASS 1 FRAME_TYPE 1)",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 36.61,
+   "phase": "baseline arm (FRAME_CLASS 1 FRAME_TYPE 1)",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 40.7,
+   "phase": "baseline arm (FRAME_CLASS 1 FRAME_TYPE 1)",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 40.75,
+   "phase": "baseline arm (FRAME_CLASS 1 FRAME_TYPE 1)",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 42.58,
+   "phase": "baseline arm (FRAME_CLASS 1 FRAME_TYPE 1)",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 42.58,
+   "phase": "baseline arm (FRAME_CLASS 1 FRAME_TYPE 1)",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 44.8,
+   "phase": "baseline arm (FRAME_CLASS 1 FRAME_TYPE 1)",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 44.8,
+   "phase": "baseline arm (FRAME_CLASS 1 FRAME_TYPE 1)",
+   "event": "text",
+   "text": "Arming motors"
+  },
+  {
+   "t": 45.02,
+   "phase": "baseline arm (FRAME_CLASS 1 FRAME_TYPE 1)",
+   "event": "armed"
+  },
+  {
+   "t": 45.89,
+   "phase": "baseline arm (FRAME_CLASS 1 FRAME_TYPE 1)",
+   "event": "arm",
+   "ack": 0,
+   "ok": true
+  },
+  {
+   "t": 45.9,
+   "phase": "baseline arm (FRAME_CLASS 1 FRAME_TYPE 1)",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 45.9,
+   "phase": "baseline arm (FRAME_CLASS 1 FRAME_TYPE 1)",
+   "event": "text",
+   "text": "Disarming motors"
+  },
+  {
+   "t": 46.0,
+   "phase": "baseline arm (FRAME_CLASS 1 FRAME_TYPE 1)",
+   "event": "disarmed"
+  },
+  {
+   "t": 46.99,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "phase"
+  },
+  {
+   "t": 47.04,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "param_set",
+   "name": "FRAME_CLASS",
+   "sent": 1,
+   "readback": 1.0
+  },
+  {
+   "t": 47.06,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "param_set",
+   "name": "FRAME_TYPE",
+   "sent": 99,
+   "readback": 99.0
+  },
+  {
+   "t": 49.1,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 49.1,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 53.16,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 53.23,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 53.37,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 53.51,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 53.59,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 53.71,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 53.86,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 53.96,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 54.02,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 54.08,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 54.16,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 54.19,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 54.6,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 54.89,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "RC7: SaveWaypoint LOW"
+  },
+  {
+   "t": 56.6,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 56.6,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 56.6,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 57.95,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 57.98,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 58.04,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 58.04,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 61.96,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 61.97,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 72.17,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 72.38,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 72.4,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 78.48,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "params",
+   "values": {
+    "FRAME_CLASS": 1.0,
+    "FRAME_TYPE": 99.0
+   }
+  },
+  {
+   "t": 78.49,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 78.49,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "mode",
+   "custom_mode": 4
+  },
+  {
+   "t": 79.59,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "set_mode",
+   "name": "GUIDED",
+   "ack": 0,
+   "now": 4
+  },
+  {
+   "t": 79.59,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 79.59,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 82.6,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "PreArm: Motors: Check frame class and type"
+  },
+  {
+   "t": 83.7,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 83.71,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 87.86,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 88.0,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 92.1,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 92.11,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 93.77,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 93.78,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 96.21,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 96.22,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 100.35,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 100.48,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 104.51,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 104.53,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 108.68,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 108.73,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 112.81,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "arm",
+   "ok": false
+  },
+  {
+   "t": 113.62,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "PreArm: Motors: Check frame class and type"
+  },
+  {
+   "t": 115.92,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "phase"
+  },
+  {
+   "t": 115.97,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "param_set",
+   "name": "FRAME_CLASS",
+   "sent": 99,
+   "readback": 99.0
+  },
+  {
+   "t": 115.98,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "param_set",
+   "name": "FRAME_TYPE",
+   "sent": 1,
+   "readback": 1.0
+  },
+  {
+   "t": 118.02,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 118.02,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 121.99,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 122.0,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 122.01,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 122.01,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 122.01,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 122.01,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 122.01,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 122.01,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 122.01,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 122.01,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 122.89,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 122.89,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 123.43,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 123.72,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "RC7: SaveWaypoint LOW"
+  },
+  {
+   "t": 125.42,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 125.42,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 125.43,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 126.8,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 126.83,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 126.86,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 126.91,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 130.8,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 130.81,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 141.01,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 141.05,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 141.19,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 147.22,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "params",
+   "values": {
+    "FRAME_CLASS": 99.0,
+    "FRAME_TYPE": 1.0
+   }
+  },
+  {
+   "t": 147.23,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 147.23,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "mode",
+   "custom_mode": 4
+  },
+  {
+   "t": 148.32,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "set_mode",
+   "name": "GUIDED",
+   "ack": 0,
+   "now": 4
+  },
+  {
+   "t": 148.33,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 148.33,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 151.44,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "PreArm: Motors: Check frame class and type"
+  },
+  {
+   "t": 152.44,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 152.45,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 156.53,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 156.54,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 160.64,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 160.64,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 162.6,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 162.61,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 164.74,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 164.75,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 168.84,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 168.84,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 172.94,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 172.95,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 177.03,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 177.04,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 181.14,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "arm",
+   "ok": false
+  },
+  {
+   "t": 182.49,
+   "phase": "FRAME_CLASS 99 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "PreArm: Motors: Check frame class and type"
+  },
+  {
+   "t": 184.18,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "phase"
+  },
+  {
+   "t": 184.18,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "param_set",
+   "name": "FRAME_CLASS",
+   "sent": 15,
+   "readback": 15.0
+  },
+  {
+   "t": 184.2,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "param_set",
+   "name": "FRAME_TYPE",
+   "sent": 0,
+   "readback": 0.0
+  },
+  {
+   "t": 186.68,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 186.75,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 190.97,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 191.03,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 191.09,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 191.13,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 191.25,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 191.43,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 191.48,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 191.55,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 191.59,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 191.68,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 191.87,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 191.87,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 192.41,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 192.69,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "RC7: SaveWaypoint LOW"
+  },
+  {
+   "t": 194.4,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 194.41,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 194.41,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 195.77,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 195.78,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 195.84,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 195.88,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 199.76,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 199.83,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 210.1,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 210.24,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 210.43,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 216.26,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "params",
+   "values": {
+    "FRAME_CLASS": 15.0,
+    "FRAME_TYPE": 0.0
+   }
+  },
+  {
+   "t": 216.43,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 216.46,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "mode",
+   "custom_mode": 4
+  },
+  {
+   "t": 217.47,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "set_mode",
+   "name": "GUIDED",
+   "ack": 0,
+   "now": 4
+  },
+  {
+   "t": 217.51,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 217.54,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 220.58,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "PreArm: Motors: Check frame class and type"
+  },
+  {
+   "t": 221.61,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 221.61,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 225.79,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 225.99,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 230.17,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 230.18,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 231.75,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 231.75,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 234.7,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 234.74,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 238.89,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 238.97,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 243.12,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 243.13,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 247.22,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 247.31,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 251.34,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "arm",
+   "ok": false
+  },
+  {
+   "t": 251.64,
+   "phase": "FRAME_CLASS 15 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "PreArm: Motors: Check frame class and type"
+  },
+  {
+   "t": 254.62,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "phase"
+  },
+  {
+   "t": 254.68,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "param_set",
+   "name": "FRAME_CLASS",
+   "sent": 13,
+   "readback": 13.0
+  },
+  {
+   "t": 254.7,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "param_set",
+   "name": "FRAME_TYPE",
+   "sent": 0,
+   "readback": 0.0
+  },
+  {
+   "t": 256.73,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 256.74,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 260.88,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 260.9,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 260.92,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 260.94,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 260.98,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 261.01,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 261.05,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 261.09,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 261.11,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 261.11,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 261.79,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 261.82,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 262.32,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 262.61,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "RC7: SaveWaypoint LOW"
+  },
+  {
+   "t": 264.4,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 264.42,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 264.43,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 265.74,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 265.74,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 265.83,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 265.93,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 269.67,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 269.75,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 279.9,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 279.98,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 280.08,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 286.11,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "params",
+   "values": {
+    "FRAME_CLASS": 13.0,
+    "FRAME_TYPE": 0.0
+   }
+  },
+  {
+   "t": 286.13,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 286.14,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "mode",
+   "custom_mode": 4
+  },
+  {
+   "t": 287.15,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "set_mode",
+   "name": "GUIDED",
+   "ack": 0,
+   "now": 4
+  },
+  {
+   "t": 287.2,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 287.22,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 290.33,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "PreArm: Motors: Check frame class and type"
+  },
+  {
+   "t": 291.32,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 291.33,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 295.52,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 295.53,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 299.63,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 299.64,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 301.55,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 301.6,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 303.92,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 303.95,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 308.02,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 308.04,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 312.13,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 312.14,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 316.41,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 316.42,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 320.43,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "arm",
+   "ok": false
+  },
+  {
+   "t": 321.34,
+   "phase": "FRAME_CLASS 13 FRAME_TYPE 0 + reboot",
+   "event": "text",
+   "text": "PreArm: Motors: Check frame class and type"
+  },
+  {
+   "t": 323.52,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "phase"
+  },
+  {
+   "t": 323.63,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "param_set",
+   "name": "FRAME_CLASS",
+   "sent": 7,
+   "readback": 7.0
+  },
+  {
+   "t": 323.68,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "param_set",
+   "name": "FRAME_TYPE",
+   "sent": 99,
+   "readback": 99.0
+  },
+  {
+   "t": 325.76,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 325.76,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 329.91,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 329.95,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 329.96,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 329.96,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 330.0,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 330.01,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 330.03,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 330.04,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 330.06,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 330.06,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 330.82,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 330.96,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 331.36,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 331.64,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "RC7: SaveWaypoint LOW"
+  },
+  {
+   "t": 333.35,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 333.36,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 333.36,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 334.69,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 334.75,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 334.82,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 334.85,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 338.71,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 338.76,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 349.02,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 349.05,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 349.11,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 355.15,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "params",
+   "values": {
+    "FRAME_CLASS": 7.0,
+    "FRAME_TYPE": 99.0
+   }
+  },
+  {
+   "t": 355.18,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 355.18,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "mode",
+   "custom_mode": 4
+  },
+  {
+   "t": 356.24,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "set_mode",
+   "name": "GUIDED",
+   "ack": 0,
+   "now": 4
+  },
+  {
+   "t": 356.32,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 356.56,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 356.73,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "PreArm: Need Position Estimate"
+  },
+  {
+   "t": 360.61,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 360.62,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 364.71,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 364.78,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 368.82,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 368.82,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 370.68,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 370.87,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 373.12,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 373.13,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arming motors"
+  },
+  {
+   "t": 374.01,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "armed"
+  },
+  {
+   "t": 374.31,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "arm",
+   "ack": 0,
+   "ok": true
+  },
+  {
+   "t": 374.4,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "armed_with_combo",
+   "cls": 7,
+   "typ": 99
+  },
+  {
+   "t": 376.59,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 376.7,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Disarming motors"
+  },
+  {
+   "t": 377.01,
+   "phase": "FRAME_CLASS 7 FRAME_TYPE 99 + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 380.72,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "phase"
+  },
+  {
+   "t": 380.75,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "param_set",
+   "name": "FRAME_CLASS",
+   "sent": 2,
+   "readback": 2.0
+  },
+  {
+   "t": 380.76,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "param_set",
+   "name": "FRAME_TYPE",
+   "sent": 14,
+   "readback": 14.0
+  },
+  {
+   "t": 382.96,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 382.97,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 386.95,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 386.97,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 386.98,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 387.0,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 387.05,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 387.06,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 387.07,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 387.07,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 387.08,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 387.08,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 387.86,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 387.91,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 388.4,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 388.69,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "RC7: SaveWaypoint LOW"
+  },
+  {
+   "t": 390.39,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 390.45,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 390.53,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 391.73,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 391.75,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 391.83,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 391.84,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 395.75,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 395.77,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 406.01,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 406.04,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 406.2,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 412.33,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "params",
+   "values": {
+    "FRAME_CLASS": 2.0,
+    "FRAME_TYPE": 14.0
+   }
+  },
+  {
+   "t": 412.39,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 412.5,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "mode",
+   "custom_mode": 4
+  },
+  {
+   "t": 413.45,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "PreArm: Need Position Estimate"
+  },
+  {
+   "t": 413.53,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "set_mode",
+   "name": "GUIDED",
+   "ack": 0,
+   "now": 4
+  },
+  {
+   "t": 413.54,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 413.54,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 417.71,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 417.77,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 421.86,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 421.87,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 425.95,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 425.96,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 427.61,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 427.62,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 430.05,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 430.1,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "Arming motors"
+  },
+  {
+   "t": 431.03,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "armed"
+  },
+  {
+   "t": 431.22,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "arm",
+   "ack": 0,
+   "ok": true
+  },
+  {
+   "t": 431.24,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "armed_with_combo",
+   "cls": 2,
+   "typ": 14
+  },
+  {
+   "t": 433.47,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 433.73,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "text",
+   "text": "Disarming motors"
+  },
+  {
+   "t": 434.27,
+   "phase": "FRAME_CLASS 2 FRAME_TYPE 14 + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 437.9,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "phase"
+  },
+  {
+   "t": 437.91,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "param_set",
+   "name": "FRAME_CLASS",
+   "sent": 1,
+   "readback": 1.0
+  },
+  {
+   "t": 437.93,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "param_set",
+   "name": "FRAME_TYPE",
+   "sent": 1,
+   "readback": 1.0
+  },
+  {
+   "t": 439.96,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 440.05,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 444.24,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 444.26,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 444.26,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 444.27,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 444.28,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 444.34,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 444.36,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 444.37,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 444.93,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 444.93,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 445.14,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 445.17,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 445.68,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 445.97,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "RC7: SaveWaypoint LOW"
+  },
+  {
+   "t": 447.68,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 447.74,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 447.82,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 449.02,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 449.04,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 449.15,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 449.15,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 453.03,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 453.12,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 463.25,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 463.28,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 463.45,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 469.46,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "params",
+   "values": {
+    "FRAME_CLASS": 1.0,
+    "FRAME_TYPE": 1.0
+   }
+  },
+  {
+   "t": 469.53,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 469.55,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "mode",
+   "custom_mode": 4
+  },
+  {
+   "t": 470.57,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "set_mode",
+   "name": "GUIDED",
+   "ack": 0,
+   "now": 4
+  },
+  {
+   "t": 470.59,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 470.62,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 470.68,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "PreArm: Need Position Estimate"
+  },
+  {
+   "t": 474.68,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 474.68,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 478.89,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 478.89,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 482.98,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 482.99,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 484.85,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 484.97,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 487.18,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 487.19,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Arming motors"
+  },
+  {
+   "t": 487.27,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "armed"
+  },
+  {
+   "t": 488.27,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "arm",
+   "ack": 0,
+   "ok": true
+  },
+  {
+   "t": 488.28,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "armed_with_combo",
+   "cls": 1,
+   "typ": 1
+  },
+  {
+   "t": 490.39,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 490.41,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "text",
+   "text": "Disarming motors"
+  },
+  {
+   "t": 491.27,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 494.63,
+   "phase": "FRAME_CLASS 1 FRAME_TYPE 1 + reboot",
+   "event": "stopped",
+   "code": 0
+  }
+ ]
+}

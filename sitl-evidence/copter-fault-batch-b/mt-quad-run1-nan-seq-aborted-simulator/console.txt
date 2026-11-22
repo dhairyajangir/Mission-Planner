@@ -1,0 +1,637 @@
+mt-quad {'t': 0.08, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter', '-w', '--model', 'X', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm', '-I', '15', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 148}
+[Errno 111] Connection refused sleeping
+mt-quad {'t': 3.73, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+mt-quad {'t': 3.78, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0}
+mt-quad {'t': 3.8, 'phase': 'boot', 'event': 'disarmed'}
+mt-quad {'t': 3.82, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mt-quad {'t': 3.96, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mt-quad {'t': 4.05, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mt-quad {'t': 4.33, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mt-quad {'t': 4.6, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mt-quad {'t': 4.74, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mt-quad {'t': 4.76, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mt-quad {'t': 4.84, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+mt-quad {'t': 5.06, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+mt-quad {'t': 5.29, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+mt-quad {'t': 5.74, 'phase': 'boot', 'event': 'text', 'text': 'RC7: SaveWaypoint LOW'}
+mt-quad {'t': 6.56, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+mt-quad {'t': 6.57, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+mt-quad {'t': 6.57, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+mt-quad {'t': 8.14, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+mt-quad {'t': 8.15, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+mt-quad {'t': 8.26, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+mt-quad {'t': 8.26, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+mt-quad {'t': 12.15, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+mt-quad {'t': 12.19, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+mt-quad {'t': 22.44, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+mt-quad {'t': 22.45, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+mt-quad {'t': 22.57, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+mt-quad {'t': 33.5, 'phase': 'boot', 'event': 'params', 'values': {'FS_THR_ENABLE': 1.0, 'FS_GCS_ENABLE': 0.0, 'FS_EKF_ACTION': 1.0}}
+mt-quad {'t': 33.51, 'phase': 'motor test: baseline seq1 pct10 2s', 'event': 'phase'}
+mt-quad {'t': 33.52, 'phase': 'motor test: baseline seq1 pct10 2s', 'event': 'ack', 'command': 209, 'result': 0}
+mt-quad {'t': 33.52, 'phase': 'motor test: baseline seq1 pct10 2s', 'event': 'text', 'text': 'starting motor test'}
+mt-quad {'t': 34.4, 'phase': 'motor test: baseline seq1 pct10 2s', 'event': 'armed'}
+mt-quad {'t': 35.54, 'phase': 'motor test: baseline seq1 pct10 2s', 'event': 'text', 'text': 'finished motor test'}
+mt-quad {'t': 36.4, 'phase': 'motor test: baseline seq1 pct10 2s', 'event': 'disarmed'}
+mt-quad {'t': 37.59, 'phase': 'motor test: baseline seq1 pct10 2s', 'event': 'motor_test_result', 'case': 'baseline seq1 pct10 2s', 'seq': 1, 'type': 0, 'throttle': 10, 'timeout': 2, 'count': 0, 'ack': 0, 'peak_pwm': {'s1': 1100, 's2': 1000, 's3': 1000, 's4': 1000, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1000, 's2': 1000, 's3': 1000, 's4': 1000, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['starting motor test', 'finished motor test']}
+mt-quad {'t': 39.72, 'phase': 'motor test: seq 0', 'event': 'phase'}
+mt-quad {'t': 39.75, 'phase': 'motor test: seq 0', 'event': 'ack', 'command': 209, 'result': 0}
+mt-quad {'t': 39.76, 'phase': 'motor test: seq 0', 'event': 'text', 'text': 'starting motor test'}
+mt-quad {'t': 40.4, 'phase': 'motor test: seq 0', 'event': 'armed'}
+mt-quad {'t': 41.83, 'phase': 'motor test: seq 0', 'event': 'text', 'text': 'finished motor test'}
+mt-quad {'t': 42.42, 'phase': 'motor test: seq 0', 'event': 'disarmed'}
+mt-quad {'t': 43.81, 'phase': 'motor test: seq 0', 'event': 'motor_test_result', 'case': 'seq 0', 'seq': 0, 'type': 0, 'throttle': 10, 'timeout': 2, 'count': 0, 'ack': 0, 'peak_pwm': {'s1': 1000, 's2': 1000, 's3': 1000, 's4': 1000, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1000, 's2': 1000, 's3': 1000, 's4': 1000, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['starting motor test', 'finished motor test']}
+mt-quad {'t': 44.05, 'phase': 'motor test: seq 0', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+mt-quad {'t': 44.06, 'phase': 'motor test: seq 0', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+mt-quad {'t': 46.13, 'phase': 'motor test: seq 5 on quad (4 motors)', 'event': 'phase'}
+mt-quad {'t': 46.14, 'phase': 'motor test: seq 5 on quad (4 motors)', 'event': 'ack', 'command': 209, 'result': 0}
+mt-quad {'t': 46.15, 'phase': 'motor test: seq 5 on quad (4 motors)', 'event': 'text', 'text': 'starting motor test'}
+mt-quad {'t': 46.41, 'phase': 'motor test: seq 5 on quad (4 motors)', 'event': 'armed'}
+mt-quad {'t': 48.15, 'phase': 'motor test: seq 5 on quad (4 motors)', 'event': 'text', 'text': 'finished motor test'}
+mt-quad {'t': 48.41, 'phase': 'motor test: seq 5 on quad (4 motors)', 'event': 'disarmed'}
+mt-quad {'t': 50.15, 'phase': 'motor test: seq 5 on quad (4 motors)', 'event': 'motor_test_result', 'case': 'seq 5 on quad (4 motors)', 'seq': 5, 'type': 0, 'throttle': 10, 'timeout': 2, 'count': 0, 'ack': 0, 'peak_pwm': {'s1': 1000, 's2': 1000, 's3': 1000, 's4': 1000, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1000, 's2': 1000, 's3': 1000, 's4': 1000, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['starting motor test', 'finished motor test']}
+mt-quad {'t': 52.24, 'phase': 'motor test: seq 255', 'event': 'phase'}
+mt-quad {'t': 52.28, 'phase': 'motor test: seq 255', 'event': 'ack', 'command': 209, 'result': 0}
+mt-quad {'t': 52.31, 'phase': 'motor test: seq 255', 'event': 'text', 'text': 'starting motor test'}
+mt-quad {'t': 52.41, 'phase': 'motor test: seq 255', 'event': 'armed'}
+mt-quad {'t': 54.29, 'phase': 'motor test: seq 255', 'event': 'text', 'text': 'finished motor test'}
+mt-quad {'t': 54.42, 'phase': 'motor test: seq 255', 'event': 'disarmed'}
+mt-quad {'t': 56.35, 'phase': 'motor test: seq 255', 'event': 'motor_test_result', 'case': 'seq 255', 'seq': 255, 'type': 0, 'throttle': 10, 'timeout': 2, 'count': 0, 'ack': 0, 'peak_pwm': {'s1': 1000, 's2': 1000, 's3': 1000, 's4': 1000, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1000, 's2': 1000, 's3': 1000, 's4': 1000, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['starting motor test', 'finished motor test']}
+mt-quad {'t': 58.43, 'phase': 'motor test: seq 300.0 (uint8 cast of float)', 'event': 'phase'}
+mt-quad {'t': 58.44, 'phase': 'motor test: seq 300.0 (uint8 cast of float)', 'event': 'ack', 'command': 209, 'result': 0}
+mt-quad {'t': 58.45, 'phase': 'motor test: seq 300.0 (uint8 cast of float)', 'event': 'text', 'text': 'starting motor test'}
+mt-quad {'t': 59.46, 'phase': 'motor test: seq 300.0 (uint8 cast of float)', 'event': 'armed'}
+mt-quad {'t': 60.65, 'phase': 'motor test: seq 300.0 (uint8 cast of float)', 'event': 'text', 'text': 'finished motor test'}
+mt-quad {'t': 61.5, 'phase': 'motor test: seq 300.0 (uint8 cast of float)', 'event': 'disarmed'}
+mt-quad {'t': 62.61, 'phase': 'motor test: seq 300.0 (uint8 cast of float)', 'event': 'motor_test_result', 'case': 'seq 300.0 (uint8 cast of float)', 'seq': 300, 'type': 0, 'throttle': 10, 'timeout': 2, 'count': 0, 'ack': 0, 'peak_pwm': {'s1': 1000, 's2': 1000, 's3': 1000, 's4': 1000, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1000, 's2': 1000, 's3': 1000, 's4': 1000, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['starting motor test', 'finished motor test']}
+mt-quad {'t': 64.85, 'phase': 'motor test: seq -1.0', 'event': 'phase'}
+mt-quad {'t': 64.86, 'phase': 'motor test: seq -1.0', 'event': 'ack', 'command': 209, 'result': 0}
+mt-quad {'t': 64.86, 'phase': 'motor test: seq -1.0', 'event': 'text', 'text': 'starting motor test'}
+mt-quad {'t': 65.43, 'phase': 'motor test: seq -1.0', 'event': 'armed'}
+mt-quad {'t': 66.86, 'phase': 'motor test: seq -1.0', 'event': 'text', 'text': 'finished motor test'}
+mt-quad {'t': 67.45, 'phase': 'motor test: seq -1.0', 'event': 'disarmed'}
+mt-quad {'t': 68.96, 'phase': 'motor test: seq -1.0', 'event': 'motor_test_result', 'case': 'seq -1.0', 'seq': -1, 'type': 0, 'throttle': 10, 'timeout': 2, 'count': 0, 'ack': 0, 'peak_pwm': {'s1': 1000, 's2': 1000, 's3': 1000, 's4': 1000, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1000, 's2': 1000, 's3': 1000, 's4': 1000, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['starting motor test', 'finished motor test']}
+mt-quad {'t': 71.06, 'phase': 'motor test: seq NaN', 'event': 'phase'}
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+EOF on TCP socket
+mt-quad {'t': 76.66, 'phase': 'motor test: seq NaN', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 76.66, 'phase': 'motor test: seq NaN', 'event': 'motor_test_result', 'case': 'seq NaN', 'seq': nan, 'type': 0, 'throttle': 10, 'timeout': 2, 'count': 0, 'ack': None, 'peak_pwm': {'s1': 1000, 's2': 1000, 's3': 1000, 's4': 1000, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1000, 's2': 1000, 's3': 1000, 's4': 1000, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': []}
+mt-quad {'t': 76.67, 'phase': 'motor test: seq NaN', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 76.68, 'phase': 'motor test: pct 150', 'event': 'phase'}
+mt-quad {'t': 76.68, 'phase': 'motor test: pct 150', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 76.69, 'phase': 'motor test: pct 150', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 76.69, 'phase': 'motor test: pct 150', 'event': 'motor_test_result', 'case': 'pct 150', 'seq': 1, 'type': 0, 'throttle': 150, 'timeout': 2, 'count': 0, 'ack': None, 'peak_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': []}
+mt-quad {'t': 76.69, 'phase': 'motor test: pct 150', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 76.87, 'phase': 'motor test: pct -20', 'event': 'phase'}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 77.09, 'phase': 'motor test: pct -20', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 77.22, 'phase': 'motor test: pct -20', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 77.29, 'phase': 'motor test: pct -20', 'event': 'motor_test_result', 'case': 'pct -20', 'seq': 1, 'type': 0, 'throttle': -20, 'timeout': 2, 'count': 0, 'ack': None, 'peak_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': []}
+mt-quad {'t': 77.33, 'phase': 'motor test: pct -20', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 77.34, 'phase': 'motor test: pct NaN', 'event': 'phase'}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 77.34, 'phase': 'motor test: pct NaN', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 77.35, 'phase': 'motor test: pct NaN', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 77.35, 'phase': 'motor test: pct NaN', 'event': 'motor_test_result', 'case': 'pct NaN', 'seq': 1, 'type': 0, 'throttle': nan, 'timeout': 2, 'count': 0, 'ack': None, 'peak_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': []}
+mt-quad {'t': 77.35, 'phase': 'motor test: pct NaN', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 77.35, 'phase': 'motor test: pwm 2300', 'event': 'phase'}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 77.36, 'phase': 'motor test: pwm 2300', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 77.36, 'phase': 'motor test: pwm 2300', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 77.36, 'phase': 'motor test: pwm 2300', 'event': 'motor_test_result', 'case': 'pwm 2300', 'seq': 1, 'type': 1, 'throttle': 2300, 'timeout': 2, 'count': 0, 'ack': None, 'peak_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': []}
+mt-quad {'t': 77.37, 'phase': 'motor test: pwm 2300', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 77.43, 'phase': 'motor test: pwm 799', 'event': 'phase'}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 77.51, 'phase': 'motor test: pwm 799', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 77.54, 'phase': 'motor test: pwm 799', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 77.58, 'phase': 'motor test: pwm 799', 'event': 'motor_test_result', 'case': 'pwm 799', 'seq': 1, 'type': 1, 'throttle': 799, 'timeout': 2, 'count': 0, 'ack': None, 'peak_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': []}
+mt-quad {'t': 77.72, 'phase': 'motor test: pwm 799', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 77.85, 'phase': 'motor test: pwm 800', 'event': 'phase'}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 77.92, 'phase': 'motor test: pwm 800', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 77.95, 'phase': 'motor test: pwm 800', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 77.97, 'phase': 'motor test: pwm 800', 'event': 'motor_test_result', 'case': 'pwm 800', 'seq': 1, 'type': 1, 'throttle': 800, 'timeout': 2, 'count': 0, 'ack': None, 'peak_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': []}
+mt-quad {'t': 78.06, 'phase': 'motor test: pwm 800', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 78.08, 'phase': 'motor test: pwm 2200', 'event': 'phase'}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 78.27, 'phase': 'motor test: pwm 2200', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 78.4, 'phase': 'motor test: pwm 2200', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 78.43, 'phase': 'motor test: pwm 2200', 'event': 'motor_test_result', 'case': 'pwm 2200', 'seq': 1, 'type': 1, 'throttle': 2200, 'timeout': 2, 'count': 0, 'ack': None, 'peak_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': []}
+mt-quad {'t': 78.43, 'phase': 'motor test: pwm 2200', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 78.43, 'phase': 'motor test: throttle type 9', 'event': 'phase'}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 78.43, 'phase': 'motor test: throttle type 9', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 78.44, 'phase': 'motor test: throttle type 9', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 78.45, 'phase': 'motor test: throttle type 9', 'event': 'motor_test_result', 'case': 'throttle type 9', 'seq': 1, 'type': 9, 'throttle': 10, 'timeout': 2, 'count': 0, 'ack': None, 'peak_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': []}
+mt-quad {'t': 78.45, 'phase': 'motor test: throttle type 9', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 78.45, 'phase': 'motor test: timeout 0', 'event': 'phase'}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 78.46, 'phase': 'motor test: timeout 0', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 78.46, 'phase': 'motor test: timeout 0', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 78.47, 'phase': 'motor test: timeout 0', 'event': 'motor_test_result', 'case': 'timeout 0', 'seq': 1, 'type': 0, 'throttle': 10, 'timeout': 0, 'count': 0, 'ack': None, 'peak_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': []}
+mt-quad {'t': 78.51, 'phase': 'motor test: timeout 0', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 78.57, 'phase': 'motor test: timeout -5 (uint32 of negative)', 'event': 'phase'}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 78.61, 'phase': 'motor test: timeout -5 (uint32 of negative)', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 78.63, 'phase': 'motor test: timeout -5 (uint32 of negative)', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 78.67, 'phase': 'motor test: timeout -5 (uint32 of negative)', 'event': 'motor_test_result', 'case': 'timeout -5 (uint32 of negative)', 'seq': 1, 'type': 0, 'throttle': 10, 'timeout': -5, 'count': 0, 'ack': None, 'peak_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': []}
+mt-quad {'t': 78.7, 'phase': 'motor test: timeout -5 (uint32 of negative)', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 78.76, 'phase': 'motor test: stop by re-sending timeout 1', 'event': 'phase'}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 78.82, 'phase': 'motor test: stop by re-sending timeout 1', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 78.89, 'phase': 'motor test: stop by re-sending timeout 1', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 78.94, 'phase': 'motor test: stop by re-sending timeout 1', 'event': 'motor_test_result', 'case': 'stop by re-sending timeout 1', 'seq': 1, 'type': 0, 'throttle': 0, 'timeout': 1, 'count': 0, 'ack': None, 'peak_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': []}
+mt-quad {'t': 79.08, 'phase': 'motor test: stop by re-sending timeout 1', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 79.2, 'phase': 'motor test: timeout 100000 (capped 600 s)', 'event': 'phase'}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 79.28, 'phase': 'motor test: timeout 100000 (capped 600 s)', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 79.36, 'phase': 'motor test: timeout 100000 (capped 600 s)', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 79.38, 'phase': 'motor test: timeout 100000 (capped 600 s)', 'event': 'motor_test_result', 'case': 'timeout 100000 (capped 600 s)', 'seq': 2, 'type': 0, 'throttle': 10, 'timeout': 100000, 'count': 0, 'ack': None, 'peak_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': []}
+mt-quad {'t': 79.39, 'phase': 'motor test: timeout 100000 (capped 600 s)', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 79.39, 'phase': 'motor test: stop by re-sending timeout 1', 'event': 'phase'}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 79.39, 'phase': 'motor test: stop by re-sending timeout 1', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 79.4, 'phase': 'motor test: stop by re-sending timeout 1', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 79.4, 'phase': 'motor test: stop by re-sending timeout 1', 'event': 'motor_test_result', 'case': 'stop by re-sending timeout 1', 'seq': 2, 'type': 0, 'throttle': 0, 'timeout': 1, 'count': 0, 'ack': None, 'peak_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': []}
+mt-quad {'t': 79.42, 'phase': 'motor test: stop by re-sending timeout 1', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 79.43, 'phase': 'motor test: timeout NaN', 'event': 'phase'}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 79.45, 'phase': 'motor test: timeout NaN', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 79.47, 'phase': 'motor test: timeout NaN', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 79.48, 'phase': 'motor test: timeout NaN', 'event': 'motor_test_result', 'case': 'timeout NaN', 'seq': 3, 'type': 0, 'throttle': 10, 'timeout': nan, 'count': 0, 'ack': None, 'peak_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': []}
+mt-quad {'t': 79.5, 'phase': 'motor test: timeout NaN', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 79.54, 'phase': 'motor test: stop by re-sending timeout 1', 'event': 'phase'}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 79.55, 'phase': 'motor test: stop by re-sending timeout 1', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 79.57, 'phase': 'motor test: stop by re-sending timeout 1', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 79.59, 'phase': 'motor test: stop by re-sending timeout 1', 'event': 'motor_test_result', 'case': 'stop by re-sending timeout 1', 'seq': 3, 'type': 0, 'throttle': 0, 'timeout': 1, 'count': 0, 'ack': None, 'peak_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': []}
+mt-quad {'t': 79.61, 'phase': 'motor test: stop by re-sending timeout 1', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 79.65, 'phase': 'motor test: count 8 on quad from seq 1, 1 s', 'event': 'phase'}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 79.67, 'phase': 'motor test: count 8 on quad from seq 1, 1 s', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 79.69, 'phase': 'motor test: count 8 on quad from seq 1, 1 s', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 79.71, 'phase': 'motor test: count 8 on quad from seq 1, 1 s', 'event': 'motor_test_result', 'case': 'count 8 on quad from seq 1, 1 s', 'seq': 1, 'type': 0, 'throttle': 10, 'timeout': 1, 'count': 8, 'ack': None, 'peak_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': []}
+mt-quad {'t': 79.71, 'phase': 'motor test: count 8 on quad from seq 1, 1 s', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 79.73, 'phase': 'after tests', 'event': 'phase'}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 79.74, 'phase': 'after tests', 'event': 'simulator_exited', 'code': -6}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 79.74, 'phase': 'after tests', 'event': 'simulator_exited', 'code': -6}
+Connection reset or closed by peer on TCP socket
+mt-quad {'t': 79.74, 'phase': 'after tests', 'event': 'simulator_exited', 'code': -6}
+mt-quad {'t': 79.75, 'phase': 'after tests', 'event': 'params', 'values': {'FS_THR_ENABLE': None, 'FS_GCS_ENABLE': None, 'FS_EKF_ACTION': None}}
+mt-quad {'t': 79.95, 'phase': 'after tests', 'event': 'stopped', 'code': -6}

@@ -1,0 +1,25 @@
+Derived from yaw-rc/mavlink.tlog.gz (vehicle system 1 only) with pymavlink in WSL: mean ATTITUDE.yawspeed (deg/s) and mean SERVO_OUTPUT_RAW.servo4_raw
+(rudder output on the plane model) per 4 s bucket of tlog time. Tlog time starts when the log was opened, which is within about a second of the
+script clock used in events.json (phase times below are from events.json and are approximate in this table).
+Script phases: ACRO entered ~105 s; rudder stick 1700 from ~115 s; ACRO_YAW_RATE -90 from ~123 s; restored 60 at ~131 s;
+SIM_RC_FAIL 1 at ~135.6 s (CIRCLE at 136.8, RTL at 140.7); RC restored at ~160.7 s.
+
+bucket_s mean_yawspeed_dps mean_servo4
+100 11.1 1503
+104 10.7 1498
+108 9.3 1476
+112 8.2 1457
+116 9.2 1480
+120 9.8 1508
+124 14.6 1636
+128 13.6 1644
+132 8.8 1545
+136 7.7 1522
+140 10.6 1508
+144 12.6 1497
+148 3.7 1498
+152 0.4 1500
+156 -7.5 1494
+160 3.7 1512
+164 12.2 1503
+168 11.7 1502

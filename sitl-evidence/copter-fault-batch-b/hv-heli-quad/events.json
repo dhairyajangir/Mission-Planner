@@ -1,0 +1,494 @@
+{
+ "session": "hv-heli-quad",
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/arducopter-heli",
+  "-w",
+  "--model",
+  "heli-quad:@ROMFS/models/heliquad.json",
+  "--defaults",
+  "/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-heliquad.parm,/home/think/cg-fault-batch-b-I15/hv-heli-quad/extra.parm",
+  "-I",
+  "15",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.165230,584.000000,0"
+ ],
+ "instance": 15,
+ "dataflash": [],
+ "events": [
+  {
+   "t": 0.21,
+   "phase": "boot",
+   "event": "started",
+   "cmd": [
+    "/home/think/ap-snapshot/build/sitl/bin/arducopter-heli",
+    "-w",
+    "--model",
+    "heli-quad:@ROMFS/models/heliquad.json",
+    "--defaults",
+    "/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-heliquad.parm,/home/think/cg-fault-batch-b-I15/hv-heli-quad/extra.parm",
+    "-I",
+    "15",
+    "-s",
+    "1",
+    "--home",
+    "-35.363261,149.165230,584.000000,0"
+   ],
+   "pid": 1910
+  },
+  {
+   "t": 2.64,
+   "phase": "boot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 2.67,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.67,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.68,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.69,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.7,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.71,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.72,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.72,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 2.72,
+   "phase": "boot",
+   "event": "disarmed"
+  },
+  {
+   "t": 3.41,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 3.41,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 3.95,
+   "phase": "boot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 3.95,
+   "phase": "boot",
+   "event": "text",
+   "text": "RCInput: decoding UDP (Pulses)"
+  },
+  {
+   "t": 4.23,
+   "phase": "boot",
+   "event": "text",
+   "text": "RC8: MotorInterlock LOW"
+  },
+  {
+   "t": 5.94,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 5.94,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 5.94,
+   "phase": "boot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 7.29,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 7.29,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 7.38,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 7.39,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 11.3,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 11.31,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 21.51,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 21.54,
+   "phase": "boot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 21.7,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 31.88,
+   "phase": "boot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 32.97,
+   "phase": "boot",
+   "event": "set_mode",
+   "name": "STABILIZE",
+   "ack": 0,
+   "now": 0
+  },
+  {
+   "t": 32.98,
+   "phase": "baseline arm",
+   "event": "phase"
+  },
+  {
+   "t": 32.99,
+   "phase": "baseline arm",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 33.06,
+   "phase": "baseline arm",
+   "event": "text",
+   "text": "Arming motors"
+  },
+  {
+   "t": 33.69,
+   "phase": "baseline arm",
+   "event": "armed"
+  },
+  {
+   "t": 34.08,
+   "phase": "baseline arm",
+   "event": "arm",
+   "ack": 0,
+   "ok": true
+  },
+  {
+   "t": 40.18,
+   "phase": "baseline arm",
+   "event": "collective_sweep",
+   "label": "baseline",
+   "servo1_3_by_stick": {
+    "1100": [
+     1173,
+     1173,
+     1171
+    ],
+    "1500": [
+     1496,
+     1496,
+     1494
+    ],
+    "1900": [
+     1818,
+     1818,
+     1817
+    ]
+   }
+  },
+  {
+   "t": 40.19,
+   "phase": "baseline arm",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 40.19,
+   "phase": "baseline arm",
+   "event": "text",
+   "text": "Disarming motors"
+  },
+  {
+   "t": 40.71,
+   "phase": "baseline arm",
+   "event": "disarmed"
+  },
+  {
+   "t": 41.28,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "phase"
+  },
+  {
+   "t": 41.39,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "params",
+   "values": {
+    "H_COL_MIN": 1000.0
+   }
+  },
+  {
+   "t": 41.41,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "param_set",
+   "name": "H_COL_MIN",
+   "sent": 1800,
+   "readback": 1800.0
+  },
+  {
+   "t": 43.1,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 43.11,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 45.5,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "params",
+   "values": {
+    "H_COL_MIN": 1800.0
+   }
+  },
+  {
+   "t": 45.51,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 45.52,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "text",
+   "text": "Arming motors"
+  },
+  {
+   "t": 45.7,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "armed"
+  },
+  {
+   "t": 46.58,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "arm",
+   "ack": 0,
+   "ok": true
+  },
+  {
+   "t": 46.59,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "armed_with_invalid",
+   "case": "H_COL_MIN 1800 > H_COL_MAX 1740"
+  },
+  {
+   "t": 52.79,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "collective_sweep",
+   "label": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "servo1_3_by_stick": {
+    "1100": [
+     1435,
+     1435,
+     1434
+    ],
+    "1500": [
+     1500,
+     1500,
+     1498
+    ],
+    "1900": [
+     1563,
+     1563,
+     1562
+    ]
+   }
+  },
+  {
+   "t": 52.8,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 52.81,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "text",
+   "text": "Disarming motors"
+  },
+  {
+   "t": 53.7,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "disarmed"
+  },
+  {
+   "t": 55.9,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740: restore",
+   "event": "phase"
+  },
+  {
+   "t": 55.91,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740: restore",
+   "event": "param_set",
+   "name": "H_COL_MIN",
+   "sent": 1000.0,
+   "readback": 1000.0
+  },
+  {
+   "t": 58.99,
+   "phase": "H_RSC_MODE 0",
+   "event": "phase"
+  },
+  {
+   "t": 59.0,
+   "phase": "H_RSC_MODE 0",
+   "event": "params",
+   "values": {
+    "H_RSC_MODE": 2.0
+   }
+  },
+  {
+   "t": 59.01,
+   "phase": "H_RSC_MODE 0",
+   "event": "param_set",
+   "name": "H_RSC_MODE",
+   "sent": 0,
+   "readback": 0.0
+  },
+  {
+   "t": 61.96,
+   "phase": "H_RSC_MODE 0",
+   "event": "text",
+   "text": "PreArm: Motors: H_RSC_MODE invalid"
+  },
+  {
+   "t": 63.17,
+   "phase": "H_RSC_MODE 0",
+   "event": "params",
+   "values": {
+    "H_RSC_MODE": 0.0
+   }
+  },
+  {
+   "t": 63.27,
+   "phase": "H_RSC_MODE 0",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 63.37,
+   "phase": "H_RSC_MODE 0",
+   "event": "text",
+   "text": "Arm: Motors: H_RSC_MODE invalid"
+  },
+  {
+   "t": 64.39,
+   "phase": "H_RSC_MODE 0",
+   "event": "arm",
+   "ok": false
+  },
+  {
+   "t": 66.59,
+   "phase": "H_RSC_MODE 0: restore",
+   "event": "phase"
+  },
+  {
+   "t": 66.6,
+   "phase": "H_RSC_MODE 0: restore",
+   "event": "param_set",
+   "name": "H_RSC_MODE",
+   "sent": 2.0,
+   "readback": 2.0
+  },
+  {
+   "t": 69.89,
+   "phase": "H_RSC_MODE 0: restore",
+   "event": "stopped",
+   "code": 0
+  }
+ ]
+}

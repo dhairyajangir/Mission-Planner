@@ -1,0 +1,734 @@
+{
+ "session": "hv-heli-dual",
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/arducopter-heli",
+  "-w",
+  "--model",
+  "heli-dual",
+  "--defaults",
+  "/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli-dual.parm,/home/think/cg-fault-batch-b-I15/hv-heli-dual/extra.parm",
+  "-I",
+  "15",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.165230,584.000000,0"
+ ],
+ "instance": 15,
+ "dataflash": [],
+ "events": [
+  {
+   "t": 0.04,
+   "phase": "boot",
+   "event": "started",
+   "cmd": [
+    "/home/think/ap-snapshot/build/sitl/bin/arducopter-heli",
+    "-w",
+    "--model",
+    "heli-dual",
+    "--defaults",
+    "/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli-dual.parm,/home/think/cg-fault-batch-b-I15/hv-heli-dual/extra.parm",
+    "-I",
+    "15",
+    "-s",
+    "1",
+    "--home",
+    "-35.363261,149.165230,584.000000,0"
+   ],
+   "pid": 1901
+  },
+  {
+   "t": 2.15,
+   "phase": "boot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 2.16,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.19,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.2,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.22,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.23,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.25,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.27,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.28,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 2.28,
+   "phase": "boot",
+   "event": "disarmed"
+  },
+  {
+   "t": 2.91,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 2.92,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 3.47,
+   "phase": "boot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 3.47,
+   "phase": "boot",
+   "event": "text",
+   "text": "RCInput: decoding UDP (Pulses)"
+  },
+  {
+   "t": 3.73,
+   "phase": "boot",
+   "event": "text",
+   "text": "RC8: MotorInterlock LOW"
+  },
+  {
+   "t": 5.44,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 5.45,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 5.46,
+   "phase": "boot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 6.79,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 6.79,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 6.89,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 6.9,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 10.8,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 10.82,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 21.02,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 21.05,
+   "phase": "boot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 21.21,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 31.45,
+   "phase": "boot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 32.48,
+   "phase": "boot",
+   "event": "set_mode",
+   "name": "STABILIZE",
+   "ack": 0,
+   "now": 0
+  },
+  {
+   "t": 32.65,
+   "phase": "baseline arm",
+   "event": "phase"
+  },
+  {
+   "t": 32.83,
+   "phase": "baseline arm",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 32.96,
+   "phase": "baseline arm",
+   "event": "text",
+   "text": "Arming motors"
+  },
+  {
+   "t": 33.19,
+   "phase": "baseline arm",
+   "event": "armed"
+  },
+  {
+   "t": 33.98,
+   "phase": "baseline arm",
+   "event": "arm",
+   "ack": 0,
+   "ok": true
+  },
+  {
+   "t": 40.09,
+   "phase": "baseline arm",
+   "event": "collective_sweep",
+   "label": "baseline",
+   "servo1_3_by_stick": {
+    "1100": [
+     1483,
+     1485,
+     1484
+    ],
+    "1500": [
+     1596,
+     1599,
+     1597
+    ],
+    "1900": [
+     1709,
+     1712,
+     1710
+    ]
+   }
+  },
+  {
+   "t": 40.1,
+   "phase": "baseline arm",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 40.1,
+   "phase": "baseline arm",
+   "event": "text",
+   "text": "Disarming motors"
+  },
+  {
+   "t": 40.2,
+   "phase": "baseline arm",
+   "event": "disarmed"
+  },
+  {
+   "t": 41.17,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "phase"
+  },
+  {
+   "t": 41.19,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "params",
+   "values": {
+    "H_COL_MIN": 1460.0
+   }
+  },
+  {
+   "t": 41.2,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "param_set",
+   "name": "H_COL_MIN",
+   "sent": 1800,
+   "readback": 1800.0
+  },
+  {
+   "t": 42.41,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 42.61,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 45.3,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "params",
+   "values": {
+    "H_COL_MIN": 1250.0
+   }
+  },
+  {
+   "t": 45.31,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 45.32,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "text",
+   "text": "Arming motors"
+  },
+  {
+   "t": 46.2,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "armed"
+  },
+  {
+   "t": 46.39,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "arm",
+   "ack": 0,
+   "ok": true
+  },
+  {
+   "t": 46.39,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "armed_with_invalid",
+   "case": "H_COL_MIN 1800 > H_COL_MAX 1740"
+  },
+  {
+   "t": 52.49,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "collective_sweep",
+   "label": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "servo1_3_by_stick": {
+    "1100": [
+     1293,
+     1295,
+     1294
+    ],
+    "1500": [
+     1494,
+     1497,
+     1496
+    ],
+    "1900": [
+     1696,
+     1699,
+     1698
+    ]
+   }
+  },
+  {
+   "t": 52.5,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 52.51,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "text",
+   "text": "Disarming motors"
+  },
+  {
+   "t": 53.2,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740",
+   "event": "disarmed"
+  },
+  {
+   "t": 55.59,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740: restore",
+   "event": "phase"
+  },
+  {
+   "t": 55.61,
+   "phase": "H_COL_MIN 1800 > H_COL_MAX 1740: restore",
+   "event": "param_set",
+   "name": "H_COL_MIN",
+   "sent": 1460.0,
+   "readback": 1460.0
+  },
+  {
+   "t": 58.69,
+   "phase": "H_COL2_MIN 1800 > H_COL2_MAX 1740",
+   "event": "phase"
+  },
+  {
+   "t": 58.71,
+   "phase": "H_COL2_MIN 1800 > H_COL2_MAX 1740",
+   "event": "params",
+   "values": {
+    "H_COL2_MIN": 1460.0
+   }
+  },
+  {
+   "t": 58.71,
+   "phase": "H_COL2_MIN 1800 > H_COL2_MAX 1740",
+   "event": "param_set",
+   "name": "H_COL2_MIN",
+   "sent": 1800,
+   "readback": 1800.0
+  },
+  {
+   "t": 62.81,
+   "phase": "H_COL2_MIN 1800 > H_COL2_MAX 1740",
+   "event": "params",
+   "values": {
+    "H_COL2_MIN": 1250.0
+   }
+  },
+  {
+   "t": 62.94,
+   "phase": "H_COL2_MIN 1800 > H_COL2_MAX 1740",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 63.01,
+   "phase": "H_COL2_MIN 1800 > H_COL2_MAX 1740",
+   "event": "text",
+   "text": "Arming motors"
+  },
+  {
+   "t": 63.2,
+   "phase": "H_COL2_MIN 1800 > H_COL2_MAX 1740",
+   "event": "armed"
+  },
+  {
+   "t": 64.09,
+   "phase": "H_COL2_MIN 1800 > H_COL2_MAX 1740",
+   "event": "arm",
+   "ack": 0,
+   "ok": true
+  },
+  {
+   "t": 64.1,
+   "phase": "H_COL2_MIN 1800 > H_COL2_MAX 1740",
+   "event": "armed_with_invalid",
+   "case": "H_COL2_MIN 1800 > H_COL2_MAX 1740"
+  },
+  {
+   "t": 70.31,
+   "phase": "H_COL2_MIN 1800 > H_COL2_MAX 1740",
+   "event": "collective_sweep",
+   "label": "H_COL2_MIN 1800 > H_COL2_MAX 1740",
+   "servo1_3_by_stick": {
+    "1100": [
+     1483,
+     1486,
+     1484
+    ],
+    "1500": [
+     1599,
+     1604,
+     1601
+    ],
+    "1900": [
+     1716,
+     1721,
+     1718
+    ]
+   }
+  },
+  {
+   "t": 70.58,
+   "phase": "H_COL2_MIN 1800 > H_COL2_MAX 1740",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 70.79,
+   "phase": "H_COL2_MIN 1800 > H_COL2_MAX 1740",
+   "event": "text",
+   "text": "Disarming motors"
+  },
+  {
+   "t": 71.21,
+   "phase": "H_COL2_MIN 1800 > H_COL2_MAX 1740",
+   "event": "disarmed"
+  },
+  {
+   "t": 73.8,
+   "phase": "H_COL2_MIN 1800 > H_COL2_MAX 1740: restore",
+   "event": "phase"
+  },
+  {
+   "t": 73.81,
+   "phase": "H_COL2_MIN 1800 > H_COL2_MAX 1740: restore",
+   "event": "param_set",
+   "name": "H_COL2_MIN",
+   "sent": 1460.0,
+   "readback": 1460.0
+  },
+  {
+   "t": 76.9,
+   "phase": "H_SW_TYPE 99 + H_SW2_TYPE 99",
+   "event": "phase"
+  },
+  {
+   "t": 77.02,
+   "phase": "H_SW_TYPE 99 + H_SW2_TYPE 99",
+   "event": "params",
+   "values": {
+    "H_SW_TYPE": 3.0,
+    "H_SW2_TYPE": 3.0
+   }
+  },
+  {
+   "t": 77.03,
+   "phase": "H_SW_TYPE 99 + H_SW2_TYPE 99",
+   "event": "param_set",
+   "name": "H_SW_TYPE",
+   "sent": 99,
+   "readback": 99.0
+  },
+  {
+   "t": 77.03,
+   "phase": "H_SW_TYPE 99 + H_SW2_TYPE 99",
+   "event": "param_set",
+   "name": "H_SW2_TYPE",
+   "sent": 99,
+   "readback": 99.0
+  },
+  {
+   "t": 81.23,
+   "phase": "H_SW_TYPE 99 + H_SW2_TYPE 99",
+   "event": "params",
+   "values": {
+    "H_SW_TYPE": 99.0,
+    "H_SW2_TYPE": 99.0
+   }
+  },
+  {
+   "t": 81.26,
+   "phase": "H_SW_TYPE 99 + H_SW2_TYPE 99",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 81.27,
+   "phase": "H_SW_TYPE 99 + H_SW2_TYPE 99",
+   "event": "text",
+   "text": "Arming motors"
+  },
+  {
+   "t": 82.21,
+   "phase": "H_SW_TYPE 99 + H_SW2_TYPE 99",
+   "event": "armed"
+  },
+  {
+   "t": 82.3,
+   "phase": "H_SW_TYPE 99 + H_SW2_TYPE 99",
+   "event": "arm",
+   "ack": 0,
+   "ok": true
+  },
+  {
+   "t": 82.32,
+   "phase": "H_SW_TYPE 99 + H_SW2_TYPE 99",
+   "event": "armed_with_invalid",
+   "case": "H_SW_TYPE 99 + H_SW2_TYPE 99"
+  },
+  {
+   "t": 88.42,
+   "phase": "H_SW_TYPE 99 + H_SW2_TYPE 99",
+   "event": "collective_sweep",
+   "label": "H_SW_TYPE 99 + H_SW2_TYPE 99",
+   "servo1_3_by_stick": {
+    "1100": [
+     1456,
+     1460,
+     1458
+    ],
+    "1500": [
+     1456,
+     1460,
+     1458
+    ],
+    "1900": [
+     1456,
+     1460,
+     1458
+    ]
+   }
+  },
+  {
+   "t": 88.43,
+   "phase": "H_SW_TYPE 99 + H_SW2_TYPE 99",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 88.45,
+   "phase": "H_SW_TYPE 99 + H_SW2_TYPE 99",
+   "event": "text",
+   "text": "Disarming motors"
+  },
+  {
+   "t": 89.22,
+   "phase": "H_SW_TYPE 99 + H_SW2_TYPE 99",
+   "event": "disarmed"
+  },
+  {
+   "t": 91.61,
+   "phase": "H_SW_TYPE 99 + H_SW2_TYPE 99: restore",
+   "event": "phase"
+  },
+  {
+   "t": 91.63,
+   "phase": "H_SW_TYPE 99 + H_SW2_TYPE 99: restore",
+   "event": "param_set",
+   "name": "H_SW_TYPE",
+   "sent": 3.0,
+   "readback": 3.0
+  },
+  {
+   "t": 91.63,
+   "phase": "H_SW_TYPE 99 + H_SW2_TYPE 99: restore",
+   "event": "param_set",
+   "name": "H_SW2_TYPE",
+   "sent": 3.0,
+   "readback": 3.0
+  },
+  {
+   "t": 94.71,
+   "phase": "H_SW2_PHANG 45",
+   "event": "phase"
+  },
+  {
+   "t": 94.72,
+   "phase": "H_SW2_PHANG 45",
+   "event": "params",
+   "values": {
+    "H_SW2_PHANG": 0.0
+   }
+  },
+  {
+   "t": 94.73,
+   "phase": "H_SW2_PHANG 45",
+   "event": "param_set",
+   "name": "H_SW2_PHANG",
+   "sent": 45,
+   "readback": 45.0
+  },
+  {
+   "t": 98.82,
+   "phase": "H_SW2_PHANG 45",
+   "event": "params",
+   "values": {
+    "H_SW2_PHANG": 45.0
+   }
+  },
+  {
+   "t": 98.83,
+   "phase": "H_SW2_PHANG 45",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 98.89,
+   "phase": "H_SW2_PHANG 45",
+   "event": "text",
+   "text": "Arm: Motors: H_SW2_PHANG out of range"
+  },
+  {
+   "t": 99.91,
+   "phase": "H_SW2_PHANG 45",
+   "event": "arm",
+   "ok": false
+  },
+  {
+   "t": 102.01,
+   "phase": "H_SW2_PHANG 45: restore",
+   "event": "phase"
+  },
+  {
+   "t": 102.02,
+   "phase": "H_SW2_PHANG 45: restore",
+   "event": "param_set",
+   "name": "H_SW2_PHANG",
+   "sent": 0.0,
+   "readback": 0.0
+  },
+  {
+   "t": 105.37,
+   "phase": "H_SW2_PHANG 45: restore",
+   "event": "stopped",
+   "code": 0
+  }
+ ]
+}

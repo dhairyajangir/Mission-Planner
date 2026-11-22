@@ -1,0 +1,131 @@
+{
+ "case": "mission-pause-nan",
+ "instance": 14,
+ "tcp": 5900,
+ "rc_udp": 5641,
+ "cmd": [
+  "gdb",
+  "-batch",
+  "-ex",
+  "run",
+  "-ex",
+  "bt",
+  "--args",
+  "/home/think/ap-snapshot/build/sitl/bin/arducopter",
+  "-w",
+  "--model",
+  "+",
+  "-I",
+  "14",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.16523,584.0,0",
+  "--defaults",
+  "/mnt/e/DroneProject/The Drone Project/mission-planner-rea-upload/sitl-evidence/copter-fault-batch-a/mission-pause-nan-defaults.parm"
+ ],
+ "pid": 912,
+ "defaults": {
+  "FLTMODE_CH": 0
+ },
+ "readback": {
+  "FLTMODE_CH": 0.0,
+  "FS_THR_ENABLE": 1.0,
+  "FS_THR_VALUE": 975.0,
+  "RC_FS_TIMEOUT": 1.0,
+  "FS_EKF_ACTION": 1.0,
+  "FS_EKF_THRESH": 0.800000011920929,
+  "FS_GCS_ENABLE": 0.0,
+  "FS_GCS_TIMEOUT": 5.0,
+  "FS_OPTIONS": 16.0,
+  "AVOID_ENABLE": 3.0,
+  "FENCE_ENABLE": 0.0,
+  "FENCE_TYPE": 7.0,
+  "FENCE_RADIUS": 150.0,
+  "FENCE_ACTION": 1.0,
+  "FENCE_MARGIN": 2.0,
+  "ZIGZ_AUTO_ENABLE": 0.0,
+  "ZIGZ_SIDE_DIST": null,
+  "RC8_OPTION": 0.0,
+  "RC9_OPTION": 0.0,
+  "SIM_GPS1_ENABLE": 1.0,
+  "SIM_RC_FAIL": 0.0,
+  "MIS_RESTART": 0.0,
+  "AUTOTUNE_AXES": 7.0,
+  "FLIP_RATE": 400.0,
+  "EK3_ENABLE": 1.0,
+  "AHRS_EKF_TYPE": 3.0
+ },
+ "upload_ack": 0,
+ "cruise_speed": 9.07,
+ "pause": [
+  {
+   "label": "param1=NaN",
+   "param1": "nan",
+   "ack": null,
+   "speed_before": 9.07,
+   "speed_5s_after": 9.15,
+   "mode": "AUTO",
+   "mission_seq": 2,
+   "texts": []
+  }
+ ],
+ "after_nan": {
+  "mode": "AUTO",
+  "speed": 9.15,
+  "armed": true
+ },
+ "sitl_exit_code": 0,
+ "acks": [
+  [
+   15.820525169372559,
+   511,
+   0
+  ],
+  [
+   15.82996654510498,
+   511,
+   0
+  ],
+  [
+   15.832845449447632,
+   511,
+   0
+  ],
+  [
+   15.834455251693726,
+   511,
+   0
+  ],
+  [
+   15.837398052215576,
+   511,
+   0
+  ],
+  [
+   15.847925901412964,
+   511,
+   0
+  ],
+  [
+   15.85041356086731,
+   511,
+   0
+  ],
+  [
+   15.85206127166748,
+   511,
+   0
+  ],
+  [
+   43.84258770942688,
+   22,
+   0
+  ],
+  [
+   60.05315160751343,
+   176,
+   0
+  ]
+ ]
+}

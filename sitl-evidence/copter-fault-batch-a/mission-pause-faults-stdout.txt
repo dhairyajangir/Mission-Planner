@@ -1,0 +1,74 @@
+[Errno 111] Connection refused sleeping
+t=   0.00 connected tcp 5900 (sitl pid 737), RC udp 5641
+t=   0.01 heartbeat mode=STABILIZE armed=False dist=None true_dist=None alt=None
+t=   0.52 vehicle: Barometer 1 calibration complete
+t=   0.54 vehicle: Barometer 2 calibration complete
+t=   1.05 vehicle: ArduPilot Ready
+t=   1.34 vehicle: RC7: SaveWaypoint MIDDLE
+t=   3.04 vehicle: EKF3 IMU0 initialised
+t=   3.08 vehicle: EKF3 IMU1 initialised
+t=   3.12 vehicle: AHRS: EKF3 active
+t=   4.39 vehicle: EKF3 IMU0 tilt alignment complete
+t=   4.40 vehicle: EKF3 IMU1 tilt alignment complete
+t=   4.49 vehicle: EKF3 IMU0 MAG0 initial yaw alignment complete
+t=   4.50 vehicle: EKF3 IMU1 MAG0 initial yaw alignment complete
+t=   8.46 vehicle: GPS 1: probing for u-blox at 230400 baud
+t=   8.47 vehicle: GPS 1: detected u-blox
+t=  15.88 readback FLTMODE_CH=0.0 FS_THR_ENABLE=1.0 FS_THR_VALUE=975.0 RC_FS_TIMEOUT=1.0 FS_EKF_ACTION=1.0 FS_EKF_THRESH=0.800000011920929 FS_GCS_ENABLE=0.0 FS_GCS_TIMEOUT=5.0 FS_OPTIONS=16.0 AVOID_ENABLE=3.0 FENCE_ENABLE=0.0 FENCE_TYPE=7.0 FENCE_RADIUS=150.0 FENCE_ACTION=1.0 FENCE_MARGIN=2.0 ZIGZ_AUTO_ENABLE=0.0 ZIGZ_SIDE_DIST=None RC8_OPTION=0.0 RC9_OPTION=0.0 SIM_GPS1_ENABLE=1.0 SIM_RC_FAIL=0.0 MIS_RESTART=0.0 AUTOTUNE_AXES=7.0 FLIP_RATE=400.0 EK3_ENABLE=1.0 AHRS_EKF_TYPE=3.0
+t=  15.88 COMMAND_ACK command=511 result=0
+t=  15.88 COMMAND_ACK command=511 result=0
+t=  15.89 COMMAND_ACK command=511 result=0
+t=  15.89 COMMAND_ACK command=511 result=0
+t=  15.89 COMMAND_ACK command=511 result=0
+t=  15.90 COMMAND_ACK command=511 result=0
+t=  15.90 COMMAND_ACK command=511 result=0
+t=  15.90 COMMAND_ACK command=511 result=0
+t=  16.38 MISSION_CURRENT seq=0
+t=  16.39 EKF_STATUS_REPORT flags=0xa7 (pos_horiz_abs=0) pos_var=0.00
+t=  18.62 vehicle: EKF3 IMU0 origin set
+t=  18.64 vehicle: Field Elevation Set: 584m
+t=  18.81 vehicle: EKF3 IMU1 origin set
+t=  18.96 mission upload ack 0
+t=  19.07 GUIDED: GUIDED active
+t=  43.89 arm: armed (ack result 0)
+t=  43.94 EKF_STATUS_REPORT flags=0x33f (pos_horiz_abs=1) pos_var=0.00
+t=  43.97 COMMAND_ACK command=22 result=0
+t=  44.09 heartbeat mode=GUIDED armed=True dist=0.0 true_dist=0.0 alt=0.0
+t=  49.40 vehicle: EKF3 IMU0 MAG0 in-flight yaw alignment complete
+t=  49.42 vehicle: EKF3 IMU1 MAG0 in-flight yaw alignment complete
+t=  60.10 takeoff alt=20.0
+t=  60.12 COMMAND_ACK command=176 result=0
+t=  60.12 heartbeat mode=AUTO armed=True dist=0.0 true_dist=0.1 alt=20.0
+t=  60.13 vehicle: Mission: 1 Takeoff
+t=  60.13 vehicle: Mission: 2 WP
+t=  60.40 MISSION_CURRENT seq=2
+t=  62.13 set_mode AUTO -> ack 0, mode now AUTO
+t=  66.71 COMMAND_ACK command=193 result=2
+t=  71.72 PAUSE RESULT {"label": "param1=2.0", "param1": "2.0", "ack": 2, "speed_before": 9.07, "speed_5s_after": 9.88, "mode": "AUTO", "mission_seq": 2, "texts": []}
+t=  71.73 COMMAND_ACK command=193 result=0
+t=  76.76 PAUSE RESULT {"label": "param1=256.0", "param1": "256.0", "ack": 0, "speed_before": 9.88, "speed_5s_after": 0.18, "mode": "AUTO", "mission_seq": 2, "texts": []}
+t=  76.77 COMMAND_ACK command=193 result=0
+t=  81.80 PAUSE RESULT {"label": "resume after 256.0", "param1": "1.0", "ack": 0, "speed_before": 0.18, "speed_5s_after": 9.36, "mode": "AUTO", "mission_seq": 2, "texts": []}
+t=  84.89 COMMAND_ACK command=193 result=0
+t=  89.96 PAUSE RESULT {"label": "param1=0.0 (valid pause)", "param1": "0.0", "ack": 0, "speed_before": 9.76, "speed_5s_after": 0.18, "mode": "AUTO", "mission_seq": 2, "texts": []}
+t=  89.96 param FS_GCS_ENABLE := 1 echo 1.0
+t=  89.97 LINK DROP: GCS heartbeats stopped (nothing sent on MAVLink; UDP RC continues)
+t=  94.52 heartbeat mode=RTL armed=True dist=175.4 true_dist=175.4 alt=20.0
+t=  94.54 vehicle: GCS Failsafe
+t=  99.54 LINK RESTORED
+t=  99.84 vehicle: GCS Failsafe Cleared
+t= 103.57 COMMAND_ACK command=176 result=0
+t= 103.57 heartbeat mode=AUTO armed=True dist=130.4 true_dist=130.1 alt=20.0
+t= 103.58 vehicle: Mission: 2 WP
+t= 104.56 set_mode AUTO -> ack 0, mode now AUTO
+t= 123.73 vehicle: Reached command #2
+t= 123.74 vehicle: Mission: 3 WP
+t= 123.94 MISSION_CURRENT seq=3
+t= 124.57 param FS_GCS_ENABLE := 0 echo 0.0
+t= 124.58 COMMAND_ACK command=176 result=0
+t= 124.59 heartbeat mode=RTL armed=True dist=250.7 true_dist=250.8 alt=20.0
+t= 125.59 set_mode RTL -> ack 0, mode now RTL
+t= 190.72 vehicle: SIM Hit ground at 0.502900 m/s
+t= 192.83 vehicle: Disarming motors
+t= 192.96 heartbeat mode=RTL armed=False dist=0.0 true_dist=0.0 alt=-0.0
+t= 192.96 finish: armed=False mode=RTL

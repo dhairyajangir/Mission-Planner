@@ -1,0 +1,52 @@
+[Errno 111] Connection refused sleeping
+t=   0.00 connected tcp 5900 (sitl pid 1395), RC udp 5641
+t=   0.12 heartbeat mode=STABILIZE armed=False dist=None true_dist=None alt=None
+t=   0.38 vehicle: RC7: SaveWaypoint MIDDLE
+t=   1.59 vehicle: EKF3 IMU0 initialised
+t=   1.60 vehicle: EKF3 IMU1 initialised
+t=   1.60 vehicle: AHRS: EKF3 active
+t=   2.94 vehicle: EKF3 IMU0 tilt alignment complete
+t=   2.94 vehicle: EKF3 IMU1 tilt alignment complete
+t=   3.04 vehicle: EKF3 IMU0 MAG0 initial yaw alignment complete
+t=   3.04 vehicle: EKF3 IMU1 MAG0 initial yaw alignment complete
+t=   6.94 vehicle: GPS 1: probing for u-blox at 230400 baud
+t=   6.96 vehicle: GPS 1: detected u-blox
+t=  15.91 readback FLTMODE_CH=0.0 FS_THR_ENABLE=1.0 FS_THR_VALUE=975.0 RC_FS_TIMEOUT=1.0 FS_EKF_ACTION=1.0 FS_EKF_THRESH=0.800000011920929 FS_GCS_ENABLE=0.0 FS_GCS_TIMEOUT=5.0 FS_OPTIONS=16.0 AVOID_ENABLE=3.0 FENCE_ENABLE=0.0 FENCE_TYPE=7.0 FENCE_RADIUS=150.0 FENCE_ACTION=1.0 FENCE_MARGIN=2.0 ZIGZ_AUTO_ENABLE=0.0 ZIGZ_SIDE_DIST=None RC8_OPTION=0.0 RC9_OPTION=0.0 SIM_GPS1_ENABLE=1.0 SIM_RC_FAIL=0.0 MIS_RESTART=0.0 AUTOTUNE_AXES=7.0 FLIP_RATE=400.0 EK3_ENABLE=1.0 AHRS_EKF_TYPE=3.0
+t=  16.00 COMMAND_ACK command=511 result=0
+t=  16.01 COMMAND_ACK command=511 result=0
+t=  16.01 COMMAND_ACK command=511 result=0
+t=  16.02 COMMAND_ACK command=511 result=0
+t=  16.02 COMMAND_ACK command=511 result=0
+t=  16.02 COMMAND_ACK command=511 result=0
+t=  16.03 COMMAND_ACK command=511 result=0
+t=  16.03 COMMAND_ACK command=511 result=0
+t=  16.50 MISSION_CURRENT seq=0
+t=  16.58 EKF_STATUS_REPORT flags=0xa7 (pos_horiz_abs=0) pos_var=0.00
+t=  17.16 vehicle: EKF3 IMU0 origin set
+t=  17.19 vehicle: Field Elevation Set: 584m
+t=  17.35 vehicle: EKF3 IMU1 origin set
+t=  19.03 mission upload ack 0
+t=  19.21 GUIDED: GUIDED active
+t=  40.02 arm: armed (ack result 0)
+t=  40.03 EKF_STATUS_REPORT flags=0x33f (pos_horiz_abs=1) pos_var=0.00
+t=  40.03 COMMAND_ACK command=22 result=0
+t=  40.22 heartbeat mode=GUIDED armed=True dist=0.0 true_dist=0.0 alt=0.0
+t=  45.57 vehicle: EKF3 IMU1 MAG0 in-flight yaw alignment complete
+t=  45.57 vehicle: EKF3 IMU0 MAG0 in-flight yaw alignment complete
+t=  56.23 takeoff alt=20.0
+t=  56.47 COMMAND_ACK command=176 result=0
+t=  56.47 heartbeat mode=AUTO armed=True dist=0.0 true_dist=0.1 alt=20.0
+t=  56.48 vehicle: Mission: 1 Takeoff
+t=  56.50 vehicle: Mission: 2 WP
+t=  56.53 MISSION_CURRENT seq=2
+t=  58.47 set_mode AUTO -> ack 0, mode now AUTO
+t=  63.06 COMMAND_ACK command=193 result=0
+t=  68.07 PAUSE RESULT {"label": "param1=NaN", "param1": "nan", "ack": 0, "speed_before": 9.15, "speed_5s_after": 0.12, "mode": "AUTO", "mission_seq": 2, "texts": []}
+t= 253.11 still armed after 180 s: LAND to finish
+t= 253.14 COMMAND_ACK command=176 result=0
+t= 253.16 heartbeat mode=LAND armed=True dist=48.5 true_dist=48.5 alt=20.0
+t= 254.14 set_mode LAND -> ack 0, mode now LAND
+t= 281.58 vehicle: SIM Hit ground at 0.498575 m/s
+t= 283.68 vehicle: Disarming motors
+t= 283.73 heartbeat mode=LAND armed=False dist=48.5 true_dist=48.5 alt=-0.0
+t= 283.74 finish: armed=False mode=LAND

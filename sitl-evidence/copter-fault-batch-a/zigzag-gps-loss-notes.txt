@@ -1,0 +1,69 @@
+t=   0.00 connected tcp 5890 (sitl pid 200), RC udp 5631
+t=   0.08 heartbeat mode=STABILIZE armed=False dist=None true_dist=None alt=None
+t=   0.64 vehicle: Barometer 1 calibration complete
+t=   0.96 vehicle: Barometer 2 calibration complete
+t=   1.18 vehicle: ArduPilot Ready
+t=   1.46 vehicle: RC7: SaveWaypoint MIDDLE
+t=   3.17 vehicle: EKF3 IMU0 initialised
+t=   3.31 vehicle: EKF3 IMU1 initialised
+t=   3.32 vehicle: AHRS: EKF3 active
+t=   4.52 vehicle: EKF3 IMU0 tilt alignment complete
+t=   4.60 vehicle: EKF3 IMU1 tilt alignment complete
+t=   4.65 vehicle: EKF3 IMU0 MAG0 initial yaw alignment complete
+t=   4.66 vehicle: EKF3 IMU1 MAG0 initial yaw alignment complete
+t=   8.53 vehicle: GPS 1: probing for u-blox at 230400 baud
+t=   8.63 vehicle: GPS 1: detected u-blox
+t=  15.92 readback FLTMODE_CH=0.0 FS_THR_ENABLE=1.0 FS_THR_VALUE=975.0 RC_FS_TIMEOUT=1.0 FS_EKF_ACTION=1.0 FS_EKF_THRESH=0.800000011920929 FS_GCS_ENABLE=0.0 FS_GCS_TIMEOUT=5.0 FS_OPTIONS=16.0 AVOID_ENABLE=3.0 FENCE_ENABLE=0.0 FENCE_TYPE=7.0 FENCE_RADIUS=150.0 FENCE_ACTION=1.0 FENCE_MARGIN=2.0 ZIGZ_AUTO_ENABLE=1.0 ZIGZ_SIDE_DIST=4.0 RC8_OPTION=61.0 RC9_OPTION=83.0 SIM_GPS1_ENABLE=1.0 SIM_RC_FAIL=0.0 MIS_RESTART=0.0 AUTOTUNE_AXES=7.0 FLIP_RATE=400.0 EK3_ENABLE=1.0 AHRS_EKF_TYPE=3.0
+t=  15.97 COMMAND_ACK command=511 result=0
+t=  16.01 COMMAND_ACK command=511 result=0
+t=  16.06 COMMAND_ACK command=511 result=0
+t=  16.09 COMMAND_ACK command=511 result=0
+t=  16.13 COMMAND_ACK command=511 result=0
+t=  16.23 COMMAND_ACK command=511 result=0
+t=  16.28 COMMAND_ACK command=511 result=0
+t=  16.31 COMMAND_ACK command=511 result=0
+t=  16.48 MISSION_CURRENT seq=0
+t=  16.52 EKF_STATUS_REPORT flags=0xa7 (pos_horiz_abs=0) pos_var=0.00
+t=  18.75 vehicle: EKF3 IMU0 origin set
+t=  18.77 vehicle: Field Elevation Set: 584m
+t=  18.94 vehicle: EKF3 IMU1 origin set
+t=  18.98 param ZIGZ_LINE_NUM := 3 echo 3.0
+t=  19.05 param ZIGZ_SIDE_DIST := 8 echo 8.0
+t=  19.13 param ZIGZ_WP_DELAY := 0 echo 0.0
+t=  19.24 param ZIGZ_DIRECTION := 0 echo 0.0
+t=  19.97 GUIDED: GUIDED active
+t=  44.65 arm: armed (ack result 0)
+t=  44.73 COMMAND_ACK command=22 result=0
+t=  44.85 heartbeat mode=GUIDED armed=True dist=0.0 true_dist=0.0 alt=0.0
+t=  45.05 EKF_STATUS_REPORT flags=0x33f (pos_horiz_abs=1) pos_var=0.00
+t=  50.19 vehicle: EKF3 IMU0 MAG0 in-flight yaw alignment complete
+t=  50.21 vehicle: EKF3 IMU1 MAG0 in-flight yaw alignment complete
+t=  60.85 takeoff alt=20.0
+t=  60.87 COMMAND_ACK command=176 result=0
+t=  60.93 heartbeat mode=LOITER armed=True dist=0.0 true_dist=0.1 alt=20.0
+t=  63.87 set_mode LOITER -> ack 0, mode now LOITER
+t=  63.90 COMMAND_ACK command=176 result=0
+t=  63.92 heartbeat mode=ZIGZAG armed=True dist=0.0 true_dist=0.0 alt=20.0
+t=  64.89 set_mode ZIGZAG -> ack 0, mode now ZIGZAG
+t=  65.25 vehicle: ZigZag: point A stored
+t=  75.45 vehicle: ZigZag: point B stored
+t=  76.75 vehicle: ZigZag: moving to forward
+t=  77.78 param SIM_GPS1_ENABLE := 0 echo 0.0
+t=  83.83 vehicle: ZigZag: moving to B (line 1/3)
+t=  85.09 EKF_STATUS_REPORT flags=0x25 (pos_horiz_abs=0) pos_var=0.01
+t=  85.76 heartbeat mode=LAND armed=True dist=23.1 true_dist=23.1 alt=20.0
+t=  85.77 vehicle: EKF variance: position lost
+t=  85.79 vehicle: EKF Failsafe: changed to Land Mode
+t=  92.83 vehicle: EKF3 IMU0 stopped aiding
+t=  92.83 vehicle: EKF3 IMU1 stopped aiding
+t=  93.06 EKF_STATUS_REPORT flags=0xa7 (pos_horiz_abs=0) pos_var=0.00
+t= 100.01 vehicle: SmartRTL deactivated: bad position
+t= 105.77 param SIM_GPS1_ENABLE := 1 echo 1.0
+t= 106.03 vehicle: EKF3 IMU1 is using GPS
+t= 106.03 vehicle: EKF3 IMU0 is using GPS
+t= 106.07 EKF_STATUS_REPORT flags=0x33f (pos_horiz_abs=1) pos_var=0.00
+t= 106.96 vehicle: EKF Failsafe Cleared
+t= 118.14 vehicle: SIM Hit ground at 0.498671 m/s
+t= 120.24 vehicle: Disarming motors
+t= 120.28 heartbeat mode=LAND armed=False dist=23.3 true_dist=23.3 alt=0.0
+t= 120.28 finish: armed=False mode=LAND

@@ -1,0 +1,20 @@
+Setting SIM_SPEEDUP=1.000000
+Home: -35.363261 149.165230 alt=584.000000m hdg=0.000000
+Starting sketch 'ArduPlane'
+Starting SITL input
+Using Irlock at port : 9175
+Using \clock topic for DDS timing: disabled
+bind port 5930 for SERIAL0
+SERIAL0 on TCP port 5930
+Waiting for connection ....
+Connection on serial port 5930
+Loaded defaults from @ROMFS/default_params/quadplane.parm,/home/think/ap-snapshot/Tools/autotest/default_params/quadplane.parm,/home/think/cg-fault-c-qmotor-full/batch-c.parm
+Smoothing reset at 0.001
+bind port 5932 for SERIAL1
+SERIAL1 on TCP port 5932
+bind port 5933 for SERIAL2
+SERIAL2 on TCP port 5933
+validate_structures:546: Validating structures
+Waiting for internal clock bits to be set (current=0x00)
+Loaded defaults from @ROMFS/default_params/quadplane.parm,/home/think/ap-snapshot/Tools/autotest/default_params/quadplane.parm,/home/think/cg-fault-c-qmotor-full/batch-c.parm
+Exitting

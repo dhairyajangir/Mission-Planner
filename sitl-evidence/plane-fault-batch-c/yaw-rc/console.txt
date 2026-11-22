@@ -1,0 +1,75 @@
+[Errno 111] Connection refused sleeping
+{'t': 0.04, 'phase': 'boot', 'event': 'heartbeat', 'mode': 'INITIALISING', 'armed': False}
+{'t': 0.75, 'phase': 'boot', 'event': 'heartbeat', 'mode': 'MANUAL', 'armed': False}
+{'t': 0.76, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete', 'severity': 6}
+{'t': 0.76, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete', 'severity': 6}
+{'t': 0.76, 'phase': 'boot', 'event': 'text', 'text': 'Airspeed 1 calibration started', 'severity': 6}
+{'t': 0.76, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready', 'severity': 6}
+{'t': 0.76, 'phase': 'boot', 'event': 'text', 'text': 'Throttle failsafe off', 'severity': 4}
+{'t': 2.42, 'phase': 'boot', 'event': 'text', 'text': 'Airspeed 1 calibrated', 'severity': 6}
+{'t': 8.06, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud', 'severity': 6}
+{'t': 8.08, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox', 'severity': 6}
+{'t': 8.52, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 MAG0 initial yaw alignment complete', 'severity': 6}
+{'t': 8.52, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 MAG0 initial yaw alignment complete', 'severity': 6}
+{'t': 9.3, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised', 'severity': 6}
+{'t': 9.3, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised', 'severity': 6}
+{'t': 11.16, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete', 'severity': 6}
+{'t': 11.16, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete', 'severity': 6}
+{'t': 11.25, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete', 'severity': 6}
+{'t': 11.25, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete', 'severity': 6}
+{'t': 13.76, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 tilt alignment complete', 'severity': 6}
+{'t': 13.76, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 tilt alignment complete', 'severity': 6}
+{'t': 18.53, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 origin set', 'severity': 6}
+{'t': 18.53, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 origin set', 'severity': 6}
+{'t': 18.53, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set', 'severity': 6}
+{'t': 18.53, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set', 'severity': 6}
+{'t': 18.67, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m', 'severity': 6}
+{'t': 19.5, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS', 'severity': 6}
+{'t': 19.5, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS', 'severity': 6}
+{'t': 19.5, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active', 'severity': 6}
+{'t': 44.57, 'phase': 'invalid YAW_RATE_ENABLE on ground', 'event': 'text', 'text': 'EKF2 IMU0 is using GPS', 'severity': 6}
+{'t': 44.57, 'phase': 'invalid YAW_RATE_ENABLE on ground', 'event': 'text', 'text': 'EKF2 IMU1 is using GPS', 'severity': 6}
+{'t': 45.06, 'phase': 'invalid YAW_RATE_ENABLE on ground', 'event': 'param', 'name': 'YAW_RATE_ENABLE', 'sent': 'nan', 'readback': None}
+{'t': 50.06, 'phase': 'invalid YAW_RATE_ENABLE on ground', 'event': 'param', 'name': 'YAW_RATE_ENABLE', 'sent': 'inf', 'readback': None}
+{'t': 50.08, 'phase': 'invalid YAW_RATE_ENABLE on ground', 'event': 'param', 'name': 'YAW_RATE_ENABLE', 'sent': '-1', 'readback': -1.0}
+{'t': 50.11, 'phase': 'invalid YAW_RATE_ENABLE on ground', 'event': 'param', 'name': 'YAW_RATE_ENABLE', 'sent': '2', 'readback': 2.0}
+{'t': 50.13, 'phase': 'invalid YAW_RATE_ENABLE on ground', 'event': 'param', 'name': 'YAW_RATE_ENABLE', 'sent': '255', 'readback': 127.0}
+{'t': 50.15, 'phase': 'invalid YAW_RATE_ENABLE on ground', 'event': 'param', 'name': 'YAW_RATE_ENABLE', 'sent': '1', 'readback': 1.0}
+{'t': 55.29, 'phase': 'invalid ACRO_YAW_RATE on ground', 'event': 'param', 'name': 'ACRO_YAW_RATE', 'sent': 'nan', 'readback': None}
+{'t': 60.29, 'phase': 'invalid ACRO_YAW_RATE on ground', 'event': 'param', 'name': 'ACRO_YAW_RATE', 'sent': 'inf', 'readback': None}
+{'t': 60.32, 'phase': 'invalid ACRO_YAW_RATE on ground', 'event': 'param', 'name': 'ACRO_YAW_RATE', 'sent': '-90', 'readback': -90.0}
+{'t': 60.32, 'phase': 'invalid ACRO_YAW_RATE on ground', 'event': 'param', 'name': 'ACRO_YAW_RATE', 'sent': '1000000.0', 'readback': 32767.0}
+{'t': 60.34, 'phase': 'invalid ACRO_YAW_RATE on ground', 'event': 'param', 'name': 'ACRO_YAW_RATE', 'sent': '60', 'readback': 60.0}
+{'t': 60.42, 'phase': 'invalid ACRO_YAW_RATE on ground', 'event': 'mission_upload', 'ack': 0}
+{'t': 60.42, 'phase': 'MANUAL before arming', 'event': 'text', 'text': 'Flight plan received', 'severity': 6}
+{'t': 60.44, 'phase': 'MANUAL before arming', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 63.43, 'phase': 'MANUAL before arming', 'event': 'mode_request', 'requested': 0, 'base_mode': 1, 'mode_before': 'MANUAL', 'acks': [0], 'texts': ['Flight plan received'], 'mode_after': 'MANUAL', 'armed_after': False, 'alt_after': 0.0}
+{'t': 63.47, 'phase': 'arm', 'event': 'command_ack', 'command': 400, 'result': 0}
+{'t': 63.53, 'phase': 'arm', 'event': 'text', 'text': 'Throttle armed', 'severity': 6}
+{'t': 64.09, 'phase': 'arm', 'event': 'heartbeat', 'mode': 'MANUAL', 'armed': True}
+{'t': 64.15, 'phase': 'AUTO takeoff', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 64.15, 'phase': 'AUTO takeoff', 'event': 'heartbeat', 'mode': 'AUTO', 'armed': True}
+{'t': 64.15, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'Mission: 1 Takeoff', 'severity': 6}
+{'t': 64.15, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'Armed AUTO, xaccel = 0.0 m/s/s, waiting 0.2 sec', 'severity': 6}
+{'t': 64.83, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'Triggered AUTO. GPS speed = 0.0', 'severity': 6}
+{'t': 65.73, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'Holding course 35998 at 5.4m/s (0.0)', 'severity': 6}
+{'t': 65.73, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'Autoland direction= 0', 'severity': 6}
+{'t': 67.1, 'phase': 'AUTO takeoff', 'event': 'mode_request', 'requested': 10, 'base_mode': 1, 'mode_before': 'MANUAL', 'acks': [0], 'texts': ['Mission: 1 Takeoff', 'Armed AUTO, xaccel = 0.0 m/s/s, waiting 0.2 sec', 'Triggered AUTO. GPS speed = 0.0', 'Holding course 35998 at 5.4m/s (0.0)', 'Autoland direction= 0'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 0.1}
+{'t': 71.82, 'phase': 'climb', 'event': 'text', 'text': 'Takeoff level-off starting at 20m', 'severity': 6}
+{'t': 74.03, 'phase': 'climb', 'event': 'text', 'text': 'Takeoff complete at 60.95m', 'severity': 6}
+{'t': 74.03, 'phase': 'climb', 'event': 'text', 'text': 'Mission: 2 LoitUnlim', 'severity': 6}
+{'t': 75.31, 'phase': 'climb', 'event': 'climb', 'reached_70m': True, 'alt': 70.9}
+{'t': 105.36, 'phase': 'ACRO', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 105.36, 'phase': 'ACRO', 'event': 'heartbeat', 'mode': 'ACRO', 'armed': True}
+{'t': 115.33, 'phase': 'ACRO', 'event': 'mode_request', 'requested': 4, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [0], 'texts': [], 'mode_after': 'ACRO', 'armed_after': True, 'alt_after': 81.8}
+{'t': 123.36, 'phase': 'ACRO rudder 1700', 'event': 'param', 'name': 'ACRO_YAW_RATE', 'sent': '-90', 'readback': -90.0}
+{'t': 131.47, 'phase': 'ACRO rudder 1700, ACRO_YAW_RATE -90', 'event': 'param', 'name': 'ACRO_YAW_RATE', 'sent': '60', 'readback': 60.0}
+{'t': 135.59, 'phase': 'ACRO rudder 1700 restored', 'event': 'param', 'name': 'SIM_RC_FAIL', 'sent': '1', 'readback': 1.0}
+{'t': 136.79, 'phase': 'SIM_RC_FAIL 1 (no pulses) in ACRO', 'event': 'heartbeat', 'mode': 'CIRCLE', 'armed': True}
+{'t': 136.81, 'phase': 'SIM_RC_FAIL 1 (no pulses) in ACRO', 'event': 'text', 'text': 'Throttle failsafe on', 'severity': 4}
+{'t': 136.81, 'phase': 'SIM_RC_FAIL 1 (no pulses) in ACRO', 'event': 'text', 'text': 'RC Short Failsafe: switched to Circle', 'severity': 4}
+{'t': 140.68, 'phase': 'SIM_RC_FAIL 1 (no pulses) in ACRO', 'event': 'heartbeat', 'mode': 'RTL', 'armed': True}
+{'t': 140.68, 'phase': 'SIM_RC_FAIL 1 (no pulses) in ACRO', 'event': 'text', 'text': 'RC Long Failsafe On: switched to RTL', 'severity': 4}
+{'t': 160.69, 'phase': 'SIM_RC_FAIL 1 (no pulses) in ACRO', 'event': 'param', 'name': 'SIM_RC_FAIL', 'sent': '0', 'readback': 0.0}
+{'t': 160.69, 'phase': 'RC restored', 'event': 'text', 'text': 'Throttle failsafe off', 'severity': 4}
+{'t': 160.84, 'phase': 'RC restored', 'event': 'text', 'text': 'RC Long Failsafe Cleared', 'severity': 4}
