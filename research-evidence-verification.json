@@ -1891,6 +1891,11 @@
       "detail": "Stock Multirotor selector, handled options lookup error, and return to selector verified."
     },
     {
+      "name": "Disconnected original Swarm form opens from Tools and closes",
+      "passed": true,
+      "detail": "{\n  \"attempts\": 5,\n  \"original_files_matching_each\": 1317,\n  \"application_loads_completed\": 2,\n  \"tools_window_trees\": 2,\n  \"visible_disconnected_formation_forms\": 1,\n  \"matched_closes\": 1,\n  \"telemetry_files_in_final_guest_home\": 0,\n  \"root_form_region_black\": true\n}"
+    },
+    {
       "name": "Pinned JSON loader reads, reports missing file, and recovers after restoration",
       "passed": true,
       "detail": "present: theme=blue\nNo such json file settings.json\nmissing: nullptr\nrestored: theme=blue\nOriginal Copter GDB: load_json=1 hit, parse=1 hit"

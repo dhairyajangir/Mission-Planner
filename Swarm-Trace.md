@@ -28,4 +28,8 @@ Observed:
 
 ## Not established
 
-All swarm control behaviour (geometry, offsets, timing, trail logic, ArduPlane attitude control, parameter writes), what the formation code does when its offset table is incomplete, and any UI behaviour. The PID gains used by the formation code were read, not exercised in a control loop.
+All swarm control behaviour (geometry, offsets, timing, trail logic, ArduPlane attitude control, parameter writes), what the formation code does when its offset table is incomplete, and UI behaviour beyond the disconnected initial form. The PID gains used by the formation code were read, not exercised in a control loop.
+
+## Disconnected stock form
+
+Original Linux/Mono GUI: The disconnected stock Swarm form opened from Tools and closed with zero vehicles. [Capture and verifier](copter-offline-swarm-form-display/README.md)

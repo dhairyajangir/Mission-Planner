@@ -3570,6 +3570,7 @@ check('Ordinary ADS-B pane before and after a measured foreground cover',
       'The pane first painted during an untouched interval. It was already populated before the cover.')
 for folder, title in (
     ('copter-simulator-image-unavailable', 'Released offline Multirotor selector reports a firmware options error and returns on OK'),
+    ('copter-offline-swarm-form-display', 'Disconnected original Swarm form opens from Tools and closes'),
     ('copter-json-file-availability', 'Pinned JSON loader reads, reports missing file, and recovers after restoration'),
     ('copter-library-sweep-availability', 'Pinned temperature getter expires its cached result at 5000 ms and recovers on the next sample'),
 ):

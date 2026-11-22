@@ -1,0 +1,16 @@
+
+tcp
+  sl  local_address rem_address   st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode                                                     
+   0: 00000000:DDCD 00000000:0000 0A 00000000:00000000 00:00000000 00000000  1000        0 6502 1 00000000da22221d 100 0 0 10 0                      
+   1: 0100007F:AD21 00000000:0000 0A 00000000:00000000 00:00000000 00000000  1000        0 6289 1 00000000b67a7432 100 0 0 10 0                      
+   2: 0100007F:AD21 0100007F:CF62 01 00000000:000000EF 00:00000000 00000000  1000        0 6291 1 0000000037bcb797 20 4 24 10 -1                     
+   3: 0100007F:CF62 0100007F:AD21 01 00000000:00000000 00:00000000 00000000  1000        0 6290 2 00000000cfee107f 20 0 0 10 -1                      
+
+tcp6
+  sl  local_address                         remote_address                        st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode
+
+udp
+   sl  local_address rem_address   st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode ref pointer drops            
+
+udp6
+  sl  local_address                         remote_address                        st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode ref pointer drops

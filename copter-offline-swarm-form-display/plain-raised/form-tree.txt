@@ -1,0 +1,61 @@
+
+xwininfo: Window id: 0x20043d "Control"
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x21f (the root window) (has no name)
+     1 child:
+     0x20043e (has no name): ()  939x498+0+0  +44+44
+        12 children:
+        0x20043f "Auto Mode  (exl leader)": ()  75x23+625+12  +669+56
+           1 child:
+           0x200440 (has no name): ()  75x23+0+0  +669+56
+        0x200441 "Guided Mode (exl leader)": ()  75x23+544+12  +588+56
+           1 child:
+           0x200442 (has no name): ()  75x23+0+0  +588+56
+        0x200443 (has no name): ()  147x398+783+61  +827+105
+           1 child:
+           0x200444 (has no name): ()  147x398+0+0  +827+105
+        0x200445 "Update Pos": ()  75x23+706+12  +750+56
+           1 child:
+           0x200446 (has no name): ()  75x23+0+0  +750+56
+        0x200447 (has no name): ()  769x420+12+39  +56+83
+           1 child:
+           0x200448 (has no name): ()  769x420+0+0  +56+83
+              1 child:
+              0x200449 "Stage 1": ()  762x395+4+21  +60+104
+                 1 child:
+                 0x20044a (has no name): ()  762x395+0+0  +60+104
+                    1 child:
+                    0x20044b (has no name): ()  756x389+3+3  +63+107
+                       1 child:
+                       0x20044c (has no name): ()  756x389+0+0  +63+107
+                          1 child:
+                          0x20044d "Vertical": ()  70x18+683+371  +746+478
+                             1 child:
+                             0x20044e (has no name): ()  70x18+0+0  +746+478
+        0x20044f "Start": ()  75x23+787+12  +831+56
+           1 child:
+           0x200450 (has no name): ()  75x23+0+0  +831+56
+        0x200451 "Set Leader": ()  75x23+463+12  +507+56
+           1 child:
+           0x200452 (has no name): ()  75x23+0+0  +507+56
+        0x200453 (has no name): ()  121x21+336+12  +380+56
+           1 child:
+           0x200454 (has no name): ()  121x21+0+0  +380+56
+              1 child:
+              0x200455 (has no name): ()  99x13+3+3  +383+59
+                 1 child:
+                 0x200456 (has no name): ()  99x13+0+0  +383+59
+        0x200457 "Land (all)": ()  75x23+255+12  +299+56
+           1 child:
+           0x200458 (has no name): ()  75x23+0+0  +299+56
+        0x200459 "Takeoff": ()  75x23+174+12  +218+56
+           1 child:
+           0x20045a (has no name): ()  75x23+0+0  +218+56
+        0x20045b "Disarm (exl leader)": ()  75x23+93+12  +137+56
+           1 child:
+           0x20045c (has no name): ()  75x23+0+0  +137+56
+        0x20045d "Arm (exl leader)": ()  75x23+12+12  +56+56
+           1 child:
+           0x20045e (has no name): ()  75x23+0+0  +56+56
+
