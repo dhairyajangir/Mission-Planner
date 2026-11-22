@@ -32,8 +32,17 @@ def verify():
     require(comparison["archive_sha256"] == ZIP, "Archive mismatch")
     require(comparison["matching"] == comparison["release_files"] == 1317 and
             not comparison["missing"] and not comparison["changed"], "Original release files")
-    require(hashlib.sha256((EVIDENCE / "nonempty-log-probe/downloaded.bin").read_bytes()).hexdigest() == SAMPLE,
-            "Retained log input")
+    capture = EVIDENCE / "nonempty-log-probe"
+    data = (capture / "downloaded.bin").read_bytes()
+    require(hashlib.sha256(data).hexdigest() == SAMPLE, "Retained log input")
+    require(data == (capture / "logs/00000001.BIN").read_bytes(), "Original simulator log")
+    # Locations in the SHA-256-pinned simulator log.
+    format_offset, record_offset = 3568, 5660641
+    header, kind, declared, name = struct.unpack_from("<3sBB4s", data, format_offset)
+    require(header == bytes.fromhex("a39580") and name == b"MAG\0", "MAG format definition")
+    require(data[record_offset:record_offset + 3] == header[:2] + bytes([kind]), "Final MAG header")
+    available = len(data) - record_offset
+    require((declared, available) == (35, 31), "Final MAG record lengths")
     observation = (HERE / "observation.log").read_text()
     require(re.findall(r"^\s*(\w+):\s+\d+", observation, re.M) == ["lo"], "Guest interfaces")
     require(SAMPLE + "  /evidence/downloaded.bin" in observation, "Guest log input")
@@ -57,6 +66,7 @@ def verify():
     times = [Decimal(row["x"]) for row in rows]
     require(all(a < b for a, b in zip(times, times[1:])), "GPS time ordering")
     return {"release_files_matching": 1317, "screenshots": len(PNG), "gps_samples": len(rows),
+            "final_mag_offset": record_offset, "declared_bytes": declared, "available_bytes": available,
             "all_sample_min_m": str(min(heights)), "all_sample_mean_m": str(round(sum(heights) / len(heights), 2)),
             "all_sample_max_m": str(max(heights)), "observed_legend_min_m": "584.09"}
 

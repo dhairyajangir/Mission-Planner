@@ -1373,7 +1373,7 @@
     {
       "name": "original Log Browser time graph and first-point legend discrepancy",
       "passed": true,
-      "detail": "The first altitude appeared on the line. The legend statistics differed from the complete series."
+      "detail": "The stock graph included the first altitude. The legend differed from the complete series. The original and downloaded files ended with the same 31-byte MAG record fragment."
     },
     {
       "name": "original ZedGraph DrawCurve method for Copter log legend",

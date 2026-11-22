@@ -27,6 +27,8 @@ REA's support-library index identifies `MissionPlanner.Utilities.BinaryLog.ReadM
 
 The last `MAG` header in the binary is at byte offset 5,660,641, with 31 bytes remaining; the log's `FMT` record specifies 35 bytes for `MAG`. The converter's source at `BinaryLog.cs:472` allocates a zero-filled message buffer and does not check the number of bytes returned by `Read`. A fixture containing that format and partial record produced the same MAG line as a control with four zero bytes appended (`truncated-mag-reproduction.json`). This reproduces the extra output for this truncated record and is consistent with the source path. The exact control flow was not instrumented, and field-level agreement elsewhere remains unverified. The conversion ran through a harness, not the GUI.
 
+Mission Planner 1.3.83 opened a byte-for-byte copy of the simulator original and graphed the earlier GPS altitude against time. The retained windows show the parsed message tree and the graph. They leave open whether the browser warned during loading or displayed the last MAG sample. [Parsed tree](gui-original-copter-log-browser/parsed.png) · [Stock chart](gui-original-copter-log-browser/clean-time-graph.png) · [Original file check](gui-original-copter-log-browser/verify.py)
+
 ## Numeric fields in the Copter DataFlash text export
 
 An independent reader decoded seven message types directly from the downloaded binary using its FMT records. It compared the resulting values to the saved text export in record order. The comparison covers all 9,779 GPS, ATT, BARO, IMU, CTUN, BAT and RCIN records in this capture. It includes every column of each selected record.

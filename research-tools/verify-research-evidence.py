@@ -3001,8 +3001,9 @@ check('original Serial Ports page reads the simulator UART report',
 log_browser = runpy.run_path(str(root / 'gui-original-copter-log-browser/verify.py'))['verify']()
 check('original Log Browser time graph and first-point legend discrepancy',
       log_browser['gps_samples'] == 391 and log_browser['observed_legend_min_m'] == '584.09'
-      and log_browser['all_sample_min_m'] == '578.12' and log_browser['all_sample_mean_m'] == '584.07',
-      'The first altitude appeared on the line. The legend statistics differed from the complete series.')
+      and log_browser['all_sample_min_m'] == '578.12' and log_browser['all_sample_mean_m'] == '584.07'
+      and (log_browser['declared_bytes'], log_browser['available_bytes']) == (35, 31),
+      'The stock graph included the first altitude. The legend differed from the complete series. The original and downloaded files ended with the same 31-byte MAG record fragment.')
 legend_folder = root / 'gui-original-copter-log-legend'
 legend = runpy.run_path(str(legend_folder / 'verify_drawcurve_il.py'))['verify'](root)
 check('original ZedGraph DrawCurve method for Copter log legend',

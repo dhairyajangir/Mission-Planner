@@ -67,10 +67,10 @@ This audit follows the eleven operator rows in the [Copter scope report](../cove
 
 ## Retrieve and review flight logs
 
-- **Observed.** The released library downloaded a 5,660,672-byte Copter DataFlash log. In a separate stock Linux/Mono GUI session, Review a Log graphed the retained file’s GPS altitude against time. [Download comparison](../sitl-evidence/nonempty-log-probe/download-verification.json) · [Stock graph](../gui-original-copter-log-browser/clean-time-graph.png)
+- **Observed.** The released library downloaded a 5,660,672-byte Copter DataFlash log. In a separate stock Linux/Mono GUI session, Review a Log graphed the retained file’s earlier GPS altitude against time even though its final magnetometer (MAG) record contained only 31 of the declared 35 bytes. The simulator original ends at the same byte. [Raw file check](../gui-original-copter-log-browser/verify.py) [Download comparison](../sitl-evidence/nonempty-log-probe/download-verification.json) · [Stock graph](../gui-original-copter-log-browser/clean-time-graph.png)
 - **Fault.** A released telemetry-log playback fixture with a corrupt first record recovered at the next valid record. This was a TLOG reader case, not an interrupted DataFlash download. [Fixture identities](../sitl-evidence/tlog-recovery-probe/fixtures.json) · [Reader output](../sitl-evidence/tlog-recovery-probe/probe.log)
 - **Confirmation.** The downloaded binary and the simulator file had the same SHA-256. Direct decoding matched 391 component graph samples on each axis. The stock screenshot establishes the rendered graph, not every point’s internal numerical value. [Download bytes](../sitl-evidence/nonempty-log-probe/downloaded.bin) · [Component points](../sitl-evidence/copter-log-gps-graph/points.csv) The stock Log Browser displayed `Err: COMPASS-0`. Clearing only Errors exposed a separate yaw-reset label underneath. At the compass timestamp all three magnetometers reported healthy. Firmware writes code 0 when compass health recovers. [Captured checkbox change and original log](../copter-log-error-annotation/README.md)
-- **Open.** The download, rendered graph and damaged TLOG reader used different entry points. Recovery during an original GUI download and operator-visible treatment of damaged input remain open.
+- **Open.** The saved screens do not show whether the browser warned during loading or how it displayed the final MAG record. An interrupted stock GUI download and stock GUI playback of a damaged TLOG also remain unobserved.
 
 ## Configure ground-station warnings
 

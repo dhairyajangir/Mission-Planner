@@ -4,6 +4,8 @@ Mission Planner 1.3.83 opened the archived Copter DataFlash log from **DATA → 
 
 The X window title was `Log Browser - downloaded.bin`. The app logged `GraphItem: GPS Alt 0` and `Graphing GPS - Alt`. After selecting Alt, the operator cleared the Errors, Events and MSG annotation checkboxes to expose the legend. The Time checkbox stayed selected. [Window title](window-titles.log) · [Application trace excerpt](release-excerpt.log) · [Input actions and guest details](observation.log)
 
+The file the stock browser opened matches the simulator's closed log byte for byte. Its last MAG record starts at byte 5,660,641. The file ends after 31 of the 35 bytes declared in its format definition. The stock window still displayed the earlier GPS altitude data. The saved screens leave the browser's handling of the final MAG record and any loading warning unresolved. [Simulator original](../sitl-evidence/nonempty-log-probe/logs/00000001.BIN) · [Original file check](verify.py) · [Stock graph](clean-time-graph.png)
+
 ## Legend and recorded values
 
 The legend displays **Min 584.09, Max 584.09, Mean 584.09**. In this file the first sample is 578.12 m and the remaining 390 samples are 584.09 m. Across all 391 points the minimum is 578.12 m, the maximum is 584.09 m and the mean rounds to 584.07 m. The initial point appears on the drawn line. The earlier component capture exposed the actual series, with the first UTC time at 05:22:17.800 on November 4, 2026. The earlier modified application also drew the rise. [Component points](../sitl-evidence/copter-log-gps-graph/points.csv) · [Component verification](../sitl-evidence/copter-log-gps-graph/verification.json) · [Earlier GUI trace](../Log-Workflow-Trace.md)
