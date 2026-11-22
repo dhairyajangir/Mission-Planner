@@ -1,0 +1,69 @@
+    0.000 COMMAND_ACK {command : 511, result : 0, progress : 0, result_param2 : 0, target_system : 255, target_component : 0}
+    0.895 STATUSTEXT {severity : 6, text : Barometer 1 calibration complete, id : 0, chunk_seq : 0}
+    0.896 STATUSTEXT {severity : 6, text : Barometer 2 calibration complete, id : 0, chunk_seq : 0}
+    1.428 STATUSTEXT {severity : 6, text : ArduPilot Ready, id : 0, chunk_seq : 0}
+    1.725 STATUSTEXT {severity : 6, text : RC7: SaveWaypoint LOW, id : 0, chunk_seq : 0}
+    3.427 STATUSTEXT {severity : 6, text : EKF3 IMU0 initialised, id : 0, chunk_seq : 0}
+    3.427 STATUSTEXT {severity : 6, text : EKF3 IMU1 initialised, id : 0, chunk_seq : 0}
+    3.428 STATUSTEXT {severity : 6, text : AHRS: EKF3 active, id : 0, chunk_seq : 0}
+    4.774 STATUSTEXT {severity : 6, text : EKF3 IMU0 tilt alignment complete, id : 0, chunk_seq : 0}
+    4.775 STATUSTEXT {severity : 6, text : EKF3 IMU1 tilt alignment complete, id : 0, chunk_seq : 0}
+    4.873 STATUSTEXT {severity : 6, text : EKF3 IMU0 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+    4.874 STATUSTEXT {severity : 6, text : EKF3 IMU1 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+    8.786 STATUSTEXT {severity : 6, text : GPS 1: probing for u-blox at 230400 baud, id : 0, chunk_seq : 0}
+    8.803 STATUSTEXT {severity : 6, text : GPS 1: detected u-blox, id : 0, chunk_seq : 0}
+   19.000 STATUSTEXT {severity : 6, text : EKF3 IMU0 origin set, id : 0, chunk_seq : 0}
+   19.023 STATUSTEXT {severity : 6, text : Field Elevation Set: 584m, id : 0, chunk_seq : 0}
+   19.193 STATUSTEXT {severity : 6, text : EKF3 IMU1 origin set, id : 0, chunk_seq : 0}
+   40.597 STATUSTEXT {severity : 6, text : EKF3 IMU0 is using GPS, id : 0, chunk_seq : 0}
+   40.597 STATUSTEXT {severity : 6, text : EKF3 IMU1 is using GPS, id : 0, chunk_seq : 0}
+   45.022 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 0}
+   45.028 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 0}
+   45.035 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 0}
+   46.031 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 0}
+   46.037 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 3, mission_type : 0}
+   46.044 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 4, mission_type : 0}
+   47.047 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 4, mission_type : 0}
+   47.054 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 5, mission_type : 0}
+   47.060 MISSION_ACK {target_system : 255, target_component : 0, type : 0, mission_type : 0}
+   47.100 STATUSTEXT {severity : 6, text : Flight plan received, id : 0, chunk_seq : 0}
+   47.103 MISSION_COUNT {target_system : 255, target_component : 0, count : 6, mission_type : 0}
+   47.110 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353632610, y : 1491652299, z : 584.0899658203125, mission_type : 0}
+   47.116 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 3, command : 22, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : 0, y : 0, z : 15.0, mission_type : 0}
+   47.123 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 3, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353628118, y : 1491652300, z : 15.0, mission_type : 0}
+   47.130 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 3, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353628118, y : 1491657808, z : 15.0, mission_type : 0}
+   47.136 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 4, frame : 0, command : 177, current : 0, autocontinue : 1, param1 : 2.0, param2 : 2.0, param3 : 0.0, param4 : 0.0, x : 0, y : 0, z : 0.0, mission_type : 0}
+   47.142 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 5, frame : 0, command : 20, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : 0, y : 0, z : 0.0, mission_type : 0}
+   47.937 COMMAND_ACK {command : 176, result : 0, progress : 0, result_param2 : 0, target_system : 255, target_component : 0}
+   48.342 COMMAND_ACK {command : 400, result : 0, progress : 0, result_param2 : 0, target_system : 255, target_component : 0}
+   48.350 STATUSTEXT {severity : 6, text : Arming motors, id : 0, chunk_seq : 0}
+   49.039 COMMAND_ACK {command : 176, result : 0, progress : 0, result_param2 : 0, target_system : 255, target_component : 0}
+   49.054 STATUSTEXT {severity : 6, text : Mission: 1 Takeoff, id : 0, chunk_seq : 0}
+   49.060 COMMAND_ACK {command : 300, result : 0, progress : 0, result_param2 : 0, target_system : 255, target_component : 0}
+   54.083 STATUSTEXT {severity : 6, text : EKF3 IMU0 MAG0 in-flight yaw alignment complete, id : 0, chunk_seq : 0}
+   54.089 STATUSTEXT {severity : 6, text : EKF3 IMU1 MAG0 in-flight yaw alignment complete, id : 0, chunk_seq : 0}
+   60.750 MISSION_ITEM_REACHED {seq : 1}
+   60.750 STATUSTEXT {severity : 6, text : Mission: 2 WP, id : 0, chunk_seq : 0}
+   70.606 MISSION_ITEM_REACHED {seq : 2}
+   70.606 STATUSTEXT {severity : 6, text : Reached command #2, id : 0, chunk_seq : 0}
+   70.607 STATUSTEXT {severity : 6, text : Mission: 3 WP, id : 0, chunk_seq : 0}
+   78.777 MISSION_ITEM_REACHED {seq : 3}
+   78.778 STATUSTEXT {severity : 6, text : Reached command #3, id : 0, chunk_seq : 0}
+   78.778 STATUSTEXT {severity : 6, text : Mission: 4 Jump 1/2, id : 0, chunk_seq : 0}
+   78.779 STATUSTEXT {severity : 6, text : Mission: 2 WP, id : 0, chunk_seq : 0}
+   87.825 MISSION_ITEM_REACHED {seq : 2}
+   87.835 STATUSTEXT {severity : 6, text : Reached command #2, id : 0, chunk_seq : 0}
+   87.835 STATUSTEXT {severity : 6, text : Mission: 3 WP, id : 0, chunk_seq : 0}
+   96.885 MISSION_ITEM_REACHED {seq : 3}
+   96.886 STATUSTEXT {severity : 6, text : Reached command #3, id : 0, chunk_seq : 0}
+   96.886 STATUSTEXT {severity : 6, text : Mission: 4 Jump 2/2, id : 0, chunk_seq : 0}
+   96.886 STATUSTEXT {severity : 6, text : Mission: 2 WP, id : 0, chunk_seq : 0}
+  106.061 MISSION_ITEM_REACHED {seq : 2}
+  106.062 STATUSTEXT {severity : 6, text : Reached command #2, id : 0, chunk_seq : 0}
+  106.062 STATUSTEXT {severity : 6, text : Mission: 3 WP, id : 0, chunk_seq : 0}
+  116.945 MISSION_ITEM_REACHED {seq : 3}
+  116.945 STATUSTEXT {severity : 6, text : Reached command #3, id : 0, chunk_seq : 0}
+  116.945 STATUSTEXT {severity : 6, text : Mission: 5 RTL, id : 0, chunk_seq : 0}
+  162.290 STATUSTEXT {severity : 6, text : SIM Hit ground at 0.501740 m/s, id : 0, chunk_seq : 0}
+  165.574 MISSION_ITEM_REACHED {seq : 5}
+  165.575 STATUSTEXT {severity : 6, text : Disarming motors, id : 0, chunk_seq : 0}

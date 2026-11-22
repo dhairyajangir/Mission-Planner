@@ -1,0 +1,161 @@
+    0.003 COMMAND_ACK {command : 511, result : 0, progress : 0, result_param2 : 0, target_system : 255, target_component : 0}
+    0.045 STATUSTEXT {severity : 6, text : Barometer 1 calibration complete, id : 0, chunk_seq : 0}
+    0.045 STATUSTEXT {severity : 6, text : Barometer 2 calibration complete, id : 0, chunk_seq : 0}
+    0.575 STATUSTEXT {severity : 6, text : ArduPilot Ready, id : 0, chunk_seq : 0}
+    0.869 STATUSTEXT {severity : 6, text : RC7: SaveWaypoint LOW, id : 0, chunk_seq : 0}
+    2.574 STATUSTEXT {severity : 6, text : EKF3 IMU0 initialised, id : 0, chunk_seq : 0}
+    2.574 STATUSTEXT {severity : 6, text : EKF3 IMU1 initialised, id : 0, chunk_seq : 0}
+    2.580 STATUSTEXT {severity : 6, text : AHRS: EKF3 active, id : 0, chunk_seq : 0}
+    3.925 STATUSTEXT {severity : 6, text : EKF3 IMU0 tilt alignment complete, id : 0, chunk_seq : 0}
+    3.926 STATUSTEXT {severity : 6, text : EKF3 IMU1 tilt alignment complete, id : 0, chunk_seq : 0}
+    4.019 STATUSTEXT {severity : 6, text : EKF3 IMU0 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+    4.019 STATUSTEXT {severity : 6, text : EKF3 IMU1 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+    7.934 STATUSTEXT {severity : 6, text : GPS 1: probing for u-blox at 230400 baud, id : 0, chunk_seq : 0}
+    7.954 STATUSTEXT {severity : 6, text : GPS 1: detected u-blox, id : 0, chunk_seq : 0}
+   18.147 STATUSTEXT {severity : 6, text : EKF3 IMU0 origin set, id : 0, chunk_seq : 0}
+   18.174 STATUSTEXT {severity : 6, text : Field Elevation Set: 584m, id : 0, chunk_seq : 0}
+   18.342 STATUSTEXT {severity : 6, text : EKF3 IMU1 origin set, id : 0, chunk_seq : 0}
+   39.748 STATUSTEXT {severity : 6, text : EKF3 IMU0 is using GPS, id : 0, chunk_seq : 0}
+   39.748 STATUSTEXT {severity : 6, text : EKF3 IMU1 is using GPS, id : 0, chunk_seq : 0}
+   45.019 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 1}
+   45.026 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 1}
+   45.032 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 1}
+   45.039 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 3, mission_type : 1}
+   45.046 MISSION_ACK {target_system : 255, target_component : 0, type : 0, mission_type : 1}
+   45.046 STATUSTEXT {severity : 7, text : Fence Indexed OK, id : 0, chunk_seq : 0}
+   45.052 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 2}
+   45.058 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 2}
+   45.064 MISSION_ACK {target_system : 255, target_component : 0, type : 0, mission_type : 2}
+   45.070 MISSION_COUNT {target_system : 255, target_component : 0, count : 4, mission_type : 1}
+   45.076 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491645691, z : 0.0, mission_type : 1}
+   45.083 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491658909, z : 0.0, mission_type : 1}
+   45.090 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491658909, z : 0.0, mission_type : 1}
+   45.095 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491645691, z : 0.0, mission_type : 1}
+   45.101 MISSION_COUNT {target_system : 255, target_component : 0, count : 2, mission_type : 2}
+   45.108 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353628568, y : 1491655274, z : 20.0, mission_type : 2}
+   45.114 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353635574, y : 1491649326, z : 25.0, mission_type : 2}
+   45.120 STATUSTEXT {severity : 6, text : ArduCopter V4.8.0-dev (15a10bb4), id : 0, chunk_seq : 0}
+   45.120 STATUSTEXT {severity : 6, text : D04cfea5c7cf4f1fb8b47f8b3e8289cf, id : 0, chunk_seq : 0}
+   45.120 STATUSTEXT {severity : 6, text : Frame: QUAD/PLUS, id : 0, chunk_seq : 0}
+   45.890 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 1}
+   45.896 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 1}
+   45.903 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 1}
+   45.908 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 3, mission_type : 1}
+   45.914 MISSION_ACK {target_system : 255, target_component : 0, type : 1, mission_type : 1}
+   45.915 STATUSTEXT {severity : 4, text : Bad lat or lon, id : 0, chunk_seq : 0}
+   45.916 STATUSTEXT {severity : 4, text : Fence validation failed, id : 0, chunk_seq : 0}
+   45.921 MISSION_COUNT {target_system : 255, target_component : 0, count : 4, mission_type : 1}
+   45.928 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491645691, z : 0.0, mission_type : 1}
+   45.933 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491658909, z : 0.0, mission_type : 1}
+   45.939 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491658909, z : 0.0, mission_type : 1}
+   45.945 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491645691, z : 0.0, mission_type : 1}
+   45.952 MISSION_COUNT {target_system : 255, target_component : 0, count : 2, mission_type : 2}
+   45.958 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353628568, y : 1491655274, z : 20.0, mission_type : 2}
+   45.964 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353635574, y : 1491649326, z : 25.0, mission_type : 2}
+   45.970 STATUSTEXT {severity : 6, text : ArduCopter V4.8.0-dev (15a10bb4), id : 0, chunk_seq : 0}
+   45.970 STATUSTEXT {severity : 6, text : D04cfea5c7cf4f1fb8b47f8b3e8289cf, id : 0, chunk_seq : 0}
+   45.970 STATUSTEXT {severity : 6, text : Frame: QUAD/PLUS, id : 0, chunk_seq : 0}
+   46.796 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 1}
+   46.802 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 1}
+   46.808 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 1}
+   46.815 MISSION_ACK {target_system : 255, target_component : 0, type : 1, mission_type : 1}
+   46.816 STATUSTEXT {severity : 6, text : Incorrect item count, id : 0, chunk_seq : 0}
+   46.816 STATUSTEXT {severity : 4, text : Fence validation failed, id : 0, chunk_seq : 0}
+   46.821 MISSION_COUNT {target_system : 255, target_component : 0, count : 4, mission_type : 1}
+   46.827 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491645691, z : 0.0, mission_type : 1}
+   46.833 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491658909, z : 0.0, mission_type : 1}
+   46.839 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491658909, z : 0.0, mission_type : 1}
+   46.845 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491645691, z : 0.0, mission_type : 1}
+   46.851 MISSION_COUNT {target_system : 255, target_component : 0, count : 2, mission_type : 2}
+   46.857 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353628568, y : 1491655274, z : 20.0, mission_type : 2}
+   46.863 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353635574, y : 1491649326, z : 25.0, mission_type : 2}
+   46.869 STATUSTEXT {severity : 6, text : ArduCopter V4.8.0-dev (15a10bb4), id : 0, chunk_seq : 0}
+   46.869 STATUSTEXT {severity : 6, text : D04cfea5c7cf4f1fb8b47f8b3e8289cf, id : 0, chunk_seq : 0}
+   46.870 STATUSTEXT {severity : 6, text : Frame: QUAD/PLUS, id : 0, chunk_seq : 0}
+   47.692 MISSION_ACK {target_system : 255, target_component : 0, type : 4, mission_type : 1}
+   47.693 STATUSTEXT {severity : 4, text : Only 70 items are supported, id : 0, chunk_seq : 0}
+   47.698 MISSION_COUNT {target_system : 255, target_component : 0, count : 4, mission_type : 1}
+   47.705 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491645691, z : 0.0, mission_type : 1}
+   47.711 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491658909, z : 0.0, mission_type : 1}
+   47.717 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491658909, z : 0.0, mission_type : 1}
+   47.724 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491645691, z : 0.0, mission_type : 1}
+   47.730 MISSION_COUNT {target_system : 255, target_component : 0, count : 2, mission_type : 2}
+   47.737 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353628568, y : 1491655274, z : 20.0, mission_type : 2}
+   47.743 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353635574, y : 1491649326, z : 25.0, mission_type : 2}
+   47.750 STATUSTEXT {severity : 6, text : ArduCopter V4.8.0-dev (15a10bb4), id : 0, chunk_seq : 0}
+   47.750 STATUSTEXT {severity : 6, text : D04cfea5c7cf4f1fb8b47f8b3e8289cf, id : 0, chunk_seq : 0}
+   47.750 STATUSTEXT {severity : 6, text : Frame: QUAD/PLUS, id : 0, chunk_seq : 0}
+   48.533 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 2}
+   48.540 MISSION_ACK {target_system : 255, target_component : 0, type : 10, mission_type : 2}
+   48.547 MISSION_COUNT {target_system : 255, target_component : 0, count : 4, mission_type : 1}
+   48.553 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491645691, z : 0.0, mission_type : 1}
+   48.560 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491658909, z : 0.0, mission_type : 1}
+   48.567 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491658909, z : 0.0, mission_type : 1}
+   48.574 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491645691, z : 0.0, mission_type : 1}
+   48.580 MISSION_COUNT {target_system : 255, target_component : 0, count : 1, mission_type : 2}
+   48.587 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353628568, y : 1491655274, z : 20.0, mission_type : 2}
+   48.594 STATUSTEXT {severity : 6, text : ArduCopter V4.8.0-dev (15a10bb4), id : 0, chunk_seq : 0}
+   48.594 STATUSTEXT {severity : 6, text : D04cfea5c7cf4f1fb8b47f8b3e8289cf, id : 0, chunk_seq : 0}
+   48.594 STATUSTEXT {severity : 6, text : Frame: QUAD/PLUS, id : 0, chunk_seq : 0}
+   49.395 MISSION_ACK {target_system : 255, target_component : 0, type : 4, mission_type : 2}
+   49.396 STATUSTEXT {severity : 4, text : Only 46 items are supported, id : 0, chunk_seq : 0}
+   49.401 MISSION_COUNT {target_system : 255, target_component : 0, count : 4, mission_type : 1}
+   49.408 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491645691, z : 0.0, mission_type : 1}
+   49.415 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491658909, z : 0.0, mission_type : 1}
+   49.421 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491658909, z : 0.0, mission_type : 1}
+   49.428 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491645691, z : 0.0, mission_type : 1}
+   49.435 MISSION_COUNT {target_system : 255, target_component : 0, count : 1, mission_type : 2}
+   49.441 MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353628568, y : 1491655274, z : 20.0, mission_type : 2}
+   49.448 STATUSTEXT {severity : 6, text : ArduCopter V4.8.0-dev (15a10bb4), id : 0, chunk_seq : 0}
+   49.448 STATUSTEXT {severity : 6, text : D04cfea5c7cf4f1fb8b47f8b3e8289cf, id : 0, chunk_seq : 0}
+   49.449 STATUSTEXT {severity : 6, text : Frame: QUAD/PLUS, id : 0, chunk_seq : 0}
+  112.176 COMMAND_ACK {command : 511, result : 0, progress : 0, result_param2 : 0, target_system : 255, target_component : 0}
+  113.074 STATUSTEXT {severity : 6, text : Barometer 1 calibration complete, id : 0, chunk_seq : 0}
+  113.074 STATUSTEXT {severity : 6, text : Barometer 2 calibration complete, id : 0, chunk_seq : 0}
+  113.603 STATUSTEXT {severity : 6, text : ArduPilot Ready, id : 0, chunk_seq : 0}
+  113.898 STATUSTEXT {severity : 6, text : RC7: SaveWaypoint LOW, id : 0, chunk_seq : 0}
+  115.603 STATUSTEXT {severity : 6, text : EKF3 IMU0 initialised, id : 0, chunk_seq : 0}
+  115.603 STATUSTEXT {severity : 6, text : EKF3 IMU1 initialised, id : 0, chunk_seq : 0}
+  115.603 STATUSTEXT {severity : 6, text : AHRS: EKF3 active, id : 0, chunk_seq : 0}
+  116.948 STATUSTEXT {severity : 6, text : EKF3 IMU0 tilt alignment complete, id : 0, chunk_seq : 0}
+  116.948 STATUSTEXT {severity : 6, text : EKF3 IMU1 tilt alignment complete, id : 0, chunk_seq : 0}
+  117.048 STATUSTEXT {severity : 6, text : EKF3 IMU0 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+  117.048 STATUSTEXT {severity : 6, text : EKF3 IMU1 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+  120.958 STATUSTEXT {severity : 6, text : GPS 1: probing for u-blox at 230400 baud, id : 0, chunk_seq : 0}
+  120.976 STATUSTEXT {severity : 6, text : GPS 1: detected u-blox, id : 0, chunk_seq : 0}
+  131.176 STATUSTEXT {severity : 6, text : EKF3 IMU0 origin set, id : 0, chunk_seq : 0}
+  131.199 STATUSTEXT {severity : 6, text : Field Elevation Set: 584m, id : 0, chunk_seq : 0}
+  131.363 STATUSTEXT {severity : 6, text : EKF3 IMU1 origin set, id : 0, chunk_seq : 0}
+  152.774 STATUSTEXT {severity : 6, text : EKF3 IMU0 is using GPS, id : 0, chunk_seq : 0}
+  152.775 STATUSTEXT {severity : 6, text : EKF3 IMU1 is using GPS, id : 0, chunk_seq : 0}
+  157.195 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 1}
+  157.201 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 1}
+  157.207 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 1}
+  157.213 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 3, mission_type : 1}
+  157.219 MISSION_ACK {target_system : 255, target_component : 0, type : 0, mission_type : 1}
+  157.219 STATUSTEXT {severity : 7, text : Fence Indexed OK, id : 0, chunk_seq : 0}
+  219.309 COMMAND_ACK {command : 511, result : 0, progress : 0, result_param2 : 0, target_system : 255, target_component : 0}
+  220.185 STATUSTEXT {severity : 6, text : Barometer 1 calibration complete, id : 0, chunk_seq : 0}
+  220.185 STATUSTEXT {severity : 6, text : Barometer 2 calibration complete, id : 0, chunk_seq : 0}
+  220.712 STATUSTEXT {severity : 6, text : ArduPilot Ready, id : 0, chunk_seq : 0}
+  221.008 STATUSTEXT {severity : 6, text : RC7: SaveWaypoint LOW, id : 0, chunk_seq : 0}
+  222.711 STATUSTEXT {severity : 6, text : EKF3 IMU0 initialised, id : 0, chunk_seq : 0}
+  222.711 STATUSTEXT {severity : 6, text : EKF3 IMU1 initialised, id : 0, chunk_seq : 0}
+  222.711 STATUSTEXT {severity : 6, text : AHRS: EKF3 active, id : 0, chunk_seq : 0}
+  224.062 STATUSTEXT {severity : 6, text : EKF3 IMU0 tilt alignment complete, id : 0, chunk_seq : 0}
+  224.062 STATUSTEXT {severity : 6, text : EKF3 IMU1 tilt alignment complete, id : 0, chunk_seq : 0}
+  224.156 STATUSTEXT {severity : 6, text : EKF3 IMU0 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+  224.157 STATUSTEXT {severity : 6, text : EKF3 IMU1 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+  228.070 STATUSTEXT {severity : 6, text : GPS 1: probing for u-blox at 230400 baud, id : 0, chunk_seq : 0}
+  228.088 STATUSTEXT {severity : 6, text : GPS 1: detected u-blox, id : 0, chunk_seq : 0}
+  238.285 STATUSTEXT {severity : 6, text : EKF3 IMU0 origin set, id : 0, chunk_seq : 0}
+  238.310 STATUSTEXT {severity : 6, text : Field Elevation Set: 584m, id : 0, chunk_seq : 0}
+  238.474 STATUSTEXT {severity : 6, text : EKF3 IMU1 origin set, id : 0, chunk_seq : 0}
+  259.880 STATUSTEXT {severity : 6, text : EKF3 IMU0 is using GPS, id : 0, chunk_seq : 0}
+  259.929 STATUSTEXT {severity : 6, text : EKF3 IMU1 is using GPS, id : 0, chunk_seq : 0}
+  264.309 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 1}
+  264.316 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 1}
+  264.322 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 1}
+  264.329 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 3, mission_type : 1}
+  264.336 MISSION_ACK {target_system : 255, target_component : 0, type : 0, mission_type : 1}
+   50.212 MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 2}

@@ -1,0 +1,11 @@
+simulator: /home/think/ap-snapshot/build/sitl/bin/arduplane -w --model plane -I 12 -s 1 --home -35.363261,149.16523,584.0,0 (cwd /home/think/cg-fault-I12)
+simulator pid 98
+== baseline mission (takeoff, two waypoints, LAND)
+FAIL baseline uploaded
+== item 2 with unknown command 9999 (passes the prototype check)
+     upload -> returned 13
+OK   vehicle refused the mission with command 9999 (ack not 0)   [('ok', 13)]
+FAIL plane-bad-item finished without an exception   [TimeoutError('mission download incomplete (0 of None items)')]
+simulator still running at the end: True (exit code None)
+
+RESULT 2 checks failed: baseline uploaded; plane-bad-item finished without an exception

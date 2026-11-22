@@ -1,0 +1,33 @@
+simulator: /home/think/ap-snapshot/build/sitl/bin/arducopter -w --model + -I 11 -s 1 --home -35.363261,149.16523,584.0,0 (cwd /home/think/cg-fault-I11)
+simulator pid 146
+== upload with the link cut after MISSION_ITEM_INT 2 is sent
+     mission.upload (5 items) -> raised OSError(9, 'Bad file descriptor')
+OK   the prototype did not report success for the cut upload   [OSError(9, 'Bad file descriptor')]
+     reconnected 1.0 s after the cut
+     mission.download right after reconnect -> raised TimeoutError('mission download incomplete (0 of None items)')
+     mission.upload again -> returned 0
+OK   re-upload after reconnect accepted (ack 0)   [0]
+OK   vehicle mission equals the uploaded one   [[]]
+== fly the re-uploaded mission
+OK   armed   [armed (ack result 0)]
+OK   AUTO accepted   [AUTO active]
+     mission start: mission start accepted (ack result 0)
+     t=  0.7 s heartbeat: ARMED, mode AUTO
+     t=  5.4 s item 1 reached at -35.363261, 149.165230, 15.0 m
+     t=  5.4 s vehicle: Mission: 2 WP
+     t= 18.5 s item 2 reached at -35.362566, 149.165242, 15.0 m
+     t= 18.5 s vehicle: Reached command #2
+     t= 18.5 s vehicle: Mission: 3 WP
+     t= 31.5 s item 3 reached at -35.362561, 149.166141, 15.0 m
+     t= 31.5 s vehicle: Reached command #3
+     t= 31.5 s vehicle: Mission: 4 RTL
+     t= 81.0 s vehicle: SIM Hit ground at 0.497805 m/s
+     t= 83.1 s item 4 reached at -35.363261, 149.165230, -0.0 m
+     t= 83.1 s vehicle: Disarming motors
+     t= 83.7 s heartbeat: DISARMED, mode AUTO
+     last position -35.363261, 149.165230, -0.0 m up, 0.0 m from home
+OK   items 1 to 4 reached in order   [[1, 2, 3, 4]]
+OK   vehicle disarmed by itself
+simulator still running at the end: True (exit code None)
+
+RESULT all checks passed

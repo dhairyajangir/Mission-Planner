@@ -1,0 +1,249 @@
+  0.050 RX STATUSTEXT {severity : 6, text : Barometer 1 calibration complete, id : 0, chunk_seq : 0}
+  0.050 RX STATUSTEXT {severity : 6, text : Barometer 2 calibration complete, id : 0, chunk_seq : 0}
+  0.583 RX STATUSTEXT {severity : 6, text : ArduPilot Ready, id : 0, chunk_seq : 0}
+  0.874 RX STATUSTEXT {severity : 6, text : RC7: SaveWaypoint LOW, id : 0, chunk_seq : 0}
+  2.578 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 initialised, id : 0, chunk_seq : 0}
+  2.579 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 initialised, id : 0, chunk_seq : 0}
+  2.585 RX STATUSTEXT {severity : 6, text : AHRS: EKF3 active, id : 0, chunk_seq : 0}
+  3.930 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 tilt alignment complete, id : 0, chunk_seq : 0}
+  3.930 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 tilt alignment complete, id : 0, chunk_seq : 0}
+  4.024 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+  4.024 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+  7.939 RX STATUSTEXT {severity : 6, text : GPS 1: probing for u-blox at 230400 baud, id : 0, chunk_seq : 0}
+  7.959 RX STATUSTEXT {severity : 6, text : GPS 1: detected u-blox, id : 0, chunk_seq : 0}
+ 18.152 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 origin set, id : 0, chunk_seq : 0}
+ 18.179 RX STATUSTEXT {severity : 6, text : Field Elevation Set: 584m, id : 0, chunk_seq : 0}
+ 18.347 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 origin set, id : 0, chunk_seq : 0}
+ 39.753 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 is using GPS, id : 0, chunk_seq : 0}
+ 39.754 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 is using GPS, id : 0, chunk_seq : 0}
+ 45.018 TX mission_count_send(1, 0, 4, 1)
+ 45.024 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 1}
+ 45.024 TX mission_item_int_send(1, 0, 0, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353627220, 1491645691, 0.0, 1)
+ 45.030 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 1}
+ 45.030 TX mission_item_int_send(1, 0, 1, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353627220, 1491658909, 0.0, 1)
+ 45.037 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 1}
+ 45.037 TX mission_item_int_send(1, 0, 2, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353638000, 1491658909, 0.0, 1)
+ 45.044 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 3, mission_type : 1}
+ 45.044 TX mission_item_int_send(1, 0, 3, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353638000, 1491645691, 0.0, 1)
+ 45.050 RX MISSION_ACK {target_system : 255, target_component : 0, type : 0, mission_type : 1}
+ 45.051 TX mission_count_send(1, 0, 2, 2)
+ 45.057 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 2}
+ 45.057 TX mission_item_int_send(1, 0, 0, 3, 5100, 0, 0, 0.0, 0.0, 0.0, 0.0, -353628568, 1491655274, 20.0, 2)
+ 45.063 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 2}
+ 45.063 TX mission_item_int_send(1, 0, 1, 3, 5100, 0, 0, 0.0, 0.0, 0.0, 0.0, -353635574, 1491649326, 25.0, 2)
+ 45.070 RX MISSION_ACK {target_system : 255, target_component : 0, type : 0, mission_type : 2}
+ 45.070 --- prototype check: fence vertex latitude NaN
+ 45.070 --- prototype check: fence vertex latitude 91
+ 45.070 --- prototype check: rally altitude infinity
+ 45.070 --- prototype check: rally longitude 181
+ 45.070 TX mission_request_list_send(1, 0, 1)
+ 45.075 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 4, mission_type : 1}
+ 45.075 TX mission_request_int_send(1, 0, 0, 1)
+ 45.081 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491645691, z : 0.0, mission_type : 1}
+ 45.081 TX mission_request_int_send(1, 0, 1, 1)
+ 45.088 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491658909, z : 0.0, mission_type : 1}
+ 45.088 TX mission_request_int_send(1, 0, 2, 1)
+ 45.094 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491658909, z : 0.0, mission_type : 1}
+ 45.094 TX mission_request_int_send(1, 0, 3, 1)
+ 45.100 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491645691, z : 0.0, mission_type : 1}
+ 45.100 TX mission_ack_send(1, 0, 0, 1)
+ 45.100 TX mission_request_list_send(1, 0, 2)
+ 45.106 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 2, mission_type : 2}
+ 45.106 TX mission_request_int_send(1, 0, 0, 2)
+ 45.113 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353628568, y : 1491655274, z : 20.0, mission_type : 2}
+ 45.113 TX mission_request_int_send(1, 0, 1, 2)
+ 45.118 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353635574, y : 1491649326, z : 25.0, mission_type : 2}
+ 45.118 TX mission_ack_send(1, 0, 0, 2)
+ 45.894 --- bypassed: fence vertex latitude 95
+ 45.894 TX mission_count_send(1, 0, 4, 1)
+ 45.895 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 1}
+ 45.895 TX mission_item_int_send(1, 0, 0, 0, 5001, 0, 0, 4.0, 0, 0, 0, 950000000, 1491652300, 0, 1)
+ 45.901 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 1}
+ 45.901 TX mission_item_int_send(1, 0, 1, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353627220, 1491658909, 0.0, 1)
+ 45.907 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 1}
+ 45.907 TX mission_item_int_send(1, 0, 2, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353638000, 1491658909, 0.0, 1)
+ 45.913 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 3, mission_type : 1}
+ 45.913 TX mission_item_int_send(1, 0, 3, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353638000, 1491645691, 0.0, 1)
+ 45.919 RX MISSION_ACK {target_system : 255, target_component : 0, type : 1, mission_type : 1}
+ 45.919 TX mission_request_list_send(1, 0, 1)
+ 45.926 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 4, mission_type : 1}
+ 45.926 TX mission_request_int_send(1, 0, 0, 1)
+ 45.932 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491645691, z : 0.0, mission_type : 1}
+ 45.932 TX mission_request_int_send(1, 0, 1, 1)
+ 45.938 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491658909, z : 0.0, mission_type : 1}
+ 45.938 TX mission_request_int_send(1, 0, 2, 1)
+ 45.944 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491658909, z : 0.0, mission_type : 1}
+ 45.944 TX mission_request_int_send(1, 0, 3, 1)
+ 45.950 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491645691, z : 0.0, mission_type : 1}
+ 45.950 TX mission_ack_send(1, 0, 0, 1)
+ 45.950 TX mission_request_list_send(1, 0, 2)
+ 45.956 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 2, mission_type : 2}
+ 45.957 TX mission_request_int_send(1, 0, 0, 2)
+ 45.962 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353628568, y : 1491655274, z : 20.0, mission_type : 2}
+ 45.962 TX mission_request_int_send(1, 0, 1, 2)
+ 45.968 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353635574, y : 1491649326, z : 25.0, mission_type : 2}
+ 45.968 TX mission_ack_send(1, 0, 0, 2)
+ 46.797 --- bypassed: fence vertex count says 4 but 3 vertices sent
+ 46.797 TX mission_count_send(1, 0, 3, 1)
+ 46.800 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 1}
+ 46.800 TX mission_item_int_send(1, 0, 0, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353627220, 1491645691, 0.0, 1)
+ 46.806 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 1}
+ 46.806 TX mission_item_int_send(1, 0, 1, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353627220, 1491658909, 0.0, 1)
+ 46.813 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 1}
+ 46.813 TX mission_item_int_send(1, 0, 2, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353638000, 1491658909, 0.0, 1)
+ 46.820 RX MISSION_ACK {target_system : 255, target_component : 0, type : 1, mission_type : 1}
+ 46.820 TX mission_request_list_send(1, 0, 1)
+ 46.826 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 4, mission_type : 1}
+ 46.826 TX mission_request_int_send(1, 0, 0, 1)
+ 46.832 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491645691, z : 0.0, mission_type : 1}
+ 46.832 TX mission_request_int_send(1, 0, 1, 1)
+ 46.838 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491658909, z : 0.0, mission_type : 1}
+ 46.838 TX mission_request_int_send(1, 0, 2, 1)
+ 46.844 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491658909, z : 0.0, mission_type : 1}
+ 46.844 TX mission_request_int_send(1, 0, 3, 1)
+ 46.850 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491645691, z : 0.0, mission_type : 1}
+ 46.850 TX mission_ack_send(1, 0, 0, 1)
+ 46.850 TX mission_request_list_send(1, 0, 2)
+ 46.855 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 2, mission_type : 2}
+ 46.856 TX mission_request_int_send(1, 0, 0, 2)
+ 46.862 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353628568, y : 1491655274, z : 20.0, mission_type : 2}
+ 46.862 TX mission_request_int_send(1, 0, 1, 2)
+ 46.868 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353635574, y : 1491649326, z : 25.0, mission_type : 2}
+ 46.868 TX mission_ack_send(1, 0, 0, 2)
+ 47.690 --- bypassed: fence polygon of 500 vertices
+ 47.690 TX mission_count_send(1, 0, 500, 1)
+ 47.697 RX MISSION_ACK {target_system : 255, target_component : 0, type : 4, mission_type : 1}
+ 47.697 TX mission_request_list_send(1, 0, 1)
+ 47.703 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 4, mission_type : 1}
+ 47.703 TX mission_request_int_send(1, 0, 0, 1)
+ 47.710 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491645691, z : 0.0, mission_type : 1}
+ 47.710 TX mission_request_int_send(1, 0, 1, 1)
+ 47.716 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491658909, z : 0.0, mission_type : 1}
+ 47.716 TX mission_request_int_send(1, 0, 2, 1)
+ 47.722 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491658909, z : 0.0, mission_type : 1}
+ 47.722 TX mission_request_int_send(1, 0, 3, 1)
+ 47.729 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491645691, z : 0.0, mission_type : 1}
+ 47.729 TX mission_ack_send(1, 0, 0, 1)
+ 47.729 TX mission_request_list_send(1, 0, 2)
+ 47.735 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 2, mission_type : 2}
+ 47.735 TX mission_request_int_send(1, 0, 0, 2)
+ 47.741 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353628568, y : 1491655274, z : 20.0, mission_type : 2}
+ 47.741 TX mission_request_int_send(1, 0, 1, 2)
+ 47.748 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353635574, y : 1491649326, z : 25.0, mission_type : 2}
+ 47.748 TX mission_ack_send(1, 0, 0, 2)
+ 48.531 --- bypassed: rally point latitude 95
+ 48.531 TX mission_count_send(1, 0, 1, 2)
+ 48.538 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 2}
+ 48.538 TX mission_item_int_send(1, 0, 0, 3, 5100, 0, 0, 0, 0, 0, 0, 950000000, 1491652300, 20.0, 2)
+ 48.545 RX MISSION_ACK {target_system : 255, target_component : 0, type : 10, mission_type : 2}
+ 48.545 TX mission_request_list_send(1, 0, 1)
+ 48.551 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 4, mission_type : 1}
+ 48.551 TX mission_request_int_send(1, 0, 0, 1)
+ 48.558 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491645691, z : 0.0, mission_type : 1}
+ 48.558 TX mission_request_int_send(1, 0, 1, 1)
+ 48.565 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491658909, z : 0.0, mission_type : 1}
+ 48.565 TX mission_request_int_send(1, 0, 2, 1)
+ 48.571 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491658909, z : 0.0, mission_type : 1}
+ 48.571 TX mission_request_int_send(1, 0, 3, 1)
+ 48.579 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491645691, z : 0.0, mission_type : 1}
+ 48.579 TX mission_ack_send(1, 0, 0, 1)
+ 48.579 TX mission_request_list_send(1, 0, 2)
+ 48.585 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 1, mission_type : 2}
+ 48.585 TX mission_request_int_send(1, 0, 0, 2)
+ 48.591 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353628568, y : 1491655274, z : 20.0, mission_type : 2}
+ 48.592 TX mission_ack_send(1, 0, 0, 2)
+ 49.395 --- bypassed: 300 rally points
+ 49.395 TX mission_count_send(1, 0, 300, 2)
+ 49.400 RX MISSION_ACK {target_system : 255, target_component : 0, type : 4, mission_type : 2}
+ 49.400 TX mission_request_list_send(1, 0, 1)
+ 49.406 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 4, mission_type : 1}
+ 49.406 TX mission_request_int_send(1, 0, 0, 1)
+ 49.413 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491645691, z : 0.0, mission_type : 1}
+ 49.413 TX mission_request_int_send(1, 0, 1, 1)
+ 49.419 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353627220, y : 1491658909, z : 0.0, mission_type : 1}
+ 49.419 TX mission_request_int_send(1, 0, 2, 1)
+ 49.426 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491658909, z : 0.0, mission_type : 1}
+ 49.426 TX mission_request_int_send(1, 0, 3, 1)
+ 49.433 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 0, command : 5001, current : 0, autocontinue : 0, param1 : 4.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353638000, y : 1491645691, z : 0.0, mission_type : 1}
+ 49.433 TX mission_ack_send(1, 0, 0, 1)
+ 49.433 TX mission_request_list_send(1, 0, 2)
+ 49.439 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 1, mission_type : 2}
+ 49.439 TX mission_request_int_send(1, 0, 0, 2)
+ 49.446 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 3, command : 5100, current : 0, autocontinue : 0, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353628568, y : 1491655274, z : 20.0, mission_type : 2}
+ 49.446 TX mission_ack_send(1, 0, 0, 2)
+ 50.210 --- bypassed: rally point altitude NaN
+ 50.210 TX mission_count_send(1, 0, 1, 2)
+ 50.217 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 2}
+ 50.217 TX mission_item_int_send(1, 0, 0, 3, 5100, 0, 0, 0, 0, 0, 0, -353632610, 1491652300, nan, 2)
+  0.901 RX STATUSTEXT {severity : 6, text : Barometer 1 calibration complete, id : 0, chunk_seq : 0}
+  0.901 RX STATUSTEXT {severity : 6, text : Barometer 2 calibration complete, id : 0, chunk_seq : 0}
+  1.430 RX STATUSTEXT {severity : 6, text : ArduPilot Ready, id : 0, chunk_seq : 0}
+  1.725 RX STATUSTEXT {severity : 6, text : RC7: SaveWaypoint LOW, id : 0, chunk_seq : 0}
+  3.429 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 initialised, id : 0, chunk_seq : 0}
+  3.429 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 initialised, id : 0, chunk_seq : 0}
+  3.429 RX STATUSTEXT {severity : 6, text : AHRS: EKF3 active, id : 0, chunk_seq : 0}
+  4.774 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 tilt alignment complete, id : 0, chunk_seq : 0}
+  4.774 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 tilt alignment complete, id : 0, chunk_seq : 0}
+  4.874 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+  4.874 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+  8.784 RX STATUSTEXT {severity : 6, text : GPS 1: probing for u-blox at 230400 baud, id : 0, chunk_seq : 0}
+  8.803 RX STATUSTEXT {severity : 6, text : GPS 1: detected u-blox, id : 0, chunk_seq : 0}
+ 19.002 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 origin set, id : 0, chunk_seq : 0}
+ 19.026 RX STATUSTEXT {severity : 6, text : Field Elevation Set: 584m, id : 0, chunk_seq : 0}
+ 19.190 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 origin set, id : 0, chunk_seq : 0}
+ 40.601 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 is using GPS, id : 0, chunk_seq : 0}
+ 40.602 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 is using GPS, id : 0, chunk_seq : 0}
+ 45.016 TX mission_count_send(1, 0, 4, 1)
+ 45.022 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 1}
+ 45.022 TX mission_item_int_send(1, 0, 0, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353627220, 1491645691, 0.0, 1)
+ 45.028 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 1}
+ 45.028 TX mission_item_int_send(1, 0, 1, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353627220, 1491658909, 0.0, 1)
+ 45.033 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 1}
+ 45.033 TX mission_item_int_send(1, 0, 2, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353638000, 1491658909, 0.0, 1)
+ 45.039 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 3, mission_type : 1}
+ 45.039 TX mission_item_int_send(1, 0, 3, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353638000, 1491645691, 0.0, 1)
+ 45.045 RX MISSION_ACK {target_system : 255, target_component : 0, type : 0, mission_type : 1}
+ 45.045 TX mission_count_send(1, 0, 2, 2)
+ 45.051 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 2}
+ 45.051 TX mission_item_int_send(1, 0, 0, 3, 5100, 0, 0, 0.0, 0.0, 0.0, 0.0, -353628568, 1491655274, 20.0, 2)
+ 45.057 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 2}
+ 45.057 TX mission_item_int_send(1, 0, 1, 3, 5100, 0, 0, 0.0, 0.0, 0.0, 0.0, -353635574, 1491649326, 25.0, 2)
+ 45.062 RX MISSION_ACK {target_system : 255, target_component : 0, type : 0, mission_type : 2}
+ 45.063 --- bypassed: fence vertex count param1 NaN
+ 45.063 TX mission_count_send(1, 0, 4, 1)
+ 45.068 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 1}
+ 45.069 TX mission_item_int_send(1, 0, 0, 0, 5001, 0, 0, nan, 0.0, 0.0, 0.0, -353627220, 1491645691, 0.0, 1)
+  0.896 RX STATUSTEXT {severity : 6, text : Barometer 1 calibration complete, id : 0, chunk_seq : 0}
+  0.896 RX STATUSTEXT {severity : 6, text : Barometer 2 calibration complete, id : 0, chunk_seq : 0}
+  1.424 RX STATUSTEXT {severity : 6, text : ArduPilot Ready, id : 0, chunk_seq : 0}
+  1.719 RX STATUSTEXT {severity : 6, text : RC7: SaveWaypoint LOW, id : 0, chunk_seq : 0}
+  3.423 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 initialised, id : 0, chunk_seq : 0}
+  3.423 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 initialised, id : 0, chunk_seq : 0}
+  3.423 RX STATUSTEXT {severity : 6, text : AHRS: EKF3 active, id : 0, chunk_seq : 0}
+  4.774 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 tilt alignment complete, id : 0, chunk_seq : 0}
+  4.774 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 tilt alignment complete, id : 0, chunk_seq : 0}
+  4.868 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+  4.868 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+  8.782 RX STATUSTEXT {severity : 6, text : GPS 1: probing for u-blox at 230400 baud, id : 0, chunk_seq : 0}
+  8.800 RX STATUSTEXT {severity : 6, text : GPS 1: detected u-blox, id : 0, chunk_seq : 0}
+ 18.996 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 origin set, id : 0, chunk_seq : 0}
+ 19.021 RX STATUSTEXT {severity : 6, text : Field Elevation Set: 584m, id : 0, chunk_seq : 0}
+ 19.185 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 origin set, id : 0, chunk_seq : 0}
+ 40.640 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 is using GPS, id : 0, chunk_seq : 0}
+ 40.640 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 is using GPS, id : 0, chunk_seq : 0}
+ 45.014 TX mission_count_send(1, 0, 4, 1)
+ 45.020 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 1}
+ 45.020 TX mission_item_int_send(1, 0, 0, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353627220, 1491645691, 0.0, 1)
+ 45.027 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 1}
+ 45.027 TX mission_item_int_send(1, 0, 1, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353627220, 1491658909, 0.0, 1)
+ 45.034 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 1}
+ 45.034 TX mission_item_int_send(1, 0, 2, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353638000, 1491658909, 0.0, 1)
+ 45.040 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 3, mission_type : 1}
+ 45.040 TX mission_item_int_send(1, 0, 3, 0, 5001, 0, 0, 4.0, 0.0, 0.0, 0.0, -353638000, 1491645691, 0.0, 1)
+ 45.047 RX MISSION_ACK {target_system : 255, target_component : 0, type : 0, mission_type : 1}
+ 45.047 TX mission_count_send(1, 0, 2, 2)
+ 45.053 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 2}
+ 45.053 TX mission_item_int_send(1, 0, 0, 3, 5100, 0, 0, 0.0, 0.0, 0.0, 0.0, -353628568, 1491655274, 20.0, 2)
+ 45.060 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 2}
+ 45.060 TX mission_item_int_send(1, 0, 1, 3, 5100, 0, 0, 0.0, 0.0, 0.0, 0.0, -353635574, 1491649326, 25.0, 2)
+ 45.067 RX MISSION_ACK {target_system : 255, target_component : 0, type : 0, mission_type : 2}

@@ -1,0 +1,66 @@
+ 45.002 --- upload, all MISSION_ACK dropped
+ 45.002 TX mission_count_send(1, 0, 5, 0)
+ 45.362 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 0}
+ 45.363 TX mission_item_int_send(1, 0, 0, 0, 16, 0, 1, 0.0, 0.0, 0.0, 0.0, -353632610, 1491652300, 584.0, 0)
+ 45.370 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 0}
+ 45.370 TX mission_item_int_send(1, 0, 1, 3, 22, 1, 1, 0.0, 0.0, 0.0, 0.0, 0, 0, 15, 0)
+ 45.376 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 0}
+ 45.376 TX mission_item_int_send(1, 0, 2, 3, 16, 0, 1, 0.0, 0.0, 0.0, 0.0, -353625603, 1491652300, 15, 0)
+ 45.383 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 3, mission_type : 0}
+ 45.383 TX mission_item_int_send(1, 0, 3, 3, 16, 0, 1, 0.0, 0.0, 0.0, 0.0, -353625603, 1491661333, 15, 0)
+ 45.390 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 4, mission_type : 0}
+ 45.390 TX mission_item_int_send(1, 0, 4, 3, 20, 0, 1, 0.0, 0.0, 0.0, 0.0, 0, 0, 0.0, 0)
+ 45.391 RX DROPPED MISSION_ACK {target_system : 255, target_component : 0, type : 0, mission_type : 0}
+ 75.731 TX mission_request_list_send(1, 0, 0)
+ 75.738 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 5, mission_type : 0}
+ 75.738 TX mission_request_int_send(1, 0, 0, 0)
+ 75.744 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353632610, y : 1491652299, z : 584.0899658203125, mission_type : 0}
+ 75.745 TX mission_request_int_send(1, 0, 1, 0)
+ 75.751 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 3, command : 22, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : 0, y : 0, z : 15.0, mission_type : 0}
+ 75.751 TX mission_request_int_send(1, 0, 2, 0)
+ 75.759 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 3, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353625603, y : 1491652300, z : 15.0, mission_type : 0}
+ 75.759 TX mission_request_int_send(1, 0, 3, 0)
+ 75.765 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 3, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353625603, y : 1491661333, z : 15.0, mission_type : 0}
+ 75.765 TX mission_request_int_send(1, 0, 4, 0)
+ 75.772 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 4, frame : 0, command : 20, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : 0, y : 0, z : 0.0, mission_type : 0}
+ 75.772 TX mission_ack_send(1, 0, 0, 0)
+ 75.773 --- download, first item 2 reply dropped
+ 75.773 TX mission_request_list_send(1, 0, 0)
+ 75.779 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 5, mission_type : 0}
+ 75.779 TX mission_request_int_send(1, 0, 0, 0)
+ 75.787 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353632610, y : 1491652299, z : 584.0899658203125, mission_type : 0}
+ 75.787 TX mission_request_int_send(1, 0, 1, 0)
+ 75.792 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 3, command : 22, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : 0, y : 0, z : 15.0, mission_type : 0}
+ 75.792 TX mission_request_int_send(1, 0, 2, 0)
+ 75.799 RX DROPPED MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 3, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353625603, y : 1491652300, z : 15.0, mission_type : 0}
+ 75.799 TX mission_request_int_send(1, 0, 2, 0)
+ 75.805 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 3, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353625603, y : 1491652300, z : 15.0, mission_type : 0}
+ 75.805 TX mission_request_int_send(1, 0, 3, 0)
+ 75.812 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 3, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353625603, y : 1491661333, z : 15.0, mission_type : 0}
+ 75.812 TX mission_request_int_send(1, 0, 4, 0)
+ 75.819 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 4, frame : 0, command : 20, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : 0, y : 0, z : 0.0, mission_type : 0}
+ 75.819 TX mission_ack_send(1, 0, 0, 0)
+ 75.819 --- download, cut after request 2
+ 75.819 TX mission_request_list_send(1, 0, 0)
+ 75.825 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 5, mission_type : 0}
+ 75.825 TX mission_request_int_send(1, 0, 0, 0)
+ 75.832 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353632610, y : 1491652299, z : 584.0899658203125, mission_type : 0}
+ 75.832 TX mission_request_int_send(1, 0, 1, 0)
+ 75.844 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 3, command : 22, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : 0, y : 0, z : 15.0, mission_type : 0}
+ 75.844 TX mission_request_int_send(1, 0, 2, 0)
+ 75.844 LINK CUT: ground side closes the TCP socket
+  0.001 RECONNECTED
+  0.001 --- download after reconnect
+  0.001 TX mission_request_list_send(1, 0, 0)
+  0.006 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 5, mission_type : 0}
+  0.006 TX mission_request_int_send(1, 0, 0, 0)
+  0.012 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353632610, y : 1491652299, z : 584.0899658203125, mission_type : 0}
+  0.012 TX mission_request_int_send(1, 0, 1, 0)
+  0.019 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 3, command : 22, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : 0, y : 0, z : 15.0, mission_type : 0}
+  0.019 TX mission_request_int_send(1, 0, 2, 0)
+  0.026 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 3, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353625603, y : 1491652300, z : 15.0, mission_type : 0}
+  0.026 TX mission_request_int_send(1, 0, 3, 0)
+  0.032 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 3, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353625603, y : 1491661333, z : 15.0, mission_type : 0}
+  0.032 TX mission_request_int_send(1, 0, 4, 0)
+  0.039 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 4, frame : 0, command : 20, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : 0, y : 0, z : 0.0, mission_type : 0}
+  0.039 TX mission_ack_send(1, 0, 0, 0)

@@ -1,0 +1,156 @@
+  0.455 RX STATUSTEXT {severity : 6, text : Barometer 1 calibration complete, id : 0, chunk_seq : 0}
+  0.494 RX STATUSTEXT {severity : 6, text : Barometer 2 calibration complete, id : 0, chunk_seq : 0}
+  0.495 RX STATUSTEXT {severity : 6, text : Airspeed 1 calibration started, id : 0, chunk_seq : 0}
+  0.495 RX STATUSTEXT {severity : 6, text : ArduPilot Ready, id : 0, chunk_seq : 0}
+  0.496 RX STATUSTEXT {severity : 4, text : Throttle failsafe off, id : 0, chunk_seq : 0}
+  0.751 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+  1.750 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+  2.127 RX STATUSTEXT {severity : 6, text : Airspeed 1 calibrated, id : 0, chunk_seq : 0}
+  2.748 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+  3.744 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+  4.745 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+  5.750 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+  6.752 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+  7.751 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+  7.767 RX STATUSTEXT {severity : 6, text : GPS 1: probing for u-blox at 230400 baud, id : 0, chunk_seq : 0}
+  7.786 RX STATUSTEXT {severity : 6, text : GPS 1: detected u-blox, id : 0, chunk_seq : 0}
+  8.230 RX STATUSTEXT {severity : 6, text : EKF2 IMU0 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+  8.230 RX STATUSTEXT {severity : 6, text : EKF2 IMU1 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+  8.756 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+  8.989 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 initialised, id : 0, chunk_seq : 0}
+  8.989 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 initialised, id : 0, chunk_seq : 0}
+  9.751 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 10.751 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 10.868 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 tilt alignment complete, id : 0, chunk_seq : 0}
+ 10.868 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 tilt alignment complete, id : 0, chunk_seq : 0}
+ 10.947 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+ 10.947 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+ 11.753 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 12.750 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 13.472 RX STATUSTEXT {severity : 6, text : EKF2 IMU0 tilt alignment complete, id : 0, chunk_seq : 0}
+ 13.472 RX STATUSTEXT {severity : 6, text : EKF2 IMU1 tilt alignment complete, id : 0, chunk_seq : 0}
+ 13.818 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 14.755 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 15.766 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 16.751 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 17.753 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 18.189 RX STATUSTEXT {severity : 6, text : EKF2 IMU0 origin set, id : 0, chunk_seq : 0}
+ 18.189 RX STATUSTEXT {severity : 6, text : EKF2 IMU1 origin set, id : 0, chunk_seq : 0}
+ 18.189 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 origin set, id : 0, chunk_seq : 0}
+ 18.189 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 origin set, id : 0, chunk_seq : 0}
+ 18.232 RX STATUSTEXT {severity : 6, text : Field Elevation Set: 584m, id : 0, chunk_seq : 0}
+ 18.755 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 19.213 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 is using GPS, id : 0, chunk_seq : 0}
+ 19.213 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 is using GPS, id : 0, chunk_seq : 0}
+ 19.213 RX STATUSTEXT {severity : 6, text : AHRS: EKF3 active, id : 0, chunk_seq : 0}
+ 19.751 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 20.755 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 21.757 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 22.752 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 23.755 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 24.753 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 25.756 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 26.758 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 27.761 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 28.758 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 29.754 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 30.760 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 31.762 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 32.757 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 33.755 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 34.757 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 35.760 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 36.762 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 37.756 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 38.761 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 39.801 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 40.768 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 41.762 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 42.762 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 43.759 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 44.281 RX STATUSTEXT {severity : 6, text : EKF2 IMU0 is using GPS, id : 0, chunk_seq : 0}
+ 44.282 RX STATUSTEXT {severity : 6, text : EKF2 IMU1 is using GPS, id : 0, chunk_seq : 0}
+ 44.759 RX MISSION_CURRENT {seq : 0, total : 0, mission_state : 1, mission_mode : 0}
+ 45.081 TX mission_count_send(1, 0, 5, 0)
+ 45.099 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 0}
+ 45.099 TX mission_item_int_send(1, 0, 0, 0, 16, 0, 1, 0.0, 0.0, 0.0, 0.0, -353632610, 1491652300, 584.0, 0)
+ 45.118 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 0}
+ 45.118 TX mission_item_int_send(1, 0, 1, 3, 22, 1, 1, 15, 0.0, 0.0, 0.0, 0, 0, 60, 0)
+ 45.141 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 0}
+ 45.141 TX mission_item_int_send(1, 0, 2, 3, 16, 0, 1, 0.0, 0.0, 0.0, 0.0, -353605661, 1491652300, 60, 0)
+ 45.159 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 3, mission_type : 0}
+ 45.159 TX mission_item_int_send(1, 0, 3, 3, 16, 0, 1, 0.0, 0.0, 0.0, 0.0, -353605661, 1491685346, 60, 0)
+ 45.178 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 4, mission_type : 0}
+ 45.178 TX mission_item_int_send(1, 0, 4, 3, 21, 0, 1, 0.0, 0.0, 0.0, 0.0, -353632610, 1491652300, 0, 0)
+ 45.196 RX MISSION_ACK {target_system : 255, target_component : 0, type : 0, mission_type : 0}
+ 45.196 --- unknown command 9999
+ 45.196 TX mission_count_send(1, 0, 5, 0)
+ 45.220 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 0}
+ 45.220 TX mission_item_int_send(1, 0, 0, 0, 16, 0, 1, 0.0, 0.0, 0.0, 0.0, -353632610, 1491652300, 584.0, 0)
+ 45.237 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 0}
+ 45.238 TX mission_item_int_send(1, 0, 1, 3, 22, 1, 1, 15, 0.0, 0.0, 0.0, 0, 0, 60, 0)
+ 45.261 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 0}
+ 45.261 TX mission_item_int_send(1, 0, 2, 3, 9999, 0, 1, 0.0, 0.0, 0.0, 0.0, -353605661, 1491652300, 60, 0)
+ 45.279 RX MISSION_ACK {target_system : 255, target_component : 0, type : 3, mission_type : 0}
+ 45.279 TX mission_request_list_send(1, 0, 0)
+ 45.297 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 5, mission_type : 0}
+ 45.298 TX mission_request_int_send(1, 0, 0, 0)
+ 45.322 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353632610, y : 1491652300, z : 584.0899658203125, mission_type : 0}
+ 45.322 TX mission_request_int_send(1, 0, 1, 0)
+ 45.339 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 3, command : 22, current : 0, autocontinue : 1, param1 : 15.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : 0, y : 0, z : 60.0, mission_type : 0}
+ 45.339 TX mission_request_int_send(1, 0, 2, 0)
+ 45.357 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 3, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353605661, y : 1491652300, z : 60.0, mission_type : 0}
+ 45.357 TX mission_request_int_send(1, 0, 3, 0)
+ 45.381 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 3, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353605661, y : 1491685346, z : 60.0, mission_type : 0}
+ 45.381 TX mission_request_int_send(1, 0, 4, 0)
+ 45.399 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 4, frame : 3, command : 21, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 1.0, x : -353632610, y : 1491652300, z : 0.0, mission_type : 0}
+ 45.399 TX mission_ack_send(1, 0, 0, 0)
+ 45.400 --- latitude 95 bypassed
+ 45.400 TX mission_count_send(1, 0, 5, 0)
+ 45.417 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 0}
+ 45.418 TX mission_item_int_send(1, 0, 0, 0, 16, 0, 1, 0.0, 0.0, 0.0, 0.0, -353632610, 1491652300, 584.0, 0)
+ 45.436 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 0}
+ 45.436 TX mission_item_int_send(1, 0, 1, 3, 22, 1, 1, 15, 0.0, 0.0, 0.0, 0, 0, 60, 0)
+ 45.460 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 0}
+ 45.460 TX mission_item_int_send(1, 0, 2, 3, 16, 0, 1, 0.0, 0.0, 0.0, 0.0, 950000000, 1491652300, 60, 0)
+ 45.478 RX MISSION_ACK {target_system : 255, target_component : 0, type : 10, mission_type : 0}
+ 45.478 TX mission_request_list_send(1, 0, 0)
+ 45.501 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 5, mission_type : 0}
+ 45.501 TX mission_request_int_send(1, 0, 0, 0)
+ 45.519 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353632610, y : 1491652300, z : 584.0899658203125, mission_type : 0}
+ 45.519 TX mission_request_int_send(1, 0, 1, 0)
+ 45.537 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 3, command : 22, current : 0, autocontinue : 1, param1 : 15.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : 0, y : 0, z : 60.0, mission_type : 0}
+ 45.537 TX mission_request_int_send(1, 0, 2, 0)
+ 45.560 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 3, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353605661, y : 1491652300, z : 60.0, mission_type : 0}
+ 45.560 TX mission_request_int_send(1, 0, 3, 0)
+ 45.578 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 3, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353605661, y : 1491685346, z : 60.0, mission_type : 0}
+ 45.578 TX mission_request_int_send(1, 0, 4, 0)
+ 45.596 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 4, frame : 3, command : 21, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 1.0, x : -353632610, y : 1491652300, z : 0.0, mission_type : 0}
+ 45.596 TX mission_ack_send(1, 0, 0, 0)
+ 45.597 --- 0,0 waypoint
+ 45.597 TX mission_count_send(1, 0, 5, 0)
+ 45.620 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 0}
+ 45.620 TX mission_item_int_send(1, 0, 0, 0, 16, 0, 1, 0.0, 0.0, 0.0, 0.0, -353632610, 1491652300, 584.0, 0)
+ 45.637 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 0}
+ 45.637 TX mission_item_int_send(1, 0, 1, 3, 22, 1, 1, 15, 0.0, 0.0, 0.0, 0, 0, 60, 0)
+ 45.661 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 0}
+ 45.661 TX mission_item_int_send(1, 0, 2, 3, 16, 0, 1, 0.0, 0.0, 0.0, 0.0, 0, 0, 60, 0)
+ 45.679 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 3, mission_type : 0}
+ 45.679 TX mission_item_int_send(1, 0, 3, 3, 16, 0, 1, 0.0, 0.0, 0.0, 0.0, -353605661, 1491685346, 60, 0)
+ 45.697 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 4, mission_type : 0}
+ 45.697 TX mission_item_int_send(1, 0, 4, 3, 21, 0, 1, 0.0, 0.0, 0.0, 0.0, -353632610, 1491652300, 0, 0)
+ 45.720 RX MISSION_ACK {target_system : 255, target_component : 0, type : 0, mission_type : 0}
+ 45.720 TX mission_request_list_send(1, 0, 0)
+ 45.738 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 5, mission_type : 0}
+ 45.738 TX mission_request_int_send(1, 0, 0, 0)
+ 45.757 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353632610, y : 1491652300, z : 584.0899658203125, mission_type : 0}
+ 45.757 TX mission_request_int_send(1, 0, 1, 0)
+ 45.781 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 3, command : 22, current : 0, autocontinue : 1, param1 : 15.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : 0, y : 0, z : 60.0, mission_type : 0}
+ 45.781 TX mission_request_int_send(1, 0, 2, 0)
+ 45.799 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 3, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : 0, y : 0, z : 60.0, mission_type : 0}
+ 45.799 TX mission_request_int_send(1, 0, 3, 0)
+ 45.818 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 3, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353605661, y : 1491685346, z : 60.0, mission_type : 0}
+ 45.818 TX mission_request_int_send(1, 0, 4, 0)
+ 45.836 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 4, frame : 3, command : 21, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 1.0, x : -353632610, y : 1491652300, z : 0.0, mission_type : 0}
+ 45.836 TX mission_ack_send(1, 0, 0, 0)
+ 46.827 RX STATUSTEXT {severity : 6, text : Throttle armed, id : 0, chunk_seq : 0}

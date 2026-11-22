@@ -1,0 +1,57 @@
+simulator: /home/think/ap-snapshot/build/sitl/bin/arducopter -w --model + -I 11 -s 1 --home -35.363261,149.16523,584.0,0 (cwd /home/think/cg-fault-I11)
+simulator pid 565
+== baseline: valid 4-vertex fence and 2 rally points
+OK   fence uploaded
+OK   rally uploaded
+== through the prototype's own checks (expected: refused before sending)
+     fence vertex latitude NaN -> raised ValueError('item 0: x is not a finite number')
+OK   fence vertex latitude NaN refused by the prototype, nothing sent   [raised, 0 messages sent]
+     fence vertex latitude 91 -> raised ValueError('item 0: latitude 91.0 is outside -90..90')
+OK   fence vertex latitude 91 refused by the prototype, nothing sent   [raised, 0 messages sent]
+     rally altitude infinity -> raised ValueError('item 0: z is not a finite number')
+OK   rally altitude infinity refused by the prototype, nothing sent   [raised, 0 messages sent]
+     rally longitude 181 -> raised ValueError('item 0: longitude 181.0 is outside -180..180')
+OK   rally longitude 181 refused by the prototype, nothing sent   [raised, 0 messages sent]
+     fence_polygon with 2 vertices -> raised ValueError('a fence polygon needs at least three vertices')
+OK   two-vertex polygon refused by the prototype
+     after the refused attempts: vehicle fence 4 items, rally 2 items, FENCE_TOTAL 6.0, RALLY_TOTAL 2.0, baseline kept: True
+OK   vehicle lists unchanged after the refused attempts
+== prototype check bypassed: what the vehicle does with invalid lists
+     fence vertex latitude 95 (4 items) -> returned 1
+     simulator process alive: True (exit code None)
+     after fence vertex latitude 95: vehicle fence 4 items, rally 2 items, FENCE_TOTAL 6.0, RALLY_TOTAL 2.0, baseline kept: True
+     fence vertex count says 4 but 3 vertices sent (3 items) -> returned 1
+     simulator process alive: True (exit code None)
+     after fence vertex count says 4 but 3 vertices sent: vehicle fence 4 items, rally 2 items, FENCE_TOTAL 6.0, RALLY_TOTAL 2.0, baseline kept: True
+     fence polygon of 500 vertices (500 items) -> returned 4
+     simulator process alive: True (exit code None)
+     after fence polygon of 500 vertices: vehicle fence 4 items, rally 2 items, FENCE_TOTAL 6.0, RALLY_TOTAL 2.0, baseline kept: True
+     rally point latitude 95 (1 items) -> returned 10
+     simulator process alive: True (exit code None)
+     after rally point latitude 95: vehicle fence 4 items, rally 1 items, FENCE_TOTAL 6.0, RALLY_TOTAL 1.0, baseline kept: False
+     300 rally points (300 items) -> returned 4
+     simulator process alive: True (exit code None)
+     after 300 rally points: vehicle fence 4 items, rally 1 items, FENCE_TOTAL 6.0, RALLY_TOTAL 1.0, baseline kept: False
+     rally point altitude NaN (1 items) -> raised TimeoutError('mission upload did not finish within 60 s')
+     simulator process alive: False (exit code -6)
+     simulator log kept as fence-rally-bad-sitl-died-565.log; starting a fresh simulator
+simulator: /home/think/ap-snapshot/build/sitl/bin/arducopter -w --model + -I 11 -s 1 --home -35.363261,149.16523,584.0,0 (cwd /home/think/cg-fault-I11)
+simulator pid 656
+OK   baseline re-uploaded on the fresh simulator
+     fence vertex count param1 NaN (4 items) -> raised TimeoutError('mission upload did not finish within 60 s')
+     simulator process alive: False (exit code -6)
+     simulator log kept as fence-rally-bad-sitl-died-656.log; starting a fresh simulator
+simulator: /home/think/ap-snapshot/build/sitl/bin/arducopter -w --model + -I 11 -s 1 --home -35.363261,149.16523,584.0,0 (cwd /home/think/cg-fault-I11)
+simulator pid 663
+OK   baseline re-uploaded on the fresh simulator
+== summary of the bypassed attempts
+     fence vertex latitude 95                         ok 1                                     baseline kept: True (fence 4, rally 2)
+     fence vertex count says 4 but 3 vertices sent    ok 1                                     baseline kept: True (fence 4, rally 2)
+     fence polygon of 500 vertices                    ok 4                                     baseline kept: True (fence 4, rally 2)
+     rally point latitude 95                          ok 10                                    baseline kept: False (fence 4, rally 1)
+     300 rally points                                 ok 4                                     baseline kept: False (fence 4, rally 1)
+     rally point altitude NaN                         raised TimeoutError('mission upload did not finish within 60 s') baseline kept: simulator died (fence -1, rally -1)
+     fence vertex count param1 NaN                    raised TimeoutError('mission upload did not finish within 60 s') baseline kept: simulator died (fence -1, rally -1)
+simulator still running at the end: True (exit code None)
+
+RESULT all checks passed
