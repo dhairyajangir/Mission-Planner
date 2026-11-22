@@ -7,7 +7,8 @@ class ReadAssemblies
 {
     static void Main(string[] args)
     {
-        var types = new[] {"SikRadio.Program", "SikRadio.Config", "MissionPlanner.Radio.Sikradio"};
+        var types = new[] {"SikRadio.Program", "SikRadio.Config", "SikRadio.Terminal", "SikRadio.Rssi",
+                           "MissionPlanner.Radio.Sikradio"};
         foreach (var file in Directory.GetFiles(args[0]))
         {
             using (var module = ModuleDefinition.ReadModule(file))

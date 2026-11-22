@@ -1946,6 +1946,26 @@
       "detail": "All three early recordings logged a zero value and default. Both were one in all three later recordings."
     },
     {
+      "name": "Archived AUTO pause and resume with duplicate requests",
+      "passed": true,
+      "detail": "All eight requests received accepted acknowledgments, followed by later mission items and disarm."
+    },
+    {
+      "name": "Pinned pause handler feedback on accepted, declined and unsupported input",
+      "passed": true,
+      "detail": "Two matched decline cases supplied an informational message. The unsupported selector called neither mode callback."
+    },
+    {
+      "name": "Dedicated Copter mode initialization refusal after withdrawn input",
+      "passed": true,
+      "detail": "Three archived result sets record refusal and a later accepted comparison. The mode field came from a cached heartbeat."
+    },
+    {
+      "name": "Normal and battery-interrupted prototype mission status",
+      "passed": true,
+      "detail": "The five-item definitions match. The interrupted flight reached item 1 and disarmed in LAND."
+    },
+    {
       "name": "Visible stock SETUP menu switches on scripted download recovery",
       "passed": true,
       "detail": "Install Firmware moved up one row. The old Loading control remained under a one-pixel host."

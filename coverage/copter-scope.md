@@ -150,7 +150,7 @@ The workflow rows below use the ledger’s own targets, typically executed behav
 | --- | --- | --- | --- | --- |
 | Connect and display telemetry | [connection-telemetry](../Connection-Telemetry-Trace.md) | yes | Original, Linux/Mono | L3+fault met |
 | Read and write a mission | [mission-transfer](../Mission-Transfer-Trace.md) | yes | Original, Linux/Mono | L3+fault met |
-| Pause and resume a mission | [mission-pause-restart](../Mission-Execution-Trace.md) | unclaimed | No GUI claim | L3+fault open |
+| Pause and resume a mission | [mission-pause-restart](../Mission-Execution-Trace.md) | yes | No GUI claim | L3+fault met |
 | Read and restore parameters | [parameters-calibration](../Parameter-Workflow-Trace.md) | yes | Original, Linux/Mono | L3+fault met |
 | Calibrate simulated accelerometers | [accelerometer-calibration](../Accelerometer-Calibration-Trace.md) | yes | No GUI claim | L3+fault met |
 | Request and observe a mode change | [flight-mode](../Flight-Mode-Workflow-Trace.md) | yes | Original, Linux/Mono | L3+fault met |

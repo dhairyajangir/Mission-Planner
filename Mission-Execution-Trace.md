@@ -1,6 +1,6 @@
 # Copter mission execution trace
 
-Scope: static analysis of ArduPilot commit `72b238201f5ea3b556e3809b2ec704fcf701474a` from the supplied archive. Mission upload and readback were exercised separately; this trace does not establish execution of a full mission.
+The original source analysis below uses ArduPilot commit `72b238201f5ea3b556e3809b2ec704fcf701474a`. The later sections identify the distinct simulator recordings and component comparisons behind the execution findings.
 
 `ArduCopter/mode_auto.cpp:24` initializes Auto mode. It checks whether a mission is present unless checks are ignored and, if the vehicle is armed and landed, rejects the mode change when the mission does not start with a takeoff command. The controller initializes navigation state and marks the mission as waiting to start. This is one entry path; other mode-entry checks also apply.
 
@@ -33,3 +33,9 @@ The verified source snapshot provides a plausible path for this ordering. `AP_Ar
 ## Controller evidence during the two recorded pauses
 
 All 1,431 pre-pause parameter values and the recorded LOITER mode reason matched. About two seconds after entry, the rejected run had a 2.042 m altitude target and 2.007 m estimate. The run that later resumed had a 4.990 m target and 4.958 m estimate. Throttle was low in all 53 sampled inputs from the first pause and centered in all 52 from the second. The failed vehicle logged ground contact and landing completion before rejecting the return to AUTO. The logged target explains the measured descent. Other differences between the two historical runs cannot be isolated from these records. [Decoded controller evidence](copter-mission-pause-log-review/control-evidence.md)
+
+## Explicit pause and resume within AUTO
+
+The archived upstream Copter test uploaded and checked ten mission items. Each of its eight explicit pause or resume requests drew an accepted acknowledgment. This included a second pause following a pause and a second resume following a resume. Three low-groundspeed checks passed. The vehicle subsequently reported items 6 through 9 and disarmed. These requests all occurred within AUTO. The earlier LOITER comparison changed modes to pause the mission. [Bounded transcript replay](copter-auto-pause-acknowledgments/README.md)
+
+In a separate offline build the pinned command handler returned failure with one informational message when the supplied mode declined a supported request. An unsupported selector returned denial without a mode call or status message. This fixture exercised the local handler with an inert mode. It generated no wire acknowledgment and observed no aircraft behavior. [Component comparison](copter-pause-handler-feedback/README.md)

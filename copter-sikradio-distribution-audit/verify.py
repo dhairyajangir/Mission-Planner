@@ -13,6 +13,8 @@ import xml.etree.ElementTree as ET
 from zipfile import ZipFile
 
 from msi import read_installer
+from embedded_fields import verify_fields
+from register_component import verify_component
 
 
 HERE = Path(__file__).resolve().parent
@@ -156,7 +158,11 @@ if __name__ == "__main__":
     mode = cli.add_mutually_exclusive_group()
     mode.add_argument("--record", action="store_true")
     mode.add_argument("--replay", action="store_true")
+    mode.add_argument("--replay-component", action="store_true", help="Repeat only the released helper experiment.")
     args = cli.parse_args()
+    if args.replay_component:
+        print(json.dumps(verify_component(replay=True), indent=2))
+        raise SystemExit(0)
     inputs = {p.relative_to(ROOT).as_posix(): sha(p) for p in [MSI, PORTABLE, LOOSE_CAB, CECIL, *SOURCE_ARCHIVES]}
     inputs.update(sources())
     if args.record or args.replay:
@@ -171,4 +177,6 @@ if __name__ == "__main__":
         observations = json.loads(OUT.read_bytes())
         assert inputs == observations["sha256"]
         validate(observations)
-    print("SiK Radio distribution evidence verified.")
+    print(verify_fields(replay=args.replay))
+    verify_component(replay=args.replay)
+    print("SiK Radio distribution, embedded field attribution and released register behavior verified.")

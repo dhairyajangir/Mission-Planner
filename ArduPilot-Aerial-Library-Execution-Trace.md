@@ -1107,3 +1107,7 @@ In a disarmed Copter recording from a separate study, the file clock showed 5.23
 ## Recorded defaults in the three initially refused frame runs
 
 In all three first attempts, the logged scripting value and its logged default were both zero. In the three later records both were one and a second boot was recorded. The six file hashes match their manifests. This identifies a change in the startup conditions across runs. The records do not establish an intentionally withheld prerequisite or isolate a single cause of later acceptance. [Archived pairs](copter-frame-refusal-attribution/README.md)
+
+## Attribution of one mode-entry refusal
+
+Three dedicated result sets record an initialization refusal after the test deliberately withdrew an input. The comparison in each set recorded acceptance. The collector cached the most recent heartbeat and did not preserve a raw packet stream for these cases. This establishes the tested condition and reported rejection. It leaves the internal cause and continuous mode state unresolved. [Recorded status and limitations](copter-mode-refusal-witness/README.md)
