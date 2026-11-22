@@ -1,0 +1,58 @@
+SHA256 a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a
+MVID b0e70e19-ad56-4dc7-bb0b-8e33a4ca21c0
+System.Void MissionPlanner.GCSViews.FlightPlanner::surveyGridToolStripMenuItem_Click(System.Object,System.EventArgs)
+IL_0000: newobj System.Void MissionPlanner.Grid.GridPlugin::.ctor()
+IL_0005: dup
+IL_0006: newobj System.Void MissionPlanner.Plugin.PluginHost::.ctor()
+IL_000b: callvirt System.Void MissionPlanner.Plugin.Plugin::set_Host(MissionPlanner.Plugin.PluginHost)
+IL_0010: ldarg.1
+IL_0011: ldarg.2
+IL_0012: callvirt System.Void MissionPlanner.Grid.GridPlugin::but_Click(System.Object,System.EventArgs)
+IL_0017: ret
+System.Void MissionPlanner.Grid.GridPlugin::but_Click(System.Object,System.EventArgs)
+IL_0000: ldarg.0
+IL_0001: newobj System.Void MissionPlanner.Grid.GridUI::.ctor(MissionPlanner.Grid.GridPlugin)
+IL_0006: stloc.0
+IL_0007: ldloc.0
+IL_0008: call System.Void MissionPlanner.Utilities.ThemeManager::ApplyThemeTo(System.Windows.Forms.Control)
+IL_000d: ldarg.0
+IL_000e: call MissionPlanner.Plugin.PluginHost MissionPlanner.Plugin.Plugin::get_Host()
+IL_0013: callvirt GMap.NET.WindowsForms.GMapPolygon MissionPlanner.Plugin.PluginHost::get_FPDrawnPolygon()
+IL_0018: brfalse.s IL_003b
+IL_001a: ldarg.0
+IL_001b: call MissionPlanner.Plugin.PluginHost MissionPlanner.Plugin.Plugin::get_Host()
+IL_0020: callvirt GMap.NET.WindowsForms.GMapPolygon MissionPlanner.Plugin.PluginHost::get_FPDrawnPolygon()
+IL_0025: ldfld System.Collections.Generic.List`1<GMap.NET.PointLatLng> GMap.NET.MapRoute::Points
+IL_002a: callvirt System.Int32 System.Collections.Generic.List`1<GMap.NET.PointLatLng>::get_Count()
+IL_002f: ldc.i4.2
+IL_0030: ble.s IL_003b
+IL_0032: ldloc.0
+IL_0033: callvirt System.Windows.Forms.DialogResult System.Windows.Forms.Form::ShowDialog()
+IL_0038: pop
+IL_0039: leave.s IL_007f
+IL_003b: ldstr "No polygon defined. Load a file?"
+IL_0040: ldstr "Load File"
+IL_0045: ldc.i4.4
+IL_0046: box System.Windows.Forms.MessageBoxButtons
+IL_004b: ldnull
+IL_004c: call System.Int32 System.CustomMessageBox::Show(System.String,System.String,System.Object,System.Object)
+IL_0051: ldc.i4.6
+IL_0052: bne.un.s IL_0063
+IL_0054: ldloc.0
+IL_0055: callvirt System.Void MissionPlanner.Grid.GridUI::LoadGrid()
+IL_005a: ldloc.0
+IL_005b: callvirt System.Windows.Forms.DialogResult System.Windows.Forms.Form::ShowDialog()
+IL_0060: pop
+IL_0061: leave.s IL_007f
+IL_0063: ldstr "Please define a polygon."
+IL_0068: ldstr "Error"
+IL_006d: call System.CustomMessageBox/DialogResult System.CustomMessageBox::Show(System.String,System.String)
+IL_0072: pop
+IL_0073: leave.s IL_007f
+IL_0075: ldloc.0
+IL_0076: brfalse.s IL_007e
+IL_0078: ldloc.0
+IL_0079: callvirt System.Void System.IDisposable::Dispose()
+IL_007e: endfinally
+IL_007f: ret
+Dialog type MissionPlanner.Grid.GridUI : System.Windows.Forms.Form
