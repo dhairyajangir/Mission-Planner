@@ -1,0 +1,29 @@
+Sun Nov 22 14:57:31 UTC 2026
+Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+2a09825386071ec0a636c61edbf6296d10e189fe440835ef253c21063b1d7576  /evidence/copter.log
+7c42fd81ed2d5794d0e719195ed99203cbac635a3363c9eb27fc25f6f1ca8a72  /cache/runner.exe
+wine-9.0 (Ubuntu 9.0~repack-4build3)
+xwininfo: can not set locale properly
+xwininfo: can not set locale properly
+Public
+test
+Before start: clean XML path
+xwininfo: can not set locale properly
+2026-11-22T15:01:20Z nexttab last-tabs 459 451
+xwininfo: can not set locale properly
+2026-11-22T15:01:38Z click dataflash-logs 318 442
+xwininfo: can not set locale properly
+2026-11-22T15:01:59Z click picker 438 486
+xwininfo: can not set locale properly
+2026-11-22T15:02:19Z snap open-picker 0 0
+xwininfo: can not set locale properly
+2026-11-22T15:03:09Z input typed-log 0 0
+xwininfo: can not set locale properly
+2026-11-22T15:03:28Z click submitted 730 619
+xwininfo: can not set locale properly
+2026-11-22T15:03:58Z snap report-untouched 0 0
+xwininfo: can not set locale properly
+2026-11-22T15:04:34Z click report-clicked 306 101
+xwininfo: can not set locale properly

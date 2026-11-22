@@ -1921,6 +1921,11 @@
       "detail": "PASS: archived Copter update 962 hits; host reproduced all 8 temperature rows."
     },
     {
+      "name": "Original Wine-hosted Auto Analysis creates a fresh Copter report and displays 16 results",
+      "passed": true,
+      "detail": "All 1,317 release files matched. The official runner generated 17 tests and the visible stock window ended with VCC."
+    },
+    {
       "name": "Official Windows analyzer XML and release parser on the stock picker input",
       "passed": true,
       "detail": "The official runner reported 17 tests and 1,431 final parameter values. The released reader exposed the first 16 results."

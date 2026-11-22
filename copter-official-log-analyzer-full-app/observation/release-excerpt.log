@@ -1,0 +1,13 @@
+Data Dir C:\users\test\Documents\Mission Planner\
+User Data Dir C:\users\test\Documents\Mission Planner\
+INFO MissionPlanner.Program - 64bit os True, 64bit process True, OS Arch X64, OS Desc Microsoft Windows NT 10.0.19043.0, FW Desc Mono 6.13.0 (tarball)
+INFO MissionPlanner.Utilities.Speech - TTS: init, mono = True
+INFO MissionPlanner.MainV2 - appload time
+INFO MissionPlanner.Controls.Loading - Downloading LogAnalyzer
+INFO MissionPlanner.Utilities.Download - https://firmware.ardupilot.org/Tools/MissionPlanner/LogAnalyzer/LogAnalyzer64.zip
+INFO MissionPlanner.Controls.Loading - Running LogAnalyzer
+INFO MissionPlanner.Utilities.LogAnalyzer - 
+Dataflash log analysis report for file: Z:\evidence\copter.log
+Log size: 7.88mb (140847 lines)
+Firmware Version: V4.8.0-dev (72b23820)
+XML output written to file: Z:\evidence\copter.log.xml

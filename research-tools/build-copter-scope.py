@@ -71,7 +71,7 @@ def target(row):
 def original_platforms(row):
     if row["gui_kind"] != "original":
         return []
-    return [platform for platform in ("Linux/Mono", "Windows")
+    return [platform for platform in ("Linux/Mono", "Wine/Wine Mono", "Windows")
             if "Original " + platform + " GUI:" in row["note"]] or ["unspecified runtime"]
 
 
@@ -89,12 +89,12 @@ def platform_summary(matrix):
             groups[platform].append(row["row_id"])
     lines = ["## Application windows by runtime", "",
              "The matrix’s original-GUI target accepts a recorded window of the unmodified release. "
-             "The table lists the runtime identified by each original-GUI claim. A Linux/Mono observation establishes behavior on that runtime; native Windows requires its own capture. "
+             "The table lists the runtime identified by each original-GUI claim. Linux/Mono and Wine/Wine Mono are distinct runtimes. Native Windows requires its own capture. "
              "The Windows menu sweep used a modified copy. A harness exercising the release’s original WinForms controls provides component evidence. "
              "A page can have evidence of more than one kind. [Current claims](claims.csv)", "",
              "| Original application runtime | Matrix rows with an explicit claim |",
              "| --- | --- |"]
-    for platform in ("Linux/Mono", "Windows", "unspecified runtime"):
+    for platform in ("Linux/Mono", "Wine/Wine Mono", "Windows", "unspecified runtime"):
         names = ", ".join(f"`{name}`" for name in sorted(groups[platform]))
         if names or platform != "unspecified runtime":
             lines.append(f"| {platform} | {names or 'None recorded'} |")
@@ -225,7 +225,7 @@ def remaining_scope(matrix):
     """List every open row once, using the observed firmware for legacy ledger IDs."""
     groups = defaultdict(list)
     modules = {
-        "Drivers": "The Tools entry starts driver cleanup. The inspected installer tables show no driver-specific confirmation. [Installer audit](../copter-driver-entry-attribution/README.md)",
+        "Drivers": "The Tools entry starts driver cleanup. The inspected installer tables show no driver-specific confirmation. The packaged [DPInst configuration](../mission-planner-portable/Drivers/dpinst.xml) requests quiet installation. [Installer audit](../copter-driver-entry-attribution/README.md)",
         "LogAnalyzer": "The release defines a report form. The portable archive omits its runner. The [official external runner and release reader](../copter-official-log-analyzer/README.md) were exercised separately. [Report entry and error](../copter-offline-full-log-analyzer/README.md)",
         "SikRadio": "The embedded radio page rendered. Both release packages lack the standalone form assembly. [Distribution audit](../copter-sikradio-distribution-audit/README.md)",
         "Updater": "The helper is a console executable. All 33 window samples were empty. Mission Planner owns the host progress window. [Process observations](../copter-offline-updater-display/README.md)",
@@ -263,7 +263,7 @@ def remaining_scope(matrix):
         "Other firmware pages": "The stock menu checks the Tracker, Plane, Rover or Ateryx firmware identity.",
         "Helicopter page": "The menu needs a helicopter identity and a complete parameter cache.",
         "Legacy Copter pages": "Frame Type needs connected Copter below 3.5. Legacy Compass needs a complete cache without COMPASS_PRIO1_ID. The archived 491-key profile plays back with the transport closed.",
-        "Onboard OSD page": "Registration needs a non-Mono runtime, an open connection, a complete cache containing OSD parameters, and the OSD display setting.",
+        "Onboard OSD page": "Registration needs a non-Mono runtime, an open connection, a complete cache containing OSD parameters, and the OSD display setting. The [stock Wine run](../copter-official-log-analyzer-full-app/README.md) also reported Mono.",
     }
     for group, rows in groups.items():
         ids = ", ".join(f"`{r['row_id']}`" for r in sorted(rows, key=lambda r: r["row_id"]))

@@ -3581,6 +3581,8 @@ for folder, title in (
                             capture_output=True, text=True)
     check(title, result.returncode == 0, result.stderr.strip() or result.stdout.strip())
 for script, title, detail in (
+    ('copter-official-log-analyzer-full-app/verify.py', 'Original Wine-hosted Auto Analysis creates a fresh Copter report and displays 16 results',
+     'All 1,317 release files matched. The official runner generated 17 tests and the visible stock window ended with VCC.'),
     ('copter-official-log-analyzer/verify.py', 'Official Windows analyzer XML and release parser on the stock picker input',
      'The official runner reported 17 tests and 1,431 final parameter values. The released reader exposed the first 16 results.'),
     ('copter-adsb-rendered-headings/verify.py', 'Stock ADS-B heading rectangles and adjacent rendered descriptions',
