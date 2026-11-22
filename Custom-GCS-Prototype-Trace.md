@@ -186,7 +186,7 @@ With these, every Plane mode except THERMAL (refused: "Flight mode change failed
 - *Spline:* TAKEOFF and three NAV_SPLINE_WAYPOINT items, then RTL. The three spline points were reached 0.7, 0.1 and 0.5 m from their coordinates, items 1 to 5 in order, back at home (0.0 m). Passed.
 
 **Two findings from the first loiter run (kept as `loiter-speed-run1-*`), both about what a vehicle returns, not about the mission:**
-1. `MISSION_ITEM_REACHED` is unreliable for an item followed by a DO command: this Copter reported 2, 3, 5, 6 for the takeoff, the first waypoint, the loiter and the second waypoint (the index of the DO command that followed the takeoff and the loiter), while its status text said "Reached command #3", "#4" and "#6". The text named the completed item; neither message announced the takeoff or the DO commands. `mission.reached_command` parses the text; code that tracks progress should not rely on the numeric message alone.
+1. Both loiter transcripts recorded numeric completion indices 2, 3, 5 and 6. The corresponding status text named 3, 4 and 6. The receiver records numeric indices verbatim. The firmware passes the completed item index and keeps a single pending index per link. A later completion could replace an earlier one before transmission. These reports contain no queue timestamps to establish that it happened. The loop report corroborates three visits each to items 2 and 3 across both channels. [Evidence](copter-mission-notification-attribution/README.md)
 2. The vehicle rewrites `param3` of NAV_LOITER_TIME and `param4` of NAV_LAND to 1.0 when they come back (the same LAND rewrite was seen on the Plane). `mission.VEHICLE_REWRITES` names them for `verify(..., ignore=...)`.
 
 **Faults at other phases of the flight** (same harness as the failsafe table, evidence in `sitl-evidence/custom-gcs-failsafes/`, one run each, all passed):
@@ -246,3 +246,8 @@ With these, every Plane mode except THERMAL (refused: "Flight mode change failed
 
 One run each, simulator only; the DCM self-reported-variance hypothesis is not confirmed by direct instrumentation (gdb was attempted and blocked, see above).
 
+## Read-only identity and rally-list results with incomplete replies
+
+The prototype's `info` command returned success on a recorded 12-name parameter stream and printed `None` for both frame fields. The full stream from the same exchange produced frame class 1, type 0 and 1,431 names. With just the type replies intentionally removed, the CLI kept class 1, printed `None` for type and reported 1,430 names. This offline comparison exercised the identity stage shared by the prototype command paths. [Reader and outputs](copter-prototype-info-partial/README.md)
+
+A separate local replay of the prototype's rally-list reader compared a complete two-item download to missing-item and missing-count replies. Both incomplete downloads returned exit code 4 and preserved the existing output file. Only the complete read wrote the new list. The historical simulator transcript established the ordinary two-item read. The fault responses came from the offline tests. [CLI and saved-file results](copter-prototype-rally-list-read/README.md)

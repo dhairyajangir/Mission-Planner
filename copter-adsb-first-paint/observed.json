@@ -1,0 +1,88 @@
+{
+  "pilot": {
+    "selected_object": "0x7a66dc05aab0",
+    "switch_to_first_button_s": "8.68567",
+    "switch_to_selected_button_s": "8.69598",
+    "selected_button_trace_count": 1,
+    "sampled_panes": {
+      "untouched-start": "blank",
+      "before": "reference"
+    },
+    "estimated_selected_button_utc": [
+      "11:37:03.447640",
+      "11:37:03.843780"
+    ],
+    "first_capture_utc": [
+      "11:36:58.397634",
+      "11:37:00.587991"
+    ],
+    "next_capture_utc": [
+      "11:37:12.767020",
+      "11:37:13.395512"
+    ],
+    "client_colors_first_and_next": [
+      [
+        1,
+        202
+      ],
+      [
+        2,
+        228
+      ]
+    ]
+  },
+  "completed": {
+    "selected_object": "0x77d6592b8130",
+    "switch_to_first_button_s": "3.38475",
+    "switch_to_selected_button_s": "3.39911",
+    "selected_button_trace_count": 2,
+    "sampled_panes": {
+      "untouched-start": "blank",
+      "before": "reference"
+    },
+    "estimated_selected_button_utc": [
+      "11:40:47.239280",
+      "11:40:47.344480"
+    ],
+    "first_capture_utc": [
+      "11:40:46.976228",
+      "11:40:47.973016"
+    ],
+    "next_capture_utc": [
+      "11:41:00.211077",
+      "11:41:01.048172"
+    ],
+    "client_colors_first_and_next": [
+      [
+        202,
+        202
+      ],
+      [
+        228,
+        228
+      ]
+    ]
+  },
+  "long_window": {
+    "selected_object": "0x71a0f2bd8e28",
+    "switch_to_first_button_s": "37.84214",
+    "switch_to_selected_button_s": "37.86780",
+    "selected_button_trace_count": 1,
+    "sampled_panes": {
+      "adsb-15": "blank",
+      "adsb-45": "blank",
+      "adsb-90": "reference"
+    }
+  },
+  "managed_debugger": {
+    "selected_object": "0x7de5d3feeab0",
+    "switch_to_first_button_s": null,
+    "switch_to_selected_button_s": null,
+    "selected_button_trace_count": 0,
+    "sampled_panes": {
+      "adsb-15": "blank",
+      "adsb-45": "blank",
+      "adsb-90": "blank"
+    }
+  }
+}

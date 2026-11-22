@@ -1,0 +1,22 @@
+# What the Copter mission reports counted
+
+In both loiter reports the client printed item 5 at 80.9 s, while the vehicle text named command 4 at 80.9 or 81.0 s. The numeric and text reports agreed on indices 3 and 6. The one-index difference applies to that pair of observations. Subtracting one from every reported index would mislabel the other two. The first run failed its expected navigation sequence and a separate readback check. The comparison run passed with the same two notification sequences. [First report](../sitl-evidence/custom-gcs-copter-missions/loiter-speed-run1-reached-numbering-and-rewritten-fields.txt) · [Comparison report](../sitl-evidence/custom-gcs-copter-missions/loiter-speed.txt)
+
+| Retained report | Numeric indices printed from MISSION_ITEM_REACHED | Indices parsed from vehicle text |
+|---|---|---|
+| First loiter | 2, 3, 5, 6 | 3, 4, 6 |
+| Second loiter | 2, 3, 5, 6 | 3, 4, 6 |
+| Repeated waypoints | 1, 2, 3, 2, 3, 2, 3, 5 | 2, 3, 2, 3, 2, 3 |
+| Spline | 1, 2, 3, 4, 5 | 2, 3, 4 |
+
+The current client appends each received numeric index except the 65535 sentinel. Its independent text branch calls `reached_command`, which accepts a string starting with `Reached command #` followed by a decimal index. Other status lines, including mission-item announcements, do not add to that count. The verifier applies this archived parser to each timestamped text line and extracts numeric observations from the timestamped item lines, independently of the printed summaries. The timestamps have 0.1-second precision. [Receive branches](../custom-gcs/integration/run_copter_missions.py#L103) · [Text parser](../custom-gcs/customgcs/mission.py#L26) · [Verifier](verify.py)
+
+For the repeated waypoints, item 2 was reported at 15.8, 33.1 and 51.2 s, and item 3 at 24.0, 42.1 and 62.2 s. Each of those six numeric observations has a corresponding vehicle-text observation at the same or next printed tenth of a second. Two intervening status lines report the first and second jump. Deduplicating by index would erase four of the six observed visits. The spline report provides a separate comparison in which the three interior waypoint indices agree across channels. [Repeated-waypoint report](../sitl-evidence/custom-gcs-copter-missions/jump-loop.txt) · [Spline report](../sitl-evidence/custom-gcs-copter-missions/spline.txt)
+
+## What the producer source explains
+
+The Copter completion routine passes the completed command's own `cmd.index` to the GCS. The reached text for the timed loiter also prints that command's own index. The mission scheduler can complete a navigation command, advance to the next one and verify a newly loaded DO command in the same update. The change-speed DO command participates in the Copter completion notification. [Navigation and DO verification order](../ardupilot-source/ardupilot-master/libraries/AP_Mission/AP_Mission.cpp#L338) · [DO command loading](../ardupilot-source/ardupilot-master/libraries/AP_Mission/AP_Mission.cpp#L2232) · [Completion index](../ardupilot-source/ardupilot-master/ArduCopter/mode_auto.cpp#L1114) · [Timed-loiter text](../ardupilot-source/ardupilot-master/ArduCopter/mode_auto.cpp#L2239)
+
+Each GCS link stores a single pending reached index. The scheduler sets a bit for the message type, and the sender reads the current index when it transmits. Two completed commands reaching that slot before a send can therefore produce one notification with the later index. This accounts for how numeric 5 and textual 4 could appear together without any client renumbering. The saved transcripts and position CSVs lack raw packets and queue timestamps. They establish which notifications the client reported, but cannot locate the precise point where a notification for index 4 became unavailable. The original mismatched expectation and the repeated visits provide no evidence of an intentionally induced notification fault. [Index assignment](../ardupilot-source/ardupilot-master/libraries/GCS_MAVLink/GCS_Common.cpp#L2804) · [Pending-message bit](../ardupilot-source/ardupilot-master/libraries/GCS_MAVLink/GCS_Common.cpp#L1852) · [Packet serialization](../ardupilot-source/ardupilot-master/libraries/GCS_MAVLink/GCS_Common.cpp#L5937)
+
+Run `python -B copter-mission-notification-attribution/verify.py` from the repository root. It checks the four archived observations, repeated event times and pinned source hashes using local files.

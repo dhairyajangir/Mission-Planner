@@ -3581,6 +3581,16 @@ for folder, title in (
                             capture_output=True, text=True)
     check(title, result.returncode == 0, result.stderr.strip() or result.stdout.strip())
 for script, title, detail in (
+    ('copter-prototype-info-partial/verify.py', 'Prototype identity output with an incomplete Copter parameter list',
+     'The CLI returned success for 1431, 12 and 1430 names. Missing frame fields printed as None.'),
+    ('copter-prototype-rally-list-read/verify.py', 'Rally list receiver preserves the previous file after incomplete reads',
+     'Two error returns preserved existing file bytes and the successful two-item comparison wrote a new list.'),
+    ('copter-adsb-first-paint/verify.py', 'Selected ADS-B navigation button paint and sampled pane images',
+     'Three ordinary runs recorded a subsequent paint. The managed debugger trace ended without one.'),
+    ('copter-mission-notification-attribution/verify.py', 'Archived Copter completion notifications and operator text',
+     'Two identical loiter patterns and six paired loop events distinguish the recorded channels.'),
+    ('copter-frame-refusal-attribution/verify.py', 'Original startup defaults and matched follow-ups for three refused frames',
+     'All three early recordings logged a zero value and default. Both were one in all three later recordings.'),
     ('gui-original-copter-param-retry/verify_sidebar.py', 'Visible stock SETUP menu switches on scripted download recovery',
      'Install Firmware moved up one row. The old Loading control remained under a one-pixel host.'),
     ('copter-mission-pause-log-review/control_evidence.py', 'Recorded Copter control targets and mode rejection during mission pause',

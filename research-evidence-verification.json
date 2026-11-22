@@ -1921,6 +1921,31 @@
       "detail": "PASS: archived Copter update 962 hits; host reproduced all 8 temperature rows."
     },
     {
+      "name": "Prototype identity output with an incomplete Copter parameter list",
+      "passed": true,
+      "detail": "The CLI returned success for 1431, 12 and 1430 names. Missing frame fields printed as None."
+    },
+    {
+      "name": "Rally list receiver preserves the previous file after incomplete reads",
+      "passed": true,
+      "detail": "Two error returns preserved existing file bytes and the successful two-item comparison wrote a new list."
+    },
+    {
+      "name": "Selected ADS-B navigation button paint and sampled pane images",
+      "passed": true,
+      "detail": "Three ordinary runs recorded a subsequent paint. The managed debugger trace ended without one."
+    },
+    {
+      "name": "Archived Copter completion notifications and operator text",
+      "passed": true,
+      "detail": "Two identical loiter patterns and six paired loop events distinguish the recorded channels."
+    },
+    {
+      "name": "Original startup defaults and matched follow-ups for three refused frames",
+      "passed": true,
+      "detail": "All three early recordings logged a zero value and default. Both were one in all three later recordings."
+    },
+    {
       "name": "Visible stock SETUP menu switches on scripted download recovery",
       "passed": true,
       "detail": "Install Firmware moved up one row. The old Loading control remained under a one-pixel host."
