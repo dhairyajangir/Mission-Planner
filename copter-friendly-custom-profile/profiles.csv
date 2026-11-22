@@ -1,0 +1,7 @@
+fixture,name,advanced,standard_params,advanced_params,full_list
+constructor,Basic,False,False,False,True
+basic,Basic,False,False,False,True
+advanced,Advanced,True,False,False,True
+custom-absent,Advanced,True,False,False,True
+custom-xml,Custom,True,True,True,True
+custom-incomplete-xml,Basic,False,False,False,True
