@@ -1634,6 +1634,31 @@
       "name": "Stock Retry Now sends a new request and reopens SETUP after Copter parameters recover",
       "passed": true,
       "detail": "The foreground request followed the click while data was still withheld. SETUP reopened after the full download."
+    },
+    {
+      "name": "Copter battery alert values and monitor health at the exact logged event",
+      "passed": true,
+      "detail": "Reported voltage and consumed charge matched the rounded log values. The monitor remained healthy during the alert."
+    },
+    {
+      "name": "Stock plugin loader skips a disabled assembly and reports a missing dependency in the log",
+      "passed": true,
+      "detail": "Only the complete enabled case reached Init and Loaded. ErrorInfo stayed empty in each case."
+    },
+    {
+      "name": "Copter tuning control color and staged edit after a disconnected write",
+      "passed": true,
+      "detail": "Reactivation discarded the pending edit and restored the cached value while its green color remained."
+    },
+    {
+      "name": "Two Copter catalogue actions against stock windows and recorded transfers",
+      "passed": true,
+      "detail": "The Loading retry and raw-grid parameter write matched their source handlers. The timer column excludes designer code."
+    },
+    {
+      "name": "Legacy Copter frame page gate on fresh and reused release components",
+      "passed": true,
+      "detail": "Restoring the legacy FRAME key selected X on the reused page while all six frame selectors remained disabled."
     }
   ],
   "passed": true

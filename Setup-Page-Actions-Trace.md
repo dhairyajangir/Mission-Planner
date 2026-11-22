@@ -64,3 +64,7 @@ The released Save Modes button ended at **Complete** in both closed-link cases. 
 ## Battery monitor selector after parameter loss
 
 The connected component run changed the first battery monitor from 4 to 6 and read back the restored value of 4. With the parameter withheld, a fresh stock page showed an empty selection. A page that had already bound value 4 kept its old label but disabled the selector. In a separate reuse sequence, adding the missing parameter populated the label without re-enabling the page. The four in-memory cases recorded zero transport writes. [Component observations and replay](copter-battery-selector-binding/README.md)
+
+## Tuning control after a disconnected write
+
+A change to the INS_ACCEL_FILTER field remained pending after Write Params encountered a closed link. Reactivating the page then restored the cached value of 20, discarded the pending value of 21 and kept the field green. With a synthetic acknowledgement in a separate case, the cache reached 21. [Stock component and connected readback evidence](copter-tuning-binding-state/README.md)

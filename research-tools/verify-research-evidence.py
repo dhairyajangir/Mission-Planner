@@ -3296,6 +3296,38 @@ check('Stock Retry Now sends a new request and reopens SETUP after Copter parame
       and retry_page['background_list_requests_before_click'] == 3 and retry_page['foreground_list_requests_before_release'] == 1
       and retry_page['armed_heartbeats'] == 0,
       'The foreground request followed the click while data was still withheld. SETUP reopened after the full download.')
+battery_warning = runpy.run_path(str(root / 'copter-battery-warning-evidence/verify.py'))['verify']()
+check('Copter battery alert values and monitor health at the exact logged event',
+      battery_warning['threshold_test']['alerts'][0]['time_us'] == 50549772 and
+      battery_warning['threshold_test']['healthy_samples'] == 415 and battery_warning['nominal']['alerts'] == [],
+      'Reported voltage and consumed charge matched the rounded log values. The monitor remained healthy during the alert.')
+plugin_status_dir = root / 'copter-plugin-load-status'
+plugin_status = json.loads((plugin_status_dir / 'observations.json').read_text())
+runpy.run_path(str(plugin_status_dir / 'verify.py'))['verify'](plugin_status)
+check('Stock plugin loader skips a disabled assembly and reports a missing dependency in the log',
+      'STATE loaded=False' in plugin_status['cases']['disabled_missing'] and
+      'STATE active=' in plugin_status['cases']['enabled_missing'] and
+      'STATE active=Status fixture' in plugin_status['cases']['enabled_complete'],
+      'Only the complete enabled case reached Init and Loaded. ErrorInfo stayed empty in each case.')
+tuning_dir = root / 'copter-tuning-binding-state'
+tuning_states = json.loads((tuning_dir / 'observations.json').read_text())
+runpy.run_path(str(tuning_dir / 'replay.py'))['verify'](tuning_states)
+discarded = tuning_states['cases']['closed']['phases']['reactivated']
+check('Copter tuning control color and staged edit after a disconnected write',
+      discarded['writes'] == discarded['pending_edits'] == 0 and discarded['color'] == 'FF008000' and
+      discarded['value'] == discarded['cached'] == 20 and
+      tuning_states['cases']['ack']['phases']['write']['cached'] == 21,
+      'Reactivation discarded the pending edit and restored the cached value while its green color remained.')
+catalogue_actions = runpy.run_path(str(root / 'copter-screen-catalogue-loading/verify.py'))['verify']()
+check('Two Copter catalogue actions against stock windows and recorded transfers',
+      catalogue_actions['catalogue_pages'] == 67 and catalogue_actions['complete_count'] == 1431 and
+      catalogue_actions['raw_params_confirmed_set_values'] == [2, 3],
+      'The Loading retry and raw-grid parameter write matched their source handlers. The timer column excludes designer code.')
+legacy_frame_gate = runpy.run_path(str(root / 'copter-setup-state-gate/verify.py'))['verify']()
+check('Legacy Copter frame page gate on fresh and reused release components',
+      legacy_frame_gate['fresh_missing_enabled_radios'] == legacy_frame_gate['reused_enabled_radios'] == 0 and
+      legacy_frame_gate['fresh_present_enabled_radios'] == 6 and legacy_frame_gate['packets_sent'] == 0,
+      'Restoring the legacy FRAME key selected X on the reused page while all six frame selectors remained disabled.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

@@ -1,0 +1,43 @@
+{
+  "runtime": {
+    "archive_sha256": "ff3694f7a9038caf756545049dd7aef74e3d0d8fe3586e87aa881045704dd6f9",
+    "mission_planner_exe_sha256": "a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a",
+    "rows": [
+      {
+        "case": "missing",
+        "cache_count": "2",
+        "page_enabled": "False",
+        "page_visible": "True",
+        "visible_radios": "6",
+        "enabled_radios": "0",
+        "checked": "",
+        "packets_sent": "0"
+      },
+      {
+        "case": "present",
+        "cache_count": "3",
+        "page_enabled": "True",
+        "page_visible": "True",
+        "visible_radios": "6",
+        "enabled_radios": "6",
+        "checked": "radioButton_X",
+        "packets_sent": "0"
+      },
+      {
+        "case": "missing_then_present",
+        "cache_count": "3",
+        "page_enabled": "False",
+        "page_visible": "True",
+        "visible_radios": "6",
+        "enabled_radios": "0",
+        "checked": "radioButton_X",
+        "packets_sent": "0"
+      }
+    ]
+  },
+  "images": {
+    "missing.png": "71c0adcd787cffa40ec4d45eef19ac3a304a67a158ad9280f9bf514d4f0e902e",
+    "present.png": "4c4f7de6ee11b72e9b515f5ed3e3039bd99dfe91afb63c7e24492843a914222c",
+    "missing_then_present.png": "d4cb25d16028dbf4b5046501bed2fde496c3e3bc86918d3c32133d0fe7c5db67"
+  }
+}

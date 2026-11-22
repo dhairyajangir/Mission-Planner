@@ -28,3 +28,7 @@ What any page does when used (only flight modes, failsafe and tuning were exerci
 ## Serial Ports activation
 
 The original Mono window displayed seven serial port rows. Nine read replies returned 712 bytes from `@SYS/uarts.txt` and reached end of file. The archived Windows component run reports a null reference in `ConfigSerial.Activate()` after loading 1,431 parameters. Its single frame has no source line or IL offset, and its archive has no matching traffic capture. The operation that failed remains unknown. [Captures and replay](copter-serial-page-activation/README.md)
+
+## Legacy Frame Type with and without FRAME
+
+In the stock component, the same FRAME_CLASS and FRAME_TYPE values produced different page states depending on whether the cache also contained the legacy FRAME key. A fresh page enabled six selectors with FRAME=1. Removing the key before initial activation disabled all six. Adding the key to an already-disabled page selected X but kept the six selectors disabled. [Three component captures and replay](copter-setup-state-gate/README.md)

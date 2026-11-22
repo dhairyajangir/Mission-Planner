@@ -1,0 +1,38 @@
+{
+  "threshold_test": {
+    "binary_sha256": "646e5b5a2d294a200dfeee25558963ca50141b6dc5c08c1dd6880607e0c35a57",
+    "log_sha256": "825249090ad5bfecd34cd91560f0d26ab8cf5007f3342a399e80a49f573c49a5",
+    "client_sha256": "4b960d4f9eb4bc9fb121000eb0a2cecef08172369337c2d5788db71f942bcd16",
+    "samples": 415,
+    "healthy_samples": 415,
+    "alerts": [
+      {
+        "time_us": 50549772,
+        "text": "Battery 1 is low 12.31V used 44 mAh",
+        "volts": 12.311248779296875,
+        "consumed_mah": 43.67414474487305,
+        "remaining_pct": 98,
+        "monitor_healthy": 1
+      }
+    ],
+    "landing_reasons": [
+      4
+    ],
+    "client_battery_messages": [
+      "Battery 1 is low 12.31V used 44 mAh",
+      "Battery Failsafe"
+    ]
+  },
+  "nominal": {
+    "binary_sha256": "646e5b5a2d294a200dfeee25558963ca50141b6dc5c08c1dd6880607e0c35a57",
+    "log_sha256": "90eab719cd208bb936b498a3e87db3c83f9b5ed96a1d583c74383cc70289e181",
+    "client_sha256": "5841a0e8a433e5a574e02aaaa1a82c0577998a581bc38ce43eee0d08331b599c",
+    "samples": 365,
+    "healthy_samples": 365,
+    "alerts": [],
+    "landing_reasons": [
+      2
+    ],
+    "client_battery_messages": []
+  }
+}
