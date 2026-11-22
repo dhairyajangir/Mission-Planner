@@ -1,0 +1,2 @@
+No helper window identified
+Wine launcher exited with status 91

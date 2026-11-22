@@ -1,0 +1,56 @@
+{
+  "zigzag-gps-loss": {
+    "sample_count": 624,
+    "messages": [
+      {
+        "source_line": 56,
+        "vehicle_text": "EKF Failsafe: changed to Land Mode"
+      },
+      {
+        "source_line": 65,
+        "vehicle_text": "EKF Failsafe Cleared"
+      },
+      {
+        "source_line": 67,
+        "vehicle_text": "Disarming motors"
+      }
+    ],
+    "final_status": "armed=False mode=LAND"
+  },
+  "fence-backup-gps-loss": {
+    "sample_count": 858,
+    "messages": [
+      {
+        "source_line": 57,
+        "vehicle_text": "EKF Failsafe: changed to Altitude Hold Mode"
+      },
+      {
+        "source_line": 71,
+        "vehicle_text": "EKF Failsafe Cleared"
+      },
+      {
+        "source_line": 73,
+        "vehicle_text": "Disarming motors"
+      }
+    ],
+    "final_status": "armed=False mode=LAND"
+  },
+  "fence-giveup-gps-loss": {
+    "sample_count": 858,
+    "messages": [
+      {
+        "source_line": 44,
+        "vehicle_text": "EKF Failsafe: changed to Altitude Hold Mode"
+      },
+      {
+        "source_line": 59,
+        "vehicle_text": "EKF Failsafe Cleared"
+      },
+      {
+        "source_line": 61,
+        "vehicle_text": "Disarming motors"
+      }
+    ],
+    "final_status": "armed=False mode=LAND"
+  }
+}

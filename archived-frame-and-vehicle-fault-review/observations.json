@@ -1,0 +1,92 @@
+{
+  "multicopter": {
+    "mf-X": {
+      "model": "X",
+      "samples": 340,
+      "samples_during_first_fault": 46,
+      "reported_end": "still armed",
+      "raw_onboard_bytes": 11112448
+    },
+    "mf-hexa": {
+      "model": "hexa",
+      "samples": 244,
+      "samples_during_first_fault": 47,
+      "reported_end": "disarmed",
+      "raw_onboard_bytes": 8450048
+    },
+    "mf-octa": {
+      "model": "octa",
+      "samples": 243,
+      "samples_during_first_fault": 45,
+      "reported_end": "disarmed",
+      "raw_onboard_bytes": 9715712
+    },
+    "mf-y6": {
+      "model": "y6",
+      "samples": 241,
+      "samples_during_first_fault": 44,
+      "reported_end": "disarmed",
+      "raw_onboard_bytes": 8527872
+    },
+    "mf-tri": {
+      "model": "tri",
+      "samples": 230,
+      "samples_during_first_fault": 46,
+      "reported_end": "disarmed",
+      "raw_onboard_bytes": 6340608
+    }
+  },
+  "helicopter_flight": {
+    "model": "heli",
+    "samples": 329,
+    "samples_during_first_fault": 37,
+    "reported_end": "still armed",
+    "raw_onboard_bytes": 58318848
+  },
+  "tailsitter": {
+    "model": "quadplane-copter_tailsitter",
+    "ordinary_postboot_attitude_s": 66.24,
+    "fault_refused_s": 122.66,
+    "restored_accepted_s": 518.55,
+    "samples": 869
+  },
+  "ground_configuration": {
+    "hv-heli": {
+      "model": "heli",
+      "maximum_reported_altitude_m": 0.11,
+      "samples": 351
+    },
+    "hv-heli-dual": {
+      "model": "heli-dual",
+      "maximum_reported_altitude_m": 0.1,
+      "samples": 191
+    },
+    "hv-heli-quad": {
+      "model": "heli-quad:@ROMFS/models/heliquad.json",
+      "maximum_reported_altitude_m": 0.1,
+      "samples": 123
+    }
+  },
+  "plane": {
+    "gps-modes": {
+      "model": "plane",
+      "samples": 266,
+      "accepted_modes_during_loss": 5,
+      "wire_autopilot_heartbeats": 290
+    },
+    "arspd-plane": {
+      "model": "plane",
+      "samples": 340,
+      "wire_failure_reports": 4,
+      "wire_reenabled_reports": 4,
+      "wire_autopilot_heartbeats": 360
+    },
+    "arspd-vtail": {
+      "model": "plane-vtail",
+      "samples": 345,
+      "wire_failure_reports": 4,
+      "wire_reenabled_reports": 4,
+      "wire_autopilot_heartbeats": 359
+    }
+  }
+}
