@@ -1,6 +1,12 @@
 # Custom warnings engine trace
 
-Scope: Mission Planner 1.3.83's user-defined warnings (speech, status text and quick-panel colouring), probed at library level with a fake data source object. No vehicle, speech engine, GUI or `warnings.xml` file was used. The dialog (`Warnings/WarningsManager.cs`, `WarningControl.cs`) was read but **not run**.
+The initial library probe exercised Mission Planner 1.3.83's user-defined warnings (speech, status text and quick-panel colouring) with a fake data source object. No vehicle, speech engine, GUI or `warnings.xml` file was used. The dialog (`Warnings/WarningsManager.cs`, `WarningControl.cs`) was read but **not run**.
+
+## What the stock application displayed and synthesized
+
+In two disconnected Linux/Mono sessions, the DATA Quick tile bound to altitude turned gold for an equality-to-zero warning and stayed dark for a greater-than-zero control. The number inside the tile did not render. During a separate playback of an archived Copter log, a greater-than-10-metre rule turned the tile gold and then cleared as altitude fell. [Steady-value pair](copter-stock-warning-display/README.md) · [Playback frames and matched altitudes](copter-stock-warning-display/playback/README.md)
+
+With speech enabled, the equality rule wrote the same WAV three times for “Offline audio check”. The greater-than rule produced no speech request or waveform during the matched observation. The captured bytes matched a separate synthesis with the same Festival voice. The guest used a private file sink. [Stock speech and control](copter-stock-warning-audio/README.md) · [Recorded warning](copter-stock-warning-audio/positive/tts.wav)
 
 ## Source path
 
@@ -26,4 +32,4 @@ Observed:
 
 ## Not established
 
-How the rules interact with the live vehicle state object, the speech engine, the dialog and `warnings.xml` persistence, and behaviour when the user thread and the engine contend for the rule-list lock (the spin wait on a busy speech engine runs inside that lock; not exercised).
+The archived playback covered a changing altitude. Live vehicle input and simultaneous access to the rule list by the UI thread and warning engine remain untested. The engine holds that lock while it waits for a busy speech engine. An earlier [Warning Manager test](gui-original-offline-warning-rule/README.md) recorded saving and reopening an inactive rule.

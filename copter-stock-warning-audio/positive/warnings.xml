@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArrayOfCustomWarning>
+  <CustomWarning>
+    <Name>alt</Name>
+    <Warning>0</Warning>
+    <type>SpeakAndText</type>
+    <RepeatTime>7</RepeatTime>
+    <ConditionType>EQ</ConditionType>
+    <Text>Offline audio check</Text>
+  </CustomWarning>
+</ArrayOfCustomWarning>

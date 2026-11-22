@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ArrayOfCustomWarning>
+  <CustomWarning>
+    <Name>alt</Name>
+    <Warning>0</Warning>
+    <type>Coloring</type>
+    <RepeatTime>0</RepeatTime>
+    <ConditionType>EQ</ConditionType>
+    <Text>Altitude display comparison</Text>
+  <color>Gold</color></CustomWarning>
+</ArrayOfCustomWarning>

@@ -1,0 +1,4 @@
+(voice_kal_diphone)
+(Parameter.set 'Audio_Required_Format 'riff)
+(Parameter.set 'Audio_Method 'Audio_Command)
+(Parameter.set 'Audio_Command "/bin/bash /evidence/sink.sh $FILE")

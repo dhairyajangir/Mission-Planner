@@ -1,0 +1,4 @@
+Data Dir /home/test/.local/share/Mission Planner/
+User Data Dir /home/test/.local/share/Mission Planner/
+INFO MissionPlanner.Program - 64bit os True, 64bit process True, OS Arch X64, OS Desc Unix 6.6.87.2, FW Desc Mono 6.8.0.105 (Debian 6.8.0.105+dfsg-3.6ubuntu2 Sun Mar 31 02:55:28 UTC 2024)
+INFO MissionPlanner.MainV2 - appload time

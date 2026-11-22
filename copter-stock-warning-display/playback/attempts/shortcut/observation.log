@@ -1,0 +1,24 @@
+2026-11-22T15:46:36Z
+Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+core
+fd
+full
+null
+ptmx
+pts
+random
+shm
+stderr
+stdin
+stdout
+tty
+urandom
+zero
+e923c068d4dbf2d398aab283d07d872d2789778b1b3d78dc7b56dad45a323575  /evidence/archive.tlog
+5e7ccf84261ac62700a36df3bdfc307f2c70177f73635625187e6e8a4d6a6012  /home/test/.local/share/Mission Planner/warnings.xml
+a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a  /opt/mp/MissionPlanner.exe
+INFO MissionPlanner.GCSViews.FlightData - Open logfile ../../evidence/archive.tlog
+Sent normal DATA playback shortcut Space
+xwininfo: can not set locale properly

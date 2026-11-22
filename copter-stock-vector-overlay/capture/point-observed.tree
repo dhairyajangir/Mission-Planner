@@ -1,0 +1,57 @@
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     48 children:
+     0x800031 (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+4+432  +4+432
+     0x800026 (has no name): ("missionplanner.exe" "missionplanner.exe")  214x202+693+597  +693+597
+     0x800024 (has no name): ("missionplanner.exe" "missionplanner.exe")  184x494+510+305  +510+305
+     0x80002c (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+4+432  +4+432
+     0x800025 (has no name): ("missionplanner.exe" "missionplanner.exe")  119x34+0+0  +0+0
+     0x800023 (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+0+0  +0+0
+     0x800018 "Mission Planner 1.3.83 build 1.3.9384.38258": ("missionplanner.exe" "missionplanner.exe")  944x536+168+145  +168+145
+     0x80001b (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+0+0  +0+0
+     0x80001c (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+0+0  +0+0
+     0x80001d (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+0+0  +0+0
+     0x80001e (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+0+0  +0+0
+     0x80001f (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+0+0  +0+0
+     0x800020 (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+0+0  +0+0
+     0x800021 (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+0+0  +0+0
+     0x800022 (has no name): ("missionplanner.exe" "missionplanner.exe")  150x3+6+164  +6+164
+     0xc00712 (has no name): ()  1x1+0+0  +0+0
+        1 child:
+        0xc0071b (has no name): ()  5x5+0+0  +0+0
+     0x800019 (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+890+249  +890+249
+     0x800017 (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+13+96  +13+96
+     0x800016 (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+801+55  +801+55
+     0x800015 (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+216+59  +216+59
+     0x800014 (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+6+75  +6+75
+     0x800013 (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+3+54  +3+54
+     0x800012 (has no name): ("missionplanner.exe" "missionplanner.exe")  150x3+6+92  +6+92
+     0x800011 (has no name): ("missionplanner.exe" "missionplanner.exe")  150x3+6+128  +6+128
+     0x800010 (has no name): ("missionplanner.exe" "missionplanner.exe")  250x3+6+56  +6+56
+     0x80000f (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+4+54  +4+54
+     0x80000e (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+4+54  +4+54
+     0x80000d (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+4+54  +4+54
+     0x80000c (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+4+54  +4+54
+     0x80000b (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+4+54  +4+54
+     0x80000a (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+4+54  +4+54
+     0x800009 (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+4+54  +4+54
+     0x800008 (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+3+54  +3+54
+     0x800007 (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+3+54  +3+54
+     0x800006 (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+130+52  +130+52
+     0x800005 (has no name): ("missionplanner.exe" "missionplanner.exe")  1x1+0+0  +0+0
+     0x40000a (has no name): ("explorer.exe" "explorer.exe")  1x1+0+0  +0+0
+     0x800004 "Default IME": ("missionplanner.exe" "missionplanner.exe")  1x1+0+0  +0+0
+     0xc00035 (has no name): ()  1x1+-1+-1  +-1+-1
+     0x400009 (has no name): ("explorer.exe" "explorer.exe")  1x1+0+0  +0+0
+     0x400008 (has no name): ("explorer.exe" "explorer.exe")  1x1+0+0  +0+0
+     0x400007 (has no name): ("explorer.exe" "explorer.exe")  1x1+0+0  +0+0
+     0x400006 (has no name): ("explorer.exe" "explorer.exe")  1x1+0+0  +0+0
+     0x400004 (has no name): ("explorer.exe" "explorer.exe")  160x20+3+29  +3+29
+     0x400005 "Default IME": ("explorer.exe" "explorer.exe")  1x1+0+0  +0+0
+     0x200035 (has no name): ()  1x1+-1+-1  +-1+-1
+     0x600003 (has no name): ()  1x1+0+0  +0+0
+     0x400003 (has no name): ()  1x1+0+0  +0+0
+

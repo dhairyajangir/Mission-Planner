@@ -1,0 +1,77 @@
+Sun Nov 22 15:35:48 UTC 2026
+Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+wine-9.0 (Ubuntu 9.0~repack-4build3)
+xwininfo: can not set locale properly
+2026-11-22T15:36:58Z click plan 239 164
+xwininfo: can not set locale properly
+2026-11-22T15:37:00Z hover control-location 627 336
+xwininfo: can not set locale properly
+2026-11-22T15:37:02Z right context 510 352
+xwininfo: can not set locale properly
+2026-11-22T15:37:51Z hover map-tool 630 634
+xwininfo: can not set locale properly
+2026-11-22T15:38:27Z click empty-picker 769 721
+xwininfo: can not set locale properly
+2026-11-22T15:38:29Z choose-empty empty-name 0 0
+xwininfo: can not set locale properly
+2026-11-22T15:38:31Z enter empty-submit 0 0
+xwininfo: can not set locale properly
+2026-11-22T15:38:33Z hover empty-baseline 731 360
+xwininfo: can not set locale properly
+2026-11-22T15:38:35Z right repeat-context 510 352
+xwininfo: can not set locale properly
+2026-11-22T15:38:38Z hover repeat-map-tool 630 634
+xwininfo: can not set locale properly
+2026-11-22T15:38:40Z click point-picker 769 721
+xwininfo: can not set locale properly
+2026-11-22T15:38:42Z choose-point point-name 0 0
+xwininfo: can not set locale properly
+2026-11-22T15:38:44Z enter point-submit 0 0
+xwininfo: can not set locale properly
+2026-11-22T15:38:46Z hover point-baseline 731 360
+xwininfo: can not set locale properly
+2026-11-22T15:39:08Z click field-focus 480 589
+xwininfo: can not set locale properly
+2026-11-22T15:39:11Z choose-empty focused-empty 0 0
+xwininfo: can not set locale properly
+2026-11-22T15:39:13Z click open-empty 728 617
+xwininfo: can not set locale properly
+2026-11-22T15:39:15Z hover empty-observed 731 360
+xwininfo: can not set locale properly
+2026-11-22T15:39:39Z right point-context 510 352
+xwininfo: can not set locale properly
+2026-11-22T15:39:42Z hover point-map-tool 630 634
+xwininfo: can not set locale properly
+2026-11-22T15:39:44Z click point-dialog 769 721
+xwininfo: can not set locale properly
+2026-11-22T15:39:46Z click point-field 480 589
+xwininfo: can not set locale properly
+2026-11-22T15:39:48Z choose-point focused-point 0 0
+xwininfo: can not set locale properly
+2026-11-22T15:39:50Z click open-point 728 617
+xwininfo: can not set locale properly
+2026-11-22T15:39:53Z hover point-observed 731 360
+xwininfo: can not set locale properly
+2026-11-22T15:39:55Z hover axis-readout 508 282
+xwininfo: can not set locale properly
+2026-11-22T15:39:57Z hover conventional-readout 620 394
+xwininfo: can not set locale properly
+2026-11-22T15:40:50Z hover marker-tip 508 281
+xwininfo: can not set locale properly
+2026-11-22T15:40:53Z right restore-context 510 352
+xwininfo: can not set locale properly
+2026-11-22T15:40:55Z hover restore-map-tool 630 634
+xwininfo: can not set locale properly
+2026-11-22T15:40:57Z click restore-dialog 769 721
+xwininfo: can not set locale properly
+2026-11-22T15:41:00Z click restore-field 480 589
+xwininfo: can not set locale properly
+2026-11-22T15:41:02Z choose-empty restore-name 0 0
+xwininfo: can not set locale properly
+2026-11-22T15:41:05Z click restore-open 728 617
+xwininfo: can not set locale properly
+2026-11-22T15:41:07Z hover restored 731 360
+xwininfo: can not set locale properly
+2026-11-22T15:41:09Z done end 0 0

@@ -3581,6 +3581,14 @@ for folder, title in (
                             capture_output=True, text=True)
     check(title, result.returncode == 0, result.stderr.strip() or result.stdout.strip())
 for script, title, detail in (
+    ('copter-stock-warning-display/verify.py', 'Stock DATA altitude warning colors the bound Quick tile',
+     'The equality and greater-than rules produced different tile colors in matched disconnected sessions.'),
+    ('copter-stock-warning-display/playback/verify.py', 'Stock DATA warning appears and clears during archived Copter log playback',
+     'A greater-than-10-metre rule colored the Quick tile across eight sampled frames between two dark controls.'),
+    ('copter-stock-warning-audio/verify.py', 'Stock warning speech produces matching Festival audio in three writes',
+     'The false control produced no speech request or waveform. The positive output matched independent synthesis.'),
+    ('copter-stock-vector-overlay/verify.py', 'Stock PLAN displays the GeoPackage marker with reversed latitude and longitude',
+     'Across empty, point and restored empty layers, the complete first and last map frames matched.'),
     ('copter-offline-vector-import/point_callback.py', 'Original PLAN point callback assigns the same GeoPackage marker to two overlays',
      'The array constructor used X as latitude and Y as longitude. The implicit array operator gave the opposite order.'),
     ('copter-official-log-analyzer-full-app/verify.py', 'Original Wine-hosted Auto Analysis creates a fresh Copter report and displays 16 results',

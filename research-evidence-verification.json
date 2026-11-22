@@ -1921,6 +1921,26 @@
       "detail": "PASS: archived Copter update 962 hits; host reproduced all 8 temperature rows."
     },
     {
+      "name": "Stock DATA altitude warning colors the bound Quick tile",
+      "passed": true,
+      "detail": "The equality and greater-than rules produced different tile colors in matched disconnected sessions."
+    },
+    {
+      "name": "Stock DATA warning appears and clears during archived Copter log playback",
+      "passed": true,
+      "detail": "A greater-than-10-metre rule colored the Quick tile across eight sampled frames between two dark controls."
+    },
+    {
+      "name": "Stock warning speech produces matching Festival audio in three writes",
+      "passed": true,
+      "detail": "The false control produced no speech request or waveform. The positive output matched independent synthesis."
+    },
+    {
+      "name": "Stock PLAN displays the GeoPackage marker with reversed latitude and longitude",
+      "passed": true,
+      "detail": "Across empty, point and restored empty layers, the complete first and last map frames matched."
+    },
+    {
       "name": "Original PLAN point callback assigns the same GeoPackage marker to two overlays",
       "passed": true,
       "detail": "The array constructor used X as latitude and Y as longitude. The implicit array operator gave the opposite order."
