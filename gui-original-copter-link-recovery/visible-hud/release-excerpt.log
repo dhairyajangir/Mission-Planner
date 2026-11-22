@@ -1,0 +1,12 @@
+INFO MissionPlanner.MainV2 - appload time
+INFO MissionPlanner.Comms.TcpSerial - TCP Open 127.0.0.1 5775
+INFO MissionPlanner.MainV2 - AutoConnect.NewMavlinkConnection TCP5775
+INFO MissionPlanner.MainV2 - We are connecting to preset TCP5775
+INFO MissionPlanner.MAVLinkInterface - Open port with TCP5775 0
+INFO MissionPlanner.MAVLinkInterface - HB Selection 1-1 seen 2
+INFO MissionPlanner.ArduPilot.Mavlink.MAVFtp - Done 0 15968 
+INFO MissionPlanner.MainV2 - We are connecting to TCP 115200
+INFO MissionPlanner.Comms.TcpSerial - TCP Close 127.0.0.1 5775
+INFO MissionPlanner.MAVLinkInterface - Open port with TCP5760 115200
+INFO MissionPlanner.Comms.TcpSerial - TCP Open 127.0.0.1 5775
+INFO MissionPlanner.MAVLinkInterface - HB Selection 1-1 seen 2

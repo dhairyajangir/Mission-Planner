@@ -1936,6 +1936,56 @@
       "detail": "A stale sample rendered zero and the next packet restored the populated HUD indicator."
     },
     {
+      "name": "Copter onboard mission restart comparison",
+      "passed": true,
+      "detail": "Compare onboard item starts, stored mission contents and client observations."
+    },
+    {
+      "name": "Copter stock compass annotation and Errors checkbox",
+      "passed": true,
+      "detail": "Check archived pixels, healthy magnetometer records and firmware error semantics."
+    },
+    {
+      "name": "Copter stock ADS-B UI thread and whole-pane timing",
+      "passed": true,
+      "detail": "Check captured framebuffer samples against stock binding callbacks and ordinary controls."
+    },
+    {
+      "name": "Stock GPS outage and same-build control graphs",
+      "passed": true,
+      "detail": "Compare two archived DataFlash inputs with their captured disconnected stock Log Browser results."
+    },
+    {
+      "name": "Archived protective responses in three Copter workflows",
+      "passed": true,
+      "detail": "Check fault, protective mode and terminal disarm against the original notes and sampled status."
+    },
+    {
+      "name": "Shipped Drivers helper help invocation under Wine",
+      "passed": true,
+      "detail": "Verify original payload identity, help resource, launcher result and absence of an attributable window."
+    },
+    {
+      "name": "Thirteen archived frame and vehicle fault comparisons",
+      "passed": true,
+      "detail": "Check the 35 archived inputs, airborne observations, ground-only cases and telemetry against the retained manifest."
+    },
+    {
+      "name": "Stock Copter connection diagnostic and its observed boundary",
+      "passed": true,
+      "detail": "Compare the 100%, crossed-out and restored HUD, one interrupted GUI socket, two sessions and disarmed vehicle heartbeats."
+    },
+    {
+      "name": "Shipped x86 driver helper help invocation in the existing 32-bit Wine runtime",
+      "passed": true,
+      "detail": "Check the x86 resource, private guest capture and absence of a helper-owned window."
+    },
+    {
+      "name": "Archived output workflow faults for Rover, Sub and Blimp",
+      "passed": true,
+      "detail": "Compare ordinary output behavior and a deliberate fault within each sampled workflow."
+    },
+    {
       "name": "Archived Copter downlink separates 106 frames from four startup text spans",
       "passed": true,
       "detail": "Four non-frame spans account for all 53 bytes logged as bad prefixes when fed individually."

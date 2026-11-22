@@ -2,6 +2,8 @@
 
 The matrix at `20de60a8` lacked a fault for eight secondary workflows. Completed records in Copter Batch B and Plane Batch C support four of those rows. Five independent multicopter frame flights also support the dedicated frame-variant row. Each verdict applies to the named portion of the workflow. [Input paths and SHA-256](inputs.json) · [Recorded observations](observations.json)
 
+The Rover, Sub and Blimp entries below describe the evidence available at `b1748ba0`. The [later output review](../archived-surface-output-fault-review/README.md) covers the additional archives committed at `d1a7cd7f`.
+
 | Secondary workflow | Verdict on the L3+fault target | Archived evidence and limits |
 | --- | --- | --- |
 | `heli-logged-flight` | Meets | The single-rotor helicopter was airborne before an intentional propulsion fault. The ground record contains the accepted input readback, telemetry during the fault, restoration and an identified onboard log. A later phase ended with the vehicle still reported armed. [Events](../sitl-evidence/copter-fault-batch-b/hl-rotor/events.json) · [Samples](../sitl-evidence/copter-fault-batch-b/hl-rotor/samples.csv) · [Ordinary flight](../sitl-evidence/aerial-library-evidence/heli-logged-flight.json) |

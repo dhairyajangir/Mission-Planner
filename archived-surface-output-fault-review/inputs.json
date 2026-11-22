@@ -1,0 +1,17 @@
+{
+  "sitl-evidence/surface-fault-batch-d/rv-mt/events.json": "822531cbe87842abaef56a59cef1eb4d9245a02e7f5a43d87678175c10b39106",
+  "sitl-evidence/surface-fault-batch-d/rv-mt/samples.csv": "f2e8a9f6319998a4588d909c4221d06139229eea968e2a8a0b8dd6e8bdc98e1e",
+  "sitl-evidence/surface-fault-batch-d/rv-mt/mavlink.tlog": "0f6ab437c9bd7c93931e01240a1c70b7d412c8beabe675c4b667b4895600e25f",
+  "sitl-evidence/surface-fault-batch-d/rv-mt/cases.json": "c87790497ed5e6cc86f555676e3d6398662a822f0ac7ebe0ec74a9c211a4e9d4",
+  "sitl-evidence/surface-fault-batch-d/sb-mt/events.json": "64ae117bc869bea3c131a81ba80fcf67870e56acd078606462bb852ef04811b6",
+  "sitl-evidence/surface-fault-batch-d/sb-mt/samples.csv": "362a7b3499bb5681728e4040c853dd6ad8dfa6221d0125a6e7e337fafc546895",
+  "sitl-evidence/surface-fault-batch-d/sb-mt/mavlink.tlog": "5e87c3073c0a24555eaa640ebb9584f202259f3cdaa16ac01b78c106e74aa7c0",
+  "sitl-evidence/surface-fault-batch-d/sb-mt/cases.json": "faedf0846a24e80d8c4207a8c3bb2b3937f01b097cbdd22d50433a3619ae54d8",
+  "sitl-evidence/surface-fault-batch-d/bl-fail/events.json": "5364959823a2198ec25618f1ec22680fa26b8679a7075cb7a36233e74f33aa5e",
+  "sitl-evidence/surface-fault-batch-d/bl-fail/samples.csv": "ae0153b6a024aea60d3d04a0d3fcba1dec52ccc045828fc840c4a9464baae1a3",
+  "sitl-evidence/surface-fault-batch-d/bl-fail/mavlink.tlog": "4ced077e154d4292091427db353b6b13600958083acc3a472376fd7fa98c6131",
+  "sitl-evidence/surface-fault-batch-d/bl-frame/events.json": "44376bb98fed962f9e098b93a25bad3de998b96fba097d7dcb84eb4497a9bb8d",
+  "sitl-evidence/surface-fault-batch-d/bl-frame/samples.csv": "775ac32ca552584d4cc576e52f1aaaf1cd1a5dac27b369d6f51b8e84a6a94de1",
+  "sitl-evidence/surface-fault-batch-d/bl-frame/mavlink.tlog": "e754f251136ff4382e5a8fddcd5c5292b93606d6fc960fe4a110c45385a4bdbd",
+  "sitl-evidence/surface-fault-batch-d/bl-frame/cases.json": "6489b42a2ad8921639d9c59550ab46ae3168f7aa714243786e31a89854e5a2a2"
+}

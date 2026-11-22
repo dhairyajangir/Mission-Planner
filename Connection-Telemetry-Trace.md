@@ -37,9 +37,13 @@ The raw parser tests did not invoke `Open()`. A second test invoked the distribu
 
 These are synthetic in-memory tests, not an active network, vehicle or UI. They do not establish normal transport behavior, complete version negotiation, real component discovery, stale-vehicle handling, concurrent packet behavior, or screen behavior.
 
+## Stock DATA during link loss and reconnection
+
+The original Linux/Mono DATA screen displayed 100% link quality, then a crossed-out 0% while telemetry was withheld. Its toolbar still showed DISCONNECT. After the GUI socket closed it showed CONNECT. The operator reopened TCP to the same simulator. The final two captures showed 100%, DISARMED and an advancing HUD clock. [Stock screens and relay timeline](gui-original-copter-link-recovery/README.md) The relay interrupted one GUI connection and kept its simulator socket. The capture records 16 disarmed vehicle heartbeats before the interruption, 38 during the combined gap and 22 after the operator reconnected. Automatic recovery and physical links remain open.
+
 ## Still untested
 
-Mission Planner's on-screen indicators and controls, serial/UDP/WebSocket connections, reconnect behavior, stale telemetry, packet loss and connection failure handling need further direct tests. Later sections record bounded local multi-vehicle and signed SITL connection experiments. A successful localhost TCP exchange or an in-memory parser test does not prove physical-link or full-application behavior.
+Serial, UDP and WebSocket connections, automatic reconnection and other loss patterns need their own display observations. Later sections record bounded local multi-vehicle and signed SITL connection experiments. A successful localhost TCP exchange or an in-memory parser test does not prove physical-link or full-application behavior.
 # Two simulated vehicles through a local relay
 
 The distributed Mission Planner library connected over localhost to a frame-aware relay serving two source-built Copter SITL processes. The simulators reported system/component IDs 1:1 and 2:1. The library discovered both and initially selected 1:1. Explicit requests for `LOG_DISARMED` returned 0 and 1 respectively; requests after changing the library's selected system returned the same values. Both cached values matched. A write addressed to 2:1 changed that simulator's value back to 0, confirmed by a subsequent read. The independently decoded capture contains heartbeats from both system IDs, requests addressed to both, and the write and responses from system 2.

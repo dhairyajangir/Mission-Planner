@@ -1,0 +1,3 @@
+INFO MissionPlanner.MainV2 - appload time
+INFO MissionPlanner.MainV2 - We are connecting to TCP 115200
+INFO MissionPlanner.MAVLinkInterface - Open port with TCP5760 115200

@@ -2,7 +2,7 @@
 
 The baseline contained 429 of 454 rows at their recorded evidence target. This review follows the same 25 row IDs. The [current gap register](gaps.md) follows later changes to the matrix. The [coverage rubric](README.md) defines the minimum evidence for each row.
 
-8 of the baseline gaps now have qualifying observations. 17 remain open. Connected observations in this review used the existing disarmed multicopter. The secondary-vehicle findings come from completed archives.
+Eight of the baseline gaps qualified at `b1748ba0`. Later observations from `d1a7cd7f` qualify three additional output workflows. Eleven of the original 25 now meet their criterion and 14 remain open. Connected observations in this review used the existing disarmed multicopter. The secondary-vehicle findings come from completed archives.
 
 ## Multicopter workflows
 
@@ -40,9 +40,9 @@ The baseline contained 429 of 454 rows at their recorded evidence target. This r
 
 | Row | Criterion | Finding | Evidence and outstanding observation |
 | --- | --- | --- | --- |
-| `ledger:rover-frame-motor-sweep` | L3+fault | Open | The recorded selector was an ordinary sail case across frames. A deliberate fault and observed outcome attributable to the Rover sweep are still missing. [Evidence](../Rover-Frame-Types-Trace.md) |
-| `ledger:sub-frame-motor-sweep` | L3+fault | Open | The first sweep timed out unintentionally and the second used the wrong numbering convention. The corrected sweep covered its ordinary selector set. A deliberate fault with an attributable Sub sweep response is still missing. [Evidence](../Sub-Frame-Types-Trace.md) |
-| `ledger:blimp-frame-outputs` | L3+fault | Open | The archive compares the two simulated frames. The four parameter-read timeouts were incidental. A deliberate fault and a measured response in the Blimp output comparison are still missing. [Evidence](../Blimp-Frame-Types-Trace.md) |
+| `ledger:rover-frame-motor-sweep` | L3+fault | Met | A separate motor-test comparison records an ordinary output response and an intentionally refused selection with neutral output. This qualifies the sampled motor-test case. [Archived comparison](../archived-surface-output-fault-review/README.md) |
+| `ledger:sub-frame-motor-sweep` | L3+fault | Met | The archived comparison exercised the same motor-test entry under ordinary and deliberately unavailable conditions. The vehicle reported the refusal. The recorded configurations also distinguish the sixth output from the five that remained available. [Archived comparison](../archived-surface-output-fault-review/README.md) |
+| `ledger:blimp-frame-outputs` | L3+fault | Met | A deliberate disturbance during the motor-frame mixer observation had a measured simulated response. A separate fin-frame comparison retained the reference output before and after restoration. Evidence covers the sampled conditions. [Archived comparison](../archived-surface-output-fault-review/README.md) |
 | `ledger:heli-frame-variants-flown` | L3+fault | Open | Seven helicopter frames have ordinary flight records. The separate variant fault captures exercised the models on the ground. A deliberate fault during a named variant flight, tied to its observed result, is still missing. [Evidence](../archived-frame-and-vehicle-fault-review/README.md) |
 | `ledger:heli-logged-flight` | L3+fault | Met | An archived helicopter run records an intentional fault during a logged flight and a vehicle response. This qualifies the logged-flight workflow for that simulated model. [Evidence](../archived-frame-and-vehicle-fault-review/README.md) |
 | `ledger:copter-tailsitter-reboot` | L3+fault | Met | On the ArduPlane tailsitter model, the archive contains normal initialization, an adverse configuration on a separate reboot, a reported configuration error and a restored reboot. This covers startup behavior only. [Evidence](../archived-frame-and-vehicle-fault-review/README.md) |
