@@ -2,9 +2,11 @@
 
 The baseline contained 429 of 454 rows at their recorded evidence target. This review follows the same 25 row IDs. The [current gap register](gaps.md) follows later changes to the matrix. The [coverage rubric](README.md) defines the minimum evidence for each row.
 
-Eight of the baseline gaps qualified at `b1748ba0`. Later observations from `d1a7cd7f` qualify three additional output workflows. Two frame-workflow archives added at `79c761ff` qualify after a read-only review. Thirteen of the original 25 now meet their criterion and 12 remain open. Connected observations in this review used the existing disarmed multicopter. The secondary-vehicle findings come from completed archives.
+Eight of the baseline gaps qualified at `b1748ba0`, three output workflows at `d1a7cd7f` and two frame workflows after the archives in `79c761ff` were reviewed. Later page verdicts below use saved stock application screens, release comparisons and connection records. Each page identifies its data source.
 
-At the intermediate checkpoint `f57937b5`, 14 row IDs were open. Comparing those IDs with the current matrix leaves all nine page rows and all three module rows open. The two rows that changed are `ledger:copter-fly-each-frame` and `ledger:heli-frame-variants-flown`. The tables below identify the required observation for each open row.
+At `f57937b5`, 14 row IDs were open. At `e888251d`, the two flight workflows met their criteria and nine pages and three modules remained open. The table verdicts below are checked against the [current matrix](matrix.csv) on each full verification run.
+
+The archived profile sessions displayed the two legacy Copter SETUP pages and both Ateryx CONFIG pages. A separate archived Plane session displayed Basic Tuning. These observations establish what the release rendered with each connection. The legacy Copter and Ateryx captures used scripted peers.
 
 ## Multicopter workflows
 
@@ -20,15 +22,15 @@ At the intermediate checkpoint `f57937b5`, 14 row IDs were open. Comparing those
 
 | Row | Criterion | Finding | Evidence and outstanding observation |
 | --- | --- | --- | --- |
-| `mp-page:ConfigFrameType` | L3+gui | Open | The pinned build opens the modern frame selector. The missing stock SETUP capture must identify the legacy ConfigFrameType on a connected pre-3.5 Copter with frame display enabled and a complete parameter cache. [Evidence](../copter-legacy-profile-applicability/README.md) |
-| `mp-page:ConfigHWCompass` | L3+gui | Open | The current cache selects ConfigHWCompass2. The legacy page still needs a stock capture with compass display enabled, an open connection and a complete cache lacking COMPASS_PRIO1_ID. The archived legacy log meets the cache condition, but its disconnected playback does not open the transport. [Evidence](../copter-legacy-profile-applicability/README.md) |
+| `mp-page:ConfigFrameType` | L3+gui | Met | The unmodified SETUP opened ConfigFrameType on a scripted connection using the archived 491-parameter Copter 3.4-dev profile. Frame Type shows the legacy frame diagrams and Default Settings. [Screen](../gui-original-scripted-ConfigFrameType/session/frame-type.png) and [offline check](verify-profile-page-displays.py). |
+| `mp-page:ConfigHWCompass` | L3+gui | Met | The unmodified SETUP opened ConfigHWCompass on a scripted connection using the archived 491-parameter Copter 3.4-dev profile. Compass shows General Compass Settings and three numbered compass groups. [Screen](../gui-original-scripted-ConfigFrameType/session/compass.png) and [offline check](verify-profile-page-displays.py). |
 | `mp-page:ConfigOSD` | L3+gui | Open | The CONFIG Onboard OSD editor needs a connected stock non-Mono session with its OSD display enabled and an OSD parameter in the complete cache. Native Windows remains deferred by the owner. [Evidence](../gui-original-copter-osd/README.md) |
 | `mp-page:ConfigTradHeli4` | L3+gui | Open | The multicopter identifies as a quadrotor. The missing stock SETUP capture requires a helicopter heartbeat, frame display enabled, complete parameters and the helicopter page selected. [Evidence](../copter-page-applicability-audit/README.md) |
 | `mp-page:ConfigAntennaTracker` | L3+gui | Open | A stock capture must show the ArduTracker configuration page in SETUP with tracker display enabled or in CONFIG with a complete cache. The saved Maestro accessory page is Antenna.TrackerUI. [Evidence](../copter-page-applicability-audit/README.md) |
-| `mp-page:ConfigArduplane` | L3+gui | Open | The missing capture is the stock ArduPlane CONFIG Basic Tuning page on an active ArduPlane connection with Basic Tuning enabled and a complete parameter cache. [Evidence](../copter-page-applicability-audit/README.md) |
+| `mp-page:ConfigArduplane` | L3+gui | Met | The original CONFIG view selected Basic Tuning when it opened. The screenshot shows the Plane controls and the app log identifies ConfigArduplane after a complete 1,462-parameter read. [Screen](../gui-original-plane-basic-tuning/connected/basic-tuning.png) and [offline check](verify-plane-basic-tuning-display.py). |
 | `mp-page:ConfigArdurover` | L3+gui | Open | The missing capture is the stock ArduRover Basic Tuning page with the intended vehicle and a complete parameter cache. [Evidence](../copter-page-applicability-audit/README.md) |
-| `mp-page:ConfigAteryx` | L3+gui | Open | A stock CONFIG capture must identify the tuning page on an active Ateryx connection. [Evidence](../copter-page-applicability-audit/README.md) |
-| `mp-page:ConfigAteryxSensors` | L3+gui | Open | A stock CONFIG capture must identify the separate Zero Sensors page on an active Ateryx connection. [Evidence](../copter-page-applicability-audit/README.md) |
+| `mp-page:ConfigAteryx` | L3+gui | Met | The stock CONFIG view displayed Ateryx Pids with its roll and pitch controls. The connection used a scripted Ateryx identity. [Screen](../gui-original-scripted-ConfigAteryx/session/pids-select.png) and [offline check](verify-profile-page-displays.py). |
+| `mp-page:ConfigAteryxSensors` | L3+gui | Met | The selected Ateryx Zero Sensors page shows its HUD, Zero Attitude and Zero Pressure controls. The peer supplied the Ateryx profile. [Screen](../gui-original-scripted-ConfigAteryx/session/ateryx-sensors.png) and [offline check](verify-profile-page-displays.py). |
 
 ## Shared modules
 

@@ -19,8 +19,8 @@ REVIEWS = "coverage/copter-menu-capture-review.csv"
 OTHER_FIRMWARE = {"ConfigArduplane", "ConfigArdurover", "ConfigAntennaTracker", "ConfigAteryxSensors", "ConfigAteryx"}
 SPECIAL = {
     "ConfigTradHeli4": "Helicopter only",
-    "ConfigFrameType": "[Legacy selector, Copter below 3.5](../gui-original-copter-frame-calibration/README.md)",
-    "ConfigHWCompass": "Alternate compass parameter set",
+    "ConfigFrameType": "[Legacy selector, archived Copter 3.4-dev profile](../gui-original-scripted-ConfigFrameType/session/frame-type.png)",
+    "ConfigHWCompass": "[Legacy compass, archived 491-parameter profile](../gui-original-scripted-ConfigFrameType/session/compass.png)",
     "ConfigOSD": "Non-Mono Onboard OSD editor with connected OSD parameters",
     "ConfigParamLoading": "Parameter download in progress",
     "ConfigFirmware": "[Disconnected Install Firmware Legacy entry](../gui-original-copter-firmware-menu/README.md)",
@@ -258,7 +258,7 @@ def remaining_scope(matrix):
         groups[group].append(row)
     lines = ["## Remaining evidence by vehicle and environment", "",
              f"The [matrix](matrix.csv) has {sum(map(len, groups.values()))} open targets across all vehicles. "
-             "The groups below retain each row's original target. The connected display checks use the existing disarmed multicopter build.", ""]
+             "The groups below retain each row's original target. The [page review](open-target-review-20de60a8.md) identifies the connection profile and archived display evidence for each reviewed page.", ""]
     gates = {
         "Other firmware pages": "The stock menu checks the Tracker, Plane, Rover or Ateryx firmware identity.",
         "Helicopter page": "The menu needs a helicopter identity and a complete parameter cache.",

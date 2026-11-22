@@ -1,0 +1,245 @@
+{
+ "source": "Synthetic. Names are the parameter-named NumericUpDown controls in mission-planner-1.3.83-source/GCSViews/ConfigurationView/ConfigAteryx.Designer.cs. Ateryx is not ArduPilot firmware, so the pinned ArduPilot metadata has no entries for these names; the values are invented placeholders.",
+ "params": [
+  {
+   "name": "THR_FS_VALUE",
+   "value": 950.0,
+   "type": 9
+  },
+  {
+   "name": "THR_MAX",
+   "value": 100.0,
+   "type": 9
+  },
+  {
+   "name": "THR_MIN",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "TRIM_THROTTLE",
+   "value": 45.0,
+   "type": 9
+  },
+  {
+   "name": "ROLL_INT_LIM",
+   "value": 10.0,
+   "type": 9
+  },
+  {
+   "name": "ROLL_LIM",
+   "value": 45.0,
+   "type": 9
+  },
+  {
+   "name": "ROLL_RATE_KP",
+   "value": 0.5,
+   "type": 9
+  },
+  {
+   "name": "ROLL_KI",
+   "value": 0.05,
+   "type": 9
+  },
+  {
+   "name": "ROLL_KP",
+   "value": 0.5,
+   "type": 9
+  },
+  {
+   "name": "PITCH_INT_LIM",
+   "value": 10.0,
+   "type": 9
+  },
+  {
+   "name": "PITCH_LIM",
+   "value": 20.0,
+   "type": 9
+  },
+  {
+   "name": "PITCH_RATE_KP",
+   "value": 0.5,
+   "type": 9
+  },
+  {
+   "name": "PITCH_KI",
+   "value": 0.05,
+   "type": 9
+  },
+  {
+   "name": "PITCH_KP",
+   "value": 0.5,
+   "type": 9
+  },
+  {
+   "name": "EH_RANGE",
+   "value": 50.0,
+   "type": 9
+  },
+  {
+   "name": "EH_INT_LIM",
+   "value": 10.0,
+   "type": 9
+  },
+  {
+   "name": "EH_LIM",
+   "value": 15.0,
+   "type": 9
+  },
+  {
+   "name": "EH_KD",
+   "value": 0.01,
+   "type": 9
+  },
+  {
+   "name": "EH_KI",
+   "value": 0.05,
+   "type": 9
+  },
+  {
+   "name": "EH_KP",
+   "value": 0.5,
+   "type": 9
+  },
+  {
+   "name": "HDG_INT_LIM",
+   "value": 10.0,
+   "type": 9
+  },
+  {
+   "name": "HDG_LIM",
+   "value": 45.0,
+   "type": 9
+  },
+  {
+   "name": "HDG_KD",
+   "value": 0.01,
+   "type": 9
+  },
+  {
+   "name": "HDG_KI",
+   "value": 0.05,
+   "type": 9
+  },
+  {
+   "name": "HDG_KP",
+   "value": 0.5,
+   "type": 9
+  },
+  {
+   "name": "ARSPD_INT_LIM",
+   "value": 10.0,
+   "type": 9
+  },
+  {
+   "name": "ARSPD_LIM",
+   "value": 20.0,
+   "type": 9
+  },
+  {
+   "name": "ARSPD_KD",
+   "value": 0.01,
+   "type": 9
+  },
+  {
+   "name": "ARSPD_KI",
+   "value": 0.05,
+   "type": 9
+  },
+  {
+   "name": "ARSPD_KP",
+   "value": 0.5,
+   "type": 9
+  },
+  {
+   "name": "YAW_RATE_LIM",
+   "value": 30.0,
+   "type": 9
+  },
+  {
+   "name": "YAW_RATE_KP",
+   "value": 0.5,
+   "type": 9
+  },
+  {
+   "name": "LOITER_RD",
+   "value": 60.0,
+   "type": 9
+  },
+  {
+   "name": "ORBIT_GAIN",
+   "value": 1.0,
+   "type": 9
+  },
+  {
+   "name": "ENTRY_ANGLE",
+   "value": 45.0,
+   "type": 9
+  },
+  {
+   "name": "XTRACK_GAIN",
+   "value": 1.0,
+   "type": 9
+  },
+  {
+   "name": "PITCH_L_LIM",
+   "value": -25.0,
+   "type": 9
+  },
+  {
+   "name": "PITCH_U_LIM",
+   "value": 25.0,
+   "type": 9
+  },
+  {
+   "name": "ROLL_L_LIM",
+   "value": -45.0,
+   "type": 9
+  },
+  {
+   "name": "ROLL_U_LIM",
+   "value": 45.0,
+   "type": 9
+  },
+  {
+   "name": "FLD_ATM_PRESS",
+   "value": 1013.0,
+   "type": 9
+  },
+  {
+   "name": "FLD_ELEV",
+   "value": 100.0,
+   "type": 9
+  },
+  {
+   "name": "LND_APCH_SPD",
+   "value": 14.0,
+   "type": 9
+  },
+  {
+   "name": "T_OFF_PITCH",
+   "value": 10.0,
+   "type": 9
+  },
+  {
+   "name": "ARSPD_U_LIM",
+   "value": 28.0,
+   "type": 9
+  },
+  {
+   "name": "ARSPD_L_LIM",
+   "value": 12.0,
+   "type": 9
+  },
+  {
+   "name": "CRUISE_ARSPD",
+   "value": 18.0,
+   "type": 9
+  },
+  {
+   "name": "ROLL_TO_ELEV",
+   "value": 0.2,
+   "type": 9
+  }
+ ]
+}

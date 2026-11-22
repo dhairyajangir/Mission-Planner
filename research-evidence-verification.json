@@ -2001,6 +2001,16 @@
       "detail": "Compares the instrumented suite and recorded airborne variant events against the two original row criteria."
     },
     {
+      "name": "Scripted profile displays in stock Mission Planner",
+      "passed": true,
+      "detail": "Checks retained stock display images, page identities and the source of the connected profile."
+    },
+    {
+      "name": "Archived Plane Basic Tuning display in stock Mission Planner",
+      "passed": true,
+      "detail": "Checks release provenance, cache completion, the ConfigArduplane page and disarmed aircraft identity in archived telemetry."
+    },
+    {
       "name": "Archived Copter downlink separates 106 frames from four startup text spans",
       "passed": true,
       "detail": "Four non-frame spans account for all 53 bytes logged as bad prefixes when fed individually."

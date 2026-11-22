@@ -1,0 +1,2461 @@
+{
+ "source": "ardupilot-source/ardupilot-master/modules/mavlink/pymavlink/generator/swift/Tests/MAVLinkTests/Testdata/flight.tlog",
+ "version_text": "APM:Copter V3.4-dev (bdddfae5)",
+ "params": [
+  {
+   "name": "SYSID_SW_MREV",
+   "value": 120.0,
+   "type": 4
+  },
+  {
+   "name": "SYSID_SW_TYPE",
+   "value": 10.0,
+   "type": 2
+  },
+  {
+   "name": "SYSID_THISMAV",
+   "value": 1.0,
+   "type": 4
+  },
+  {
+   "name": "SYSID_MYGCS",
+   "value": 253.0,
+   "type": 4
+  },
+  {
+   "name": "CLI_ENABLED",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "PILOT_THR_FILT",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "PILOT_TKOFF_ALT",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "PILOT_TKOFF_DZ",
+   "value": 100.0,
+   "type": 4
+  },
+  {
+   "name": "PILOT_THR_BHV",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SERIAL0_BAUD",
+   "value": 115.0,
+   "type": 6
+  },
+  {
+   "name": "SERIAL1_PROTOCOL",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "SERIAL1_BAUD",
+   "value": 57.0,
+   "type": 6
+  },
+  {
+   "name": "SERIAL2_PROTOCOL",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "SERIAL2_BAUD",
+   "value": 57.0,
+   "type": 6
+  },
+  {
+   "name": "SERIAL3_PROTOCOL",
+   "value": 5.0,
+   "type": 2
+  },
+  {
+   "name": "SERIAL3_BAUD",
+   "value": 38.0,
+   "type": 6
+  },
+  {
+   "name": "SERIAL4_PROTOCOL",
+   "value": 5.0,
+   "type": 2
+  },
+  {
+   "name": "SERIAL4_BAUD",
+   "value": 38.0,
+   "type": 6
+  },
+  {
+   "name": "TELEM_DELAY",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "GCS_PID_MASK",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "RTL_ALT",
+   "value": 1000.0,
+   "type": 4
+  },
+  {
+   "name": "RNGFND_GAIN",
+   "value": 0.800000011920929,
+   "type": 9
+  },
+  {
+   "name": "FS_BATT_ENABLE",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "FS_BATT_VOLTAGE",
+   "value": 10.0,
+   "type": 9
+  },
+  {
+   "name": "FS_BATT_MAH",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "FS_GCS_ENABLE",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "GPS_HDOP_GOOD",
+   "value": 500.0,
+   "type": 4
+  },
+  {
+   "name": "MAG_ENABLE",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "SUPER_SIMPLE",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RTL_ALT_FINAL",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "RSSI_PIN",
+   "value": -1.0,
+   "type": 2
+  },
+  {
+   "name": "RSSI_RANGE",
+   "value": 5.0,
+   "type": 9
+  },
+  {
+   "name": "WP_YAW_BEHAVIOR",
+   "value": 2.0,
+   "type": 2
+  },
+  {
+   "name": "RTL_LOIT_TIME",
+   "value": 1800.0,
+   "type": 6
+  },
+  {
+   "name": "LAND_SPEED",
+   "value": 50.0,
+   "type": 4
+  },
+  {
+   "name": "PILOT_VELZ_MAX",
+   "value": 250.0,
+   "type": 4
+  },
+  {
+   "name": "PILOT_ACCEL_Z",
+   "value": 250.0,
+   "type": 4
+  },
+  {
+   "name": "THR_MIN",
+   "value": 130.0,
+   "type": 4
+  },
+  {
+   "name": "FS_THR_ENABLE",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "FS_THR_VALUE",
+   "value": 950.0,
+   "type": 4
+  },
+  {
+   "name": "THR_MID",
+   "value": 400.0,
+   "type": 4
+  },
+  {
+   "name": "THR_DZ",
+   "value": 100.0,
+   "type": 4
+  },
+  {
+   "name": "FLTMODE1",
+   "value": 3.0,
+   "type": 2
+  },
+  {
+   "name": "FLTMODE2",
+   "value": 7.0,
+   "type": 2
+  },
+  {
+   "name": "FLTMODE3",
+   "value": 11.0,
+   "type": 2
+  },
+  {
+   "name": "FLTMODE4",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "FLTMODE5",
+   "value": 5.0,
+   "type": 2
+  },
+  {
+   "name": "FLTMODE6",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "SIMPLE",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "LOG_BITMASK",
+   "value": 524287.0,
+   "type": 6
+  },
+  {
+   "name": "ESC",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "TUNE",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "TUNE_LOW",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "TUNE_HIGH",
+   "value": 1000.0,
+   "type": 4
+  },
+  {
+   "name": "FRAME",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "CH7_OPT",
+   "value": 9.0,
+   "type": 2
+  },
+  {
+   "name": "CH8_OPT",
+   "value": 4.0,
+   "type": 2
+  },
+  {
+   "name": "CH9_OPT",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "CH10_OPT",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "CH11_OPT",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "CH12_OPT",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "ARMING_CHECK",
+   "value": 127.0,
+   "type": 2
+  },
+  {
+   "name": "ANGLE_MAX",
+   "value": 4500.0,
+   "type": 4
+  },
+  {
+   "name": "RC_FEEL_RP",
+   "value": 50.0,
+   "type": 2
+  },
+  {
+   "name": "PHLD_BRAKE_RATE",
+   "value": 8.0,
+   "type": 4
+  },
+  {
+   "name": "PHLD_BRAKE_ANGLE",
+   "value": 3000.0,
+   "type": 4
+  },
+  {
+   "name": "LAND_REPOSITION",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "FS_EKF_ACTION",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "FS_EKF_THRESH",
+   "value": 0.800000011920929,
+   "type": 9
+  },
+  {
+   "name": "RC1_MIN",
+   "value": 968.0,
+   "type": 4
+  },
+  {
+   "name": "RC1_TRIM",
+   "value": 1500.0,
+   "type": 4
+  },
+  {
+   "name": "RC1_MAX",
+   "value": 2062.0,
+   "type": 4
+  },
+  {
+   "name": "RC1_REV",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "RC1_DZ",
+   "value": 30.0,
+   "type": 4
+  },
+  {
+   "name": "RC2_MIN",
+   "value": 968.0,
+   "type": 4
+  },
+  {
+   "name": "RC2_TRIM",
+   "value": 1500.0,
+   "type": 4
+  },
+  {
+   "name": "RC2_MAX",
+   "value": 2062.0,
+   "type": 4
+  },
+  {
+   "name": "RC2_REV",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "RC2_DZ",
+   "value": 30.0,
+   "type": 4
+  },
+  {
+   "name": "RC3_MIN",
+   "value": 968.0,
+   "type": 4
+  },
+  {
+   "name": "RC3_TRIM",
+   "value": 1500.0,
+   "type": 4
+  },
+  {
+   "name": "RC3_MAX",
+   "value": 2060.0,
+   "type": 4
+  },
+  {
+   "name": "RC3_REV",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "RC3_DZ",
+   "value": 30.0,
+   "type": 4
+  },
+  {
+   "name": "RC4_MIN",
+   "value": 974.0,
+   "type": 4
+  },
+  {
+   "name": "RC4_TRIM",
+   "value": 1500.0,
+   "type": 4
+  },
+  {
+   "name": "RC4_MAX",
+   "value": 2014.0,
+   "type": 4
+  },
+  {
+   "name": "RC4_REV",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "RC4_DZ",
+   "value": 40.0,
+   "type": 4
+  },
+  {
+   "name": "RC5_MIN",
+   "value": 1300.0,
+   "type": 4
+  },
+  {
+   "name": "RC5_TRIM",
+   "value": 1500.0,
+   "type": 4
+  },
+  {
+   "name": "RC5_MAX",
+   "value": 2000.0,
+   "type": 4
+  },
+  {
+   "name": "RC5_REV",
+   "value": -1.0,
+   "type": 2
+  },
+  {
+   "name": "RC5_DZ",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "RC5_FUNCTION",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RC6_MIN",
+   "value": 1000.0,
+   "type": 4
+  },
+  {
+   "name": "RC6_TRIM",
+   "value": 1500.0,
+   "type": 4
+  },
+  {
+   "name": "RC6_MAX",
+   "value": 2000.0,
+   "type": 4
+  },
+  {
+   "name": "RC6_REV",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RC6_DZ",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "RC6_FUNCTION",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RC7_MIN",
+   "value": 1000.0,
+   "type": 4
+  },
+  {
+   "name": "RC7_TRIM",
+   "value": 1500.0,
+   "type": 4
+  },
+  {
+   "name": "RC7_MAX",
+   "value": 2000.0,
+   "type": 4
+  },
+  {
+   "name": "RC7_REV",
+   "value": -1.0,
+   "type": 2
+  },
+  {
+   "name": "RC7_DZ",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "RC7_FUNCTION",
+   "value": 7.0,
+   "type": 2
+  },
+  {
+   "name": "RC8_MIN",
+   "value": 1000.0,
+   "type": 4
+  },
+  {
+   "name": "RC8_TRIM",
+   "value": 1500.0,
+   "type": 4
+  },
+  {
+   "name": "RC8_MAX",
+   "value": 2000.0,
+   "type": 4
+  },
+  {
+   "name": "RC8_REV",
+   "value": -1.0,
+   "type": 2
+  },
+  {
+   "name": "RC8_DZ",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "RC8_FUNCTION",
+   "value": 8.0,
+   "type": 2
+  },
+  {
+   "name": "RC9_MIN",
+   "value": 1000.0,
+   "type": 4
+  },
+  {
+   "name": "RC9_TRIM",
+   "value": 1500.0,
+   "type": 4
+  },
+  {
+   "name": "RC9_MAX",
+   "value": 2000.0,
+   "type": 4
+  },
+  {
+   "name": "RC9_REV",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RC9_DZ",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "RC9_FUNCTION",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RC10_MIN",
+   "value": 1000.0,
+   "type": 4
+  },
+  {
+   "name": "RC10_TRIM",
+   "value": 1500.0,
+   "type": 4
+  },
+  {
+   "name": "RC10_MAX",
+   "value": 2000.0,
+   "type": 4
+  },
+  {
+   "name": "RC10_REV",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RC10_DZ",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "RC10_FUNCTION",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RC11_MIN",
+   "value": 1000.0,
+   "type": 4
+  },
+  {
+   "name": "RC11_TRIM",
+   "value": 1500.0,
+   "type": 4
+  },
+  {
+   "name": "RC11_MAX",
+   "value": 2000.0,
+   "type": 4
+  },
+  {
+   "name": "RC11_REV",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RC11_DZ",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "RC11_FUNCTION",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RC12_MIN",
+   "value": 1000.0,
+   "type": 4
+  },
+  {
+   "name": "RC12_TRIM",
+   "value": 1500.0,
+   "type": 4
+  },
+  {
+   "name": "RC12_MAX",
+   "value": 2000.0,
+   "type": 4
+  },
+  {
+   "name": "RC12_REV",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RC12_DZ",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "RC12_FUNCTION",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RC13_MIN",
+   "value": 1100.0,
+   "type": 4
+  },
+  {
+   "name": "RC13_TRIM",
+   "value": 1500.0,
+   "type": 4
+  },
+  {
+   "name": "RC13_MAX",
+   "value": 1900.0,
+   "type": 4
+  },
+  {
+   "name": "RC13_REV",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "RC13_DZ",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "RC13_FUNCTION",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RC14_MIN",
+   "value": 1100.0,
+   "type": 4
+  },
+  {
+   "name": "RC14_TRIM",
+   "value": 1500.0,
+   "type": 4
+  },
+  {
+   "name": "RC14_MAX",
+   "value": 1900.0,
+   "type": 4
+  },
+  {
+   "name": "RC14_REV",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "RC14_DZ",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "RC14_FUNCTION",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RC_SPEED",
+   "value": 490.0,
+   "type": 4
+  },
+  {
+   "name": "ACRO_RP_P",
+   "value": 4.5,
+   "type": 9
+  },
+  {
+   "name": "ACRO_YAW_P",
+   "value": 4.5,
+   "type": 9
+  },
+  {
+   "name": "ACRO_BAL_ROLL",
+   "value": 1.0,
+   "type": 9
+  },
+  {
+   "name": "ACRO_BAL_PITCH",
+   "value": 1.0,
+   "type": 9
+  },
+  {
+   "name": "ACRO_TRAINER",
+   "value": 2.0,
+   "type": 2
+  },
+  {
+   "name": "ACRO_EXPO",
+   "value": 0.30000001192092896,
+   "type": 9
+  },
+  {
+   "name": "RATE_RLL_P",
+   "value": 0.12999999523162842,
+   "type": 9
+  },
+  {
+   "name": "RATE_RLL_I",
+   "value": 0.10000000149011612,
+   "type": 9
+  },
+  {
+   "name": "RATE_RLL_D",
+   "value": 0.004000000189989805,
+   "type": 9
+  },
+  {
+   "name": "RATE_RLL_IMAX",
+   "value": 2000.0,
+   "type": 9
+  },
+  {
+   "name": "RATE_RLL_FILT_HZ",
+   "value": 20.0,
+   "type": 9
+  },
+  {
+   "name": "RATE_PIT_P",
+   "value": 0.12999999523162842,
+   "type": 9
+  },
+  {
+   "name": "RATE_PIT_I",
+   "value": 0.10000000149011612,
+   "type": 9
+  },
+  {
+   "name": "RATE_PIT_D",
+   "value": 0.004000000189989805,
+   "type": 9
+  },
+  {
+   "name": "RATE_PIT_IMAX",
+   "value": 2000.0,
+   "type": 9
+  },
+  {
+   "name": "RATE_PIT_FILT_HZ",
+   "value": 20.0,
+   "type": 9
+  },
+  {
+   "name": "RATE_YAW_P",
+   "value": 0.20000000298023224,
+   "type": 9
+  },
+  {
+   "name": "RATE_YAW_I",
+   "value": 0.019999999552965164,
+   "type": 9
+  },
+  {
+   "name": "RATE_YAW_D",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "RATE_YAW_IMAX",
+   "value": 1000.0,
+   "type": 9
+  },
+  {
+   "name": "RATE_YAW_FILT_HZ",
+   "value": 5.0,
+   "type": 9
+  },
+  {
+   "name": "VEL_XY_P",
+   "value": 1.0,
+   "type": 9
+  },
+  {
+   "name": "VEL_XY_I",
+   "value": 0.5,
+   "type": 9
+  },
+  {
+   "name": "VEL_XY_IMAX",
+   "value": 1000.0,
+   "type": 9
+  },
+  {
+   "name": "VEL_XY_FILT_HZ",
+   "value": 5.0,
+   "type": 9
+  },
+  {
+   "name": "VEL_Z_P",
+   "value": 5.0,
+   "type": 9
+  },
+  {
+   "name": "ACCEL_Z_P",
+   "value": 0.6000000238418579,
+   "type": 9
+  },
+  {
+   "name": "ACCEL_Z_I",
+   "value": 1.399999976158142,
+   "type": 9
+  },
+  {
+   "name": "ACCEL_Z_D",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "ACCEL_Z_IMAX",
+   "value": 800.0,
+   "type": 9
+  },
+  {
+   "name": "ACCEL_Z_FILT_HZ",
+   "value": 20.0,
+   "type": 9
+  },
+  {
+   "name": "STB_RLL_P",
+   "value": 4.300000190734863,
+   "type": 9
+  },
+  {
+   "name": "STB_PIT_P",
+   "value": 4.300000190734863,
+   "type": 9
+  },
+  {
+   "name": "STB_YAW_P",
+   "value": 4.0,
+   "type": 9
+  },
+  {
+   "name": "POS_Z_P",
+   "value": 1.0,
+   "type": 9
+  },
+  {
+   "name": "POS_XY_P",
+   "value": 1.0,
+   "type": 9
+  },
+  {
+   "name": "CAM_TRIGG_TYPE",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "CAM_DURATION",
+   "value": 20.0,
+   "type": 2
+  },
+  {
+   "name": "CAM_SERVO_ON",
+   "value": 750.0,
+   "type": 4
+  },
+  {
+   "name": "CAM_SERVO_OFF",
+   "value": 2100.0,
+   "type": 4
+  },
+  {
+   "name": "CAM_TRIGG_DIST",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "RELAY_PIN",
+   "value": 54.0,
+   "type": 2
+  },
+  {
+   "name": "RELAY_PIN2",
+   "value": 55.0,
+   "type": 2
+  },
+  {
+   "name": "RELAY_PIN3",
+   "value": -1.0,
+   "type": 2
+  },
+  {
+   "name": "RELAY_PIN4",
+   "value": -1.0,
+   "type": 2
+  },
+  {
+   "name": "RELAY_DEFAULT",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "EPM_ENABLE",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "EPM_GRAB",
+   "value": 1900.0,
+   "type": 4
+  },
+  {
+   "name": "EPM_RELEASE",
+   "value": 1100.0,
+   "type": 4
+  },
+  {
+   "name": "EPM_NEUTRAL",
+   "value": 1500.0,
+   "type": 4
+  },
+  {
+   "name": "EPM_REGRAB",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "CHUTE_ENABLED",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "CHUTE_TYPE",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "CHUTE_SERVO_ON",
+   "value": 1300.0,
+   "type": 4
+  },
+  {
+   "name": "CHUTE_SERVO_OFF",
+   "value": 1100.0,
+   "type": 4
+  },
+  {
+   "name": "CHUTE_ALT_MIN",
+   "value": 10.0,
+   "type": 4
+  },
+  {
+   "name": "LGR_SERVO_RTRACT",
+   "value": 1250.0,
+   "type": 4
+  },
+  {
+   "name": "LGR_SERVO_DEPLOY",
+   "value": 1750.0,
+   "type": 4
+  },
+  {
+   "name": "COMPASS_OFS_X",
+   "value": -96.28245544433594,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_OFS_Y",
+   "value": -0.9143881797790527,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_OFS_Z",
+   "value": 56.42387008666992,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_DEC",
+   "value": 0.21496638655662537,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_LEARN",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "COMPASS_USE",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "COMPASS_AUTODEC",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "COMPASS_MOTCT",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "COMPASS_MOT_X",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_MOT_Y",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_MOT_Z",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_ORIENT",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "COMPASS_EXTERNAL",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "COMPASS_OFS2_X",
+   "value": -139.0,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_OFS2_Y",
+   "value": -40.0,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_OFS2_Z",
+   "value": -230.0,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_MOT2_X",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_MOT2_Y",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_MOT2_Z",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_PRIMARY",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "COMPASS_OFS3_X",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_OFS3_Y",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_OFS3_Z",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_MOT3_X",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_MOT3_Y",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_MOT3_Z",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "COMPASS_DEV_ID",
+   "value": 73225.0,
+   "type": 6
+  },
+  {
+   "name": "COMPASS_DEV_ID2",
+   "value": 131594.0,
+   "type": 6
+  },
+  {
+   "name": "COMPASS_DEV_ID3",
+   "value": 0.0,
+   "type": 6
+  },
+  {
+   "name": "COMPASS_USE2",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "COMPASS_ORIENT2",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "COMPASS_EXTERN2",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "COMPASS_USE3",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "COMPASS_ORIENT3",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "COMPASS_EXTERN3",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "INS_PRODUCT_ID",
+   "value": 5.0,
+   "type": 4
+  },
+  {
+   "name": "INS_GYROFFS_X",
+   "value": 0.04935550317168236,
+   "type": 9
+  },
+  {
+   "name": "INS_GYROFFS_Y",
+   "value": 0.030967440456151962,
+   "type": 9
+  },
+  {
+   "name": "INS_GYROFFS_Z",
+   "value": -0.0034550512209534645,
+   "type": 9
+  },
+  {
+   "name": "INS_GYR2OFFS_X",
+   "value": 0.006009822245687246,
+   "type": 9
+  },
+  {
+   "name": "INS_GYR2OFFS_Y",
+   "value": 0.011460227891802788,
+   "type": 9
+  },
+  {
+   "name": "INS_GYR2OFFS_Z",
+   "value": -0.016187308356165886,
+   "type": 9
+  },
+  {
+   "name": "INS_GYR3OFFS_X",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "INS_GYR3OFFS_Y",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "INS_GYR3OFFS_Z",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "INS_ACCSCAL_X",
+   "value": 0.9964452981948853,
+   "type": 9
+  },
+  {
+   "name": "INS_ACCSCAL_Y",
+   "value": 0.9916031956672668,
+   "type": 9
+  },
+  {
+   "name": "INS_ACCSCAL_Z",
+   "value": 0.9901208281517029,
+   "type": 9
+  },
+  {
+   "name": "INS_ACCOFFS_X",
+   "value": 0.009189211763441563,
+   "type": 9
+  },
+  {
+   "name": "INS_ACCOFFS_Y",
+   "value": -0.15729957818984985,
+   "type": 9
+  },
+  {
+   "name": "INS_ACCOFFS_Z",
+   "value": -0.38505348563194275,
+   "type": 9
+  },
+  {
+   "name": "INS_ACC2SCAL_X",
+   "value": 0.9703561663627625,
+   "type": 9
+  },
+  {
+   "name": "INS_ACC2SCAL_Y",
+   "value": 1.0029702186584473,
+   "type": 9
+  },
+  {
+   "name": "INS_ACC2SCAL_Z",
+   "value": 1.0121036767959595,
+   "type": 9
+  },
+  {
+   "name": "INS_ACC2OFFS_X",
+   "value": 0.14729614555835724,
+   "type": 9
+  },
+  {
+   "name": "INS_ACC2OFFS_Y",
+   "value": 0.11545155942440033,
+   "type": 9
+  },
+  {
+   "name": "INS_ACC2OFFS_Z",
+   "value": 0.5814744830131531,
+   "type": 9
+  },
+  {
+   "name": "INS_ACC3SCAL_X",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "INS_ACC3SCAL_Y",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "INS_ACC3SCAL_Z",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "INS_ACC3OFFS_X",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "INS_ACC3OFFS_Y",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "INS_ACC3OFFS_Z",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "INS_GYRO_FILTER",
+   "value": 20.0,
+   "type": 2
+  },
+  {
+   "name": "INS_ACCEL_FILTER",
+   "value": 20.0,
+   "type": 2
+  },
+  {
+   "name": "WPNAV_SPEED",
+   "value": 1000.0,
+   "type": 9
+  },
+  {
+   "name": "WPNAV_RADIUS",
+   "value": 500.0,
+   "type": 9
+  },
+  {
+   "name": "WPNAV_SPEED_UP",
+   "value": 250.0,
+   "type": 9
+  },
+  {
+   "name": "WPNAV_SPEED_DN",
+   "value": 150.0,
+   "type": 9
+  },
+  {
+   "name": "WPNAV_LOIT_SPEED",
+   "value": 500.0,
+   "type": 9
+  },
+  {
+   "name": "WPNAV_ACCEL",
+   "value": 100.0,
+   "type": 9
+  },
+  {
+   "name": "WPNAV_ACCEL_Z",
+   "value": 100.0,
+   "type": 9
+  },
+  {
+   "name": "WPNAV_LOIT_JERK",
+   "value": 1000.0,
+   "type": 9
+  },
+  {
+   "name": "WPNAV_LOIT_MAXA",
+   "value": 250.0,
+   "type": 9
+  },
+  {
+   "name": "WPNAV_LOIT_MINA",
+   "value": 25.0,
+   "type": 9
+  },
+  {
+   "name": "CIRCLE_RADIUS",
+   "value": 1000.0,
+   "type": 9
+  },
+  {
+   "name": "CIRCLE_RATE",
+   "value": 20.0,
+   "type": 9
+  },
+  {
+   "name": "ATC_SLEW_YAW",
+   "value": 1000.0,
+   "type": 9
+  },
+  {
+   "name": "ATC_ACCEL_Y_MAX",
+   "value": 27000.0,
+   "type": 9
+  },
+  {
+   "name": "ATC_RATE_FF_ENAB",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "ATC_ACCEL_R_MAX",
+   "value": 110000.0,
+   "type": 9
+  },
+  {
+   "name": "ATC_ACCEL_P_MAX",
+   "value": 110000.0,
+   "type": 9
+  },
+  {
+   "name": "PSC_ACC_XY_FILT",
+   "value": 2.0,
+   "type": 9
+  },
+  {
+   "name": "SR0_RAW_SENS",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR0_EXT_STAT",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR0_RC_CHAN",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR0_RAW_CTRL",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR0_POSITION",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR0_EXTRA1",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR0_EXTRA2",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR0_EXTRA3",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR0_PARAMS",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR1_RAW_SENS",
+   "value": 4.0,
+   "type": 4
+  },
+  {
+   "name": "SR1_EXT_STAT",
+   "value": 4.0,
+   "type": 4
+  },
+  {
+   "name": "SR1_RC_CHAN",
+   "value": 4.0,
+   "type": 4
+  },
+  {
+   "name": "SR1_RAW_CTRL",
+   "value": 4.0,
+   "type": 4
+  },
+  {
+   "name": "SR1_POSITION",
+   "value": 4.0,
+   "type": 4
+  },
+  {
+   "name": "SR1_EXTRA1",
+   "value": 4.0,
+   "type": 4
+  },
+  {
+   "name": "SR1_EXTRA2",
+   "value": 4.0,
+   "type": 4
+  },
+  {
+   "name": "SR1_EXTRA3",
+   "value": 4.0,
+   "type": 4
+  },
+  {
+   "name": "SR1_PARAMS",
+   "value": 10.0,
+   "type": 4
+  },
+  {
+   "name": "SR2_RAW_SENS",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR2_EXT_STAT",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR2_RC_CHAN",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR2_RAW_CTRL",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR2_POSITION",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR2_EXTRA1",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR2_EXTRA2",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR2_EXTRA3",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR2_PARAMS",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR3_RAW_SENS",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR3_EXT_STAT",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR3_RC_CHAN",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR3_RAW_CTRL",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR3_POSITION",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR3_EXTRA1",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR3_EXTRA2",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR3_EXTRA3",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "SR3_PARAMS",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "AHRS_GPS_GAIN",
+   "value": 1.0,
+   "type": 9
+  },
+  {
+   "name": "AHRS_GPS_USE",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "AHRS_YAW_P",
+   "value": 0.10000000149011612,
+   "type": 9
+  },
+  {
+   "name": "AHRS_RP_P",
+   "value": 0.10000000149011612,
+   "type": 9
+  },
+  {
+   "name": "AHRS_WIND_MAX",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "AHRS_TRIM_X",
+   "value": 0.0021523800678551197,
+   "type": 9
+  },
+  {
+   "name": "AHRS_TRIM_Y",
+   "value": 0.03364011272788048,
+   "type": 9
+  },
+  {
+   "name": "AHRS_TRIM_Z",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "AHRS_ORIENTATION",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "AHRS_COMP_BETA",
+   "value": 0.10000000149011612,
+   "type": 9
+  },
+  {
+   "name": "AHRS_GPS_MINSATS",
+   "value": 6.0,
+   "type": 2
+  },
+  {
+   "name": "MNT_DEFLT_MODE",
+   "value": 3.0,
+   "type": 2
+  },
+  {
+   "name": "MNT_RETRACT_X",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MNT_RETRACT_Y",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MNT_RETRACT_Z",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MNT_NEUTRAL_X",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MNT_NEUTRAL_Y",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MNT_NEUTRAL_Z",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MNT_STAB_ROLL",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "MNT_STAB_TILT",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "MNT_STAB_PAN",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "MNT_RC_IN_ROLL",
+   "value": 6.0,
+   "type": 2
+  },
+  {
+   "name": "MNT_ANGMIN_ROL",
+   "value": -5900.0,
+   "type": 4
+  },
+  {
+   "name": "MNT_ANGMAX_ROL",
+   "value": 4000.0,
+   "type": 4
+  },
+  {
+   "name": "MNT_RC_IN_TILT",
+   "value": 7.0,
+   "type": 2
+  },
+  {
+   "name": "MNT_ANGMIN_TIL",
+   "value": -5500.0,
+   "type": 4
+  },
+  {
+   "name": "MNT_ANGMAX_TIL",
+   "value": 6000.0,
+   "type": 4
+  },
+  {
+   "name": "MNT_RC_IN_PAN",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "MNT_ANGMIN_PAN",
+   "value": -4500.0,
+   "type": 4
+  },
+  {
+   "name": "MNT_ANGMAX_PAN",
+   "value": 4500.0,
+   "type": 4
+  },
+  {
+   "name": "MNT_JSTICK_SPD",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "MNT_LEAD_RLL",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MNT_LEAD_PTCH",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MNT_TYPE",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "MNT_OFF_JNT_X",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MNT_OFF_JNT_Y",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MNT_OFF_JNT_Z",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MNT_OFF_ACC_X",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MNT_OFF_ACC_Y",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MNT_OFF_ACC_Z",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MNT_OFF_GYRO_X",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MNT_OFF_GYRO_Y",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MNT_OFF_GYRO_Z",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MNT_K_RATE",
+   "value": 5.0,
+   "type": 9
+  },
+  {
+   "name": "BATT_MONITOR",
+   "value": 4.0,
+   "type": 2
+  },
+  {
+   "name": "BATT_VOLT_PIN",
+   "value": 2.0,
+   "type": 2
+  },
+  {
+   "name": "BATT_CURR_PIN",
+   "value": 3.0,
+   "type": 2
+  },
+  {
+   "name": "BATT_VOLT_MULT",
+   "value": 10.100000381469727,
+   "type": 9
+  },
+  {
+   "name": "BATT_AMP_PERVOLT",
+   "value": 18.001800537109375,
+   "type": 9
+  },
+  {
+   "name": "BATT_AMP_OFFSET",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "BATT_CAPACITY",
+   "value": 2650.0,
+   "type": 6
+  },
+  {
+   "name": "BATT2_MONITOR",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "BATT2_VOLT_PIN",
+   "value": 2.0,
+   "type": 2
+  },
+  {
+   "name": "BATT2_CURR_PIN",
+   "value": 3.0,
+   "type": 2
+  },
+  {
+   "name": "BATT2_VOLT_MULT",
+   "value": 10.100000381469727,
+   "type": 9
+  },
+  {
+   "name": "BATT2_AMP_PERVOL",
+   "value": 17.0,
+   "type": 9
+  },
+  {
+   "name": "BATT2_AMP_OFFSET",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "BATT2_CAPACITY",
+   "value": 3300.0,
+   "type": 6
+  },
+  {
+   "name": "BRD_PWM_COUNT",
+   "value": 4.0,
+   "type": 2
+  },
+  {
+   "name": "BRD_SER1_RTSCTS",
+   "value": 2.0,
+   "type": 2
+  },
+  {
+   "name": "BRD_SER2_RTSCTS",
+   "value": 2.0,
+   "type": 2
+  },
+  {
+   "name": "BRD_SAFETYENABLE",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "BRD_SBUS_OUT",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "BRD_SERIAL_NUM",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "GND_ABS_PRESS",
+   "value": 96089.1875,
+   "type": 9
+  },
+  {
+   "name": "GND_TEMP",
+   "value": 19.259784698486328,
+   "type": 9
+  },
+  {
+   "name": "GND_ALT_OFFSET",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "GPS_TYPE",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "GPS_TYPE2",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "GPS_NAVFILTER",
+   "value": 8.0,
+   "type": 2
+  },
+  {
+   "name": "GPS_AUTO_SWITCH",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "GPS_MIN_DGPS",
+   "value": 100.0,
+   "type": 2
+  },
+  {
+   "name": "GPS_SBAS_MODE",
+   "value": 2.0,
+   "type": 2
+  },
+  {
+   "name": "GPS_MIN_ELEV",
+   "value": -100.0,
+   "type": 2
+  },
+  {
+   "name": "GPS_INJECT_TO",
+   "value": 127.0,
+   "type": 2
+  },
+  {
+   "name": "GPS_SBP_LOGMASK",
+   "value": -256.0,
+   "type": 4
+  },
+  {
+   "name": "GPS_RAW_DATA",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "SCHED_DEBUG",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "FENCE_ENABLE",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "FENCE_TYPE",
+   "value": 3.0,
+   "type": 2
+  },
+  {
+   "name": "FENCE_ACTION",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "FENCE_ALT_MAX",
+   "value": 40.0,
+   "type": 9
+  },
+  {
+   "name": "FENCE_RADIUS",
+   "value": 200.0,
+   "type": 9
+  },
+  {
+   "name": "FENCE_MARGIN",
+   "value": 2.0,
+   "type": 9
+  },
+  {
+   "name": "RALLY_TOTAL",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RALLY_LIMIT_KM",
+   "value": 0.30000001192092896,
+   "type": 9
+  },
+  {
+   "name": "MOT_SPIN_ARMED",
+   "value": 70.0,
+   "type": 4
+  },
+  {
+   "name": "MOT_YAW_HEADROOM",
+   "value": 200.0,
+   "type": 4
+  },
+  {
+   "name": "MOT_THST_EXPO",
+   "value": 0.5,
+   "type": 9
+  },
+  {
+   "name": "MOT_THST_MAX",
+   "value": 0.949999988079071,
+   "type": 9
+  },
+  {
+   "name": "MOT_THST_BAT_MAX",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MOT_THST_BAT_MIN",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MOT_CURR_MAX",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "MOT_THR_MIX_MIN",
+   "value": 0.10000000149011612,
+   "type": 9
+  },
+  {
+   "name": "RCMAP_ROLL",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "RCMAP_PITCH",
+   "value": 2.0,
+   "type": 2
+  },
+  {
+   "name": "RCMAP_THROTTLE",
+   "value": 3.0,
+   "type": 2
+  },
+  {
+   "name": "RCMAP_YAW",
+   "value": 4.0,
+   "type": 2
+  },
+  {
+   "name": "EKF_VELNE_NOISE",
+   "value": 0.5,
+   "type": 9
+  },
+  {
+   "name": "EKF_VELD_NOISE",
+   "value": 0.699999988079071,
+   "type": 9
+  },
+  {
+   "name": "EKF_POSNE_NOISE",
+   "value": 0.5,
+   "type": 9
+  },
+  {
+   "name": "EKF_ALT_NOISE",
+   "value": 1.0,
+   "type": 9
+  },
+  {
+   "name": "EKF_MAG_NOISE",
+   "value": 0.05000000074505806,
+   "type": 9
+  },
+  {
+   "name": "EKF_EAS_NOISE",
+   "value": 1.399999976158142,
+   "type": 9
+  },
+  {
+   "name": "EKF_WIND_PNOISE",
+   "value": 0.10000000149011612,
+   "type": 9
+  },
+  {
+   "name": "EKF_WIND_PSCALE",
+   "value": 0.5,
+   "type": 9
+  },
+  {
+   "name": "EKF_GYRO_PNOISE",
+   "value": 0.014999999664723873,
+   "type": 9
+  },
+  {
+   "name": "EKF_ACC_PNOISE",
+   "value": 0.25,
+   "type": 9
+  },
+  {
+   "name": "EKF_GBIAS_PNOISE",
+   "value": 9.999999974752427e-07,
+   "type": 9
+  },
+  {
+   "name": "EKF_ABIAS_PNOISE",
+   "value": 4.999999873689376e-05,
+   "type": 9
+  },
+  {
+   "name": "EKF_MAGE_PNOISE",
+   "value": 0.0003000000142492354,
+   "type": 9
+  },
+  {
+   "name": "EKF_MAGB_PNOISE",
+   "value": 0.0003000000142492354,
+   "type": 9
+  },
+  {
+   "name": "EKF_VEL_DELAY",
+   "value": 220.0,
+   "type": 4
+  },
+  {
+   "name": "EKF_POS_DELAY",
+   "value": 220.0,
+   "type": 4
+  },
+  {
+   "name": "EKF_GPS_TYPE",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "EKF_VEL_GATE",
+   "value": 5.0,
+   "type": 2
+  },
+  {
+   "name": "EKF_POS_GATE",
+   "value": 10.0,
+   "type": 2
+  },
+  {
+   "name": "EKF_HGT_GATE",
+   "value": 10.0,
+   "type": 2
+  },
+  {
+   "name": "EKF_MAG_GATE",
+   "value": 3.0,
+   "type": 2
+  },
+  {
+   "name": "EKF_EAS_GATE",
+   "value": 10.0,
+   "type": 2
+  },
+  {
+   "name": "EKF_MAG_CAL",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "EKF_GLITCH_ACCEL",
+   "value": 100.0,
+   "type": 4
+  },
+  {
+   "name": "EKF_GLITCH_RAD",
+   "value": 25.0,
+   "type": 2
+  },
+  {
+   "name": "EKF_GND_GRADIENT",
+   "value": 2.0,
+   "type": 2
+  },
+  {
+   "name": "EKF_FLOW_NOISE",
+   "value": 0.25,
+   "type": 9
+  },
+  {
+   "name": "EKF_FLOW_GATE",
+   "value": 3.0,
+   "type": 2
+  },
+  {
+   "name": "EKF_FLOW_DELAY",
+   "value": 10.0,
+   "type": 2
+  },
+  {
+   "name": "EKF_RNG_GATE",
+   "value": 5.0,
+   "type": 2
+  },
+  {
+   "name": "EKF_MAX_FLOW",
+   "value": 2.5,
+   "type": 9
+  },
+  {
+   "name": "EKF_FALLBACK",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "EKF_ALT_SOURCE",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "MIS_TOTAL",
+   "value": 4.0,
+   "type": 4
+  },
+  {
+   "name": "MIS_RESTART",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RNGFND_TYPE",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RNGFND_PIN",
+   "value": -1.0,
+   "type": 2
+  },
+  {
+   "name": "RNGFND_SCALING",
+   "value": 3.0,
+   "type": 9
+  },
+  {
+   "name": "RNGFND_OFFSET",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "RNGFND_FUNCTION",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RNGFND_MIN_CM",
+   "value": 20.0,
+   "type": 4
+  },
+  {
+   "name": "RNGFND_MAX_CM",
+   "value": 700.0,
+   "type": 4
+  },
+  {
+   "name": "RNGFND_STOP_PIN",
+   "value": -1.0,
+   "type": 2
+  },
+  {
+   "name": "RNGFND_SETTLE",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "RNGFND_RMETRIC",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "RNGFND_PWRRNG",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "RNGFND_GNDCLEAR",
+   "value": 10.0,
+   "type": 2
+  },
+  {
+   "name": "RNGFND2_TYPE",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RNGFND2_PIN",
+   "value": -1.0,
+   "type": 2
+  },
+  {
+   "name": "RNGFND2_SCALING",
+   "value": 3.0,
+   "type": 9
+  },
+  {
+   "name": "RNGFND2_OFFSET",
+   "value": 0.0,
+   "type": 9
+  },
+  {
+   "name": "RNGFND2_FUNCTION",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "RNGFND2_MIN_CM",
+   "value": 20.0,
+   "type": 4
+  },
+  {
+   "name": "RNGFND2_MAX_CM",
+   "value": 700.0,
+   "type": 4
+  },
+  {
+   "name": "RNGFND2_STOP_PIN",
+   "value": -1.0,
+   "type": 2
+  },
+  {
+   "name": "RNGFND2_SETTLE",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "RNGFND2_RMETRIC",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "RNGFND2_GNDCLEAR",
+   "value": 10.0,
+   "type": 2
+  },
+  {
+   "name": "TERRAIN_ENABLE",
+   "value": 1.0,
+   "type": 2
+  },
+  {
+   "name": "TERRAIN_SPACING",
+   "value": 100.0,
+   "type": 4
+  },
+  {
+   "name": "FLOW_ENABLE",
+   "value": 0.0,
+   "type": 2
+  },
+  {
+   "name": "FLOW_FXSCALER",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "FLOW_FYSCALER",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "FLOW_ORIENT_YAW",
+   "value": 0.0,
+   "type": 4
+  },
+  {
+   "name": "AUTOTUNE_AXES",
+   "value": 7.0,
+   "type": 2
+  },
+  {
+   "name": "AUTOTUNE_AGGR",
+   "value": 0.10000000149011612,
+   "type": 9
+  }
+ ]
+}
