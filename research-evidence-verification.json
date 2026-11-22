@@ -1739,6 +1739,21 @@
       "name": "Startup boundary of the ADS-B managed-stack diagnostic",
       "passed": true,
       "detail": "This opt-in debugger run stopped at the splash screen before connecting and provided no stack attribution."
+    },
+    {
+      "name": "Original Flight Data map rendered a local fictional restriction after zoom",
+      "passed": true,
+      "detail": "The initial map crops matched. A zoom increment produced the polygon only in the fixture session."
+    },
+    {
+      "name": "Stock Quad/Plus motor label display against the recorded frame and packaged layout",
+      "passed": true,
+      "detail": "Four stock rows were visible. The three fallback cases have separate component evidence."
+    },
+    {
+      "name": "Release predicates for twelve page types outside the original Copter display sweep",
+      "passed": true,
+      "detail": "The release contains thirteen registration sites. The audit distinguishes profile, runtime, firmware, parameter and vehicle gates."
     }
   ],
   "passed": true

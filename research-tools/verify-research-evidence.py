@@ -3408,6 +3408,21 @@ check('Startup boundary of the ADS-B managed-stack diagnostic',
       adsb_stack_attempt['release_files'] == 1317 and not adsb_stack_attempt['startup_marker']
       and adsb_stack_attempt['requested_page_openings'] == adsb_stack_attempt['samples'] == 0,
       'This opt-in debugger run stopped at the splash screen before connecting and provided no stack attribution.')
+restriction_dir = root / 'copter-offline-restriction-display'
+restriction_pixels = runpy.run_path(str(restriction_dir / 'verify.py'))['inspect'](restriction_dir, False)
+check('Original Flight Data map rendered a local fictional restriction after zoom',
+      restriction_pixels == {'initial': 0, 'zoomed': 76992},
+      'The initial map crops matched. A zoom increment produced the polygon only in the fixture session.')
+motor_display = runpy.run_path(str(root / 'copter-motor-layout-display-audit/verify.py'))['verify']()
+check('Stock Quad/Plus motor label display against the recorded frame and packaged layout',
+      motor_display['stock_gui_frames'] == 1 and motor_display['stock_rendered_rows'] == 4 and
+      motor_display['component_source_only_fallbacks'] == 3,
+      'Four stock rows were visible. The three fallback cases have separate component evidence.')
+page_audit = runpy.run_path(str(root / 'copter-page-applicability-audit/verify.py'))['verify']()
+check('Release predicates for twelve page types outside the original Copter display sweep',
+      page_audit['audited_types'] == 12 and page_audit['registration_sites'] == 13
+      and page_audit['named_roster'] == 33 and page_audit['page_rows'] == 61,
+      'The release contains thirteen registration sites. The audit distinguishes profile, runtime, firmware, parameter and vehicle gates.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:
