@@ -1,0 +1,10 @@
+{
+  "connected/after-release.png": "4cd8267bc5ac6a1e6fa29e9eb86dcc74f3683afba6f5e9d3a1b00079c1c4930e",
+  "connected/connected.png": "f90399705062ed3caa25bd018b5dd145668903e5ed20f7fc779e5da79ac557e9",
+  "connected/first-entry.png": "2ed93efd52e50f2608b3d009b6ce49a77a577aa9db5f202cf3ec26832d0cbdfc",
+  "connected/retry-progress.png": "d009ec673e0640d1342e9c56df24c95a450951b7af60761523860ce4c007ee23",
+  "connected/setup.png": "c6e838197f9eec1e96e21872862a28831be80ff6f9182f28762f60dd9168b5cf",
+  "connected/startup.png": "cb17ed81ac4ecdb6ffd5600652361b14bf157d8380d7160ddf707442790b0993",
+  "observed/blocked.png": "6be133763a3a46ce2b354eed95d97b0f0ce2fe5b1ab07ccef0f8e418a67f753f",
+  "observed/startup.png": "cb17ed81ac4ecdb6ffd5600652361b14bf157d8380d7160ddf707442790b0993"
+}

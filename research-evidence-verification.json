@@ -1629,6 +1629,11 @@
       "name": "Mono ADS-B component dispatch, framebuffer and heading rectangles",
       "passed": true,
       "detail": "Two headings remained blank while the directly captured pane showed descriptions, dropdowns and identification fields."
+    },
+    {
+      "name": "Stock Retry Now sends a new request and reopens SETUP after Copter parameters recover",
+      "passed": true,
+      "detail": "The foreground request followed the click while data was still withheld. SETUP reopened after the full download."
     }
   ],
   "passed": true

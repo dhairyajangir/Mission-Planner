@@ -3290,6 +3290,12 @@ check('Mono ADS-B component dispatch, framebuffer and heading rectangles',
       mono_component == json.loads((mono_component_dir / 'observations.json').read_text()) and
       mono_page['posted'] == 1 and mono_page['ticks'] == 5 and mono_page['screen_colors'] == 1091 and mono_page['requested_colors'] == 1,
       'Two headings remained blank while the directly captured pane showed descriptions, dropdowns and identification fields.')
+retry_page = runpy.run_path(str(root / 'gui-original-copter-param-retry/verify.py'))['verify']()
+check('Stock Retry Now sends a new request and reopens SETUP after Copter parameters recover',
+      (retry_page['before_retry'], retry_page['after_retry']) == (12, 1431) and retry_page['set_up_reloaded']
+      and retry_page['background_list_requests_before_click'] == 3 and retry_page['foreground_list_requests_before_release'] == 1
+      and retry_page['armed_heartbeats'] == 0,
+      'The foreground request followed the click while data was still withheld. SETUP reopened after the full download.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:
