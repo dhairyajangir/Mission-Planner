@@ -1,0 +1,9 @@
+# Which setup parameters did this Copter expose?
+
+Two independent parameter lists contained the same 1,431 names, one from a decoded Copter simulator downlink and one from another run's backup. Of the 575 distinct literal names in the source map of 31 Mission Planner setup pages, 142 appeared in both lists. The firmware snapshot declared a further 160 that were absent from the two lists. The remaining 273 were absent from both the snapshot declarations and the lists. These pages span multiple vehicle types and firmware generations.
+
+The [per-control lookup](setup-bindings.csv) covers 323 calls that bind a control to candidate names. Of these, 56 had every literal candidate present, 53 had some and 192 had none. Another 22 calls build names dynamically. Their fragments are listed separately because resolving them requires runtime values. Name availability alone cannot establish whether the page was registered or the control enabled.
+
+**The Airspeed pin** shows what that distinction means in practice. The source map lists `ARSPD_PIN` as declared. Neither simulator list contained it. A fresh stock control bound to pin 15 displayed key 15. When the parameter was withheld, a fresh control displayed key 0 and was disabled. A previously bound control also displayed key 0 after removal, but stayed enabled. All three cases produced zero write events. The original GUI screenshot shows the same pin-0 label. [Release widget results](../copter-setup-combo-availability/README.md) | [Original Airspeed window](../gui-original-copter-air-flow/settled/airspeed.png)
+
+Run `python -B copter-setup-parameter-presence/verify.py` to decode the wire capture again, compare the backup, rebuild the table and verify the retained results. [Input hashes and counts](summary.json) | [Source map](../Setup-Page-Parameters-Trace.md)

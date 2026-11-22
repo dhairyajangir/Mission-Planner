@@ -1559,6 +1559,26 @@
       "name": "original raw parameter grid edit with independent Copter readback",
       "passed": true,
       "detail": "The raw grid saved a benign LED setting, then reopened at the value independently read from the simulator. Both writes were echoed."
+    },
+    {
+      "name": "Copter setup source names against independent runtime parameter lists",
+      "passed": true,
+      "detail": "Both lists contained 1,431 names. A controlled missing Airspeed pin binding links the map to observed widget behavior."
+    },
+    {
+      "name": "release survey area and output count for a zero-area input",
+      "passed": true,
+      "detail": "All four offline area and count cases matched. No vehicle or upload was involved."
+    },
+    {
+      "name": "original connected PLAN download against a second read-only client",
+      "passed": true,
+      "detail": "The selected GUI download and a second client agreed on home and one stored waypoint."
+    },
+    {
+      "name": "original pop-out ADSB form and stale pixels after exposure",
+      "passed": true,
+      "detail": "A separately owned page window retained the covered image after exposure. Operator-visible page contents remain unverified."
     }
   ],
   "passed": true

@@ -1,0 +1,24 @@
+
+xwininfo: Window id: 0x2008f9 "ADSB"
+
+  Absolute upper-left X:  22
+  Absolute upper-left Y:  22
+  Relative upper-left X:  22
+  Relative upper-left Y:  22
+  Width: 911
+  Height: 592
+  Depth: 24
+  Visual: 0x21
+  Visual Class: TrueColor
+  Border width: 0
+  Class: InputOutput
+  Colormap: 0x20 (installed)
+  Bit Gravity State: NorthWestGravity
+  Window Gravity State: NorthWestGravity
+  Backing Store State: NotUseful
+  Save Under State: no
+  Map State: IsViewable
+  Override Redirect State: no
+  Corners:  +22+22  -347+22  -347-186  +22-186
+  -geometry 911x592+22+22
+

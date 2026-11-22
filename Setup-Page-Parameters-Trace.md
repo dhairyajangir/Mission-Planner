@@ -18,3 +18,7 @@ Scope: which parameter names Mission Planner 1.3.83's configuration pages (`GCSV
 ## What this does and does not show
 
 It does show the set of parameter names a replacement setup screen would need to know, with the firmware-version alias lists the original pages use, and which of them a current firmware snapshot no longer declares. It does not show how each page behaves, which names are used on a given vehicle, whether the 1.3.83 pages substitute newer names at run time by some route this scan cannot see, or anything about pages outside `ConfigurationView` or names set through designer properties. A name absent from the snapshot may still exist in firmware released before or after it. The generator's coverage was spot-checked, not proven complete.
+
+## Recorded Copter parameter availability
+
+A later comparison found 142 of the 575 literal source names in two independent simulator lists. With the Airspeed pin withheld, fresh and previously bound release widgets showed the same pin key, but different enabled states. [Per-control results and replay](copter-setup-parameter-presence/README.md)

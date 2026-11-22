@@ -1,0 +1,38 @@
+{
+  "release_members": 1317,
+  "top_level": "0x2008f9",
+  "client_colors": {
+    "top-before": 4374,
+    "flightid-before": 71,
+    "registration-before": 91,
+    "type-before": 1221,
+    "top-exposed": 4374,
+    "flightid-exposed": 71,
+    "registration-exposed": 91,
+    "type-exposed": 1221
+  },
+  "reference_sample_pixels": 282480,
+  "reference_sample_colors": 2,
+  "disarmed_heartbeats": 89,
+  "decoded_packets": 7261,
+  "decoded_adsb_reports": 0,
+  "gcs_param_sets": 0,
+  "artifact_sha256": {
+    "client-flightid-before.png": "04181d3328756322f7f089095904f7cdacbe1863719e4b84cf57cc22f3892fe4",
+    "client-flightid-exposed.png": "b1cb49631b326e946865eef4f93e4f49d575d09e523d1a89ae1dfadfc2f8d283",
+    "client-mandatory-menu.png": "7111449f7146c93394b8f82c77f639dbe133dc174ba18da978ca0d6a1c5da85d",
+    "client-registration-before.png": "fc4db4d5c43348ca330a885a5a6b5416c486a1f4ea7969c32cc0e1c6894eaec6",
+    "client-registration-exposed.png": "6133899359d670563dba75bb871a9b7fb43375657183fd5643b09cc278d155e2",
+    "client-top-before.png": "823b02e5ed8650c75552e87791a862eefb1c33e6d1652b746d50ba7816a552e7",
+    "client-top-exposed.png": "ead1f2c52faca2dab9c1adfa6bebd2e7d886253064d6a495b0dafae94d41d434",
+    "client-type-before.png": "2869ff6d44ad4a95321e2d8835a7b21b9a189a0d1b35bb9a75b895e38043f0e0",
+    "client-type-exposed.png": "2869ff6d44ad4a95321e2d8835a7b21b9a189a0d1b35bb9a75b895e38043f0e0",
+    "root-before.png": "dbfb06320bfff9ce56d0b231c686b328cc88ae5d7dba9fe431716635aceb0a92",
+    "root-exposed.png": "107c9101369cfe4cf40b94b40b06a49cc4741a437dcfd98c0640085dc7e7c3f7",
+    "root-mandatory.png": "09673dd32868978c238ea1fc93699a4dabf2aecca3f786e5f91a36d8fd2e8735",
+    "screen-before.png": "e40a353cb7826e0f3ed8b51c213c9679d2977f4d8fa2bee06ad1356d05f6412c",
+    "screen-covered.png": "d844de107630ec57653bb39c5dc1acc87a41f37ecba30da9caf51cec387a5fd4",
+    "screen-exposed.png": "d844de107630ec57653bb39c5dc1acc87a41f37ecba30da9caf51cec387a5fd4",
+    "screen-mandatory.png": "5bc9bbdbec9ed3247e525c73886ca72cdaea19acbc0e04e71b491c30d2f3aec9"
+  }
+}

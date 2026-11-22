@@ -1,0 +1,25 @@
+{
+  "source_rows": 903,
+  "pages": 31,
+  "literal_rows": 876,
+  "unique_literal_names": 575,
+  "runtime_names": 1431,
+  "present": 142,
+  "declared_but_absent": 160,
+  "absent_and_undeclared": 273,
+  "present_and_undeclared": 0,
+  "dynamic_rows": 27,
+  "setup_calls": 323,
+  "setup_outcomes": {
+    "all": 56,
+    "none": 192,
+    "some": 53,
+    "dynamic": 22
+  },
+  "inputs": {
+    "coverage/config-page-params.csv": "fe98b9aa68efe824ed0cc697c80cc2e65025086dd9b0d3d4051a337942b3c3cc",
+    "sitl-evidence/archive-param-repeat-loss/to_client_output.bin": "32f28fa70496bc700bc23a08d8ac95bcee1d31e703e90d162ce103377eeba5e9",
+    "sitl-evidence/custom-gcs-functions/params-baseline.param": "d21572f44b22b77646c067954e8f62d58dd8690915fccbc245a2e9ef5848395e",
+    "copter-setup-combo-availability/results.json": "86bd9641592aaa585c9268d07a65acac4b7420c6e7f46481bec502f26e546a4a"
+  }
+}

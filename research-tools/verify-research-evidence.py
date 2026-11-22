@@ -3209,6 +3209,26 @@ check('original raw parameter grid edit with independent Copter readback',
       led_readback['echo_values'] == [2.0, 3.0] and led_readback['reopened_reads'] == [2.0, 2.0] and
       led_readback['armed_heartbeats'] == 0 and led_readback['release_files'] == 1317,
       'The raw grid saved a benign LED setting, then reopened at the value independently read from the simulator. Both writes were echoed.')
+setup_presence = runpy.run_path(str(root / 'copter-setup-parameter-presence/verify.py'))['verify']()
+check('Copter setup source names against independent runtime parameter lists',
+      setup_presence['present'] == 142 and setup_presence['unique_literal_names'] == 575 and
+      setup_presence['setup_outcomes'] == {'all': 56, 'some': 53, 'none': 192, 'dynamic': 22},
+      'Both lists contained 1,431 names. A controlled missing Airspeed pin binding links the map to observed widget behavior.')
+survey_area = runpy.run_path(str(root / 'copter-survey-area-validation/replay.py'))['verify']()
+check('release survey area and output count for a zero-area input',
+      survey_area['line_open']['area_m2'] == 0 and survey_area['line_open']['grid_count_after'] == 20 and
+      survey_area['rectangle_open']['grid_count_after'] == 40,
+      'All four offline area and count cases matched. No vehicle or upload was involved.')
+plan_read = runpy.run_path(str(root / 'gui-original-copter-plan-download/verify.py'))['verify']()
+check('original connected PLAN download against a second read-only client',
+      plan_read['gui_count'] == plan_read['independent_count'] == 2 and plan_read['armed_heartbeats'] == 0 and
+      plan_read['upload_messages'] == plan_read['mission_start_commands'] == 0,
+      'The selected GUI download and a second client agreed on home and one stored waypoint.')
+adsb_drawables = runpy.run_path(str(root / 'gui-original-copter-adsb-drawables/verify.py'))['verify']()
+check('original pop-out ADSB form and stale pixels after exposure',
+      adsb_drawables['reference_sample_pixels'] == 282480 and adsb_drawables['decoded_packets'] == 7261 and
+      adsb_drawables['disarmed_heartbeats'] == 89 and adsb_drawables['gcs_param_sets'] == 0,
+      'A separately owned page window retained the covered image after exposure. Operator-visible page contents remain unverified.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:
