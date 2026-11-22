@@ -20,7 +20,7 @@ The matrix’s original-GUI target accepts a recorded window of the unmodified r
 
 ## Remaining evidence by vehicle and environment
 
-The [matrix](matrix.csv) has 29 open targets across all vehicles. The groups below retain each row's original target. The connected display checks use the existing disarmed multicopter build.
+The [matrix](matrix.csv) has 27 open targets across all vehicles. The groups below retain each row's original target. The connected display checks use the existing disarmed multicopter build.
 
 - **Helicopter page (1)**. `mp-page:ConfigTradHeli4`. The menu needs a helicopter identity and a complete parameter cache.
 - **Legacy Copter pages (2)**. `mp-page:ConfigFrameType`, `mp-page:ConfigHWCompass`. Frame Type needs connected Copter below 3.5. Legacy Compass needs a complete cache without COMPASS_PRIO1_ID. The archived 491-key profile plays back with the transport closed.
@@ -35,7 +35,7 @@ The [matrix](matrix.csv) has 29 open targets across all vehicles. The groups bel
 - **Sub workflows (1)**. `ledger:sub-frame-motor-sweep`.
 - **Rover workflows (1)**. `ledger:rover-frame-motor-sweep`.
 - **Blimp workflows (1)**. `ledger:blimp-frame-outputs`.
-- **Plane and QuadPlane workflows (5)**. `ledger:copter-tailsitter-reboot`, `ledger:plane-airframe-variants-flown`, `ledger:plane-autotest-and-quadplane-motor-sweep`, `ledger:plane-inflight-mode-entry`, `ledger:plane-yaw-rate-and-quadplane-flight`.
+- **Plane and QuadPlane workflows (3)**. `ledger:copter-tailsitter-reboot`, `ledger:plane-airframe-variants-flown`, `ledger:plane-inflight-mode-entry`.
 - **Helicopter workflows (2)**. `ledger:heli-frame-variants-flown`, `ledger:heli-logged-flight`.
 
 Page conditions come from the [release registration audit](../copter-page-applicability-audit/README.md) and the [legacy profile comparison](../copter-legacy-profile-applicability/README.md). The [tailsitter collector](../research-tools/sitl-plane-variants.py) ran ArduPlane for the reboot study despite its Copter ledger prefix.

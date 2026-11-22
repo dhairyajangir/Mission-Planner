@@ -1921,6 +1921,11 @@
       "detail": "PASS: archived Copter update 962 hits; host reproduced all 8 temperature rows."
     },
     {
+      "name": "Archived protected write in the Plane suite and paired QuadPlane transition outcomes",
+      "passed": true,
+      "detail": "The protected value was retained. The QuadPlane onboard records identify ordinary completion and a protective timeout."
+    },
+    {
       "name": "Copter interrupted and ordinary mode exits in archived observations",
       "passed": true,
       "detail": "Two ordinary entries, an earlier return in the interrupted trial and an explicit vehicle refusal in the negative control."

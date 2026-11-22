@@ -3581,6 +3581,8 @@ for folder, title in (
                             capture_output=True, text=True)
     check(title, result.returncode == 0, result.stderr.strip() or result.stdout.strip())
 for script, title, detail in (
+    ('plane-archived-workflow-fault-audit/verify.py', 'Archived protected write in the Plane suite and paired QuadPlane transition outcomes',
+     'The protected value was retained. The QuadPlane onboard records identify ordinary completion and a protective timeout.'),
     ('copter-mode-abort-notifications/verify.py', 'Copter interrupted and ordinary mode exits in archived observations',
      'Two ordinary entries, an earlier return in the interrupted trial and an explicit vehicle refusal in the negative control.'),
     ('copter-autotune-refusal-attribution/verify.py', 'Copter AutoTune matched ordinary and adverse requests',
