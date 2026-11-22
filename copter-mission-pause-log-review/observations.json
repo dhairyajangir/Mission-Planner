@@ -1,0 +1,36 @@
+{
+  "rejected": {
+    "mission_sha256": "f54b060378efbb7d00634a7b00c037b62eb239a491309514e0660b758217cd09",
+    "paused_sequence_observations": 21,
+    "binary_sha256": "646e5b5a2d294a200dfeee25558963ca50141b6dc5c08c1dd6880607e0c35a57",
+    "log_sha256": "688a658eb78030569b9c2924a14dbe5b3d2266aaf6fb121e068a37146e748773",
+    "client_sha256": "c1020acb3d766099446efad6cb24bc10bd62ec54da5642839c334e503c1f40b7",
+    "start_us": 50624742,
+    "end_us": 55871809,
+    "ground_contact_us": 53446946,
+    "disarm_us": 65349683,
+    "samples": 53,
+    "first_sample": 5.064241886138916,
+    "last_sample": -0.032961487770080566,
+    "minimum_m": -0.10903611034154892,
+    "maximum_m": 5.068676471710205,
+    "client_passed": false
+  },
+  "resumed": {
+    "mission_sha256": "f54b060378efbb7d00634a7b00c037b62eb239a491309514e0660b758217cd09",
+    "paused_sequence_observations": 20,
+    "binary_sha256": "646e5b5a2d294a200dfeee25558963ca50141b6dc5c08c1dd6880607e0c35a57",
+    "log_sha256": "e10e426681232d9af502e1ef2efe13f82f63fa8646296d0dde49233003d71650",
+    "client_sha256": "98a567688fd37c09343eb1f1c59fb6ef3cc6bf8c9a06f21dd74602ce5efedb60",
+    "start_us": 50667225,
+    "end_us": 55919290,
+    "ground_contact_us": 81595682,
+    "disarm_us": 83712335,
+    "samples": 52,
+    "first_sample": 5.069106578826904,
+    "last_sample": 4.9908766746521,
+    "minimum_m": 4.960986137390137,
+    "maximum_m": 5.069106578826904,
+    "client_passed": true
+  }
+}
