@@ -1,0 +1,440 @@
+{
+ "session": "sb-nan-type",
+ "cmd": [
+  "gdb",
+  "-batch",
+  "-ex",
+  "run",
+  "-ex",
+  "bt",
+  "-ex",
+  "info registers rip",
+  "--args",
+  "/home/think/ap-snapshot/build/sitl/bin/ardusub",
+  "-w",
+  "--model",
+  "vectored",
+  "--defaults",
+  "/home/think/ap-snapshot/Tools/autotest/default_params/sub.parm",
+  "-I",
+  "14",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.165230,-0.5,0"
+ ],
+ "instance": 14,
+ "events": [
+  {
+   "t": 0.01,
+   "phase": "boot",
+   "event": "started",
+   "cmd": [
+    "gdb",
+    "-batch",
+    "-ex",
+    "run",
+    "-ex",
+    "bt",
+    "-ex",
+    "info registers rip",
+    "--args",
+    "/home/think/ap-snapshot/build/sitl/bin/ardusub",
+    "-w",
+    "--model",
+    "vectored",
+    "--defaults",
+    "/home/think/ap-snapshot/Tools/autotest/default_params/sub.parm",
+    "-I",
+    "14",
+    "-s",
+    "1",
+    "--home",
+    "-35.363261,149.165230,-0.5,0"
+   ],
+   "pid": 1295
+  },
+  {
+   "t": 4.06,
+   "phase": "boot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 4.07,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 4.07,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 4.07,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 4.07,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 4.07,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 4.09,
+   "phase": "boot",
+   "event": "text",
+   "text": "Calibrating barometer"
+  },
+  {
+   "t": 4.93,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 19
+  },
+  {
+   "t": 4.93,
+   "phase": "boot",
+   "event": "disarmed"
+  },
+  {
+   "t": 5.68,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 5.69,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 5.7,
+   "phase": "boot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 5.7,
+   "phase": "boot",
+   "event": "text",
+   "text": "RCInput: decoding UDP (Pulses)"
+  },
+  {
+   "t": 7.69,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 7.71,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 7.74,
+   "phase": "boot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 9.24,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 9.25,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 9.33,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 9.33,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 13.01,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 13.03,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 23.22,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 23.23,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 24.37,
+   "phase": "boot",
+   "event": "params",
+   "values": {
+    "FRAME_CONFIG": 1.0,
+    "SERVO7_FUNCTION": 0.0,
+    "SERVO8_FUNCTION": 7.0
+   }
+  },
+  {
+   "t": 24.38,
+   "phase": "boot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 25.43,
+   "phase": "boot",
+   "event": "set_mode",
+   "name": "MANUAL",
+   "ack": 0,
+   "now": 19
+  },
+  {
+   "t": 25.44,
+   "phase": "boot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 26.47,
+   "phase": "boot",
+   "event": "set_mode",
+   "name": "MANUAL",
+   "ack": 0,
+   "now": 19
+  },
+  {
+   "t": 26.48,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 26.48,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arming motors"
+  },
+  {
+   "t": 26.97,
+   "phase": "boot",
+   "event": "armed"
+  },
+  {
+   "t": 27.54,
+   "phase": "boot",
+   "event": "arm",
+   "ack": 0,
+   "ok": true,
+   "force": true
+  },
+  {
+   "t": 27.54,
+   "phase": "motor test: baseline motor 0 pwm 1700",
+   "event": "phase"
+  },
+  {
+   "t": 27.54,
+   "phase": "motor test: baseline motor 0 pwm 1700",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 27.84,
+   "phase": "motor test: baseline motor 0 pwm 1700",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 28.14,
+   "phase": "motor test: baseline motor 0 pwm 1700",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 28.45,
+   "phase": "motor test: baseline motor 0 pwm 1700",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 28.8,
+   "phase": "motor test: baseline motor 0 pwm 1700",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 29.2,
+   "phase": "motor test: baseline motor 0 pwm 1700",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 29.31,
+   "phase": "motor test: baseline motor 0 pwm 1700",
+   "event": "case_result",
+   "case": "baseline motor 0 pwm 1700",
+   "params": [
+    0,
+    1,
+    1700,
+    0,
+    0,
+    2
+   ],
+   "acks": {
+    "0": 6
+   },
+   "max_pwm": {
+    "s1": 1700,
+    "s2": 1500,
+    "s3": 1500,
+    "s4": 1500,
+    "s5": 1500,
+    "s6": 1500,
+    "s7": 0,
+    "s8": 1500
+   },
+   "min_pwm": {
+    "s1": 1700,
+    "s2": 1500,
+    "s3": 1500,
+    "s4": 1500,
+    "s5": 1500,
+    "s6": 1500,
+    "s7": 0,
+    "s8": 1500
+   },
+   "last_pwm": {
+    "s1": 1700,
+    "s2": 1500,
+    "s3": 1500,
+    "s4": 1500,
+    "s5": 1500,
+    "s6": 1500,
+    "s7": 0,
+    "s8": 1500
+   },
+   "texts": [],
+   "armed_end": true,
+   "sim_alive": true
+  },
+  {
+   "t": 29.69,
+   "phase": "motor test: baseline motor 0 pwm 1700",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 29.98,
+   "phase": "motor test: baseline motor 0 pwm 1700",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 30.24,
+   "phase": "motor test: baseline motor 0 pwm 1700",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 30.44,
+   "phase": "motor test: throttle type NaN",
+   "event": "phase"
+  },
+  {
+   "t": 32.12,
+   "phase": "motor test: throttle type NaN",
+   "event": "case_result",
+   "case": "throttle type NaN",
+   "params": [
+    1,
+    NaN,
+    1700,
+    0,
+    0,
+    2
+   ],
+   "acks": {},
+   "max_pwm": {
+    "s1": 0,
+    "s2": 0,
+    "s3": 0,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 0,
+    "s2": 0,
+    "s3": 0,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": null,
+   "texts": [],
+   "armed_end": true,
+   "sim_alive": true
+  },
+  {
+   "t": 33.98,
+   "phase": "motor test: throttle type NaN",
+   "event": "stopped",
+   "code": 0
+  }
+ ]
+}

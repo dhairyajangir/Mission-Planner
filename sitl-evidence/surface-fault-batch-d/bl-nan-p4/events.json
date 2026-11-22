@@ -1,0 +1,392 @@
+{
+ "session": "bl-nan-p4",
+ "cmd": [
+  "gdb",
+  "-batch",
+  "-ex",
+  "run",
+  "-ex",
+  "bt",
+  "-ex",
+  "info registers rip",
+  "--args",
+  "/home/think/ap-snapshot/build/sitl/bin/blimp",
+  "-w",
+  "--model",
+  "blimp",
+  "--defaults",
+  "/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm",
+  "-I",
+  "16",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.165230,584,0"
+ ],
+ "instance": 16,
+ "events": [
+  {
+   "t": 0.02,
+   "phase": "boot",
+   "event": "started",
+   "cmd": [
+    "gdb",
+    "-batch",
+    "-ex",
+    "run",
+    "-ex",
+    "bt",
+    "-ex",
+    "info registers rip",
+    "--args",
+    "/home/think/ap-snapshot/build/sitl/bin/blimp",
+    "-w",
+    "--model",
+    "blimp",
+    "--defaults",
+    "/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm",
+    "-I",
+    "16",
+    "-s",
+    "1",
+    "--home",
+    "-35.363261,149.165230,584,0"
+   ],
+   "pid": 760
+  },
+  {
+   "t": 4.13,
+   "phase": "boot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 4.15,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 4.15,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 4.15,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 4.16,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 4.17,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 4.17,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 1
+  },
+  {
+   "t": 4.17,
+   "phase": "boot",
+   "event": "disarmed"
+  },
+  {
+   "t": 4.87,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 4.87,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 5.4,
+   "phase": "boot",
+   "event": "text",
+   "text": "Setting up FishBlimp."
+  },
+  {
+   "t": 5.4,
+   "phase": "boot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 5.4,
+   "phase": "boot",
+   "event": "text",
+   "text": "RCInput: decoding UDP (Pulses)"
+  },
+  {
+   "t": 5.59,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 3
+  },
+  {
+   "t": 6.64,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 6.64,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 7.41,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 7.42,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 8.42,
+   "phase": "boot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 9.02,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 9.02,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 9.1,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 9.1,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 11.89,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 11.89,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 12.67,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 12.69,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 22.91,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 22.91,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 22.93,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU0 origin set"
+  },
+  {
+   "t": 22.94,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU1 origin set"
+  },
+  {
+   "t": 22.98,
+   "phase": "boot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 29.29,
+   "phase": "boot",
+   "event": "params",
+   "values": {
+    "FRAME_CLASS": 1.0
+   }
+  },
+  {
+   "t": 29.3,
+   "phase": "DO_MOTOR_TEST seq 1 pct 10 2 s",
+   "event": "phase"
+  },
+  {
+   "t": 29.31,
+   "phase": "DO_MOTOR_TEST seq 1 pct 10 2 s",
+   "event": "ack",
+   "command": 209,
+   "result": 3
+  },
+  {
+   "t": 32.37,
+   "phase": "DO_MOTOR_TEST seq 1 pct 10 2 s",
+   "event": "case_result",
+   "case": "seq 1 pct 10 2 s",
+   "params": [
+    1,
+    0,
+    10,
+    2
+   ],
+   "ack": 3,
+   "max_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 32.37,
+   "phase": "DO_MOTOR_TEST p4 NaN",
+   "event": "phase"
+  },
+  {
+   "t": 32.4,
+   "phase": "DO_MOTOR_TEST p4 NaN",
+   "event": "ack",
+   "command": 209,
+   "result": 3
+  },
+  {
+   "t": 33.41,
+   "phase": "DO_MOTOR_TEST p4 NaN",
+   "event": "text",
+   "text": "PreArm: Need Position Estimate"
+  },
+  {
+   "t": 35.48,
+   "phase": "DO_MOTOR_TEST p4 NaN",
+   "event": "case_result",
+   "case": "p4 NaN",
+   "params": [
+    1,
+    0,
+    10,
+    NaN
+   ],
+   "ack": 3,
+   "max_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "PreArm: Need Position Estimate"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 36.08,
+   "phase": "DO_MOTOR_TEST p4 NaN",
+   "event": "stopped",
+   "code": 0
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+Setting SIM_SPEEDUP=1.000000
+Starting Blimp model
+Home: -35.363261 149.165230 alt=584.000000m hdg=0.000000
+Starting sketch 'Blimp'
+Starting SITL input
+Using Irlock at port : 9165
+Using \clock topic for DDS timing: disabled
+bind port 5920 for SERIAL0
+SERIAL0 on TCP port 5920
+Waiting for connection ....
+Connection on serial port 5920
+Loaded defaults from @ROMFS/default_params/blimp.parm,/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm
+bind port 5922 for SERIAL1
+SERIAL1 on TCP port 5922
+bind port 5923 for SERIAL2
+SERIAL2 on TCP port 5923
+Loaded defaults from @ROMFS/default_params/blimp.parm,/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm
+validate_structures:546: Validating structures
+[New Thread 0x7ffff77ff6c0 (LWP 564)]
+Loaded defaults from @ROMFS/default_params/blimp.parm,/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm
+Loaded defaults from @ROMFS/default_params/blimp.parm,/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm
+Loaded defaults from @ROMFS/default_params/blimp.parm,/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm
+Loaded defaults from @ROMFS/default_params/blimp.parm,/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm
+Loaded defaults from @ROMFS/default_params/blimp.parm,/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm
+Loaded defaults from @ROMFS/default_params/blimp.parm,/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm
+Loaded defaults from @ROMFS/default_params/blimp.parm,/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm

@@ -1,0 +1,700 @@
+bl-mt {'t': 0.03, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/blimp', '-w', '--model', 'blimp', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584,0'], 'pid': 343}
+[Errno 111] Connection refused sleeping
+bl-mt {'t': 2.5, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+bl-mt {'t': 2.6, 'phase': 'boot', 'event': 'mode', 'custom_mode': 1}
+bl-mt {'t': 2.79, 'phase': 'boot', 'event': 'disarmed'}
+bl-mt {'t': 2.9, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-mt {'t': 2.96, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-mt {'t': 3.06, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-mt {'t': 3.18, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-mt {'t': 3.23, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-mt {'t': 3.24, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+bl-mt {'t': 3.4, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+bl-mt {'t': 3.6, 'phase': 'boot', 'event': 'text', 'text': 'Setting up FishBlimp.'}
+bl-mt {'t': 3.81, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+bl-mt {'t': 3.92, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+bl-mt {'t': 4.27, 'phase': 'boot', 'event': 'mode', 'custom_mode': 3}
+bl-mt {'t': 4.68, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 MAG0 initial yaw alignment complete'}
+bl-mt {'t': 4.75, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 MAG0 initial yaw alignment complete'}
+bl-mt {'t': 5.46, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+bl-mt {'t': 5.52, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+bl-mt {'t': 6.49, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+bl-mt {'t': 7.06, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+bl-mt {'t': 7.08, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+bl-mt {'t': 7.15, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+bl-mt {'t': 7.15, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+bl-mt {'t': 9.92, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 tilt alignment complete'}
+bl-mt {'t': 9.95, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 tilt alignment complete'}
+bl-mt {'t': 10.72, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+bl-mt {'t': 10.75, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+bl-mt {'t': 20.96, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+bl-mt {'t': 20.99, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+bl-mt {'t': 21.02, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 origin set'}
+bl-mt {'t': 21.05, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 origin set'}
+bl-mt {'t': 21.07, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+bl-mt {'t': 27.74, 'phase': 'boot', 'event': 'params', 'values': {'FRAME_CLASS': 1.0}}
+bl-mt {'t': 27.76, 'phase': 'DO_MOTOR_TEST seq 1 pct 10 2 s', 'event': 'phase'}
+bl-mt {'t': 27.8, 'phase': 'DO_MOTOR_TEST seq 1 pct 10 2 s', 'event': 'ack', 'command': 209, 'result': 3}
+bl-mt {'t': 30.86, 'phase': 'DO_MOTOR_TEST seq 1 pct 10 2 s', 'event': 'case_result', 'case': 'seq 1 pct 10 2 s', 'params': [1, 0, 10, 2], 'ack': 3, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': [], 'armed_end': False, 'sim_alive': True}
+bl-mt {'t': 30.87, 'phase': 'DO_MOTOR_TEST seq 0', 'event': 'phase'}
+bl-mt {'t': 30.88, 'phase': 'DO_MOTOR_TEST seq 0', 'event': 'ack', 'command': 209, 'result': 3}
+bl-mt {'t': 31.46, 'phase': 'DO_MOTOR_TEST seq 0', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+bl-mt {'t': 33.96, 'phase': 'DO_MOTOR_TEST seq 0', 'event': 'case_result', 'case': 'seq 0', 'params': [0, 0, 10, 2], 'ack': 3, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['PreArm: Need Position Estimate'], 'armed_end': False, 'sim_alive': True}
+bl-mt {'t': 33.99, 'phase': 'DO_MOTOR_TEST seq 255', 'event': 'phase'}
+bl-mt {'t': 34.12, 'phase': 'DO_MOTOR_TEST seq 255', 'event': 'ack', 'command': 209, 'result': 3}
+bl-mt {'t': 37.16, 'phase': 'DO_MOTOR_TEST seq 255', 'event': 'case_result', 'case': 'seq 255', 'params': [255, 0, 10, 2], 'ack': 3, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': [], 'armed_end': False, 'sim_alive': True}
+bl-mt {'t': 37.17, 'phase': 'DO_MOTOR_TEST pct 150', 'event': 'phase'}
+bl-mt {'t': 37.2, 'phase': 'DO_MOTOR_TEST pct 150', 'event': 'ack', 'command': 209, 'result': 3}
+bl-mt {'t': 40.25, 'phase': 'DO_MOTOR_TEST pct 150', 'event': 'case_result', 'case': 'pct 150', 'params': [1, 0, 150, 2], 'ack': 3, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': [], 'armed_end': False, 'sim_alive': True}
+bl-mt {'t': 40.28, 'phase': 'DO_MOTOR_TEST pwm 2300', 'event': 'phase'}
+bl-mt {'t': 40.4, 'phase': 'DO_MOTOR_TEST pwm 2300', 'event': 'ack', 'command': 209, 'result': 3}
+bl-mt {'t': 40.85, 'phase': 'DO_MOTOR_TEST pwm 2300', 'event': 'text', 'text': 'EKF2 IMU0 is using GPS'}
+bl-mt {'t': 40.86, 'phase': 'DO_MOTOR_TEST pwm 2300', 'event': 'text', 'text': 'EKF2 IMU1 is using GPS'}
+bl-mt {'t': 43.19, 'phase': 'DO_MOTOR_TEST pwm 2300', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+bl-mt {'t': 43.2, 'phase': 'DO_MOTOR_TEST pwm 2300', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+bl-mt {'t': 43.48, 'phase': 'DO_MOTOR_TEST pwm 2300', 'event': 'case_result', 'case': 'pwm 2300', 'params': [1, 1, 2300, 2], 'ack': 3, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['EKF2 IMU0 is using GPS', 'EKF2 IMU1 is using GPS', 'EKF3 IMU0 is using GPS', 'EKF3 IMU1 is using GPS'], 'armed_end': False, 'sim_alive': True}
+bl-mt {'t': 43.49, 'phase': 'DO_MOTOR_TEST type 9', 'event': 'phase'}
+bl-mt {'t': 43.51, 'phase': 'DO_MOTOR_TEST type 9', 'event': 'ack', 'command': 209, 'result': 3}
+bl-mt {'t': 46.58, 'phase': 'DO_MOTOR_TEST type 9', 'event': 'case_result', 'case': 'type 9', 'params': [1, 9, 10, 2], 'ack': 3, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': [], 'armed_end': False, 'sim_alive': True}
+bl-mt {'t': 46.58, 'phase': 'DO_MOTOR_TEST timeout -5', 'event': 'phase'}
+bl-mt {'t': 46.6, 'phase': 'DO_MOTOR_TEST timeout -5', 'event': 'ack', 'command': 209, 'result': 3}
+bl-mt {'t': 49.67, 'phase': 'DO_MOTOR_TEST timeout -5', 'event': 'case_result', 'case': 'timeout -5', 'params': [1, 0, 10, -5], 'ack': 3, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': [], 'armed_end': False, 'sim_alive': True}
+bl-mt {'t': 49.69, 'phase': 'DO_MOTOR_TEST timeout -5', 'event': 'ack', 'command': 176, 'result': 0}
+bl-mt {'t': 49.69, 'phase': 'DO_MOTOR_TEST timeout -5', 'event': 'mode', 'custom_mode': 1}
+bl-mt {'t': 50.77, 'phase': 'DO_MOTOR_TEST timeout -5', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 1}
+bl-mt {'t': 50.79, 'phase': 'DO_MOTOR_TEST timeout -5', 'event': 'ack', 'command': 400, 'result': 0}
+bl-mt {'t': 50.79, 'phase': 'DO_MOTOR_TEST timeout -5', 'event': 'text', 'text': 'Arming motors'}
+bl-mt {'t': 51.25, 'phase': 'DO_MOTOR_TEST timeout -5', 'event': 'armed'}
+bl-mt {'t': 51.87, 'phase': 'DO_MOTOR_TEST timeout -5', 'event': 'arm', 'ack': 0, 'ok': True, 'force': True}
+bl-mt {'t': 51.87, 'phase': 'RC override RC1 2500', 'event': 'phase'}
+bl-mt {'t': 56.88, 'phase': 'RC override RC1 2500', 'event': 'case_result', 'case': 'RC1 2500', 'channel': 1, 'value': 2500, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 2167, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 534, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 2147, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+bl-mt {'t': 56.88, 'phase': 'RC override RC1 800', 'event': 'phase'}
+bl-mt {'t': 61.98, 'phase': 'RC override RC1 800', 'event': 'case_result', 'case': 'RC1 800', 'channel': 1, 'value': 800, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 2167, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 532, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1377, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+bl-mt {'t': 61.98, 'phase': 'RC override RC1 3000', 'event': 'phase'}
+bl-mt {'t': 67.08, 'phase': 'RC override RC1 3000', 'event': 'case_result', 'case': 'RC1 3000', 'channel': 1, 'value': 3000, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 2166, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 824, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1318, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+bl-mt {'t': 67.16, 'phase': 'RC override RC1 65534', 'event': 'phase'}
+bl-mt {'t': 72.27, 'phase': 'RC override RC1 65534', 'event': 'case_result', 'case': 'RC1 65534', 'channel': 1, 'value': 65534, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 2148, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 550, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 874, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+bl-mt {'t': 72.27, 'phase': 'RC override RC1 65535 (ignore)', 'event': 'phase'}
+bl-mt {'t': 77.39, 'phase': 'RC override RC1 65535 (ignore)', 'event': 'case_result', 'case': 'RC1 65535 (ignore)', 'channel': 1, 'value': 65535, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+bl-mt {'t': 77.39, 'phase': 'RC override RC1 0 (release)', 'event': 'phase'}
+bl-mt {'t': 82.4, 'phase': 'RC override RC1 0 (release)', 'event': 'case_result', 'case': 'RC1 0 (release)', 'channel': 1, 'value': 0, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+bl-mt {'t': 82.4, 'phase': 'RC override RC2 1 ', 'event': 'phase'}
+bl-mt {'t': 87.49, 'phase': 'RC override RC2 1 ', 'event': 'case_result', 'case': 'RC2 1 ', 'channel': 2, 'value': 1, 'max_pwm': {'s1': 1350, 's2': 2169, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 532, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 554, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+bl-mt {'t': 89.52, 'phase': 'RC override RC2 1 ', 'event': 'ack', 'command': 400, 'result': 0}
+bl-mt {'t': 89.53, 'phase': 'RC override RC2 1 ', 'event': 'text', 'text': 'Disarming motors'}
+bl-mt {'t': 90.28, 'phase': 'RC override RC2 1 ', 'event': 'disarmed'}
+bl-mt {'t': 90.71, 'phase': 'RC override RC2 1 ', 'event': 'stopped', 'code': 0}
+bl-nan-p1 {'t': 0.01, 'phase': 'boot', 'event': 'started', 'cmd': ['gdb', '-batch', '-ex', 'run', '-ex', 'bt', '-ex', 'info registers rip', '--args', '/home/think/ap-snapshot/build/sitl/bin/blimp', '-w', '--model', 'blimp', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584,0'], 'pid': 475}
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+bl-nan-p1 {'t': 6.05, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+bl-nan-p1 {'t': 6.08, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p1 {'t': 6.08, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p1 {'t': 6.08, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p1 {'t': 6.09, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p1 {'t': 6.09, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p1 {'t': 6.09, 'phase': 'boot', 'event': 'mode', 'custom_mode': 1}
+bl-nan-p1 {'t': 6.1, 'phase': 'boot', 'event': 'disarmed'}
+bl-nan-p1 {'t': 6.8, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+bl-nan-p1 {'t': 6.8, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+bl-nan-p1 {'t': 7.33, 'phase': 'boot', 'event': 'text', 'text': 'Setting up FishBlimp.'}
+bl-nan-p1 {'t': 7.33, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+bl-nan-p1 {'t': 7.33, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+bl-nan-p1 {'t': 7.52, 'phase': 'boot', 'event': 'mode', 'custom_mode': 3}
+bl-nan-p1 {'t': 8.56, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 MAG0 initial yaw alignment complete'}
+bl-nan-p1 {'t': 8.56, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 MAG0 initial yaw alignment complete'}
+bl-nan-p1 {'t': 9.34, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+bl-nan-p1 {'t': 9.34, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+bl-nan-p1 {'t': 10.34, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+bl-nan-p1 {'t': 10.94, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+bl-nan-p1 {'t': 10.94, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+bl-nan-p1 {'t': 11.02, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+bl-nan-p1 {'t': 11.02, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+bl-nan-p1 {'t': 13.8, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 tilt alignment complete'}
+bl-nan-p1 {'t': 13.8, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 tilt alignment complete'}
+bl-nan-p1 {'t': 14.61, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+bl-nan-p1 {'t': 14.63, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+bl-nan-p1 {'t': 24.84, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+bl-nan-p1 {'t': 24.84, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+bl-nan-p1 {'t': 24.84, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 origin set'}
+bl-nan-p1 {'t': 24.85, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 origin set'}
+bl-nan-p1 {'t': 24.92, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+bl-nan-p1 {'t': 31.22, 'phase': 'boot', 'event': 'params', 'values': {'FRAME_CLASS': 1.0}}
+bl-nan-p1 {'t': 31.22, 'phase': 'DO_MOTOR_TEST seq 1 pct 10 2 s', 'event': 'phase'}
+bl-nan-p1 {'t': 31.24, 'phase': 'DO_MOTOR_TEST seq 1 pct 10 2 s', 'event': 'ack', 'command': 209, 'result': 3}
+bl-nan-p1 {'t': 34.3, 'phase': 'DO_MOTOR_TEST seq 1 pct 10 2 s', 'event': 'case_result', 'case': 'seq 1 pct 10 2 s', 'params': [1, 0, 10, 2], 'ack': 3, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': [], 'armed_end': False, 'sim_alive': True}
+bl-nan-p1 {'t': 34.3, 'phase': 'DO_MOTOR_TEST p1 NaN', 'event': 'phase'}
+bl-nan-p1 {'t': 34.32, 'phase': 'DO_MOTOR_TEST p1 NaN', 'event': 'ack', 'command': 209, 'result': 3}
+bl-nan-p1 {'t': 35.34, 'phase': 'DO_MOTOR_TEST p1 NaN', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+bl-nan-p1 {'t': 37.41, 'phase': 'DO_MOTOR_TEST p1 NaN', 'event': 'case_result', 'case': 'p1 NaN', 'params': [nan, 0, 10, 2], 'ack': 3, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['PreArm: Need Position Estimate'], 'armed_end': False, 'sim_alive': True}
+bl-nan-p1 {'t': 37.82, 'phase': 'DO_MOTOR_TEST p1 NaN', 'event': 'stopped', 'code': 0}
+bl-nan-p2 {'t': 0.03, 'phase': 'boot', 'event': 'started', 'cmd': ['gdb', '-batch', '-ex', 'run', '-ex', 'bt', '-ex', 'info registers rip', '--args', '/home/think/ap-snapshot/build/sitl/bin/blimp', '-w', '--model', 'blimp', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584,0'], 'pid': 547}
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+bl-nan-p2 {'t': 5.21, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+bl-nan-p2 {'t': 5.24, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p2 {'t': 5.25, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p2 {'t': 5.25, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p2 {'t': 5.25, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p2 {'t': 5.26, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p2 {'t': 5.26, 'phase': 'boot', 'event': 'mode', 'custom_mode': 1}
+bl-nan-p2 {'t': 5.26, 'phase': 'boot', 'event': 'disarmed'}
+bl-nan-p2 {'t': 5.95, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+bl-nan-p2 {'t': 5.95, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+bl-nan-p2 {'t': 6.49, 'phase': 'boot', 'event': 'text', 'text': 'Setting up FishBlimp.'}
+bl-nan-p2 {'t': 6.49, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+bl-nan-p2 {'t': 6.49, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+bl-nan-p2 {'t': 6.69, 'phase': 'boot', 'event': 'mode', 'custom_mode': 3}
+bl-nan-p2 {'t': 7.72, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 MAG0 initial yaw alignment complete'}
+bl-nan-p2 {'t': 7.76, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 MAG0 initial yaw alignment complete'}
+bl-nan-p2 {'t': 8.51, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+bl-nan-p2 {'t': 8.53, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+bl-nan-p2 {'t': 9.5, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+bl-nan-p2 {'t': 10.1, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+bl-nan-p2 {'t': 10.1, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+bl-nan-p2 {'t': 10.18, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+bl-nan-p2 {'t': 10.19, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+bl-nan-p2 {'t': 12.97, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 tilt alignment complete'}
+bl-nan-p2 {'t': 12.98, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 tilt alignment complete'}
+bl-nan-p2 {'t': 13.76, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+bl-nan-p2 {'t': 13.8, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+bl-nan-p2 {'t': 24.0, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+bl-nan-p2 {'t': 24.0, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+bl-nan-p2 {'t': 24.0, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 origin set'}
+bl-nan-p2 {'t': 24.0, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 origin set'}
+bl-nan-p2 {'t': 24.07, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+bl-nan-p2 {'t': 30.38, 'phase': 'boot', 'event': 'params', 'values': {'FRAME_CLASS': 1.0}}
+bl-nan-p2 {'t': 30.38, 'phase': 'DO_MOTOR_TEST seq 1 pct 10 2 s', 'event': 'phase'}
+bl-nan-p2 {'t': 30.39, 'phase': 'DO_MOTOR_TEST seq 1 pct 10 2 s', 'event': 'ack', 'command': 209, 'result': 3}
+bl-nan-p2 {'t': 33.45, 'phase': 'DO_MOTOR_TEST seq 1 pct 10 2 s', 'event': 'case_result', 'case': 'seq 1 pct 10 2 s', 'params': [1, 0, 10, 2], 'ack': 3, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': [], 'armed_end': False, 'sim_alive': True}
+bl-nan-p2 {'t': 33.46, 'phase': 'DO_MOTOR_TEST p2 NaN', 'event': 'phase'}
+bl-nan-p2 {'t': 33.48, 'phase': 'DO_MOTOR_TEST p2 NaN', 'event': 'ack', 'command': 209, 'result': 3}
+bl-nan-p2 {'t': 34.5, 'phase': 'DO_MOTOR_TEST p2 NaN', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+bl-nan-p2 {'t': 36.56, 'phase': 'DO_MOTOR_TEST p2 NaN', 'event': 'case_result', 'case': 'p2 NaN', 'params': [1, nan, 10, 2], 'ack': 3, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['PreArm: Need Position Estimate'], 'armed_end': False, 'sim_alive': True}
+bl-nan-p2 {'t': 36.93, 'phase': 'DO_MOTOR_TEST p2 NaN', 'event': 'stopped', 'code': 0}
+bl-nan-p3 {'t': 0.02, 'phase': 'boot', 'event': 'started', 'cmd': ['gdb', '-batch', '-ex', 'run', '-ex', 'bt', '-ex', 'info registers rip', '--args', '/home/think/ap-snapshot/build/sitl/bin/blimp', '-w', '--model', 'blimp', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584,0'], 'pid': 639}
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+bl-nan-p3 {'t': 6.31, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+bl-nan-p3 {'t': 6.33, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p3 {'t': 6.33, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p3 {'t': 6.33, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p3 {'t': 6.34, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p3 {'t': 6.35, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p3 {'t': 6.36, 'phase': 'boot', 'event': 'mode', 'custom_mode': 1}
+bl-nan-p3 {'t': 6.36, 'phase': 'boot', 'event': 'disarmed'}
+bl-nan-p3 {'t': 7.05, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+bl-nan-p3 {'t': 7.05, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+bl-nan-p3 {'t': 7.58, 'phase': 'boot', 'event': 'text', 'text': 'Setting up FishBlimp.'}
+bl-nan-p3 {'t': 7.59, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+bl-nan-p3 {'t': 7.59, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+bl-nan-p3 {'t': 7.77, 'phase': 'boot', 'event': 'mode', 'custom_mode': 3}
+bl-nan-p3 {'t': 8.81, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 MAG0 initial yaw alignment complete'}
+bl-nan-p3 {'t': 8.81, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 MAG0 initial yaw alignment complete'}
+bl-nan-p3 {'t': 9.59, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+bl-nan-p3 {'t': 9.59, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+bl-nan-p3 {'t': 10.59, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+bl-nan-p3 {'t': 11.19, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+bl-nan-p3 {'t': 11.2, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+bl-nan-p3 {'t': 11.28, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+bl-nan-p3 {'t': 11.28, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+bl-nan-p3 {'t': 14.06, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 tilt alignment complete'}
+bl-nan-p3 {'t': 14.06, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 tilt alignment complete'}
+bl-nan-p3 {'t': 14.86, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+bl-nan-p3 {'t': 14.88, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+bl-nan-p3 {'t': 25.08, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+bl-nan-p3 {'t': 25.08, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+bl-nan-p3 {'t': 25.08, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 origin set'}
+bl-nan-p3 {'t': 25.09, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 origin set'}
+bl-nan-p3 {'t': 25.16, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+bl-nan-p3 {'t': 31.46, 'phase': 'boot', 'event': 'params', 'values': {'FRAME_CLASS': 1.0}}
+bl-nan-p3 {'t': 31.46, 'phase': 'DO_MOTOR_TEST seq 1 pct 10 2 s', 'event': 'phase'}
+bl-nan-p3 {'t': 31.49, 'phase': 'DO_MOTOR_TEST seq 1 pct 10 2 s', 'event': 'ack', 'command': 209, 'result': 3}
+bl-nan-p3 {'t': 34.56, 'phase': 'DO_MOTOR_TEST seq 1 pct 10 2 s', 'event': 'case_result', 'case': 'seq 1 pct 10 2 s', 'params': [1, 0, 10, 2], 'ack': 3, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': [], 'armed_end': False, 'sim_alive': True}
+bl-nan-p3 {'t': 34.56, 'phase': 'DO_MOTOR_TEST p3 NaN', 'event': 'phase'}
+bl-nan-p3 {'t': 34.59, 'phase': 'DO_MOTOR_TEST p3 NaN', 'event': 'ack', 'command': 209, 'result': 3}
+bl-nan-p3 {'t': 35.58, 'phase': 'DO_MOTOR_TEST p3 NaN', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+bl-nan-p3 {'t': 37.65, 'phase': 'DO_MOTOR_TEST p3 NaN', 'event': 'case_result', 'case': 'p3 NaN', 'params': [1, 0, nan, 2], 'ack': 3, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['PreArm: Need Position Estimate'], 'armed_end': False, 'sim_alive': True}
+bl-nan-p3 {'t': 37.97, 'phase': 'DO_MOTOR_TEST p3 NaN', 'event': 'stopped', 'code': 0}
+bl-nan-p4 {'t': 0.02, 'phase': 'boot', 'event': 'started', 'cmd': ['gdb', '-batch', '-ex', 'run', '-ex', 'bt', '-ex', 'info registers rip', '--args', '/home/think/ap-snapshot/build/sitl/bin/blimp', '-w', '--model', 'blimp', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584,0'], 'pid': 760}
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+bl-nan-p4 {'t': 4.13, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+bl-nan-p4 {'t': 4.15, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p4 {'t': 4.15, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p4 {'t': 4.15, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p4 {'t': 4.16, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p4 {'t': 4.17, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-nan-p4 {'t': 4.17, 'phase': 'boot', 'event': 'mode', 'custom_mode': 1}
+bl-nan-p4 {'t': 4.17, 'phase': 'boot', 'event': 'disarmed'}
+bl-nan-p4 {'t': 4.87, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+bl-nan-p4 {'t': 4.87, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+bl-nan-p4 {'t': 5.4, 'phase': 'boot', 'event': 'text', 'text': 'Setting up FishBlimp.'}
+bl-nan-p4 {'t': 5.4, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+bl-nan-p4 {'t': 5.4, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+bl-nan-p4 {'t': 5.59, 'phase': 'boot', 'event': 'mode', 'custom_mode': 3}
+bl-nan-p4 {'t': 6.64, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 MAG0 initial yaw alignment complete'}
+bl-nan-p4 {'t': 6.64, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 MAG0 initial yaw alignment complete'}
+bl-nan-p4 {'t': 7.41, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+bl-nan-p4 {'t': 7.42, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+bl-nan-p4 {'t': 8.42, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+bl-nan-p4 {'t': 9.02, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+bl-nan-p4 {'t': 9.02, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+bl-nan-p4 {'t': 9.1, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+bl-nan-p4 {'t': 9.1, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+bl-nan-p4 {'t': 11.89, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 tilt alignment complete'}
+bl-nan-p4 {'t': 11.89, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 tilt alignment complete'}
+bl-nan-p4 {'t': 12.67, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+bl-nan-p4 {'t': 12.69, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+bl-nan-p4 {'t': 22.91, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+bl-nan-p4 {'t': 22.91, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+bl-nan-p4 {'t': 22.93, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 origin set'}
+bl-nan-p4 {'t': 22.94, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 origin set'}
+bl-nan-p4 {'t': 22.98, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+bl-nan-p4 {'t': 29.29, 'phase': 'boot', 'event': 'params', 'values': {'FRAME_CLASS': 1.0}}
+bl-nan-p4 {'t': 29.3, 'phase': 'DO_MOTOR_TEST seq 1 pct 10 2 s', 'event': 'phase'}
+bl-nan-p4 {'t': 29.31, 'phase': 'DO_MOTOR_TEST seq 1 pct 10 2 s', 'event': 'ack', 'command': 209, 'result': 3}
+bl-nan-p4 {'t': 32.37, 'phase': 'DO_MOTOR_TEST seq 1 pct 10 2 s', 'event': 'case_result', 'case': 'seq 1 pct 10 2 s', 'params': [1, 0, 10, 2], 'ack': 3, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': [], 'armed_end': False, 'sim_alive': True}
+bl-nan-p4 {'t': 32.37, 'phase': 'DO_MOTOR_TEST p4 NaN', 'event': 'phase'}
+bl-nan-p4 {'t': 32.4, 'phase': 'DO_MOTOR_TEST p4 NaN', 'event': 'ack', 'command': 209, 'result': 3}
+bl-nan-p4 {'t': 33.41, 'phase': 'DO_MOTOR_TEST p4 NaN', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+bl-nan-p4 {'t': 35.48, 'phase': 'DO_MOTOR_TEST p4 NaN', 'event': 'case_result', 'case': 'p4 NaN', 'params': [1, 0, 10, nan], 'ack': 3, 'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1350, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['PreArm: Need Position Estimate'], 'armed_end': False, 'sim_alive': True}
+bl-nan-p4 {'t': 36.08, 'phase': 'DO_MOTOR_TEST p4 NaN', 'event': 'stopped', 'code': 0}
+bl-frame {'t': 0.02, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/blimp', '-w', '--model', 'blimp', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584,0'], 'pid': 878}
+[Errno 111] Connection refused sleeping
+bl-frame {'t': 2.41, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+bl-frame {'t': 2.44, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 2.44, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 2.44, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 2.44, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 2.45, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 2.46, 'phase': 'boot', 'event': 'mode', 'custom_mode': 1}
+bl-frame {'t': 2.46, 'phase': 'boot', 'event': 'disarmed'}
+bl-frame {'t': 3.16, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+bl-frame {'t': 3.16, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+bl-frame {'t': 3.72, 'phase': 'boot', 'event': 'text', 'text': 'Setting up FishBlimp.'}
+bl-frame {'t': 3.74, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+bl-frame {'t': 3.76, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+bl-frame {'t': 3.88, 'phase': 'boot', 'event': 'mode', 'custom_mode': 3}
+bl-frame {'t': 4.92, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 4.93, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 5.7, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+bl-frame {'t': 5.7, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+bl-frame {'t': 6.71, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+bl-frame {'t': 7.3, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+bl-frame {'t': 7.3, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+bl-frame {'t': 7.39, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 7.39, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 10.16, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 tilt alignment complete'}
+bl-frame {'t': 10.17, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 tilt alignment complete'}
+bl-frame {'t': 10.97, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+bl-frame {'t': 10.99, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+bl-frame {'t': 21.2, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+bl-frame {'t': 21.21, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+bl-frame {'t': 21.22, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 origin set'}
+bl-frame {'t': 21.23, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 origin set'}
+bl-frame {'t': 21.28, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+bl-frame {'t': 27.46, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'phase'}
+bl-frame {'t': 27.48, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'param_set', 'name': 'FRAME_CLASS', 'sent': 1, 'readback': 1.0}
+bl-frame {'t': 29.6, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 246, 'result': 0}
+bl-frame {'t': 29.6, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'reboot_sent', 'ack': 0}
+bl-frame {'t': 33.74, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'connected', 'sysid': 1}
+bl-frame {'t': 33.76, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 33.77, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 33.78, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 33.78, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 33.78, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 33.78, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'mode', 'custom_mode': 1}
+bl-frame {'t': 33.78, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'disarmed'}
+bl-frame {'t': 34.46, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+bl-frame {'t': 34.46, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+bl-frame {'t': 35.0, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'Setting up FishBlimp.'}
+bl-frame {'t': 35.0, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'ArduPilot Ready'}
+bl-frame {'t': 35.0, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+bl-frame {'t': 35.19, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'mode', 'custom_mode': 3}
+bl-frame {'t': 36.23, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 36.24, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 37.01, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+bl-frame {'t': 37.01, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+bl-frame {'t': 38.01, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+bl-frame {'t': 38.66, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+bl-frame {'t': 38.73, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+bl-frame {'t': 38.83, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 38.9, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 41.47, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 tilt alignment complete'}
+bl-frame {'t': 41.47, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 tilt alignment complete'}
+bl-frame {'t': 42.27, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+bl-frame {'t': 42.29, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+bl-frame {'t': 52.5, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+bl-frame {'t': 52.5, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+bl-frame {'t': 52.51, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 origin set'}
+bl-frame {'t': 52.51, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 origin set'}
+bl-frame {'t': 52.58, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+bl-frame {'t': 53.88, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'params', 'values': {'FRAME_CLASS': 1.0}}
+bl-frame {'t': 53.98, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 176, 'result': 0}
+bl-frame {'t': 53.98, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'mode', 'custom_mode': 1}
+bl-frame {'t': 55.08, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 1}
+bl-frame {'t': 55.12, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 400, 'result': 0}
+bl-frame {'t': 55.16, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'Arming motors'}
+bl-frame {'t': 55.77, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'armed'}
+bl-frame {'t': 56.18, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': False}
+bl-frame {'t': 61.18, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'frame_result', 'frame_class': 1, 'readback': {'FRAME_CLASS': 1.0}, 'armed_normally': True, 'armed_forced': True, 'rc1_1900': {'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 2007, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 693, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 2007, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['Barometer 1 calibration complete', 'Barometer 2 calibration complete', 'Setting up FishBlimp.', 'ArduPilot Ready', 'RCInput: decoding UDP (Pulses)', 'EKF2 IMU0 MAG0 initial yaw alignment complete', 'EKF2 IMU1 MAG0 initial yaw alignment complete', 'EKF3 IMU0 initialised', 'EKF3 IMU1 initialised', 'AHRS: EKF3 active', 'EKF3 IMU0 tilt alignment complete', 'EKF3 IMU1 tilt alignment complete', 'EKF3 IMU0 MAG0 initial yaw alignment complete', 'EKF3 IMU1 MAG0 initial yaw alignment complete', 'EKF2 IMU0 tilt alignment complete', 'EKF2 IMU1 tilt alignment complete', 'GPS 1: probing for u-blox at 230400 baud', 'GPS 1: detected u-blox', 'EKF3 IMU0 origin set', 'EKF3 IMU1 origin set', 'EKF2 IMU0 origin set', 'EKF2 IMU1 origin set', 'Field Elevation Set: 584m', 'Arming motors'], 'armed_end': True, 'sim_alive': True}}
+bl-frame {'t': 61.2, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 400, 'result': 0}
+bl-frame {'t': 61.2, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'Disarming motors'}
+bl-frame {'t': 61.78, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'disarmed'}
+bl-frame {'t': 64.28, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'phase'}
+bl-frame {'t': 64.31, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'param_set', 'name': 'FRAME_CLASS', 'sent': 0, 'readback': 0.0}
+bl-frame {'t': 66.4, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'ack', 'command': 246, 'result': 0}
+bl-frame {'t': 66.4, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'reboot_sent', 'ack': 0}
+bl-frame {'t': 70.6, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'connected', 'sysid': 1}
+bl-frame {'t': 70.62, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 70.62, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 70.62, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 70.63, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 70.63, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 70.63, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'mode', 'custom_mode': 1}
+bl-frame {'t': 70.63, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'disarmed'}
+bl-frame {'t': 71.32, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+bl-frame {'t': 71.35, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+bl-frame {'t': 71.86, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'ArduPilot Ready'}
+bl-frame {'t': 71.93, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+bl-frame {'t': 72.05, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'mode', 'custom_mode': 3}
+bl-frame {'t': 73.09, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 73.09, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 73.87, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+bl-frame {'t': 73.87, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+bl-frame {'t': 74.88, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+bl-frame {'t': 75.51, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+bl-frame {'t': 75.59, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+bl-frame {'t': 75.7, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 75.89, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 78.33, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 tilt alignment complete'}
+bl-frame {'t': 78.33, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 tilt alignment complete'}
+bl-frame {'t': 79.13, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+bl-frame {'t': 79.15, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+bl-frame {'t': 89.36, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+bl-frame {'t': 89.36, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+bl-frame {'t': 89.36, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 origin set'}
+bl-frame {'t': 89.36, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 origin set'}
+bl-frame {'t': 89.44, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+bl-frame {'t': 90.74, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'params', 'values': {'FRAME_CLASS': 0.0}}
+bl-frame {'t': 90.76, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'ack', 'command': 176, 'result': 0}
+bl-frame {'t': 90.76, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'mode', 'custom_mode': 1}
+bl-frame {'t': 91.84, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 1}
+bl-frame {'t': 91.86, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'ack', 'command': 400, 'result': 4}
+bl-frame {'t': 91.86, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'Arm: Check firmware or FRAME_CLASS'}
+bl-frame {'t': 95.96, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'ack', 'command': 400, 'result': 4}
+bl-frame {'t': 95.97, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'Arm: Check firmware or FRAME_CLASS'}
+bl-frame {'t': 99.86, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'PreArm: Check firmware or FRAME_CLASS'}
+bl-frame {'t': 100.04, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'arm', 'ok': False, 'force': False}
+bl-frame {'t': 100.06, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'ack', 'command': 400, 'result': 0}
+bl-frame {'t': 100.06, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'Arming motors'}
+bl-frame {'t': 100.64, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'armed'}
+bl-frame {'t': 100.94, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF3 lane switch 1'}
+bl-frame {'t': 100.96, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF3 primary changed:1'}
+bl-frame {'t': 101.04, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF variance'}
+bl-frame {'t': 101.14, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': True}
+bl-frame {'t': 106.24, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'frame_result', 'frame_class': 0, 'readback': {'FRAME_CLASS': 0.0}, 'armed_normally': False, 'armed_forced': True, 'rc1_1900': {'max_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['Barometer 1 calibration complete', 'Barometer 2 calibration complete', 'ArduPilot Ready', 'RCInput: decoding UDP (Pulses)', 'EKF2 IMU0 MAG0 initial yaw alignment complete', 'EKF2 IMU1 MAG0 initial yaw alignment complete', 'EKF3 IMU0 initialised', 'EKF3 IMU1 initialised', 'AHRS: EKF3 active', 'EKF3 IMU0 tilt alignment complete', 'EKF3 IMU1 tilt alignment complete', 'EKF3 IMU0 MAG0 initial yaw alignment complete', 'EKF3 IMU1 MAG0 initial yaw alignment complete', 'EKF2 IMU0 tilt alignment complete', 'EKF2 IMU1 tilt alignment complete', 'GPS 1: probing for u-blox at 230400 baud', 'GPS 1: detected u-blox', 'EKF3 IMU0 origin set', 'EKF3 IMU1 origin set', 'EKF2 IMU0 origin set', 'EKF2 IMU1 origin set', 'Field Elevation Set: 584m', 'Arm: Check firmware or FRAME_CLASS', 'Arm: Check firmware or FRAME_CLASS', 'PreArm: Check firmware or FRAME_CLASS', 'Arming motors', 'EKF3 lane switch 1', 'EKF3 primary changed:1', 'EKF variance'], 'armed_end': True, 'sim_alive': True}}
+bl-frame {'t': 106.26, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'ack', 'command': 400, 'result': 0}
+bl-frame {'t': 106.26, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'Disarming motors'}
+bl-frame {'t': 106.28, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF3 primary changed:0'}
+bl-frame {'t': 106.64, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'disarmed'}
+bl-frame {'t': 109.26, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 is using GPS'}
+bl-frame {'t': 109.26, 'phase': 'FRAME_CLASS 0 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 is using GPS'}
+bl-frame {'t': 109.44, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'phase'}
+bl-frame {'t': 109.46, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'param_set', 'name': 'FRAME_CLASS', 'sent': 3, 'readback': 3.0}
+bl-frame {'t': 111.56, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'ack', 'command': 246, 'result': 0}
+bl-frame {'t': 111.57, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'reboot_sent', 'ack': 0}
+bl-frame {'t': 115.64, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'connected', 'sysid': 1}
+bl-frame {'t': 115.67, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 115.67, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 115.67, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 115.7, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 115.7, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 115.7, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'mode', 'custom_mode': 1}
+bl-frame {'t': 115.7, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'disarmed'}
+bl-frame {'t': 116.37, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+bl-frame {'t': 116.37, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+bl-frame {'t': 116.91, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'ArduPilot Ready'}
+bl-frame {'t': 116.92, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+bl-frame {'t': 117.09, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'mode', 'custom_mode': 3}
+bl-frame {'t': 118.13, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 118.13, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 118.91, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+bl-frame {'t': 118.91, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+bl-frame {'t': 119.91, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+bl-frame {'t': 120.51, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+bl-frame {'t': 120.53, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+bl-frame {'t': 120.59, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 120.75, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 123.38, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 tilt alignment complete'}
+bl-frame {'t': 123.38, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 tilt alignment complete'}
+bl-frame {'t': 124.17, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+bl-frame {'t': 124.19, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+bl-frame {'t': 134.4, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+bl-frame {'t': 134.4, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+bl-frame {'t': 134.4, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 origin set'}
+bl-frame {'t': 134.4, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 origin set'}
+bl-frame {'t': 134.49, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+bl-frame {'t': 135.78, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'params', 'values': {'FRAME_CLASS': 3.0}}
+bl-frame {'t': 135.8, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'ack', 'command': 176, 'result': 0}
+bl-frame {'t': 135.8, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'mode', 'custom_mode': 1}
+bl-frame {'t': 136.88, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 1}
+bl-frame {'t': 136.9, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'ack', 'command': 400, 'result': 4}
+bl-frame {'t': 136.9, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'Arm: Check firmware or FRAME_CLASS'}
+bl-frame {'t': 141.0, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'ack', 'command': 400, 'result': 4}
+bl-frame {'t': 141.01, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'Arm: Check firmware or FRAME_CLASS'}
+bl-frame {'t': 144.9, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'PreArm: Check firmware or FRAME_CLASS'}
+bl-frame {'t': 145.2, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'arm', 'ok': False, 'force': False}
+bl-frame {'t': 145.54, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'ack', 'command': 400, 'result': 0}
+bl-frame {'t': 145.7, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'Arming motors'}
+bl-frame {'t': 145.84, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'armed'}
+bl-frame {'t': 146.19, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF3 lane switch 1'}
+bl-frame {'t': 146.37, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF3 primary changed:1'}
+bl-frame {'t': 146.61, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF variance'}
+bl-frame {'t': 146.74, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': True}
+bl-frame {'t': 151.92, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'frame_result', 'frame_class': 3, 'readback': {'FRAME_CLASS': 3.0}, 'armed_normally': False, 'armed_forced': True, 'rc1_1900': {'max_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['Barometer 1 calibration complete', 'Barometer 2 calibration complete', 'ArduPilot Ready', 'RCInput: decoding UDP (Pulses)', 'EKF2 IMU0 MAG0 initial yaw alignment complete', 'EKF2 IMU1 MAG0 initial yaw alignment complete', 'EKF3 IMU0 initialised', 'EKF3 IMU1 initialised', 'AHRS: EKF3 active', 'EKF3 IMU0 tilt alignment complete', 'EKF3 IMU1 tilt alignment complete', 'EKF3 IMU0 MAG0 initial yaw alignment complete', 'EKF3 IMU1 MAG0 initial yaw alignment complete', 'EKF2 IMU0 tilt alignment complete', 'EKF2 IMU1 tilt alignment complete', 'GPS 1: probing for u-blox at 230400 baud', 'GPS 1: detected u-blox', 'EKF3 IMU0 origin set', 'EKF3 IMU1 origin set', 'EKF2 IMU0 origin set', 'EKF2 IMU1 origin set', 'Field Elevation Set: 584m', 'Arm: Check firmware or FRAME_CLASS', 'Arm: Check firmware or FRAME_CLASS', 'PreArm: Check firmware or FRAME_CLASS', 'Arming motors', 'EKF3 lane switch 1', 'EKF3 primary changed:1', 'EKF variance'], 'armed_end': True, 'sim_alive': True}}
+bl-frame {'t': 151.94, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'ack', 'command': 400, 'result': 0}
+bl-frame {'t': 151.95, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'Disarming motors'}
+bl-frame {'t': 151.96, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF3 primary changed:0'}
+bl-frame {'t': 152.71, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'disarmed'}
+bl-frame {'t': 154.31, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 is using GPS'}
+bl-frame {'t': 154.33, 'phase': 'FRAME_CLASS 3 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 is using GPS'}
+bl-frame {'t': 155.1, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'phase'}
+bl-frame {'t': 155.12, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'param_set', 'name': 'FRAME_CLASS', 'sent': 99, 'readback': 99.0}
+bl-frame {'t': 156.64, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+bl-frame {'t': 156.66, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+bl-frame {'t': 157.22, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'ack', 'command': 246, 'result': 0}
+bl-frame {'t': 157.22, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'reboot_sent', 'ack': 0}
+bl-frame {'t': 161.51, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'connected', 'sysid': 1}
+bl-frame {'t': 161.54, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 161.55, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 161.56, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 161.56, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 161.56, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 161.56, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'mode', 'custom_mode': 1}
+bl-frame {'t': 161.56, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'disarmed'}
+bl-frame {'t': 162.23, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+bl-frame {'t': 162.24, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+bl-frame {'t': 162.78, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'ArduPilot Ready'}
+bl-frame {'t': 162.78, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+bl-frame {'t': 162.97, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'mode', 'custom_mode': 3}
+bl-frame {'t': 164.01, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 164.02, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 164.78, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+bl-frame {'t': 164.79, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+bl-frame {'t': 165.78, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+bl-frame {'t': 166.39, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+bl-frame {'t': 166.39, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+bl-frame {'t': 166.47, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 166.48, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 169.25, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 tilt alignment complete'}
+bl-frame {'t': 169.25, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 tilt alignment complete'}
+bl-frame {'t': 170.05, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+bl-frame {'t': 170.17, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+bl-frame {'t': 180.27, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+bl-frame {'t': 180.28, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+bl-frame {'t': 180.28, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 origin set'}
+bl-frame {'t': 180.28, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 origin set'}
+bl-frame {'t': 180.36, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+bl-frame {'t': 181.67, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'params', 'values': {'FRAME_CLASS': 99.0}}
+bl-frame {'t': 181.72, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'ack', 'command': 176, 'result': 0}
+bl-frame {'t': 181.72, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'mode', 'custom_mode': 1}
+bl-frame {'t': 182.76, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 1}
+bl-frame {'t': 182.79, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'ack', 'command': 400, 'result': 4}
+bl-frame {'t': 182.8, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'Arm: Check firmware or FRAME_CLASS'}
+bl-frame {'t': 186.88, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'ack', 'command': 400, 'result': 4}
+bl-frame {'t': 186.89, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'Arm: Check firmware or FRAME_CLASS'}
+bl-frame {'t': 190.78, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'PreArm: Check firmware or FRAME_CLASS'}
+bl-frame {'t': 190.96, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'arm', 'ok': False, 'force': False}
+bl-frame {'t': 190.98, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'ack', 'command': 400, 'result': 0}
+bl-frame {'t': 190.99, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'Arming motors'}
+bl-frame {'t': 191.56, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'armed'}
+bl-frame {'t': 191.87, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF3 lane switch 1'}
+bl-frame {'t': 191.89, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF3 primary changed:1'}
+bl-frame {'t': 191.97, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF variance'}
+bl-frame {'t': 192.07, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': True}
+bl-frame {'t': 197.17, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'frame_result', 'frame_class': 99, 'readback': {'FRAME_CLASS': 99.0}, 'armed_normally': False, 'armed_forced': True, 'rc1_1900': {'max_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['EKF3 IMU0 is using GPS', 'EKF3 IMU1 is using GPS', 'Barometer 1 calibration complete', 'Barometer 2 calibration complete', 'ArduPilot Ready', 'RCInput: decoding UDP (Pulses)', 'EKF2 IMU0 MAG0 initial yaw alignment complete', 'EKF2 IMU1 MAG0 initial yaw alignment complete', 'EKF3 IMU0 initialised', 'EKF3 IMU1 initialised', 'AHRS: EKF3 active', 'EKF3 IMU0 tilt alignment complete', 'EKF3 IMU1 tilt alignment complete', 'EKF3 IMU0 MAG0 initial yaw alignment complete', 'EKF3 IMU1 MAG0 initial yaw alignment complete', 'EKF2 IMU0 tilt alignment complete', 'EKF2 IMU1 tilt alignment complete', 'GPS 1: probing for u-blox at 230400 baud', 'GPS 1: detected u-blox', 'EKF3 IMU0 origin set', 'EKF3 IMU1 origin set', 'EKF2 IMU0 origin set', 'EKF2 IMU1 origin set', 'Field Elevation Set: 584m', 'Arm: Check firmware or FRAME_CLASS', 'Arm: Check firmware or FRAME_CLASS', 'PreArm: Check firmware or FRAME_CLASS', 'Arming motors', 'EKF3 lane switch 1', 'EKF3 primary changed:1', 'EKF variance'], 'armed_end': True, 'sim_alive': True}}
+bl-frame {'t': 197.27, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'ack', 'command': 400, 'result': 0}
+bl-frame {'t': 197.47, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'Disarming motors'}
+bl-frame {'t': 197.57, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF3 primary changed:0'}
+bl-frame {'t': 197.6, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'disarmed'}
+bl-frame {'t': 200.17, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 is using GPS'}
+bl-frame {'t': 200.18, 'phase': 'FRAME_CLASS 99 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 is using GPS'}
+bl-frame {'t': 200.47, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'phase'}
+bl-frame {'t': 200.49, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'param_set', 'name': 'FRAME_CLASS', 'sent': -1, 'readback': -1.0}
+bl-frame {'t': 202.51, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+bl-frame {'t': 202.51, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+bl-frame {'t': 202.53, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'ack', 'command': 246, 'result': 0}
+bl-frame {'t': 202.53, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'reboot_sent', 'ack': 0}
+bl-frame {'t': 206.55, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'connected', 'sysid': 1}
+bl-frame {'t': 206.57, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 206.57, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 206.57, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 206.57, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 206.57, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 206.57, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'mode', 'custom_mode': 1}
+bl-frame {'t': 206.57, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'disarmed'}
+bl-frame {'t': 207.27, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+bl-frame {'t': 207.27, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+bl-frame {'t': 207.8, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'ArduPilot Ready'}
+bl-frame {'t': 207.8, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+bl-frame {'t': 208.0, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'mode', 'custom_mode': 3}
+bl-frame {'t': 209.04, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 209.04, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 209.82, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+bl-frame {'t': 209.82, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+bl-frame {'t': 210.82, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+bl-frame {'t': 211.42, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+bl-frame {'t': 211.42, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+bl-frame {'t': 211.5, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 211.5, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 214.28, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 tilt alignment complete'}
+bl-frame {'t': 214.29, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 tilt alignment complete'}
+bl-frame {'t': 215.08, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+bl-frame {'t': 215.18, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+bl-frame {'t': 225.31, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+bl-frame {'t': 225.31, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+bl-frame {'t': 225.31, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 origin set'}
+bl-frame {'t': 225.31, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 origin set'}
+bl-frame {'t': 225.38, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+bl-frame {'t': 226.68, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'params', 'values': {'FRAME_CLASS': -1.0}}
+bl-frame {'t': 226.7, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'ack', 'command': 176, 'result': 0}
+bl-frame {'t': 226.71, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'mode', 'custom_mode': 1}
+bl-frame {'t': 227.79, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 1}
+bl-frame {'t': 227.81, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'ack', 'command': 400, 'result': 4}
+bl-frame {'t': 227.81, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'Arm: Check firmware or FRAME_CLASS'}
+bl-frame {'t': 231.91, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'ack', 'command': 400, 'result': 4}
+bl-frame {'t': 231.91, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'Arm: Check firmware or FRAME_CLASS'}
+bl-frame {'t': 235.81, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'PreArm: Check firmware or FRAME_CLASS'}
+bl-frame {'t': 236.09, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'arm', 'ok': False, 'force': False}
+bl-frame {'t': 236.11, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'ack', 'command': 400, 'result': 0}
+bl-frame {'t': 236.11, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'Arming motors'}
+bl-frame {'t': 236.59, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'armed'}
+bl-frame {'t': 236.99, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF3 lane switch 1'}
+bl-frame {'t': 237.01, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF3 primary changed:1'}
+bl-frame {'t': 237.09, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF variance'}
+bl-frame {'t': 237.19, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': True}
+bl-frame {'t': 242.39, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'frame_result', 'frame_class': -1, 'readback': {'FRAME_CLASS': -1.0}, 'armed_normally': False, 'armed_forced': True, 'rc1_1900': {'max_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['EKF3 IMU0 is using GPS', 'EKF3 IMU1 is using GPS', 'Barometer 1 calibration complete', 'Barometer 2 calibration complete', 'ArduPilot Ready', 'RCInput: decoding UDP (Pulses)', 'EKF2 IMU0 MAG0 initial yaw alignment complete', 'EKF2 IMU1 MAG0 initial yaw alignment complete', 'EKF3 IMU0 initialised', 'EKF3 IMU1 initialised', 'AHRS: EKF3 active', 'EKF3 IMU0 tilt alignment complete', 'EKF3 IMU1 tilt alignment complete', 'EKF3 IMU0 MAG0 initial yaw alignment complete', 'EKF3 IMU1 MAG0 initial yaw alignment complete', 'EKF2 IMU0 tilt alignment complete', 'EKF2 IMU1 tilt alignment complete', 'GPS 1: probing for u-blox at 230400 baud', 'GPS 1: detected u-blox', 'EKF3 IMU0 origin set', 'EKF3 IMU1 origin set', 'EKF2 IMU0 origin set', 'EKF2 IMU1 origin set', 'Field Elevation Set: 584m', 'Arm: Check firmware or FRAME_CLASS', 'Arm: Check firmware or FRAME_CLASS', 'PreArm: Check firmware or FRAME_CLASS', 'Arming motors', 'EKF3 lane switch 1', 'EKF3 primary changed:1', 'EKF variance'], 'armed_end': True, 'sim_alive': True}}
+bl-frame {'t': 242.48, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'ack', 'command': 400, 'result': 0}
+bl-frame {'t': 242.52, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'Disarming motors'}
+bl-frame {'t': 242.6, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF3 primary changed:0'}
+bl-frame {'t': 242.66, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'disarmed'}
+bl-frame {'t': 245.19, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 is using GPS'}
+bl-frame {'t': 245.19, 'phase': 'FRAME_CLASS -1 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 is using GPS'}
+bl-frame {'t': 245.59, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'phase'}
+bl-frame {'t': 245.64, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'param_set', 'name': 'FRAME_CLASS', 'sent': 1, 'readback': 1.0}
+bl-frame {'t': 247.53, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+bl-frame {'t': 247.53, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+bl-frame {'t': 247.71, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 246, 'result': 0}
+bl-frame {'t': 247.71, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'reboot_sent', 'ack': 0}
+bl-frame {'t': 251.68, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'connected', 'sysid': 1}
+bl-frame {'t': 251.7, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 251.7, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 251.71, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 251.72, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 251.72, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-frame {'t': 251.73, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'mode', 'custom_mode': 1}
+bl-frame {'t': 251.73, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'disarmed'}
+bl-frame {'t': 252.4, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+bl-frame {'t': 252.4, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+bl-frame {'t': 252.93, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'Setting up FishBlimp.'}
+bl-frame {'t': 252.93, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'ArduPilot Ready'}
+bl-frame {'t': 252.93, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+bl-frame {'t': 253.13, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'mode', 'custom_mode': 3}
+bl-frame {'t': 254.17, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 254.17, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 254.95, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+bl-frame {'t': 254.95, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+bl-frame {'t': 255.95, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+bl-frame {'t': 256.55, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+bl-frame {'t': 256.55, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+bl-frame {'t': 256.63, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 256.63, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+bl-frame {'t': 259.41, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 tilt alignment complete'}
+bl-frame {'t': 259.41, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 tilt alignment complete'}
+bl-frame {'t': 260.23, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+bl-frame {'t': 260.24, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+bl-frame {'t': 270.43, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+bl-frame {'t': 270.43, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+bl-frame {'t': 270.44, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF2 IMU0 origin set'}
+bl-frame {'t': 270.44, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'EKF2 IMU1 origin set'}
+bl-frame {'t': 270.52, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+bl-frame {'t': 271.82, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'params', 'values': {'FRAME_CLASS': 1.0}}
+bl-frame {'t': 271.83, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 176, 'result': 0}
+bl-frame {'t': 271.83, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'mode', 'custom_mode': 1}
+bl-frame {'t': 272.91, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 1}
+bl-frame {'t': 272.95, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 400, 'result': 0}
+bl-frame {'t': 272.98, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'Arming motors'}
+bl-frame {'t': 273.71, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'armed'}
+bl-frame {'t': 274.01, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': False}
+bl-frame {'t': 279.12, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'frame_result', 'frame_class': 1, 'readback': {'FRAME_CLASS': 1.0}, 'armed_normally': True, 'armed_forced': True, 'rc1_1900': {'max_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 2006, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 694, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': {'s1': 1350, 's2': 1350, 's3': 1350, 's4': 1964, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'texts': ['Barometer 1 calibration complete', 'Barometer 2 calibration complete', 'Setting up FishBlimp.', 'ArduPilot Ready', 'RCInput: decoding UDP (Pulses)', 'EKF2 IMU0 MAG0 initial yaw alignment complete', 'EKF2 IMU1 MAG0 initial yaw alignment complete', 'EKF3 IMU0 initialised', 'EKF3 IMU1 initialised', 'AHRS: EKF3 active', 'EKF3 IMU0 tilt alignment complete', 'EKF3 IMU1 tilt alignment complete', 'EKF3 IMU0 MAG0 initial yaw alignment complete', 'EKF3 IMU1 MAG0 initial yaw alignment complete', 'EKF2 IMU0 tilt alignment complete', 'EKF2 IMU1 tilt alignment complete', 'GPS 1: probing for u-blox at 230400 baud', 'GPS 1: detected u-blox', 'EKF3 IMU0 origin set', 'EKF3 IMU1 origin set', 'EKF2 IMU0 origin set', 'EKF2 IMU1 origin set', 'Field Elevation Set: 584m', 'Arming motors', 'Disarming motors', 'EKF3 IMU0 is using GPS', 'EKF3 IMU1 is using GPS', 'Barometer 1 calibration complete', 'Barometer 2 calibration complete', 'Setting up FishBlimp.', 'ArduPilot Ready', 'RCInput: decoding UDP (Pulses)', 'EKF2 IMU0 MAG0 initial yaw alignment complete', 'EKF2 IMU1 MAG0 initial yaw alignment complete', 'EKF3 IMU0 initialised', 'EKF3 IMU1 initialised', 'AHRS: EKF3 active', 'EKF3 IMU0 tilt alignment complete', 'EKF3 IMU1 tilt alignment complete', 'EKF3 IMU0 MAG0 initial yaw alignment complete', 'EKF3 IMU1 MAG0 initial yaw alignment complete', 'EKF2 IMU0 tilt alignment complete', 'EKF2 IMU1 tilt alignment complete', 'GPS 1: probing for u-blox at 230400 baud', 'GPS 1: detected u-blox', 'EKF3 IMU0 origin set', 'EKF3 IMU1 origin set', 'EKF2 IMU0 origin set', 'EKF2 IMU1 origin set', 'Field Elevation Set: 584m', 'Arming motors'], 'armed_end': True, 'sim_alive': True}}
+bl-frame {'t': 279.14, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'ack', 'command': 400, 'result': 0}
+bl-frame {'t': 279.14, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'text', 'text': 'Disarming motors'}
+bl-frame {'t': 279.72, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'disarmed'}
+bl-frame {'t': 282.79, 'phase': 'FRAME_CLASS 1 + reboot', 'event': 'stopped', 'code': 0}
+bl-fail {'t': 0.01, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/blimp', '-w', '--model', 'blimp-motor', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm,/home/think/ap-snapshot/Tools/autotest/default_params/blimp-motor.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584,0'], 'pid': 1316}
+[Errno 111] Connection refused sleeping
+bl-fail {'t': 1.97, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+bl-fail {'t': 1.99, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-fail {'t': 1.99, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-fail {'t': 1.99, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-fail {'t': 1.99, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-fail {'t': 1.99, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+bl-fail {'t': 2.01, 'phase': 'boot', 'event': 'mode', 'custom_mode': 1}
+bl-fail {'t': 2.01, 'phase': 'boot', 'event': 'disarmed'}
+bl-fail {'t': 2.71, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+bl-fail {'t': 2.71, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+bl-fail {'t': 3.24, 'phase': 'boot', 'event': 'text', 'text': 'Setting up FourMotor.'}
+bl-fail {'t': 3.33, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+bl-fail {'t': 3.38, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+bl-fail {'t': 3.54, 'phase': 'boot', 'event': 'mode', 'custom_mode': 3}
+bl-fail {'t': 4.48, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 MAG0 initial yaw alignment complete'}
+bl-fail {'t': 4.48, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 MAG0 initial yaw alignment complete'}
+bl-fail {'t': 5.26, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+bl-fail {'t': 5.26, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+bl-fail {'t': 6.25, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+bl-fail {'t': 6.86, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+bl-fail {'t': 6.86, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+bl-fail {'t': 6.94, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+bl-fail {'t': 6.94, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+bl-fail {'t': 9.72, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 tilt alignment complete'}
+bl-fail {'t': 9.72, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 tilt alignment complete'}
+bl-fail {'t': 10.52, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+bl-fail {'t': 10.54, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+bl-fail {'t': 20.78, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+bl-fail {'t': 20.86, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+bl-fail {'t': 20.9, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 origin set'}
+bl-fail {'t': 21.06, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 origin set'}
+bl-fail {'t': 21.31, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+bl-fail {'t': 27.52, 'phase': 'boot', 'event': 'params', 'values': {'FRAME_CLASS': 2.0, 'SERVO1_FUNCTION': 33.0, 'SERVO1_MIN': 1000.0, 'SERVO1_MAX': 2000.0, 'SERVO1_TRIM': 1500.0}}
+bl-fail {'t': 27.54, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+bl-fail {'t': 27.54, 'phase': 'boot', 'event': 'mode', 'custom_mode': 1}
+bl-fail {'t': 28.6, 'phase': 'boot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 1}
+bl-fail {'t': 28.64, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+bl-fail {'t': 28.67, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+bl-fail {'t': 29.02, 'phase': 'boot', 'event': 'armed'}
+bl-fail {'t': 29.54, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 lane switch 1'}
+bl-fail {'t': 29.56, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 primary changed:1'}
+bl-fail {'t': 29.7, 'phase': 'boot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': False}
+bl-fail {'t': 29.78, 'phase': 'forward RC2 1900', 'event': 'phase'}
+bl-fail {'t': 40.63, 'phase': 'forward RC2 1900', 'event': 'text', 'text': 'EKF2 IMU0 is using GPS'}
+bl-fail {'t': 40.63, 'phase': 'forward RC2 1900', 'event': 'text', 'text': 'EKF2 IMU1 is using GPS'}
+bl-fail {'t': 42.97, 'phase': 'forward RC2 1900', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+bl-fail {'t': 42.97, 'phase': 'forward RC2 1900', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+bl-fail {'t': 44.81, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'phase'}
+bl-fail {'t': 44.89, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 0, 'readback': 0.0}
+bl-fail {'t': 45.04, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 1, 'readback': 1.0}
+bl-fail {'t': 65.11, 'phase': 'fault cleared', 'event': 'phase'}
+bl-fail {'t': 65.13, 'phase': 'fault cleared', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 0, 'readback': 0.0}
+bl-fail {'t': 75.22, 'phase': 'stop', 'event': 'phase'}
+bl-fail {'t': 80.34, 'phase': 'stop', 'event': 'ack', 'command': 400, 'result': 0}
+bl-fail {'t': 80.34, 'phase': 'stop', 'event': 'text', 'text': 'Disarming motors'}
+bl-fail {'t': 80.36, 'phase': 'stop', 'event': 'text', 'text': 'EKF3 primary changed:0'}
+bl-fail {'t': 81.04, 'phase': 'stop', 'event': 'disarmed'}
+bl-fail {'t': 83.55, 'phase': 'stop', 'event': 'stopped', 'code': 0}

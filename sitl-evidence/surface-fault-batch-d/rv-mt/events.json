@@ -1,0 +1,1927 @@
+{
+ "session": "rv-mt",
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/ardurover",
+  "-w",
+  "--model",
+  "rover",
+  "--defaults",
+  "/home/think/ap-snapshot/Tools/autotest/default_params/rover.parm",
+  "-I",
+  "13",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.165230,584,0"
+ ],
+ "instance": 13,
+ "events": [
+  {
+   "t": 0.01,
+   "phase": "boot",
+   "event": "started",
+   "cmd": [
+    "/home/think/ap-snapshot/build/sitl/bin/ardurover",
+    "-w",
+    "--model",
+    "rover",
+    "--defaults",
+    "/home/think/ap-snapshot/Tools/autotest/default_params/rover.parm",
+    "-I",
+    "13",
+    "-s",
+    "1",
+    "--home",
+    "-35.363261,149.165230,584,0"
+   ],
+   "pid": 228
+  },
+  {
+   "t": 2.16,
+   "phase": "boot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 2.16,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 16
+  },
+  {
+   "t": 2.16,
+   "phase": "boot",
+   "event": "disarmed"
+  },
+  {
+   "t": 2.18,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.18,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.18,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.18,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.18,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.69,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 2.69,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 2.77,
+   "phase": "boot",
+   "event": "text",
+   "text": "Beginning INS calibration. Do not move vehicle"
+  },
+  {
+   "t": 3.35,
+   "phase": "boot",
+   "event": "text",
+   "text": "INS: alloc 6144 bytes for ISB (free=524288)"
+  },
+  {
+   "t": 3.35,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 3.35,
+   "phase": "boot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 3.35,
+   "phase": "boot",
+   "event": "text",
+   "text": "RCInput: decoding UDP (Pulses)"
+  },
+  {
+   "t": 5.36,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 5.36,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 6.96,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 6.96,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 7.04,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 7.04,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 7.04,
+   "phase": "boot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 10.64,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 10.66,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 10.84,
+   "phase": "boot",
+   "event": "text",
+   "text": "Set HOME to -35.36326 149.1652 at 584.00m"
+  },
+  {
+   "t": 20.84,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 20.84,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 20.92,
+   "phase": "boot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 27.3,
+   "phase": "boot",
+   "event": "params",
+   "values": {
+    "FRAME_CLASS": 1.0,
+    "FRAME_TYPE": 0.0,
+    "SERVO1_FUNCTION": 26.0,
+    "SERVO3_FUNCTION": 70.0,
+    "FS_GCS_ENABLE": 0.0,
+    "FS_THR_ENABLE": 1.0,
+    "FS_CRASH_CHECK": 0.0
+   }
+  },
+  {
+   "t": 27.3,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "phase"
+  },
+  {
+   "t": 27.34,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 27.39,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "text",
+   "text": "Throttle armed"
+  },
+  {
+   "t": 28.1,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "armed"
+  },
+  {
+   "t": 29.36,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "text",
+   "text": "Throttle disarmed"
+  },
+  {
+   "t": 29.46,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "text",
+   "text": "AHRS: DCM active"
+  },
+  {
+   "t": 30.01,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "disarmed"
+  },
+  {
+   "t": 31.04,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 31.36,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "case_result",
+   "case": "baseline seq1 (throttle) pct 50 2 s",
+   "seq": 1,
+   "type": 0,
+   "throttle": 50,
+   "timeout": 2,
+   "ack": 0,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1750,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Throttle armed",
+    "Throttle disarmed",
+    "AHRS: DCM active",
+    "AHRS: EKF3 active"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 32.34,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "text",
+   "text": "AHRS: DCM active"
+  },
+  {
+   "t": 33.41,
+   "phase": "motor test: seq 0",
+   "event": "phase"
+  },
+  {
+   "t": 33.42,
+   "phase": "motor test: seq 0",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 33.43,
+   "phase": "motor test: seq 0",
+   "event": "text",
+   "text": "Throttle armed"
+  },
+  {
+   "t": 33.47,
+   "phase": "motor test: seq 0",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 34.01,
+   "phase": "motor test: seq 0",
+   "event": "armed"
+  },
+  {
+   "t": 35.43,
+   "phase": "motor test: seq 0",
+   "event": "text",
+   "text": "Throttle disarmed"
+  },
+  {
+   "t": 35.45,
+   "phase": "motor test: seq 0",
+   "event": "text",
+   "text": "AHRS: DCM active"
+  },
+  {
+   "t": 36.01,
+   "phase": "motor test: seq 0",
+   "event": "disarmed"
+  },
+  {
+   "t": 37.35,
+   "phase": "motor test: seq 0",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 37.53,
+   "phase": "motor test: seq 0",
+   "event": "case_result",
+   "case": "seq 0",
+   "seq": 0,
+   "type": 0,
+   "throttle": 50,
+   "timeout": 2,
+   "ack": 0,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Throttle armed",
+    "AHRS: EKF3 active",
+    "Throttle disarmed",
+    "AHRS: DCM active",
+    "AHRS: EKF3 active"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 39.58,
+   "phase": "motor test: seq 5 (main sail, rejected by check)",
+   "event": "phase"
+  },
+  {
+   "t": 39.8,
+   "phase": "motor test: seq 5 (main sail, rejected by check)",
+   "event": "ack",
+   "command": 209,
+   "result": 4
+  },
+  {
+   "t": 40.01,
+   "phase": "motor test: seq 5 (main sail, rejected by check)",
+   "event": "text",
+   "text": "Motor Test: invalid motor (5)"
+  },
+  {
+   "t": 43.94,
+   "phase": "motor test: seq 5 (main sail, rejected by check)",
+   "event": "case_result",
+   "case": "seq 5 (main sail, rejected by check)",
+   "seq": 5,
+   "type": 0,
+   "throttle": 50,
+   "timeout": 2,
+   "ack": 4,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Motor Test: invalid motor (5)"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 45.27,
+   "phase": "motor test: seq 5 (main sail, rejected by check)",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 45.27,
+   "phase": "motor test: seq 5 (main sail, rejected by check)",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 46.01,
+   "phase": "motor test: seq 6",
+   "event": "phase"
+  },
+  {
+   "t": 46.09,
+   "phase": "motor test: seq 6",
+   "event": "ack",
+   "command": 209,
+   "result": 4
+  },
+  {
+   "t": 46.1,
+   "phase": "motor test: seq 6",
+   "event": "text",
+   "text": "Motor Test: invalid motor (6)"
+  },
+  {
+   "t": 50.14,
+   "phase": "motor test: seq 6",
+   "event": "case_result",
+   "case": "seq 6",
+   "seq": 6,
+   "type": 0,
+   "throttle": 50,
+   "timeout": 2,
+   "ack": 4,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Motor Test: invalid motor (6)"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 52.22,
+   "phase": "motor test: seq 255",
+   "event": "phase"
+  },
+  {
+   "t": 52.23,
+   "phase": "motor test: seq 255",
+   "event": "ack",
+   "command": 209,
+   "result": 4
+  },
+  {
+   "t": 52.24,
+   "phase": "motor test: seq 255",
+   "event": "text",
+   "text": "Motor Test: invalid motor (255)"
+  },
+  {
+   "t": 56.24,
+   "phase": "motor test: seq 255",
+   "event": "case_result",
+   "case": "seq 255",
+   "seq": 255,
+   "type": 0,
+   "throttle": 50,
+   "timeout": 2,
+   "ack": 4,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Motor Test: invalid motor (255)"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 58.35,
+   "phase": "motor test: seq -1.0 (float to enum)",
+   "event": "phase"
+  },
+  {
+   "t": 58.39,
+   "phase": "motor test: seq -1.0 (float to enum)",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 58.4,
+   "phase": "motor test: seq -1.0 (float to enum)",
+   "event": "text",
+   "text": "Throttle armed"
+  },
+  {
+   "t": 59.03,
+   "phase": "motor test: seq -1.0 (float to enum)",
+   "event": "armed"
+  },
+  {
+   "t": 60.36,
+   "phase": "motor test: seq -1.0 (float to enum)",
+   "event": "text",
+   "text": "Throttle disarmed"
+  },
+  {
+   "t": 61.03,
+   "phase": "motor test: seq -1.0 (float to enum)",
+   "event": "disarmed"
+  },
+  {
+   "t": 62.44,
+   "phase": "motor test: seq -1.0 (float to enum)",
+   "event": "case_result",
+   "case": "seq -1.0 (float to enum)",
+   "seq": -1,
+   "type": 0,
+   "throttle": 50,
+   "timeout": 2,
+   "ack": 0,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Throttle armed",
+    "Throttle disarmed"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 64.45,
+   "phase": "motor test: seq 1.9 (truncates to 1)",
+   "event": "phase"
+  },
+  {
+   "t": 64.49,
+   "phase": "motor test: seq 1.9 (truncates to 1)",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 64.5,
+   "phase": "motor test: seq 1.9 (truncates to 1)",
+   "event": "text",
+   "text": "Throttle armed"
+  },
+  {
+   "t": 65.04,
+   "phase": "motor test: seq 1.9 (truncates to 1)",
+   "event": "armed"
+  },
+  {
+   "t": 66.49,
+   "phase": "motor test: seq 1.9 (truncates to 1)",
+   "event": "text",
+   "text": "Throttle disarmed"
+  },
+  {
+   "t": 67.02,
+   "phase": "motor test: seq 1.9 (truncates to 1)",
+   "event": "disarmed"
+  },
+  {
+   "t": 68.56,
+   "phase": "motor test: seq 1.9 (truncates to 1)",
+   "event": "case_result",
+   "case": "seq 1.9 (truncates to 1)",
+   "seq": 1.9,
+   "type": 0,
+   "throttle": 50,
+   "timeout": 2,
+   "ack": 0,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1750,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Throttle armed",
+    "Throttle disarmed"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 70.63,
+   "phase": "motor test: pct 101",
+   "event": "phase"
+  },
+  {
+   "t": 70.78,
+   "phase": "motor test: pct 101",
+   "event": "ack",
+   "command": 209,
+   "result": 4
+  },
+  {
+   "t": 70.83,
+   "phase": "motor test: pct 101",
+   "event": "text",
+   "text": "Motor Test: percentage (101) too high"
+  },
+  {
+   "t": 74.83,
+   "phase": "motor test: pct 101",
+   "event": "case_result",
+   "case": "pct 101",
+   "seq": 1,
+   "type": 0,
+   "throttle": 101,
+   "timeout": 2,
+   "ack": 4,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Motor Test: percentage (101) too high"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 76.86,
+   "phase": "motor test: pct -150 (no lower check, constrained -100)",
+   "event": "phase"
+  },
+  {
+   "t": 76.94,
+   "phase": "motor test: pct -150 (no lower check, constrained -100)",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 77.03,
+   "phase": "motor test: pct -150 (no lower check, constrained -100)",
+   "event": "text",
+   "text": "Throttle armed"
+  },
+  {
+   "t": 77.09,
+   "phase": "motor test: pct -150 (no lower check, constrained -100)",
+   "event": "armed"
+  },
+  {
+   "t": 78.93,
+   "phase": "motor test: pct -150 (no lower check, constrained -100)",
+   "event": "text",
+   "text": "Throttle disarmed"
+  },
+  {
+   "t": 79.05,
+   "phase": "motor test: pct -150 (no lower check, constrained -100)",
+   "event": "disarmed"
+  },
+  {
+   "t": 81.04,
+   "phase": "motor test: pct -150 (no lower check, constrained -100)",
+   "event": "case_result",
+   "case": "pct -150 (no lower check, constrained -100)",
+   "seq": 1,
+   "type": 0,
+   "throttle": -150,
+   "timeout": 2,
+   "ack": 0,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1000,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Throttle armed",
+    "Throttle disarmed"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 83.05,
+   "phase": "motor test: pct 40000 (int16 cast wraps to -25536)",
+   "event": "phase"
+  },
+  {
+   "t": 83.1,
+   "phase": "motor test: pct 40000 (int16 cast wraps to -25536)",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 83.11,
+   "phase": "motor test: pct 40000 (int16 cast wraps to -25536)",
+   "event": "text",
+   "text": "Throttle armed"
+  },
+  {
+   "t": 84.05,
+   "phase": "motor test: pct 40000 (int16 cast wraps to -25536)",
+   "event": "armed"
+  },
+  {
+   "t": 85.1,
+   "phase": "motor test: pct 40000 (int16 cast wraps to -25536)",
+   "event": "text",
+   "text": "Throttle disarmed"
+  },
+  {
+   "t": 86.04,
+   "phase": "motor test: pct 40000 (int16 cast wraps to -25536)",
+   "event": "disarmed"
+  },
+  {
+   "t": 87.16,
+   "phase": "motor test: pct 40000 (int16 cast wraps to -25536)",
+   "event": "case_result",
+   "case": "pct 40000 (int16 cast wraps to -25536)",
+   "seq": 1,
+   "type": 0,
+   "throttle": 40000,
+   "timeout": 2,
+   "ack": 0,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1000,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Throttle armed",
+    "Throttle disarmed"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 89.24,
+   "phase": "motor test: pwm 2201",
+   "event": "phase"
+  },
+  {
+   "t": 89.27,
+   "phase": "motor test: pwm 2201",
+   "event": "ack",
+   "command": 209,
+   "result": 4
+  },
+  {
+   "t": 89.28,
+   "phase": "motor test: pwm 2201",
+   "event": "text",
+   "text": "Motor Test: pwm (2201) too high"
+  },
+  {
+   "t": 93.38,
+   "phase": "motor test: pwm 2201",
+   "event": "case_result",
+   "case": "pwm 2201",
+   "seq": 1,
+   "type": 1,
+   "throttle": 2201,
+   "timeout": 2,
+   "ack": 4,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Motor Test: pwm (2201) too high"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 95.45,
+   "phase": "motor test: pwm 2200",
+   "event": "phase"
+  },
+  {
+   "t": 95.47,
+   "phase": "motor test: pwm 2200",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 95.47,
+   "phase": "motor test: pwm 2200",
+   "event": "text",
+   "text": "Throttle armed"
+  },
+  {
+   "t": 96.05,
+   "phase": "motor test: pwm 2200",
+   "event": "armed"
+  },
+  {
+   "t": 97.47,
+   "phase": "motor test: pwm 2200",
+   "event": "text",
+   "text": "Throttle disarmed"
+  },
+  {
+   "t": 98.05,
+   "phase": "motor test: pwm 2200",
+   "event": "disarmed"
+  },
+  {
+   "t": 99.57,
+   "phase": "motor test: pwm 2200",
+   "event": "case_result",
+   "case": "pwm 2200",
+   "seq": 1,
+   "type": 1,
+   "throttle": 2200,
+   "timeout": 2,
+   "ack": 0,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 2200,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Throttle armed",
+    "Throttle disarmed"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 101.58,
+   "phase": "motor test: pwm 0",
+   "event": "phase"
+  },
+  {
+   "t": 101.59,
+   "phase": "motor test: pwm 0",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 101.6,
+   "phase": "motor test: pwm 0",
+   "event": "text",
+   "text": "Throttle armed"
+  },
+  {
+   "t": 102.05,
+   "phase": "motor test: pwm 0",
+   "event": "armed"
+  },
+  {
+   "t": 103.6,
+   "phase": "motor test: pwm 0",
+   "event": "text",
+   "text": "Throttle disarmed"
+  },
+  {
+   "t": 104.06,
+   "phase": "motor test: pwm 0",
+   "event": "disarmed"
+  },
+  {
+   "t": 105.66,
+   "phase": "motor test: pwm 0",
+   "event": "case_result",
+   "case": "pwm 0",
+   "seq": 1,
+   "type": 1,
+   "throttle": 0,
+   "timeout": 2,
+   "ack": 0,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 0,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Throttle armed",
+    "Throttle disarmed"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 107.67,
+   "phase": "motor test: pwm 70000 (int16 cast wraps to 4464)",
+   "event": "phase"
+  },
+  {
+   "t": 107.68,
+   "phase": "motor test: pwm 70000 (int16 cast wraps to 4464)",
+   "event": "ack",
+   "command": 209,
+   "result": 4
+  },
+  {
+   "t": 107.69,
+   "phase": "motor test: pwm 70000 (int16 cast wraps to 4464)",
+   "event": "text",
+   "text": "Motor Test: pwm (4464) too high"
+  },
+  {
+   "t": 111.69,
+   "phase": "motor test: pwm 70000 (int16 cast wraps to 4464)",
+   "event": "case_result",
+   "case": "pwm 70000 (int16 cast wraps to 4464)",
+   "seq": 1,
+   "type": 1,
+   "throttle": 70000,
+   "timeout": 2,
+   "ack": 4,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Motor Test: pwm (4464) too high"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 113.77,
+   "phase": "motor test: throttle type 3",
+   "event": "phase"
+  },
+  {
+   "t": 113.78,
+   "phase": "motor test: throttle type 3",
+   "event": "ack",
+   "command": 209,
+   "result": 4
+  },
+  {
+   "t": 113.8,
+   "phase": "motor test: throttle type 3",
+   "event": "text",
+   "text": "Motor Test: invalid throttle type: 3"
+  },
+  {
+   "t": 117.79,
+   "phase": "motor test: throttle type 3",
+   "event": "case_result",
+   "case": "throttle type 3",
+   "seq": 1,
+   "type": 3,
+   "throttle": 50,
+   "timeout": 2,
+   "ack": 4,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Motor Test: invalid throttle type: 3"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 119.87,
+   "phase": "motor test: throttle type 258 (uint8 cast wraps to 2, pilot)",
+   "event": "phase"
+  },
+  {
+   "t": 119.89,
+   "phase": "motor test: throttle type 258 (uint8 cast wraps to 2, pilot)",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 119.9,
+   "phase": "motor test: throttle type 258 (uint8 cast wraps to 2, pilot)",
+   "event": "text",
+   "text": "Throttle armed"
+  },
+  {
+   "t": 120.07,
+   "phase": "motor test: throttle type 258 (uint8 cast wraps to 2, pilot)",
+   "event": "armed"
+  },
+  {
+   "t": 121.89,
+   "phase": "motor test: throttle type 258 (uint8 cast wraps to 2, pilot)",
+   "event": "text",
+   "text": "Throttle disarmed"
+  },
+  {
+   "t": 122.07,
+   "phase": "motor test: throttle type 258 (uint8 cast wraps to 2, pilot)",
+   "event": "disarmed"
+  },
+  {
+   "t": 124.0,
+   "phase": "motor test: throttle type 258 (uint8 cast wraps to 2, pilot)",
+   "event": "case_result",
+   "case": "throttle type 258 (uint8 cast wraps to 2, pilot)",
+   "seq": 1,
+   "type": 258,
+   "throttle": 50,
+   "timeout": 2,
+   "ack": 0,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Throttle armed",
+    "Throttle disarmed"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 126.07,
+   "phase": "motor test: timeout 0",
+   "event": "phase"
+  },
+  {
+   "t": 126.09,
+   "phase": "motor test: timeout 0",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 126.09,
+   "phase": "motor test: timeout 0",
+   "event": "text",
+   "text": "Throttle armed"
+  },
+  {
+   "t": 126.11,
+   "phase": "motor test: timeout 0",
+   "event": "text",
+   "text": "Throttle disarmed"
+  },
+  {
+   "t": 130.09,
+   "phase": "motor test: timeout 0",
+   "event": "case_result",
+   "case": "timeout 0",
+   "seq": 1,
+   "type": 0,
+   "throttle": 50,
+   "timeout": 0,
+   "ack": 0,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Throttle armed",
+    "Throttle disarmed"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 132.1,
+   "phase": "motor test: timeout 100 (capped 30 s)",
+   "event": "phase"
+  },
+  {
+   "t": 132.12,
+   "phase": "motor test: timeout 100 (capped 30 s)",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 132.12,
+   "phase": "motor test: timeout 100 (capped 30 s)",
+   "event": "text",
+   "text": "Throttle armed"
+  },
+  {
+   "t": 133.07,
+   "phase": "motor test: timeout 100 (capped 30 s)",
+   "event": "armed"
+  },
+  {
+   "t": 138.2,
+   "phase": "motor test: timeout 100 (capped 30 s)",
+   "event": "case_result",
+   "case": "timeout 100 (capped 30 s)",
+   "seq": 2,
+   "type": 0,
+   "throttle": 50,
+   "timeout": 100,
+   "ack": 0,
+   "max_pwm": {
+    "s1": 1750,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1750,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1750,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Throttle armed"
+   ],
+   "armed_end": true,
+   "sim_alive": true
+  },
+  {
+   "t": 140.28,
+   "phase": "motor test: stop by re-sending timeout 1",
+   "event": "phase"
+  },
+  {
+   "t": 140.3,
+   "phase": "motor test: stop by re-sending timeout 1",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 141.3,
+   "phase": "motor test: stop by re-sending timeout 1",
+   "event": "text",
+   "text": "Throttle disarmed"
+  },
+  {
+   "t": 142.08,
+   "phase": "motor test: stop by re-sending timeout 1",
+   "event": "disarmed"
+  },
+  {
+   "t": 144.3,
+   "phase": "motor test: stop by re-sending timeout 1",
+   "event": "case_result",
+   "case": "stop by re-sending timeout 1",
+   "seq": 2,
+   "type": 0,
+   "throttle": 0,
+   "timeout": 1,
+   "ack": 0,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Throttle disarmed"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 146.3,
+   "phase": "motor test: timeout -5 (negative into uint32)",
+   "event": "phase"
+  },
+  {
+   "t": 146.32,
+   "phase": "motor test: timeout -5 (negative into uint32)",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 146.32,
+   "phase": "motor test: timeout -5 (negative into uint32)",
+   "event": "text",
+   "text": "Throttle armed"
+  },
+  {
+   "t": 147.08,
+   "phase": "motor test: timeout -5 (negative into uint32)",
+   "event": "armed"
+  },
+  {
+   "t": 158.41,
+   "phase": "motor test: timeout -5 (negative into uint32)",
+   "event": "case_result",
+   "case": "timeout -5 (negative into uint32)",
+   "seq": 1,
+   "type": 0,
+   "throttle": 30,
+   "timeout": -5,
+   "ack": 0,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1650,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1650,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1650,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Throttle armed"
+   ],
+   "armed_end": true,
+   "sim_alive": true
+  },
+  {
+   "t": 160.49,
+   "phase": "motor test: stop by re-sending timeout 1",
+   "event": "phase"
+  },
+  {
+   "t": 160.51,
+   "phase": "motor test: stop by re-sending timeout 1",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 161.53,
+   "phase": "motor test: stop by re-sending timeout 1",
+   "event": "text",
+   "text": "Throttle disarmed"
+  },
+  {
+   "t": 162.09,
+   "phase": "motor test: stop by re-sending timeout 1",
+   "event": "disarmed"
+  },
+  {
+   "t": 164.52,
+   "phase": "motor test: stop by re-sending timeout 1",
+   "event": "case_result",
+   "case": "stop by re-sending timeout 1",
+   "seq": 1,
+   "type": 0,
+   "throttle": 0,
+   "timeout": 1,
+   "ack": 0,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Throttle disarmed",
+    "Throttle disarmed"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 166.63,
+   "phase": "motor test: pwm 65000 (int16 cast wraps to -536)",
+   "event": "phase"
+  },
+  {
+   "t": 166.64,
+   "phase": "motor test: pwm 65000 (int16 cast wraps to -536)",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 166.64,
+   "phase": "motor test: pwm 65000 (int16 cast wraps to -536)",
+   "event": "text",
+   "text": "Throttle armed"
+  },
+  {
+   "t": 167.1,
+   "phase": "motor test: pwm 65000 (int16 cast wraps to -536)",
+   "event": "armed"
+  },
+  {
+   "t": 167.16,
+   "phase": "motor test: pwm 65000 (int16 cast wraps to -536)",
+   "event": "text",
+   "text": "EKF3 lane switch 1"
+  },
+  {
+   "t": 167.16,
+   "phase": "motor test: pwm 65000 (int16 cast wraps to -536)",
+   "event": "text",
+   "text": "EKF3 primary changed:1"
+  },
+  {
+   "t": 168.66,
+   "phase": "motor test: pwm 65000 (int16 cast wraps to -536)",
+   "event": "text",
+   "text": "Throttle disarmed"
+  },
+  {
+   "t": 168.67,
+   "phase": "motor test: pwm 65000 (int16 cast wraps to -536)",
+   "event": "text",
+   "text": "EKF3 primary changed:0"
+  },
+  {
+   "t": 169.1,
+   "phase": "motor test: pwm 65000 (int16 cast wraps to -536)",
+   "event": "disarmed"
+  },
+  {
+   "t": 171.71,
+   "phase": "motor test: pwm 65000 (int16 cast wraps to -536)",
+   "event": "case_result",
+   "case": "pwm 65000 (int16 cast wraps to -536)",
+   "seq": 1,
+   "type": 1,
+   "throttle": 65000,
+   "timeout": 2,
+   "ack": 0,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 65000,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Throttle armed",
+    "EKF3 lane switch 1",
+    "EKF3 primary changed:1",
+    "Throttle disarmed",
+    "EKF3 primary changed:0"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 174.01,
+   "phase": "after tests",
+   "event": "phase"
+  },
+  {
+   "t": 174.31,
+   "phase": "after tests",
+   "event": "params",
+   "values": {
+    "FS_GCS_ENABLE": 0.0,
+    "FS_THR_ENABLE": 1.0,
+    "FS_CRASH_CHECK": 0.0
+   }
+  },
+  {
+   "t": 174.34,
+   "phase": "after tests",
+   "event": "stopped",
+   "code": 0
+  }
+ ]
+}

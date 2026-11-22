@@ -1,0 +1,968 @@
+[
+ {
+  "case": "baseline seq1 (throttle) pct 50 2 s",
+  "seq": 1,
+  "type": 0,
+  "throttle": 50,
+  "timeout": 2,
+  "ack": 0,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1750,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Throttle armed",
+   "Throttle disarmed",
+   "AHRS: DCM active",
+   "AHRS: EKF3 active"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "seq 0",
+  "seq": 0,
+  "type": 0,
+  "throttle": 50,
+  "timeout": 2,
+  "ack": 0,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Throttle armed",
+   "AHRS: EKF3 active",
+   "Throttle disarmed",
+   "AHRS: DCM active",
+   "AHRS: EKF3 active"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "seq 5 (main sail, rejected by check)",
+  "seq": 5,
+  "type": 0,
+  "throttle": 50,
+  "timeout": 2,
+  "ack": 4,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Motor Test: invalid motor (5)"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "seq 6",
+  "seq": 6,
+  "type": 0,
+  "throttle": 50,
+  "timeout": 2,
+  "ack": 4,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Motor Test: invalid motor (6)"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "seq 255",
+  "seq": 255,
+  "type": 0,
+  "throttle": 50,
+  "timeout": 2,
+  "ack": 4,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Motor Test: invalid motor (255)"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "seq -1.0 (float to enum)",
+  "seq": -1,
+  "type": 0,
+  "throttle": 50,
+  "timeout": 2,
+  "ack": 0,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Throttle armed",
+   "Throttle disarmed"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "seq 1.9 (truncates to 1)",
+  "seq": 1.9,
+  "type": 0,
+  "throttle": 50,
+  "timeout": 2,
+  "ack": 0,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1750,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Throttle armed",
+   "Throttle disarmed"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "pct 101",
+  "seq": 1,
+  "type": 0,
+  "throttle": 101,
+  "timeout": 2,
+  "ack": 4,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Motor Test: percentage (101) too high"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "pct -150 (no lower check, constrained -100)",
+  "seq": 1,
+  "type": 0,
+  "throttle": -150,
+  "timeout": 2,
+  "ack": 0,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1000,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Throttle armed",
+   "Throttle disarmed"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "pct 40000 (int16 cast wraps to -25536)",
+  "seq": 1,
+  "type": 0,
+  "throttle": 40000,
+  "timeout": 2,
+  "ack": 0,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1000,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Throttle armed",
+   "Throttle disarmed"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "pwm 2201",
+  "seq": 1,
+  "type": 1,
+  "throttle": 2201,
+  "timeout": 2,
+  "ack": 4,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Motor Test: pwm (2201) too high"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "pwm 2200",
+  "seq": 1,
+  "type": 1,
+  "throttle": 2200,
+  "timeout": 2,
+  "ack": 0,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 2200,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Throttle armed",
+   "Throttle disarmed"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "pwm 0",
+  "seq": 1,
+  "type": 1,
+  "throttle": 0,
+  "timeout": 2,
+  "ack": 0,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 0,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Throttle armed",
+   "Throttle disarmed"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "pwm 70000 (int16 cast wraps to 4464)",
+  "seq": 1,
+  "type": 1,
+  "throttle": 70000,
+  "timeout": 2,
+  "ack": 4,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Motor Test: pwm (4464) too high"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "throttle type 3",
+  "seq": 1,
+  "type": 3,
+  "throttle": 50,
+  "timeout": 2,
+  "ack": 4,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Motor Test: invalid throttle type: 3"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "throttle type 258 (uint8 cast wraps to 2, pilot)",
+  "seq": 1,
+  "type": 258,
+  "throttle": 50,
+  "timeout": 2,
+  "ack": 0,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Throttle armed",
+   "Throttle disarmed"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "timeout 0",
+  "seq": 1,
+  "type": 0,
+  "throttle": 50,
+  "timeout": 0,
+  "ack": 0,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Throttle armed",
+   "Throttle disarmed"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "timeout 100 (capped 30 s)",
+  "seq": 2,
+  "type": 0,
+  "throttle": 50,
+  "timeout": 100,
+  "ack": 0,
+  "max_pwm": {
+   "s1": 1750,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1750,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1750,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Throttle armed"
+  ],
+  "armed_end": true,
+  "sim_alive": true
+ },
+ {
+  "case": "stop by re-sending timeout 1",
+  "seq": 2,
+  "type": 0,
+  "throttle": 0,
+  "timeout": 1,
+  "ack": 0,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Throttle disarmed"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "timeout -5 (negative into uint32)",
+  "seq": 1,
+  "type": 0,
+  "throttle": 30,
+  "timeout": -5,
+  "ack": 0,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1650,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1650,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1650,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Throttle armed"
+  ],
+  "armed_end": true,
+  "sim_alive": true
+ },
+ {
+  "case": "stop by re-sending timeout 1",
+  "seq": 1,
+  "type": 0,
+  "throttle": 0,
+  "timeout": 1,
+  "ack": 0,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Throttle disarmed",
+   "Throttle disarmed"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "pwm 65000 (int16 cast wraps to -536)",
+  "seq": 1,
+  "type": 1,
+  "throttle": 65000,
+  "timeout": 2,
+  "ack": 0,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 65000,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Throttle armed",
+   "EKF3 lane switch 1",
+   "EKF3 primary changed:1",
+   "Throttle disarmed",
+   "EKF3 primary changed:0"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ }
+]
