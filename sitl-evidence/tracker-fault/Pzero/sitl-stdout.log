@@ -1,0 +1,36 @@
+Setting SIM_SPEEDUP=1.000000
+Home: -35.363261 149.165230 alt=584.000000m hdg=0.000000
+Starting sketch 'AntennaTracker'
+Starting SITL input
+Using Irlock at port : 9095
+Using \clock topic for DDS timing: disabled
+bind port 5850 for SERIAL0
+SERIAL0 on TCP port 5850
+Waiting for connection ....
+Connection on serial port 5850
+bind port 5852 for SERIAL1
+SERIAL1 on TCP port 5852
+bind port 5853 for SERIAL2
+SERIAL2 on TCP port 5853
+validate_structures:546: Validating structures
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.2 pitch=-8.0 yaw=105.7 rates=-0.2/1.0/9.0 in=0.800,0.408
+roll=0.5 pitch=-6.1 yaw=123.8 rates=-0.5/1.0/9.0 in=0.800,0.512
+roll=0.3 pitch=-4.2 yaw=134.3 rates=-0.3/1.0/1.7 in=0.800,0.594
+roll=0.1 pitch=-2.2 yaw=135.8 rates=-0.1/1.0/0.2 in=0.800,0.650
+roll=0.0 pitch=-0.2 yaw=136.0 rates=-0.0/1.0/0.0 in=0.800,0.680
+roll=0.0 pitch=1.8 yaw=136.0 rates=-0.0/1.0/0.0 in=0.800,0.688
+PANIC: AP_InternalError::error_t::flow_of_ctrl
+Running: sh dumpstack.sh 308 >dumpstack.sh_antennatracker.308.out 2>&1
+Failed
+Running: sh dumpcore.sh 308 >dumpcore.sh_antennatracker.308.out 2>&1
+Failed

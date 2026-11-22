@@ -1,0 +1,49 @@
+Setting SIM_SPEEDUP=1.000000
+Home: -35.363261 149.165230 alt=584.000000m hdg=0.000000
+Starting sketch 'AntennaTracker'
+Starting SITL input
+Using Irlock at port : 9095
+Using \clock topic for DDS timing: disabled
+bind port 5850 for SERIAL0
+SERIAL0 on TCP port 5850
+Waiting for connection ....
+Connection on serial port 5850
+Loaded defaults from /mnt/e/DroneProject/The Drone Project/mission-planner-rea-upload/sitl-evidence/tracker-fault/B/boot-defaults.parm
+bind port 5852 for SERIAL1
+SERIAL1 on TCP port 5852
+bind port 5853 for SERIAL2
+SERIAL2 on TCP port 5853
+validate_structures:546: Validating structures
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-9.5 yaw=92.1 rates=-0.0/1.0/9.0 in=0.800,-0.038
+roll=0.2 pitch=-7.6 yaw=110.1 rates=-0.2/1.0/9.0 in=0.800,-0.038
+roll=0.5 pitch=-5.7 yaw=128.1 rates=-0.5/1.0/7.9 in=0.800,-0.038
+roll=0.3 pitch=-3.7 yaw=134.9 rates=-0.3/1.0/1.1 in=0.800,-0.038
+roll=0.1 pitch=-2.1 yaw=135.9 rates=-0.1/0.4/0.1 in=0.800,-0.038
+roll=0.0 pitch=-1.8 yaw=136.0 rates=-0.0/0.1/0.0 in=0.800,-0.038
+roll=0.0 pitch=-1.7 yaw=136.0 rates=-0.0/0.0/0.0 in=0.800,-0.038
+roll=0.0 pitch=-1.7 yaw=136.0 rates=-0.0/0.0/0.0 in=0.800,-0.038
+roll=-1.0 pitch=-1.8 yaw=122.9 rates=1.0/0.1/-9.0 in=0.094,-0.038
+roll=-1.2 pitch=-1.9 yaw=104.7 rates=1.2/0.2/-9.0 in=-0.800,-0.038
+roll=-1.3 pitch=-1.9 yaw=86.5 rates=1.3/0.2/-9.0 in=-0.800,-0.038
+roll=-1.3 pitch=-1.9 yaw=68.4 rates=1.3/0.2/-9.0 in=-0.800,-0.038
+roll=-1.3 pitch=-1.9 yaw=50.2 rates=1.3/0.2/-9.0 in=-0.800,-0.038
+roll=-1.3 pitch=-1.9 yaw=32.0 rates=1.3/0.2/-9.0 in=-0.800,-0.038
+roll=-1.3 pitch=-1.9 yaw=13.8 rates=1.3/0.2/-9.0 in=-0.800,-0.038
+roll=-0.8 pitch=-1.8 yaw=-0.8 rates=0.8/0.1/9.0 in=0.726,-0.038
+roll=1.0 pitch=-1.8 yaw=17.4 rates=-1.0/0.1/9.0 in=0.800,-0.038
+roll=1.2 pitch=-1.9 yaw=35.6 rates=-1.2/0.2/9.0 in=0.800,-0.038
+roll=1.3 pitch=-1.9 yaw=53.8 rates=-1.3/0.2/9.0 in=0.800,-0.038
+roll=1.3 pitch=-1.9 yaw=72.0 rates=-1.3/0.2/9.0 in=0.800,-0.038
+roll=1.3 pitch=-1.9 yaw=90.1 rates=-1.3/0.2/9.0 in=0.782,-0.038
+roll=-0.4 pitch=-1.8 yaw=87.1 rates=0.4/0.0/-4.2 in=0.488,-0.038
+roll=-0.1 pitch=-1.7 yaw=85.9 rates=0.1/0.0/0.8 in=0.510,-0.038
+Exitting

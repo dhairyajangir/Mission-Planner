@@ -1,0 +1,395 @@
+{
+ "session": "D",
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/antennatracker",
+  "-w",
+  "-M",
+  "tracker",
+  "-I",
+  "9",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.165230,584.000000,0"
+ ],
+ "pid": 586,
+ "initial": {
+  "mode": 10,
+  "armed": true,
+  "nav_pitch": 0.0,
+  "nav_bearing": 90,
+  "wp_dist": 0,
+  "alt_error": 0.0,
+  "servo1": 0,
+  "servo2": 0,
+  "trk_lat": -353632610,
+  "trk_lon": 1491652299,
+  "trk_alt": 584000,
+  "gps_fix": 6,
+  "sim_us": 17221442,
+  "trk_yaw": 2.7,
+  "trk_pitch": 0.0
+ },
+ "exit_code": 0,
+ "events": [
+  {
+   "t": 1795352506.9,
+   "phase": "start",
+   "event": "mode",
+   "custom_mode": 16,
+   "name": "INITIALISING"
+  },
+  {
+   "t": 1795352507.96,
+   "phase": "start",
+   "event": "statustext",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 1795352507.97,
+   "phase": "start",
+   "event": "statustext",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 1795352508.96,
+   "phase": "start",
+   "event": "mode",
+   "custom_mode": 10,
+   "name": "AUTO"
+  },
+  {
+   "t": 1795352508.96,
+   "phase": "start",
+   "event": "statustext",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 1795352508.97,
+   "phase": "start",
+   "event": "statustext",
+   "text": "RCInput: decoding UDP (Pulses)"
+  },
+  {
+   "t": 1795352510.98,
+   "phase": "start",
+   "event": "statustext",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 1795352510.98,
+   "phase": "start",
+   "event": "statustext",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 1795352511.98,
+   "phase": "start",
+   "event": "statustext",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 1795352512.58,
+   "phase": "start",
+   "event": "statustext",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 1795352512.58,
+   "phase": "start",
+   "event": "statustext",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 1795352512.66,
+   "phase": "start",
+   "event": "statustext",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 1795352512.66,
+   "phase": "start",
+   "event": "statustext",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 1795352516.94,
+   "phase": "start",
+   "event": "statustext",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 1795352517.04,
+   "phase": "start",
+   "event": "statustext",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 1795352523.38,
+   "phase": "start",
+   "event": "command_ack",
+   "msg": {
+    "mavpackettype": "COMMAND_ACK",
+    "command": 176,
+    "result": 0,
+    "progress": 0,
+    "result_param2": 0,
+    "target_system": 255,
+    "target_component": 0
+   }
+  },
+  {
+   "t": 1795352525.3,
+   "phase": "param ALT_SOURCE",
+   "event": "param_set",
+   "name": "ALT_SOURCE",
+   "sent": 1,
+   "readback": 1.0
+  },
+  {
+   "t": 1795352527.36,
+   "phase": "D00 baseline brg90 500m +100m",
+   "event": "statustext",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 1795352527.36,
+   "phase": "D00 baseline brg90 500m +100m",
+   "event": "statustext",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 1795352535.96,
+   "phase": "D00 baseline brg90 500m +100m",
+   "event": "statustext",
+   "text": "PreArm: 3D Accel calibration needed"
+  },
+  {
+   "t": 1795352540.41,
+   "phase": "param YAW_RANGE",
+   "event": "param_error",
+   "msg": {
+    "mavpackettype": "PARAM_ERROR",
+    "target_system": 255,
+    "target_component": 0,
+    "param_id": "YAW_RANGE",
+    "param_index": -1,
+    "error": 2
+   }
+  },
+  {
+   "t": 1795352546.39,
+   "phase": "param YAW_RANGE",
+   "event": "param_set",
+   "name": "YAW_RANGE",
+   "sent": NaN,
+   "readback": null
+  },
+  {
+   "t": 1795352546.4,
+   "phase": "param YAW_RANGE",
+   "event": "param_error",
+   "msg": {
+    "mavpackettype": "PARAM_ERROR",
+    "target_system": 255,
+    "target_component": 0,
+    "param_id": "YAW_RANGE",
+    "param_index": -1,
+    "error": 2
+   }
+  },
+  {
+   "t": 1795352549.19,
+   "phase": "param YAW_RANGE",
+   "event": "statustext",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 1795352549.19,
+   "phase": "param YAW_RANGE",
+   "event": "statustext",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 1795352552.43,
+   "phase": "param YAW_RANGE",
+   "event": "param_set",
+   "name": "YAW_RANGE",
+   "sent": Infinity,
+   "readback": null
+  },
+  {
+   "t": 1795352552.44,
+   "phase": "param PITCH_MIN",
+   "event": "param_set",
+   "name": "PITCH_MIN",
+   "sent": 30,
+   "readback": 30.0
+  },
+  {
+   "t": 1795352552.47,
+   "phase": "param PITCH_MAX",
+   "event": "param_set",
+   "name": "PITCH_MAX",
+   "sent": -30,
+   "readback": -30.0
+  },
+  {
+   "t": 1795352566.97,
+   "phase": "D28 runtime PITCH_MIN 30 PITCH_MAX -30, target +100m",
+   "event": "statustext",
+   "text": "PreArm: 3D Accel calibration needed"
+  },
+  {
+   "t": 1795352582.55,
+   "phase": "param PITCH_MIN",
+   "event": "param_set",
+   "name": "PITCH_MIN",
+   "sent": -90,
+   "readback": -90.0
+  },
+  {
+   "t": 1795352582.57,
+   "phase": "param PITCH_MAX",
+   "event": "param_set",
+   "name": "PITCH_MAX",
+   "sent": 90,
+   "readback": 90.0
+  },
+  {
+   "t": 1795352592.66,
+   "phase": "param YAW_RANGE",
+   "event": "param_set",
+   "name": "YAW_RANGE",
+   "sent": 0,
+   "readback": 0.0
+  },
+  {
+   "t": 1795352598.01,
+   "phase": "D31 runtime YAW_RANGE 0, target brg90",
+   "event": "statustext",
+   "text": "PreArm: 3D Accel calibration needed"
+  },
+  {
+   "t": 1795352616.78,
+   "phase": "param YAW_RANGE",
+   "event": "param_set",
+   "name": "YAW_RANGE",
+   "sent": -90,
+   "readback": -90.0
+  },
+  {
+   "t": 1795352628.99,
+   "phase": "D31 runtime YAW_RANGE -90, target brg270",
+   "event": "statustext",
+   "text": "PreArm: 3D Accel calibration needed"
+  },
+  {
+   "t": 1795352641.17,
+   "phase": "param YAW_RANGE",
+   "event": "param_set",
+   "name": "YAW_RANGE",
+   "sent": 720,
+   "readback": 720.0
+  },
+  {
+   "t": 1795352659.01,
+   "phase": "D31 runtime YAW_RANGE 720, target brg270",
+   "event": "statustext",
+   "text": "PreArm: 3D Accel calibration needed"
+  },
+  {
+   "t": 1795352665.41,
+   "phase": "param YAW_RANGE",
+   "event": "param_set",
+   "name": "YAW_RANGE",
+   "sent": 360,
+   "readback": 360.0
+  },
+  {
+   "t": 1795352675.44,
+   "phase": "param SIM_GPS1_ENABLE",
+   "event": "param_set",
+   "name": "SIM_GPS1_ENABLE",
+   "sent": 0,
+   "readback": 0.0
+  },
+  {
+   "t": 1795352689.99,
+   "phase": "D33 tracker GPS disabled, target brg0",
+   "event": "statustext",
+   "text": "PreArm: 3D Accel calibration needed"
+  },
+  {
+   "t": 1795352690.0,
+   "phase": "D33 tracker GPS disabled, target brg0",
+   "event": "statustext",
+   "text": "PreArm: GPS 1: Bad fix"
+  },
+  {
+   "t": 1795352690.64,
+   "phase": "D33 tracker GPS disabled, target brg0",
+   "event": "statustext",
+   "text": "EKF3 IMU0 stopped aiding"
+  },
+  {
+   "t": 1795352690.64,
+   "phase": "D33 tracker GPS disabled, target brg0",
+   "event": "statustext",
+   "text": "EKF3 IMU1 stopped aiding"
+  },
+  {
+   "t": 1795352705.58,
+   "phase": "param SIM_GPS1_ENABLE",
+   "event": "param_set",
+   "name": "SIM_GPS1_ENABLE",
+   "sent": 1,
+   "readback": 1.0
+  },
+  {
+   "t": 1795352706.02,
+   "phase": "D34 tracker GPS re-enabled",
+   "event": "statustext",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 1795352706.02,
+   "phase": "D34 tracker GPS re-enabled",
+   "event": "statustext",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 1795352721.0,
+   "phase": "D34 tracker GPS re-enabled",
+   "event": "statustext",
+   "text": "PreArm: 3D Accel calibration needed"
+  },
+  {
+   "t": 1795352740.69,
+   "phase": "param SYSID_TARGET",
+   "event": "param_error",
+   "msg": {
+    "mavpackettype": "PARAM_ERROR",
+    "target_system": 255,
+    "target_component": 0,
+    "param_id": "SYSID_TARGET",
+    "param_index": -1,
+    "error": 2
+   }
+  },
+  {
+   "t": 1795352746.67,
+   "phase": "param SYSID_TARGET",
+   "event": "param_set",
+   "name": "SYSID_TARGET",
+   "sent": NaN,
+   "readback": null
+  },
+  {
+   "t": 1795352752.01,
+   "phase": "D36 heartbeat-locked target lost",
+   "event": "statustext",
+   "text": "PreArm: 3D Accel calibration needed"
+  }
+ ]
+}
