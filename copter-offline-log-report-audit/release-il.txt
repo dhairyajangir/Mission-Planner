@@ -1,0 +1,187 @@
+SHA256 a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a
+MVID b0e70e19-ad56-4dc7-bb0b-8e33a4ca21c0
+System.Void MissionPlanner.GCSViews.FlightData::BUT_loganalysis_Click(System.Object,System.EventArgs)
+IL_0007: ldstr "*.log;*.bin|*.log;*.bin;*.BIN;*.LOG"
+IL_001e: callvirt System.Windows.Forms.DialogResult System.Windows.Forms.CommonDialog::ShowDialog()
+IL_002a: ldstr ""
+IL_0046: ldstr ".bin"
+IL_0057: ldstr ".log"
+IL_0072: ldstr "File access issue: "
+IL_0087: call System.CustomMessageBox/DialogResult System.CustomMessageBox::Show(System.String,System.String)
+IL_009c: call System.String MissionPlanner.Utilities.LogAnalyzer::CheckLogFile(System.String)
+IL_00a8: call System.Boolean System.IO.File::Exists(System.String)
+IL_00b0: call MissionPlanner.Utilities.LogAnalyzer/analysis MissionPlanner.Utilities.LogAnalyzer::Results(System.String)
+IL_00b5: newobj System.Void MissionPlanner.Controls.LogAnalyzer::.ctor(MissionPlanner.Utilities.LogAnalyzer/analysis)
+IL_00bb: call System.Void MissionPlanner.Utilities.ThemeManager::ApplyThemeTo(System.Windows.Forms.Control)
+IL_00c0: callvirt System.Void System.Windows.Forms.Control::Show()
+IL_00c9: ldstr "Failed to load analyzer results
+"
+IL_00da: call System.CustomMessageBox/DialogResult System.CustomMessageBox::Show(System.String)
+IL_00e2: ldstr "Bad input file"
+IL_00e7: call System.CustomMessageBox/DialogResult System.CustomMessageBox::Show(System.String)
+System.String MissionPlanner.Utilities.LogAnalyzer::CheckLogFile(System.String)
+IL_0000: newobj System.Void MissionPlanner.Utilities.LogAnalyzer/<>c__DisplayClass1_0::.ctor()
+IL_0005: stloc.0
+IL_0006: call System.Boolean MissionPlanner.Program::get_WindowsStoreApp()
+IL_000b: brfalse.s IL_001e
+IL_000d: call System.String MissionPlanner.Strings::get_Not_available_when_used_as_a_windows_store_app()
+IL_0012: call System.CustomMessageBox/DialogResult System.CustomMessageBox::Show(System.String)
+IL_0017: pop
+IL_0018: ldstr ""
+IL_001d: ret
+IL_001e: call System.String MissionPlanner.Utilities.Settings::GetDataDirectory()
+IL_0023: ldstr "LogAnalyzer"
+IL_0028: ldsfld System.Char System.IO.Path::DirectorySeparatorChar
+IL_002d: stloc.s V_5
+IL_002f: ldloca.s V_5
+IL_0031: call System.String System.Char::ToString()
+IL_0036: call System.String System.String::Concat(System.String,System.String,System.String)
+IL_003b: stloc.1
+IL_003c: ldloc.1
+IL_003d: ldstr "runner.exe"
+IL_0042: call System.String System.String::Concat(System.String,System.String)
+IL_0047: stloc.2
+IL_0048: ldloc.1
+IL_0049: ldstr "LogAnalyzer.zip"
+IL_004e: call System.String System.String::Concat(System.String,System.String)
+IL_0053: stloc.3
+IL_0054: ldloc.1
+IL_0055: call System.Boolean System.IO.Directory::Exists(System.String)
+IL_005a: brtrue.s IL_0063
+IL_005c: ldloc.1
+IL_005d: call System.IO.DirectoryInfo System.IO.Directory::CreateDirectory(System.String)
+IL_0062: pop
+IL_0063: ldstr "Downloading LogAnalyzer"
+IL_0068: ldnull
+IL_0069: call System.Void MissionPlanner.Controls.Loading::ShowLoading(System.String,System.Windows.Forms.IWin32Window)
+IL_006e: ldc.i4.0
+IL_006f: stloc.s V_6
+IL_0071: call System.Boolean System.Environment::get_Is64BitOperatingSystem()
+IL_0076: brfalse.s IL_0088
+IL_0078: ldstr "https://firmware.ardupilot.org/Tools/MissionPlanner/LogAnalyzer/LogAnalyzer64.zip"
+IL_007d: ldloc.3
+IL_007e: ldnull
+IL_007f: call System.Boolean MissionPlanner.Utilities.Download::getFilefromNet(System.String,System.String,System.Action`2<System.Int32,System.String>)
+IL_0084: stloc.s V_6
+IL_0086: br.s IL_0096
+IL_0088: ldstr "https://firmware.ardupilot.org/Tools/MissionPlanner/LogAnalyzer/LogAnalyzer.zip"
+IL_008d: ldloc.3
+IL_008e: ldnull
+IL_008f: call System.Boolean MissionPlanner.Utilities.Download::getFilefromNet(System.String,System.String,System.Action`2<System.Int32,System.String>)
+IL_0094: stloc.s V_6
+IL_0096: ldloc.s V_6
+IL_0098: brfalse.s IL_00b8
+IL_009a: ldstr "Extracting zip file"
+IL_009f: ldnull
+IL_00a0: call System.Void MissionPlanner.Controls.Loading::ShowLoading(System.String,System.Windows.Forms.IWin32Window)
+IL_00a5: newobj System.Void ICSharpCode.SharpZipLib.Zip.FastZip::.ctor()
+IL_00aa: ldloc.3
+IL_00ab: ldloc.1
+IL_00ac: ldstr ""
+IL_00b1: callvirt System.Void ICSharpCode.SharpZipLib.Zip.FastZip::ExtractZip(System.String,System.String,System.String)
+IL_00b6: br.s IL_00d1
+IL_00b8: ldloc.2
+IL_00b9: call System.Boolean System.IO.File::Exists(System.String)
+IL_00be: brtrue.s IL_00d1
+IL_00c0: ldstr "Failed to download LogAnalyzer"
+IL_00c5: call System.CustomMessageBox/DialogResult System.CustomMessageBox::Show(System.String)
+IL_00ca: pop
+IL_00cb: ldstr ""
+IL_00d0: ret
+IL_00d1: ldloc.2
+IL_00d2: call System.Boolean System.IO.File::Exists(System.String)
+IL_00d7: brtrue.s IL_00ea
+IL_00d9: ldstr "Failed to download LogAnalyzer"
+IL_00de: call System.CustomMessageBox/DialogResult System.CustomMessageBox::Show(System.String)
+IL_00e3: pop
+IL_00e4: ldstr ""
+IL_00e9: ret
+IL_00ea: ldloc.0
+IL_00eb: newobj System.Void System.Text.StringBuilder::.ctor()
+IL_00f0: stfld System.Text.StringBuilder MissionPlanner.Utilities.LogAnalyzer/<>c__DisplayClass1_0::sb
+IL_00f5: newobj System.Void System.Diagnostics.Process::.ctor()
+IL_00fa: stloc.s V_4
+IL_00fc: ldloc.s V_4
+IL_00fe: callvirt System.Diagnostics.ProcessStartInfo System.Diagnostics.Process::get_StartInfo()
+IL_0103: ldloc.2
+IL_0104: callvirt System.Void System.Diagnostics.ProcessStartInfo::set_FileName(System.String)
+IL_0109: ldloc.s V_4
+IL_010b: callvirt System.Diagnostics.ProcessStartInfo System.Diagnostics.Process::get_StartInfo()
+IL_0110: ldc.i4.5
+IL_0111: newarr System.String
+IL_0116: dup
+IL_0117: ldc.i4.0
+IL_0118: ldstr " -x ""
+IL_011d: stelem.ref
+IL_011e: dup
+IL_011f: ldc.i4.1
+IL_0120: ldarg.0
+IL_0121: stelem.ref
+IL_0122: dup
+IL_0123: ldc.i4.2
+IL_0124: ldstr ".xml" -s ""
+IL_0129: stelem.ref
+IL_012a: dup
+IL_012b: ldc.i4.3
+IL_012c: ldarg.0
+IL_012d: stelem.ref
+IL_012e: dup
+IL_012f: ldc.i4.4
+IL_0130: ldstr """
+IL_0135: stelem.ref
+IL_0136: call System.String System.String::Concat(System.String[])
+IL_013b: callvirt System.Void System.Diagnostics.ProcessStartInfo::set_Arguments(System.String)
+IL_0140: ldloc.s V_4
+IL_0142: callvirt System.Diagnostics.ProcessStartInfo System.Diagnostics.Process::get_StartInfo()
+IL_0147: ldc.i4.0
+IL_0148: callvirt System.Void System.Diagnostics.ProcessStartInfo::set_UseShellExecute(System.Boolean)
+IL_014d: ldloc.s V_4
+IL_014f: callvirt System.Diagnostics.ProcessStartInfo System.Diagnostics.Process::get_StartInfo()
+IL_0154: ldloc.1
+IL_0155: callvirt System.Void System.Diagnostics.ProcessStartInfo::set_WorkingDirectory(System.String)
+IL_015a: ldloc.s V_4
+IL_015c: callvirt System.Diagnostics.ProcessStartInfo System.Diagnostics.Process::get_StartInfo()
+IL_0161: ldc.i4.1
+IL_0162: callvirt System.Void System.Diagnostics.ProcessStartInfo::set_RedirectStandardOutput(System.Boolean)
+IL_0167: ldloc.s V_4
+IL_0169: callvirt System.Diagnostics.ProcessStartInfo System.Diagnostics.Process::get_StartInfo()
+IL_016e: ldc.i4.1
+IL_016f: callvirt System.Void System.Diagnostics.ProcessStartInfo::set_RedirectStandardError(System.Boolean)
+IL_0174: ldloc.s V_4
+IL_0176: ldloc.0
+IL_0177: ldftn System.Void MissionPlanner.Utilities.LogAnalyzer/<>c__DisplayClass1_0::<CheckLogFile>b__0(System.Object,System.Diagnostics.DataReceivedEventArgs)
+IL_017d: newobj System.Void System.Diagnostics.DataReceivedEventHandler::.ctor(System.Object,System.IntPtr)
+IL_0182: callvirt System.Void System.Diagnostics.Process::add_OutputDataReceived(System.Diagnostics.DataReceivedEventHandler)
+IL_0187: ldloc.s V_4
+IL_0189: ldloc.0
+IL_018a: ldftn System.Void MissionPlanner.Utilities.LogAnalyzer/<>c__DisplayClass1_0::<CheckLogFile>b__1(System.Object,System.Diagnostics.DataReceivedEventArgs)
+IL_0190: newobj System.Void System.Diagnostics.DataReceivedEventHandler::.ctor(System.Object,System.IntPtr)
+IL_0195: callvirt System.Void System.Diagnostics.Process::add_ErrorDataReceived(System.Diagnostics.DataReceivedEventHandler)
+IL_019a: ldstr "Running LogAnalyzer"
+IL_019f: ldnull
+IL_01a0: call System.Void MissionPlanner.Controls.Loading::ShowLoading(System.String,System.Windows.Forms.IWin32Window)
+IL_01a5: ldloc.s V_4
+IL_01a7: callvirt System.Boolean System.Diagnostics.Process::Start()
+IL_01ac: pop
+IL_01ad: ldloc.s V_4
+IL_01af: callvirt System.Void System.Diagnostics.Process::BeginOutputReadLine()
+IL_01b4: ldloc.s V_4
+IL_01b6: callvirt System.Void System.Diagnostics.Process::BeginErrorReadLine()
+IL_01bb: ldloc.s V_4
+IL_01bd: callvirt System.Void System.Diagnostics.Process::WaitForExit()
+IL_01c2: ldsfld log4net.ILog MissionPlanner.Utilities.LogAnalyzer::log
+IL_01c7: ldloc.0
+IL_01c8: ldfld System.Text.StringBuilder MissionPlanner.Utilities.LogAnalyzer/<>c__DisplayClass1_0::sb
+IL_01cd: callvirt System.String System.Object::ToString()
+IL_01d2: callvirt System.Void log4net.ILog::Info(System.Object)
+IL_01d7: leave.s IL_01e7
+IL_01d9: pop
+IL_01da: ldstr "Failed to start LogAnalyzer"
+IL_01df: call System.CustomMessageBox/DialogResult System.CustomMessageBox::Show(System.String)
+IL_01e4: pop
+IL_01e5: leave.s IL_01e7
+IL_01e7: call System.Void MissionPlanner.Controls.Loading::Close()
+IL_01ec: ldarg.0
+IL_01ed: ldstr ".xml"
+IL_01f2: call System.String System.String::Concat(System.String,System.String)
+IL_01f7: ret

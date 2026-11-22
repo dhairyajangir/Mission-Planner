@@ -1,0 +1,5 @@
+MissionPlanner.Controls.LogAnalyzer
+MissionPlanner, Version=1.3.9384.38250, Culture=neutral, PublicKeyToken=null
+MissionPlanner.Utilities.LogAnalyzer
+x64
+4.0.30319.42000

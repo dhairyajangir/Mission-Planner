@@ -1,0 +1,28 @@
+Log File copter-flight.log
+Size (kb) 36046.5849609375
+No of lines 322218
+Duration 0:03:03.799784
+Vehicletype ArduCopter
+Firmware Version V4.8.0-dev
+Firmware Hash 72b23820
+Hardware Type 
+Free Mem 0
+Skipped Lines 11
+Test: Autotune = UNKNOWN - name 'VehicleType' is not defined
+Test: PM = UNKNOWN - name 'VehicleType' is not defined
+Test: OpticalFlow = FAIL - 'FLOW_FXSCALER' not found
+Test: Vibration = UNKNOWN - name 'VehicleType' is not defined
+Test: Event/Failsafe = GOOD - 
+Test: Compass = UNKNOWN - '<' not supported between instances of 'float' and 'NoneType'
+Test: Parameters = UNKNOWN - name 'VehicleType' is not defined
+Test: Motor Balance = UNKNOWN - object of type 'zip' has no len()
+Test: Thrust = UNKNOWN - name 'VehicleType' is not defined
+Test: Dupe Log Data = UNKNOWN - 'float' object cannot be interpreted as an integer
+Test: IMU Mismatch = NA - 
+Test: NaNs = FAIL - Found NaN in CTUN.DSAlt
+Found NaN in CTUN.TAlt
+
+Test: Brownout = GOOD - 
+Test: GPS = GOOD - 
+Test: Pitch/Roll = UNKNOWN - name 'VehicleType' is not defined
+Test: Empty = GOOD - 

@@ -1,0 +1,24 @@
+
+xwininfo: Window id: 0x20000f "LogAnalyzer"
+
+  Absolute upper-left X:  22
+  Absolute upper-left Y:  22
+  Relative upper-left X:  22
+  Relative upper-left Y:  22
+  Width: 647
+  Height: 459
+  Depth: 24
+  Visual: 0x21
+  Visual Class: TrueColor
+  Border width: 0
+  Class: InputOutput
+  Colormap: 0x20 (installed)
+  Bit Gravity State: NorthWestGravity
+  Window Gravity State: NorthWestGravity
+  Backing Store State: NotUseful
+  Save Under State: no
+  Map State: IsViewable
+  Override Redirect State: no
+  Corners:  +22+22  -355+22  -355-287  +22-287
+  -geometry 647x459+22+22
+
