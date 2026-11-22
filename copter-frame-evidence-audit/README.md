@@ -13,6 +13,16 @@ The upstream suite recorded 31 flights and 13 skips across the 44 names. It laun
 
 ## Build and flight evidence
 
+The upstream `FlyEachFrame` case ran from line 94164 to its pass at line 99764 in `Copter.log.gz`. Its source exclusion table names eight helicopters. Seven appear in the ArduCopter catalog and have named skip blocks in the transcript. The eighth, `heli-compound`, has no ArduCopter catalog entry and the suite never enumerated it. At lines 99137–99139 the suite named `quad-can`, printed its CAN peripheral requirement and skipped the frame before setup. [Pinned exclusion table and loop](../ardupilot-source/ardupilot-master/Tools/autotest/arducopter.py#L17306) · [Suite transcript](../sitl-evidence/autotest/Copter.log.gz)
+
+Three named frames had a scripting prerequisite. In each block the suite confirmed scripting enabled before arming and restored its previous value after disarming. The line numbers below refer to that same transcript. Disabling scripting was cleanup. The suite did not then exercise the frame with scripting disabled.
+
+| Frame | Scripting enabled | Motors armed | Motors disarming | Scripting restored to zero |
+| --- | ---: | ---: | ---: | ---: |
+| `dotriaconta_octaquad_x` | 96140 | 96298 | 96343 | 96358 |
+| `hexadeca-octa` | 97148 | 97276 | 97321 | 97336 |
+| `hexadeca-octa-cwx` | 97455 | 97586 | 97631 | 97646 |
+
 The 35 dedicated successful runs each have a compressed DataFlash log in this checkout. Three earlier rejected runs also have logs. The compressed size, SHA-256 and DataFlash firmware record can therefore be checked against the file itself. All 38 report `ArduCopter V4.8.0-dev (15a10bb4)` in `VER.FWS` and the matching revision in `VER.GH`. This identifies the reported runtime revision of these recordings. The catalog belongs to the separately pinned source tree. The CSV leaves the firmware field empty for suite-only evidence because an individual version record was not matched to those rows. [Frame index and raw file paths](frames.csv) · [Archived checksums](../sitl-evidence/aerial-library-evidence/raw-log-manifest.txt)
 
 For `hexadeca-octa`, `hexadeca-octa-cwx` and `dotriaconta_octaquad_x`, the first summary records zero counted flights and a pre-arm failure reporting “Check frame class and type.” A separate scripted run for each records an accepted mission start, the RTL mission step, a terminal disarm and one counted flight on the same reported firmware revision. The two cohorts establish the different outcomes. They leave the contribution of each setup change unresolved. [Original runs](../sitl-evidence/copter-variants) · [Scripted runs](../sitl-evidence/copter-variants-scripted)

@@ -3580,6 +3580,16 @@ for folder, title in (
     result = subprocess.run([sys.executable, '-B', str(root / folder / 'verify.py')],
                             capture_output=True, text=True)
     check(title, result.returncode == 0, result.stderr.strip() or result.stdout.strip())
+for script, title, detail in (
+    ('gui-original-copter-param-retry/verify_sidebar.py', 'Visible stock SETUP menu switches on scripted download recovery',
+     'Install Firmware moved up one row. The old Loading control remained under a one-pixel host.'),
+    ('copter-mission-pause-log-review/control_evidence.py', 'Recorded Copter control targets and mode rejection during mission pause',
+     'All 1431 parameters matched. The 105 paired throttle and controller samples show different altitude targets.'),
+    ('copter-driver-entry-attribution/verify.py', 'Released driver-cleanup entry and MSI display boundary',
+     'The Tools handler invokes cleanup. Driver actions are scheduled in the installer execute sequence.'),
+):
+    result = subprocess.run([sys.executable, '-B', str(root / script)], capture_output=True, text=True)
+    check(title, result.returncode == 0, result.stderr.strip() or detail)
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

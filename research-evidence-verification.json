@@ -1919,6 +1919,21 @@
       "name": "Pinned temperature getter expires its cached result at 5000 ms and recovers on the next sample",
       "passed": true,
       "detail": "PASS: archived Copter update 962 hits; host reproduced all 8 temperature rows."
+    },
+    {
+      "name": "Visible stock SETUP menu switches on scripted download recovery",
+      "passed": true,
+      "detail": "Install Firmware moved up one row. The old Loading control remained under a one-pixel host."
+    },
+    {
+      "name": "Recorded Copter control targets and mode rejection during mission pause",
+      "passed": true,
+      "detail": "All 1431 parameters matched. The 105 paired throttle and controller samples show different altitude targets."
+    },
+    {
+      "name": "Released driver-cleanup entry and MSI display boundary",
+      "passed": true,
+      "detail": "The Tools handler invokes cleanup. Driver actions are scheduled in the installer execute sequence."
     }
   ],
   "passed": true

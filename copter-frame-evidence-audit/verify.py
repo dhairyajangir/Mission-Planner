@@ -1,6 +1,7 @@
 """Reconcile the archived simulator frame evidence. No simulator dependencies."""
 
 import argparse
+import ast
 import csv
 import gzip
 import hashlib
@@ -30,12 +31,18 @@ def read_csv(path):
 def transcript():
     sections = {}
     active = None
+    in_test = False
     with gzip.open(EVIDENCE / "autotest/Copter.log.gz", "rt", errors="replace") as stream:
         for number, line in enumerate(stream, 1):
-            if number < 94164:
+            if '########## FlyEachFrame (Fly each supported internal frame)' in line:
+                assert not in_test, "Repeated FlyEachFrame start before completion"
+                in_test = True
+                continue
+            if not in_test:
                 continue
             if 'PASSED: "FlyEachFrame ' in line:
                 break
+            assert "########## " not in line, "Unexpected test boundary before FlyEachFrame pass"
             match = re.search(r"Testing frame \(([^)]+)\)  -+", line)
             if match:
                 active = match[1]
@@ -54,12 +61,17 @@ def transcript():
         if skipped:
             assert indexed[name]["outcome"] == "skipped"
             assert skipped[1] == indexed[name]["reason_printed_when_skipped"]
+            assert "Motors ARMED" not in block
             result[name] = (number, "skipped", skipped[1])
         else:
             assert indexed[name]["outcome"].startswith("flown")
             for marker in ('bin/arducopter"', "Motors ARMED", "Attained Altitude=",
                            "Waiting RTL to reach Home and disarm", "AP: Disarming motors"):
                 assert marker in block, (name, marker)
+            if name in SCRIPTED:
+                markers = re.findall(r"SCR_ENABLE is now [01]\.000000|Motors ARMED|AP: Disarming motors", block)
+                assert markers == ["SCR_ENABLE is now 1.000000", "Motors ARMED",
+                                   "AP: Disarming motors", "SCR_ENABLE is now 0.000000"], (name, markers)
             result[name] = (number, "flown", "")
     return result
 
@@ -149,6 +161,19 @@ def inventory():
     heli = set(vehicles["Helicopter"]["frames"])
     suite = transcript()
     assert set(suite) == set(frames) and heli == {name for name in frames if name.startswith("heli")}
+    test_source = (INVENTORY.parents[1] / "arducopter.py").read_text(encoding="utf-8")
+    case, = [node for node in ast.walk(ast.parse(test_source))
+             if isinstance(node, ast.FunctionDef) and node.name == "FlyEachFrame"]
+    exclusions, = [ast.literal_eval(node.value) for node in case.body if isinstance(node, ast.Assign)
+                   and isinstance(node.targets[0], ast.Name) and node.targets[0].id == "known_broken_frames"]
+    declared_heli = {name for name, reason in exclusions.items() if reason == "wrong binary, different takeoff regime"}
+    skipped_heli = {name for name, (_, outcome, reason) in suite.items()
+                    if outcome == "skipped" and reason == "it is known-broken (wrong binary, different takeoff regime)"}
+    assert declared_heli - set(frames) == {"heli-compound"}
+    assert declared_heli & set(frames) == skipped_heli == heli and len(heli) == 7
+    assert exclusions["quad-can"] == "needs CAN periph"
+    assert suite["quad-can"][1:] == ("skipped", "it is known-broken (needs CAN periph)")
+    assert {name for name, config in frames.items() if config.get("frame_example_script")} == SCRIPTED
     manifest = (EVIDENCE / "aerial-library-evidence/raw-log-manifest.txt").read_text()
     sweep = motor_sweeps()
     assert set(sweep) <= set(frames)

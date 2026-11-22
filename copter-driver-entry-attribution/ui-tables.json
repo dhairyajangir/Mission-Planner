@@ -1,0 +1,49 @@
+{
+  "Dialog": {
+    "row_count": 22,
+    "keyword_rows": [],
+    "keys": [
+      "BrowseDlg",
+      "CancelDlg",
+      "DiskCostDlg",
+      "ErrorDlg",
+      "ExitDialog",
+      "FatalError",
+      "FilesInUse",
+      "InstallDirDlg",
+      "InvalidDirDlg",
+      "LicenseAgreementDlg",
+      "MaintenanceTypeDlg",
+      "MaintenanceWelcomeDlg",
+      "MsiRMFilesInUse",
+      "OutOfDiskDlg",
+      "OutOfRbDiskDlg",
+      "PrepareDlg",
+      "ProgressDlg",
+      "ResumeDlg",
+      "UserExit",
+      "VerifyReadyDlg",
+      "WaitForCostingDlg",
+      "WelcomeDlg"
+    ]
+  },
+  "Control": {
+    "row_count": 215,
+    "keyword_rows": []
+  },
+  "ControlEvent": {
+    "row_count": 129,
+    "keyword_rows": []
+  },
+  "Feature": {
+    "row_count": 1,
+    "keyword_rows": [],
+    "keys": [
+      "Complete"
+    ]
+  },
+  "InstallUISequence": {
+    "row_count": 18,
+    "keyword_rows": []
+  }
+}
