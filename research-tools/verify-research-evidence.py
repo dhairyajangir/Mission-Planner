@@ -10,6 +10,8 @@ import re
 import runpy
 from pathlib import Path
 import sqlite3
+import subprocess
+import sys
 import zlib
 from env_paths import INTEGRATION_DIR
 
@@ -3475,6 +3477,42 @@ check('ArduPilot RTC pre-epoch inputs, boundary and valid conversions',
       rtc_cases['pre_epoch_inputs'] == 3 and rtc_cases['valid_roundtrips'] == 7 and
       rtc_cases['filtered_replay_cases'] == 2 and rtc_cases['epoch_boundary_inputs'] == 2,
       'Two named tests passed in the Linux suite and in a separate hashed SITL-board unit executable.')
+frame_keys = runpy.run_path(str(root / 'copter-frame-class-display-fault/verify.py'))['verify']()
+check('Modern Copter frame-class component when either display key is absent',
+      frame_keys['cases'] == 5 and frame_keys['restored_fresh_enabled_radios'] == 14 and
+      frame_keys['restored_same_instance_enabled_radios'] == frame_keys['packets_sent'] == 0,
+      'The reused page updated its selection but stayed disabled. A fresh page recovered the baseline.')
+log_analyzer_branch = subprocess.run(
+    [sys.executable, '-B', str(root / 'copter-offline-full-log-analyzer/verify.py')],
+    capture_output=True, text=True)
+check('Original Auto Analysis release path when its external runner is unavailable',
+      log_analyzer_branch.returncode == 0, log_analyzer_branch.stderr.strip() or
+      'The compiled handler accounts for the observed download failure and subsequent input error.')
+radio_package = subprocess.run(
+    [sys.executable, '-B', str(root / 'copter-sikradio-distribution-audit/verify.py')],
+    capture_output=True, text=True)
+check('SiK standalone entry point against the portable ZIP and MSI payloads',
+      radio_package.returncode == 0, radio_package.stderr.strip() or
+      'The released main assembly contained the embedded page. Neither package supplied the standalone program.')
+compass_checkbox = subprocess.run(
+    [sys.executable, '-B', str(root / 'copter-compass-checkbox-binding-fault/verify.py')],
+    capture_output=True, text=True)
+check('Compass checkbox display with a missing cached parameter',
+      compass_checkbox.returncode == 0, compass_checkbox.stderr.strip() or
+      'The component comparison checks the bound checkbox while its target parameter is present, absent and restored.')
+battery_case = runpy.run_path(str(root / 'copter-autotest-library-case-audit/verify.py'))['verify']()
+with (root / 'coverage/ap-lib-autotest-map.csv').open(encoding='utf8', newline='') as mapped_file:
+    detector_case = next(r for r in csv.DictReader(mapped_file) if r['library'] == 'AP_LeakDetector')
+check('Mapped battery readiness warning and recovery against the original case transcript',
+      battery_case['transcript_lines_verified'] == 8 and battery_case['case_result'] == 'PASSED' and
+      battery_case['ready_after_restoration'] and 'EK3_NoGPSLeakWhenNotSource' not in detector_case['passed_tests'],
+      'The battery case has a source-matched result. The estimator position test was removed from the physical detector map.')
+surface_cases = subprocess.run(
+    [sys.executable, '-B', str(root / 'copter-surface-distance-attribution/verify.py')],
+    capture_output=True, text=True)
+check('Copter surface-distance library attribution for the six archived scenario names',
+      surface_cases.returncode == 0, surface_cases.stderr.strip() or
+      'Three Copter tests match the library path. The three Sub tests exercised separate implementations.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

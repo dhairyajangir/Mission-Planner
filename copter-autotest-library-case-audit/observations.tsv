@@ -1,0 +1,9 @@
+log_line	observation	original_text
+75885	case opens	AT-1738.7: ########## BatteryMissing ( Test battery health pre-arm and missing failsafe)  ##########
+76009	healthy baseline	AT-1744.2: Took 39 seconds to become armable
+76013	original input	AT-1744.3: Received wanted PARAM_VALUE BATT_VOLT_PIN=13.000000
+76016	unavailable input	AT-1744.3: Received wanted PARAM_VALUE BATT_VOLT_PIN=-1.000000
+76023	prearm diagnostic	AT-1744.3: Got: STATUSTEXT {severity : 2, text : PreArm: Battery 1 unhealthy, id : 0, chunk_seq : 0}
+76030	restored input	AT-1744.3: Received wanted PARAM_VALUE BATT_VOLT_PIN=13.000000
+76045	ready again	AT-1744.6: Took 2 seconds to become armable
+76164	case passes	"AT-1750.8: PASSED: ""BatteryMissing ( Test battery health pre-arm and missing failsafe)"""

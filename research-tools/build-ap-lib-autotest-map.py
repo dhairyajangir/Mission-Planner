@@ -1,12 +1,14 @@
 """Map ArduPilot libraries to the ArduPilot autotest tests whose NAMES refer to them, using the final per-test results of all vehicles.
 
 The rules below are regular expressions over test names that I chose by reading the names (not the test bodies). A library listed here
-means "an autotest named for this library passed (or failed)", not that the library is covered. Libraries with no matching test get no
-row. Libraries that already have unit-test evidence keep their claim and are not changed.
+means "an autotest named for this library passed (or failed)", not that the library is covered. Libraries with no matching test get a
+zero-count row. Libraries that already have unit-test evidence keep their claim and are not changed.
 
     python build-ap-lib-autotest-map.py            write coverage/ap-lib-autotest-map.csv and print a summary
+    python build-ap-lib-autotest-map.py --check    compare the committed CSV without writing
     python build-ap-lib-autotest-map.py --apply    also add claims rows for libraries that had no execution evidence
 """
+import argparse
 import csv
 import io
 import os
@@ -59,7 +61,7 @@ RULES = {
     'AP_Gripper': r'Gripper',
     'AP_IBus_Telem': r'^IBus$',
     'AP_InertialSensor': r'IMUConsistency|GyroFFT|Notches|VibrationFailsafe|VibrationCompensation',
-    'AP_LeakDetector': r'Leak',
+    'AP_LeakDetector': r'^(?:LeakDetector|LeakDetection|WaterLeak|Leak$)',
     'AP_Motors': r'MotorTest|MotorThrustHover|FlyEachFrame|SkidSteer|MotorBoatSkid',
     'AP_Mount': r'Mount',
     'AP_NavEKF2': r'^SIMCompare$',
@@ -73,7 +75,7 @@ RULES = {
     'AP_Scheduler': r'PerfInfo',
     'AP_ServoRelayEvents': r'ServoRelayEvents',
     'AP_SmartRTL': r'SMART_RTL',
-    'AP_SurfaceDistance': r'Surf',
+    'AP_SurfaceDistance': r'^SurfaceTracking(?:2|CornerCases)?$',
     'AP_Tuning': r'Ch6Tuning|DualTuningChannels',
     'AP_VisualOdom': r'VisoForYaw|BodyFrameOdom',
     'AP_WheelEncoder': r'WheelEncoders',
@@ -99,6 +101,11 @@ def annotate(names):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument('--check', action='store_true')
+    modes.add_argument('--apply', action='store_true')
+    args = parser.parse_args()
     final = []
     with open(FINAL, newline='', encoding='utf-8') as f:
         for r in csv.DictReader(f):
@@ -116,7 +123,8 @@ def main():
         if lib not in need:
             sys.exit('rule for a library that is not in the matrix: ' + lib)
         pat = re.compile(rx)      # case-sensitive: the names are CamelCase, case-insensitive matching over-matched (for example 'esc')
-        hits = [(v, t, res) for v, t, res in final if pat.search(t)]
+        hits = [(v, t, res) for v, t, res in final
+                if pat.search(t) and (lib != 'AP_SurfaceDistance' or v == 'Copter')]
         if not hits:
             rows.append({'library': lib, 'level_before': need[lib], 'tests': 0, 'passed': 0, 'failed': 0, 'vehicles': '', 'passed_tests': '', 'failed_tests': ''})
             continue
@@ -124,16 +132,33 @@ def main():
         failed = [v + ':' + t for v, t, res in hits if res != 'PASSED']
         rows.append({'library': lib, 'level_before': need[lib], 'tests': len(hits), 'passed': len(passed), 'failed': len(failed),
                      'vehicles': ' '.join(sorted({v for v, _, _ in hits})), 'passed_tests': ' '.join(passed), 'failed_tests': ' '.join(failed)})
-    with open(OUT, 'w', newline='', encoding='utf-8') as f:
-        w = csv.DictWriter(f, list(rows[0].keys()), lineterminator='\n')
-        w.writeheader()
-        w.writerows(rows)
+    table = io.StringIO(newline='')
+    writer = csv.DictWriter(table, list(rows[0]), lineterminator='\n')
+    writer.writeheader()
+    writer.writerows(rows)
+    expected = table.getvalue().encode('utf-8')
+    if args.check:
+        with open(OUT, 'rb') as current:
+            if current.read() != expected:
+                sys.exit('Stale library autotest map. Run the generator to update it.')
+        print('Library autotest map matches current inputs.')
+        return
+    with open(OUT, 'wb') as out:
+        out.write(expected)
     matched = [r for r in rows if r['tests']]
     print('rules: %d, libraries with at least one named test: %d, without: %s' % (len(rows), len(matched), [r['library'] for r in rows if not r['tests']]))
     for r in matched:
         print('%-22s before=L%s tests=%3d passed=%3d failed=%d [%s]' % (r['library'], r['level_before'], r['tests'], r['passed'], r['failed'], r['vehicles']))
-    if '--apply' in sys.argv:
+    if args.apply:
         apply_claims(matched, need)
+
+
+def describe_matches(row):
+    vehicles = ', '.join(row['vehicles'].split())
+    result = f"The retained autotest results for {vehicles} contain {row['tests']} matching test names, with {row['passed']} passes."
+    if int(row['failed']):
+        result += ' Other outcomes include ' + annotate(row['failed_tests']) + '.'
+    return result + ' The name-based map identifies a related scenario. Its pass or failure alone does not establish which library code ran. See coverage/ap-lib-autotest-map.csv.'
 
 
 def apply_claims(matched, need):
@@ -146,9 +171,7 @@ def apply_claims(matched, need):
         key = 'ap-lib:' + r['library']
         if key in existing or need[r['library']] == '3':
             continue
-        note = ("ArduPilot's own autotests (%s, disposable simulators, default debug build) include %d test(s) whose names refer to this library, %d passed%s. "
-                "Matched by test name only (test bodies not read), so this shows the library is exercised by at least those scenarios, not how much of it; see coverage/ap-lib-autotest-map.csv."
-                % (r['vehicles'].replace(' ', ', '), r['tests'], r['passed'], (', did not pass: ' + annotate(r['failed_tests'])) if r['failed'] else ''))
+        note = describe_matches(r)
         evidence = ['coverage/ap-lib-autotest-map.csv', 'sitl-evidence/autotest/autotest-final.csv', 'sitl-evidence/autotest/autotest-results.csv']
         if 'Helicopter' in r['vehicles']:
             evidence.append('sitl-evidence/autotest-helicopter/autotest-results.csv')

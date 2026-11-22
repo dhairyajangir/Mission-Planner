@@ -1,0 +1,18 @@
+# Which surface tests exercise AP_SurfaceDistance?
+
+Three archived Copter cases support the library association. All six cases found by the historical `Surf` name pattern passed. The two Sub terrain-following cases use Sub’s own rangefinder state. The third Sub case checks sensorless surfacing.
+
+| Vehicle and case | What the original transcript records | Firmware attribution |
+| --- | --- | --- |
+| Copter · SurfaceTracking | At the test’s final approach sample, the recorded drop in absolute altitude was 1.39 m. The test required at least 0.8 m there. | LOITER consumes the terrain estimate from the Copter rangefinder’s `AP_SurfaceDistance` object. |
+| Copter · SurfaceTracking2 | The glitch-distance setting reached 4 and the glitch sample-count setting reached 0. The scenario checked reported altitude. | The test body explicitly exercises the library’s glitch handling. |
+| Copter · SurfaceTrackingCornerCases | The transcript records the building and underslung-tether subtests and the overall pass. | The test changes simulated rangefinder offsets and checks altitude in LOITER. |
+| Sub · Surftrak | The vehicle reported a rangefinder target of 26.25 m. | Sub’s SURFTRAK mode consumes its local rangefinder terrain-offset calculation. |
+| Sub · SimTerrainSurftrak | The first synthetic seafloor hold targeted 15 m with ±1.5 m tolerance and reported a maximum deviation of 0.64 m. | The test selects the same Sub SURFTRAK mode. |
+| Sub · SurfaceSensorless | The log reports that the vehicle resurfaced and prints “Baro-less Surface mode OK.” | The test checks Sub’s SURFACE mode after simulated barometer loss. |
+
+Copter declares the up- and down-facing rangefinder states as `AP_SurfaceDistance`. Its sensor update calls the library, and LOITER uses the terrain offset produced by the selected state. Sub declares its own rangefinder state and calculates the offset from inertial altitude and filtered rangefinder distance. Its SURFACE mode has a separate no-barometer thrust branch. This identifies the code associated with the observed scenarios. The transcripts contain no method-level execution counters. [Copter state](../ardupilot-source/ardupilot-master/ArduCopter/Copter.h#L257) · [Copter consumer](../ardupilot-source/ardupilot-master/ArduCopter/surface_tracking.cpp#L18) · [Sub state](../ardupilot-source/ardupilot-master/ArduSub/Sub.h#L152) · [Sub calculation](../ardupilot-source/ardupilot-master/ArduSub/sensors.cpp#L64) · [Sub SURFTRAK consumer](../ardupilot-source/ardupilot-master/ArduSub/mode_surftrak.cpp#L156) · [Sub SURFACE branch](../ardupilot-source/ardupilot-master/ArduSub/mode_surface.cpp#L34)
+
+Use vehicle `Copter` and the three exact Copter names in the table for this library’s test-name mapping. The raw Copter and Sub transcripts both identify firmware 4.8.0-dev at `15a10bb4`. The source comparison uses the separately pinned tree `72b238201f5ea3b556e3809b2ec704fcf701474a`. [Copter test bodies](../ardupilot-source/ardupilot-master/Tools/autotest/arducopter.py#L6576) · [Sub terrain tests](../ardupilot-source/ardupilot-master/Tools/autotest/ardusub.py#L311) · [Sub sensorless test](../ardupilot-source/ardupilot-master/Tools/autotest/ardusub.py#L1356)
+
+Run `python -B copter-surface-distance-attribution/verify.py` from the archive root. It reconstructs the historical name search, joins the six final results to the exact suite runs, verifies the case boundaries and selected observations in both compressed transcripts, and checks the source paths and hashes. No vehicle run is needed. [Recorded cases and original line numbers](observations.json) · [Verifier](verify.py)

@@ -68,3 +68,7 @@ The connected component run changed the first battery monitor from 4 to 6 and re
 ## Tuning control after a disconnected write
 
 A change to the INS_ACCEL_FILTER field remained pending after Write Params encountered a closed link. Reactivating the page then restored the cached value of 20, discarded the pending value of 21 and kept the field green. With a synthetic acknowledgement in a separate case, the cache reached 21. [Stock component and connected readback evidence](copter-tuning-binding-state/README.md)
+
+## Compass checkbox after loss of its cached parameter
+
+The second controls run exercised the Use Compass 3 checkbox on ConfigHWCompass2. In a separate disconnected component test, removing COMPASS_USE3 left an existing checkbox enabled and checked. A fresh page using the same incomplete cache showed a disabled, unchecked box. Restoring the cached value restored its check. The empty transport recorded zero writes and zero packets in all four observations. [Control states and images](copter-compass-checkbox-binding-fault/README.md)

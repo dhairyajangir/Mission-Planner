@@ -1,0 +1,204 @@
+{
+  "sha256": {
+    "mission-planner-installer.msi": "b3ac2f65196629514b2059344da37c1e9ccd3fe85a46c3ff88ba67a55b65e4d5",
+    "mission-planner-portable.zip": "ff3694f7a9038caf756545049dd7aef74e3d0d8fe3586e87aa881045704dd6f9",
+    "mission-planner-payload.cab": "01e2f1ccb08349c5ad44cd9400f69b8059c9226667a44c7c357eea6821388f0e",
+    "research-tools/Mono.Cecil.dll": "c41bdb9ffd3c5f6e17d2382c1012d73703e035e3f1100245fdd4e08c8dc6eb5b",
+    "mission-planner-1.3.83-source/Lib.zip": "c64381d85f8ff238f85458057c422895d220f1979284ff7340f12fc84cb58345",
+    "mission-planner-1.3.83-source/ExtLibs/UsbSerialForAndroid/usb-serial-for-android-3.3.0.zip": "9659d6265ceb6b5373f55302729e9d19e851bb887072137f417c95c626b46b6c",
+    "mission-planner-1.3.83-source/SikRadio/SikRadio.csproj": "1a33dcb584893327f5bd9590254fc71d958a88182ead562ecdd491f7af632d94",
+    "mission-planner-1.3.83-source/SikRadio/Program.cs": "b7216e9501c2fb204692eb9070a969cd548f458f6635553cd7ffeb326c9920f9",
+    "mission-planner-1.3.83-source/SikRadio/Config.cs": "d3db022934fddbb36e542f6915e81e938e923f49ee50d9bb9809d2b3fe9fd077",
+    "mission-planner-1.3.83-source/SikRadio/Properties/AssemblyInfo.cs": "b6f5538ef2608b4041509dbed53ed7ed312264a15ef32b6b6514b974d2b5235d",
+    "mission-planner-1.3.83-source/MissionPlanner.csproj": "5795f04106c520f661890e1c50cd82586fbc353c0afa63c9f1c38fd4755a3c18",
+    "mission-planner-1.3.83-source/MissionPlanner.sln": "068acc3664c035f2807daec0bbdea95fb4dfd2bb94b62782d1782b516e7f4626"
+  },
+  "findings": {
+    "packages": {
+      "mission-planner-portable.zip": {
+        "counts": {
+          "members": 1317,
+          "mz": 332,
+          "cli": 260
+        },
+        "suffix_counts": {
+          "(none)": 5,
+          ".bat": 3,
+          ".cat": 25,
+          ".cer": 1,
+          ".cfg": 1,
+          ".config": 11,
+          ".cs": 32,
+          ".csh": 1,
+          ".css": 1,
+          ".csv": 25,
+          ".ctypes": 1,
+          ".dae": 1,
+          ".dat": 2,
+          ".dgn": 2,
+          ".dll": 315,
+          ".dtd": 2,
+          ".dylib": 1,
+          ".exe": 15,
+          ".extra": 2,
+          ".fish": 1,
+          ".gfs": 35,
+          ".gsb": 2,
+          ".html": 1,
+          ".ico": 1,
+          ".inf": 25,
+          ".ini": 1,
+          ".json": 19,
+          ".kml": 2,
+          ".kmz": 2,
+          ".lst": 1,
+          ".m3u": 3,
+          ".mpsystheme": 2,
+          ".pdb": 80,
+          ".png": 3,
+          ".ps1": 1,
+          ".py": 632,
+          ".rsc": 1,
+          ".rst": 1,
+          ".rtf": 2,
+          ".sh": 1,
+          ".so": 3,
+          ".svg": 3,
+          ".sys": 2,
+          ".txt": 8,
+          ".whl": 2,
+          ".wkt": 7,
+          ".xml": 23,
+          ".xsd": 6,
+          ".xslt": 1
+        },
+        "filename_hits": []
+      },
+      "mission-planner-1.3.83-source/Lib.zip": {
+        "counts": {
+          "members": 514
+        },
+        "suffix_counts": {
+          ".py": 511,
+          ".txt": 1,
+          ".whl": 2
+        },
+        "filename_hits": []
+      },
+      "mission-planner-1.3.83-source/ExtLibs/UsbSerialForAndroid/usb-serial-for-android-3.3.0.zip": {
+        "counts": {
+          "members": 77
+        },
+        "suffix_counts": {
+          "(none)": 3,
+          ".bat": 1,
+          ".cpp": 3,
+          ".diff": 1,
+          ".gradle": 6,
+          ".h": 3,
+          ".ino": 3,
+          ".jar": 1,
+          ".java": 21,
+          ".md": 3,
+          ".png": 5,
+          ".pro": 1,
+          ".properties": 2,
+          ".txt": 2,
+          ".xml": 21,
+          ".yml": 1
+        },
+        "filename_hits": []
+      },
+      "mission-planner-installer.msi": {
+        "counts": {
+          "members": 1319,
+          "mz": 332,
+          "cli": 260
+        },
+        "suffix_counts": {
+          "(none)": 5,
+          ".bat": 3,
+          ".cat": 25,
+          ".cer": 1,
+          ".cfg": 1,
+          ".config": 11,
+          ".cs": 32,
+          ".csh": 1,
+          ".css": 1,
+          ".csv": 25,
+          ".ctypes": 1,
+          ".dae": 1,
+          ".dat": 2,
+          ".dgn": 2,
+          ".dll": 315,
+          ".dtd": 2,
+          ".dxf": 2,
+          ".dylib": 1,
+          ".exe": 15,
+          ".extra": 2,
+          ".fish": 1,
+          ".gfs": 35,
+          ".gsb": 2,
+          ".html": 1,
+          ".ico": 1,
+          ".inf": 25,
+          ".ini": 1,
+          ".json": 19,
+          ".kml": 2,
+          ".kmz": 2,
+          ".lst": 1,
+          ".m3u": 3,
+          ".mpsystheme": 2,
+          ".pdb": 80,
+          ".png": 3,
+          ".ps1": 1,
+          ".py": 632,
+          ".rsc": 1,
+          ".rst": 1,
+          ".rtf": 2,
+          ".sh": 1,
+          ".so": 3,
+          ".svg": 3,
+          ".sys": 2,
+          ".txt": 8,
+          ".whl": 2,
+          ".wkt": 7,
+          ".xml": 23,
+          ".xsd": 6,
+          ".xslt": 1
+        },
+        "filename_hits": []
+      }
+    },
+    "unique_cli": 260,
+    "entrypoints": [
+      "DriverCleanup: DriverCleanup.Program::Main",
+      "MissionPlanner.WebAPIs: MissionPlanner.WebAPIs.Program::Main",
+      "MissionPlanner: MissionPlanner.Program::Main",
+      "Updater: Updater.Program::Main",
+      "px4uploader: px4uploader.Program::Main",
+      "solo: solo.Program::Main",
+      "version: Version.GetVersion::Main"
+    ],
+    "type_or_assembly_hits": [
+      {
+        "sha256": "a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a",
+        "assembly": "MissionPlanner",
+        "entrypoint": "MissionPlanner.Program::Main",
+        "matching_types": [
+          "MissionPlanner.Radio.Sikradio"
+        ],
+        "members": [
+          [
+            "mission-planner-installer.msi",
+            "MissionPlanner.exe"
+          ],
+          [
+            "mission-planner-portable.zip",
+            "MissionPlanner.exe"
+          ]
+        ]
+      }
+    ]
+  }
+}

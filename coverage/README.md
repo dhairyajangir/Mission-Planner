@@ -22,6 +22,10 @@ Level records the strongest kind of evidence reached. Nearly every L3 row covers
 2. `python research-tools/build-coverage-matrix.py` rewrites `matrix.csv` and `summary.md`.
 3. `python research-tools/build-coverage-matrix.py --check` fails if an evidence file is missing, a claim names an unknown row, an L3 claim has no evidence, or the committed matrix is stale. Run it before committing.
 
+The library autotest map joins historical results to libraries by test name. These rows record an attributed scenario. Confirming that a library branch ran requires a matching test body, runtime observation or direct instrumentation. For example, the archived battery case has all eight relevant transcript lines, while the GPS position test once matched to the water-leak detector checks the estimator. [Case audit](../copter-autotest-library-case-audit/README.md)
+
+Run `python research-tools/build-ap-lib-autotest-map.py --check` for a read-only map comparison. After changing a library level, rebuild the matrix, regenerate the library map and then rebuild the matrix again. The map reads the matrix level and the matrix records the resulting map hash.
+
 Claims are made by hand and only checked for existence, not truth. A cited file proves that a capture exists, not that the claim follows from it.
 
 ## Other generated files

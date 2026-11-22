@@ -1799,6 +1799,36 @@
       "name": "ArduPilot RTC pre-epoch inputs, boundary and valid conversions",
       "passed": true,
       "detail": "Two named tests passed in the Linux suite and in a separate hashed SITL-board unit executable."
+    },
+    {
+      "name": "Modern Copter frame-class component when either display key is absent",
+      "passed": true,
+      "detail": "The reused page updated its selection but stayed disabled. A fresh page recovered the baseline."
+    },
+    {
+      "name": "Original Auto Analysis release path when its external runner is unavailable",
+      "passed": true,
+      "detail": "The compiled handler accounts for the observed download failure and subsequent input error."
+    },
+    {
+      "name": "SiK standalone entry point against the portable ZIP and MSI payloads",
+      "passed": true,
+      "detail": "The released main assembly contained the embedded page. Neither package supplied the standalone program."
+    },
+    {
+      "name": "Compass checkbox display with a missing cached parameter",
+      "passed": true,
+      "detail": "The component comparison checks the bound checkbox while its target parameter is present, absent and restored."
+    },
+    {
+      "name": "Mapped battery readiness warning and recovery against the original case transcript",
+      "passed": true,
+      "detail": "The battery case has a source-matched result. The estimator position test was removed from the physical detector map."
+    },
+    {
+      "name": "Copter surface-distance library attribution for the six archived scenario names",
+      "passed": true,
+      "detail": "Three Copter tests match the library path. The three Sub tests exercised separate implementations."
     }
   ],
   "passed": true
