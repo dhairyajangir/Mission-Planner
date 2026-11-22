@@ -1,0 +1,112 @@
+"""Check scope coverage, references, and retained results. Opens no vehicle connection."""
+import csv
+import hashlib
+import json
+from pathlib import Path
+import re
+import runpy
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+SITL = ROOT / "sitl-evidence"
+
+
+def read_json(path):
+    return json.loads(path.read_text(encoding="utf-8-sig"))
+
+
+def saved(study):
+    return runpy.run_path(str(ROOT / study / "verify.py"))["verify"]()
+
+
+def check_mapping():
+    scope = (ROOT / "coverage/copter-scope.md").read_text(encoding="utf8")
+    table = scope.split("| Operator workflow |", 1)[1].split("\n\n", 1)[0]
+    expected = re.findall(r"(?m)^\| ([^|]+?) \| \[([^\]]+)\]", table)
+    doc = (HERE / "README.md").read_text(encoding="utf8")
+    sections = re.split(r"(?m)^## (.+)$", doc)[1:]
+    assert len(expected) == 11 and sections[::2] == [name for name, _ in expected]
+    claims = {r[0] for r in csv.reader((ROOT / "coverage/claims.csv").open(encoding="utf8"))}
+    for (_, ledger), section in zip(expected, sections[1::2]):
+        assert "ledger:" + ledger in claims
+        assert re.findall(r"(?m)^- \*\*(\w+)\.\*\*", section) == ["Observed","Fault","Confirmation","Open"]
+        assert len(set(re.findall(r"\]\(([^)]+)\)", section))) >= 3
+    for link in re.findall(r"\[[^\]]+\]\(([^)]+)\)", doc):
+        path, _, anchor = link.partition("#L")
+        target = (HERE / path).resolve()
+        assert ROOT in target.parents and target.is_file(), link
+        if anchor:
+            assert 1 <= int(anchor) <= len(target.read_text(encoding="utf8").splitlines()), link
+    return len(expected)
+
+
+def check_results():
+    sessions = read_json(SITL / "mavlink-reconnect-probe/summary.json")
+    assert len(sessions["sessions"]) == 2 and "AFTER_DROP_BEFORE_CLOSE_OPEN=True" in sessions["verified_probe_lines"]
+    assert all(s["requests"] and s["values"] for s in sessions["sessions"])
+
+    mission = saved("gui-original-copter-plan-upload-readback")
+    assert mission["mission_item_count"] == 2 and mission["stored_pre_post_field_match"]
+    loss = read_json(SITL / "archive-mission-ack-loss/stream-verification.json")
+    assert loss["passed"] and loss["dropped_request"]["ack_type"] == 0 and loss["forwarded_ack_types"] == [1]
+    assert loss["readback_items"][0]["seq"] == 1
+    pause = saved("copter-mission-pause-log-review")
+    assert pause["rejected"]["samples"] == 53 and pause["resumed"]["samples"] == 52
+    assert not pause["rejected"]["client_passed"] and pause["resumed"]["client_passed"]
+
+    led = saved("gui-original-copter-led-readback")
+    assert led["param_set_values"] == led["echo_values"] == [2,3]
+    retry = saved("gui-original-copter-param-retry")
+    assert (retry["before_retry"], retry["after_retry"]) == (12,1431)
+    calibration = read_json(SITL / "command-ack-calibration_full/summary.json")
+    assert len(calibration["position_responses"]) == 6 and calibration["success_messages"][0]["text"] == "Calibration successful"
+    assert len(read_json(SITL / "accel-calibration-reboot/summary.json")["parameter_values"]) == 14
+    refused = read_json(SITL / "command-ack-calibration_armed_observed/summary.json")
+    assert refused["calibration_ack"][0]["result"] == 4 and refused["notices"][0]["text"] == "Disarm to allow calibration"
+
+    for case, mode in [("normal",4),("drop_all",0)]:
+        observed = read_json(SITL / ("flight-mode-" + case) / "summary.json")
+        assert observed["final_observed_mode"] == mode
+    mode_folder = ROOT / "gui-original-mono-flight-modes-save-restore-20261122"
+    series = []
+    for i in range(1,5):
+        records = read_json(mode_folder / f"serial1-{i}.json")["records"]
+        values = {r["value"] for r in records if r.get("name") == "FLTMODE1"}
+        assert len(values) == 1 and all(r["custom_mode"] == 0 and not r["armed"] for r in records if r["kind"] == "HEARTBEAT")
+        series.append(values.pop())
+    assert series == [7,7,9,7]
+    feedback = read_json(ROOT / "copter-flightmode-save-lost-link/observations.json")["rows"]
+    assert all(row["button_after"] == "Complete" and row["writes"] == 0 for row in feedback.values())
+    assert feedback["changed"]["message_box"] and not feedback["unchanged"]["message_box"]
+
+    fence = read_json(SITL / "command-ack-fence_mavftp_drop_writes/summary.json")
+    fields = fence["compared_fields"]
+    assert len(fence["dropped"]) == 30 and len(fields) == 10 and len(fence["readback"]) == 4
+    assert all(all(a[field] == b[field] for field in fields) for a,b in zip(fence["baseline"],fence["readback"]))
+    assert fence["readback"][-1]["param1"] == 15 and fence["replacement_last_radius"] == 25
+    reboot = read_json(SITL / "fence-mission-reboot-stable/summary.json")
+    assert [(r["mission_type"],r["count"]) for r in reboot["counts"]] == [(0,2),(1,4)]
+
+    health = saved("copter-vehicle-health-reporting")
+    assert health["bad_fix_samples_per_core"] == {"nominal":0,"brief":30,"extended":252}
+    download = read_json(SITL / "nonempty-log-probe/download-verification.json")
+    assert download["byte_identical"] and download["download_bytes"] == 5660672
+    assert hashlib.sha256((SITL/"nonempty-log-probe/downloaded.bin").read_bytes()).hexdigest() == download["original_sha256"]
+    assert saved("gui-original-copter-log-browser")["gps_samples"] == 391
+    recovery = (SITL/"tlog-recovery-probe/probe.log").read_text(encoding="utf-16")
+    segment = recovery.split("FIXTURE=bad-then-valid.tlog")[1].split("FIXTURE=")[0]
+    assert "LENGTH=0 MESSAGE=0 SYSTEM=0" in segment and "LENGTH=17 MESSAGE=0 SYSTEM=255" in segment
+
+    manager = saved("gui-original-advanced-warnings-route")
+    assert manager["release_files"] == 1317
+    load = (ROOT / "warnings-persistence-evidence/load.txt").read_text(encoding="utf8")
+    assert "PASS fresh engine loaded one rule automatically" in load
+    with (ROOT / "coverage/golden/warnings-threshold.csv").open(encoding="utf8") as src:
+        rows = {r["condition"]: r["result"] for r in csv.DictReader(src) if r["value"] == "NaN"}
+    assert rows["EQ"] == "False" and rows["NEQ"] == "True"
+
+
+if __name__ == "__main__":
+    count = check_mapping()
+    check_results()
+    print(f"{count} Copter workflow rows matched; linked evidence and control checks passed.")
