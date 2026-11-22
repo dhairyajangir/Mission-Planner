@@ -8,6 +8,8 @@ The pinned standalone form identifies itself as `SikRadio Config 1.4 - by Michae
 
 The solution lists `SikRadio/SikRadio.csproj` as an SDK-style .NET Framework 4.7.2 executable. The project sets no assembly-name or output-name override, so its expected default output is **SikRadio.exe**. Its assembly title is `3DRRadio` and its product is `SikRadio`. Its entry point, `SikRadio.Program.Main(string[])`, passes a new `SikRadio.Config` form to `Application.Run`. The standalone project links the shared page from `Radio/Sikradio.cs`. The main Mission Planner project removes the `SikRadio/` directory from default compilation and then explicitly includes nine files from it, including `ISikRadioForm.cs`, `RFD900.cs` and `RFDLib/GUI/Settings.cs`. It leaves out the standalone Program, Config, Rssi and Terminal classes. [Standalone project](../mission-planner-1.3.83-source/SikRadio/SikRadio.csproj) · [Assembly attributes](../mission-planner-1.3.83-source/SikRadio/Properties/AssemblyInfo.cs) · [Standalone entry point](../mission-planner-1.3.83-source/SikRadio/Program.cs) · [Nine file inclusions](../mission-planner-1.3.83-source/MissionPlanner.csproj#L1180)
 
+The pinned CI workflow builds the release solution, then archives the host output directory `bin/Release/net461` as `MissionPlannerBeta.zip`. Its release-publication step runs on the `beta` tag. That workflow supplies no identified standalone 1.3.83 SiK Radio package. [Build and archive steps](../mission-planner-1.3.83-source/.github/workflows/main.yml#L21)
+
 ## Release payloads checked
 
 | Input | Files | EXEs | DLLs | Extensionless files | MZ headers | Managed PE files |

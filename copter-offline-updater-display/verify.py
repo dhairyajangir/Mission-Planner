@@ -86,6 +86,8 @@ def verify(replay_il=False):
     assert text("before.sha256") == text("after.sha256") == expected
     assert text("before.files") == text("after.files") == "Updater.exe\nUpdater.exe.config\n"
     executable = members["Updater.exe"]
+    source_copy = ROOT / "mission-planner-1.3.83-source/Updater/bin/Release/Updater.exe"
+    assert source_copy.read_bytes() == executable, "Updater in the source tree differs from the portable helper"
     assert sha256(executable).hexdigest() == "191cb00b3d3aeada878089cbe05d188f6785ffef6b384f2a686a6e788f0e9056"
     pe = inspect_pe(executable)
     assert pe == dict(pe_subsystem=3, native_imports=[("mscoree.dll", ["_CorExeMain"])],

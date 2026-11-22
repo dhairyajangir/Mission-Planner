@@ -26,6 +26,8 @@ The original archive comparison matched all 1,317 distribution files. The simula
 
 The [full stock application log](visible-hud/full-release.log.gz) was recovered from the original capture directory. Its observation, action and relay logs matched the retained files byte for byte. The uncompressed application log has SHA-256 `60151ec15520716b7bc800307260438b169865f88cce6f4b828cd278fb406021`. The historical excerpt filtered on the first transfer's byte count and omitted the second completion. The full log records both completions at lines 1790 and 2596. [Packed parameter downloads](../copter-stock-reconnect-parameter-files/README.md)
 
+The [TCP recovery attribution](recovery-attribution.md) compares the complete application log with relay events, operator timestamps and compiled release methods. It identifies the manual connection accepted after the toolbar click and both TCP retry messages absent from the log.
+
 ## Earlier observations
 
 | Guest | Last verified result |

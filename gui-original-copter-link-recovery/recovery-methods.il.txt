@@ -1,0 +1,79 @@
+ASSEMBLY MissionPlanner.Comms.dll 90f727cfe0404c81ba332b7ddc23d43c3f025969cc9cac797986559eb947d814
+FIELD System.Boolean MissionPlanner.Comms.TcpSerial::autoReconnect literal=False constant=False
+METHOD System.Void MissionPlanner.Comms.TcpSerial::.ctor()
+0006 stfld System.Net.Sockets.TcpClient MissionPlanner.Comms.TcpSerial::client
+0011 stfld System.DateTime MissionPlanner.Comms.TcpSerial::lastReconnectTime
+0022 stfld System.Net.IPEndPoint MissionPlanner.Comms.TcpSerial::RemoteIpEndPoint
+0028 ldc.i4.3
+0029 stfld System.Int32 MissionPlanner.Comms.TcpSerial::retrys
+0034 stfld System.String MissionPlanner.Comms.TcpSerial::<ConfigRef>k__BackingField
+003f stfld System.String MissionPlanner.Comms.TcpSerial::<Host>k__BackingField
+METHOD System.Boolean MissionPlanner.Comms.TcpSerial::get_IsOpen()
+0003 ldfld System.Net.Sockets.TcpClient MissionPlanner.Comms.TcpSerial::client
+000d brfalse.s IL_0013
+0014 ldfld System.Net.Sockets.TcpClient MissionPlanner.Comms.TcpSerial::client
+0023 brfalse.s IL_0029
+002a ldfld System.Boolean MissionPlanner.Comms.TcpSerial::autoReconnect
+002f brfalse.s IL_0056
+0032 ldfld System.Net.Sockets.TcpClient MissionPlanner.Comms.TcpSerial::client
+003c callvirt System.Boolean System.Net.Sockets.Socket::get_Connected()
+0041 brtrue.s IL_0056
+0044 ldfld System.Boolean MissionPlanner.Comms.TcpSerial::inOpen
+0049 brtrue.s IL_0056
+004c ldfld System.Boolean MissionPlanner.Comms.TcpSerial::closed
+0059 brfalse.s IL_0062
+005c call System.Void MissionPlanner.Comms.TcpSerial::doAutoReconnect()
+0063 ldfld System.Net.Sockets.TcpClient MissionPlanner.Comms.TcpSerial::client
+006d callvirt System.Boolean System.Net.Sockets.Socket::get_Connected()
+METHOD System.Void MissionPlanner.Comms.TcpSerial::doAutoReconnect()
+0002 ldfld System.Boolean MissionPlanner.Comms.TcpSerial::autoReconnect
+000c brfalse.s IL_0013
+001b ldfld System.DateTime MissionPlanner.Comms.TcpSerial::lastReconnectTime
+0027 brfalse IL_00d0
+002f ldfld System.Net.Sockets.TcpClient MissionPlanner.Comms.TcpSerial::client
+0048 stfld System.Net.Sockets.TcpClient MissionPlanner.Comms.TcpSerial::client
+0091 ldstr doAutoReconnect {0} {1}
+00a4 ldfld System.Net.Sockets.TcpClient MissionPlanner.Comms.TcpSerial::client
+00ab callvirt System.Threading.Tasks.Task System.Net.Sockets.TcpClient::ConnectAsync(System.String,System.Int32)
+00c5 call System.DateTime System.DateTime::AddSeconds(System.Double)
+00ca stfld System.DateTime MissionPlanner.Comms.TcpSerial::lastReconnectTime
+METHOD System.Void MissionPlanner.Comms.TcpSerial::VerifyConnected()
+0002 call System.Boolean MissionPlanner.Comms.TcpSerial::get_IsOpen()
+000c brfalse IL_00be
+0014 ldfld System.Net.Sockets.TcpClient MissionPlanner.Comms.TcpSerial::client
+0028 ldfld System.Net.Sockets.TcpClient MissionPlanner.Comms.TcpSerial::client
+002d brfalse.s IL_003a
+0030 ldfld System.Int32 MissionPlanner.Comms.TcpSerial::retrys
+003d brfalse.s IL_00b3
+0045 ldstr tcp reconnect
+0056 stfld System.Net.Sockets.TcpClient MissionPlanner.Comms.TcpSerial::client
+005c ldfld System.Net.Sockets.TcpClient MissionPlanner.Comms.TcpSerial::client
+009e callvirt System.Void System.Net.Sockets.TcpClient::Connect(System.String,System.Int32)
+00a6 ldfld System.Int32 MissionPlanner.Comms.TcpSerial::retrys
+00ac sub
+00ad stfld System.Int32 MissionPlanner.Comms.TcpSerial::retrys
+00b3 ldstr The socket/serialproxy is closed
+00bd throw
+VERIFY_CALLER System.Void MissionPlanner.Comms.TcpSerial::InitTCPClient(System.String,System.String)
+VERIFY_CALLER System.Int32 MissionPlanner.Comms.TcpSerial::Read(System.Byte[],System.Int32,System.Int32)
+VERIFY_CALLER System.Int32 MissionPlanner.Comms.TcpSerial::ReadByte()
+VERIFY_CALLER System.String MissionPlanner.Comms.TcpSerial::ReadExisting()
+VERIFY_CALLER System.Void MissionPlanner.Comms.TcpSerial::WriteLine(System.String)
+VERIFY_CALLER System.Void MissionPlanner.Comms.TcpSerial::Write(System.String)
+VERIFY_CALLER System.Void MissionPlanner.Comms.TcpSerial::Write(System.Byte[],System.Int32,System.Int32)
+VERIFY_CALLER System.Void MissionPlanner.Comms.TcpSerial::DiscardInBuffer()
+ASSEMBLY MissionPlanner.Utilities.dll 0ca12a6f602ec54f7ed087cd16f125db33b6f64b57a7108fbb151851c3168a71
+METHOD System.Void MissionPlanner.Utilities.AutoConnect/<>c__DisplayClass4_0::<ProcessEntry>b__0()
+0000 newobj System.Void MissionPlanner.Comms.TcpSerial::.ctor()
+0012 callvirt System.Void MissionPlanner.Comms.TcpSerial::set_Host(System.String)
+0028 callvirt System.Void MissionPlanner.Comms.TcpSerial::set_Port(System.String)
+0033 callvirt System.Void MissionPlanner.Comms.TcpSerial::set_ReadBufferSize(System.Int32)
+0039 callvirt System.Void MissionPlanner.Comms.TcpSerial::Open()
+0049 callvirt System.Int32 MissionPlanner.Comms.TcpSerial::get_BytesToRead()
+005c callvirt System.Int32 MissionPlanner.Comms.TcpSerial::Read(System.Byte[],System.Int32,System.Int32)
+0076 callvirt MAVLink/MAVLinkMessage MAVLink/MavlinkParse::ReadPacket(System.IO.Stream)
+007f brfalse.s IL_00a1
+0088 brtrue.s IL_00a1
+008a ldsfld System.EventHandler`1<MissionPlanner.Comms.ICommsSerial> MissionPlanner.Utilities.AutoConnect::NewMavlinkConnection
+0090 brtrue.s IL_0095
+0099 callvirt System.IAsyncResult System.EventHandler`1<MissionPlanner.Comms.ICommsSerial>::BeginInvoke(System.Object,!0,System.AsyncCallback,System.Object)
