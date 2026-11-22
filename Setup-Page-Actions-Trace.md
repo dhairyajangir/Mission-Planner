@@ -60,3 +60,7 @@ A first run of this version labelled the combo "target" text after the control h
 ## Save Modes feedback with the connection closed
 
 The released Save Modes button ended at **Complete** in both closed-link cases. Changing slot 1 caused a timeout and an error-dialog request. Leaving all six selections unchanged produced no error. Neither case wrote to the transport. [Component evidence](copter-flightmode-save-lost-link/README.md) | [Connected original save, readback and restore](gui-original-mono-flight-modes-save-restore-20261122/README.md)
+
+## Battery monitor selector after parameter loss
+
+The connected component run changed the first battery monitor from 4 to 6 and read back the restored value of 4. With the parameter withheld, a fresh stock page showed an empty selection. A page that had already bound value 4 kept its old label but disabled the selector. In a separate reuse sequence, adding the missing parameter populated the label without re-enabling the page. The four in-memory cases recorded zero transport writes. [Component observations and replay](copter-battery-selector-binding/README.md)

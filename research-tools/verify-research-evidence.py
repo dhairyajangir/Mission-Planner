@@ -3252,6 +3252,14 @@ serial_activation = runpy.run_path(str(root / 'copter-serial-page-activation/ver
 check('Copter Serial Ports visible rows and complete UART read against the component exception',
       serial_activation == {'uart_bytes': 712, 'read_replies': 9, 'visible_rows': 7, 'bitmask_controls': 7},
       'The release showed seven rows. The separate Windows component record identified only Activate.')
+battery_binding = root / 'copter-battery-selector-binding'
+battery_states = json.loads((battery_binding / 'observations.json').read_text())
+runpy.run_path(str(battery_binding / 'replay.py'))['verify'](battery_states)
+battery_rows = battery_states['rows']
+check('Copter battery monitor selector with lost and restored bindings',
+      battery_rows['absent']['label'] == '' and battery_rows['present_then_absent']['key'] == '4' and
+      not battery_rows['absent_then_present']['page_enabled'] and all(r['writes'] == 0 for r in battery_rows.values()),
+      'The reused page retained a label on loss and remained disabled after the missing parameter returned.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

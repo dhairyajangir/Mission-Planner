@@ -1599,6 +1599,11 @@
       "name": "Copter Serial Ports visible rows and complete UART read against the component exception",
       "passed": true,
       "detail": "The release showed seven rows. The separate Windows component record identified only Activate."
+    },
+    {
+      "name": "Copter battery monitor selector with lost and restored bindings",
+      "passed": true,
+      "detail": "The reused page retained a label on loss and remained disabled after the missing parameter returned."
     }
   ],
   "passed": true
