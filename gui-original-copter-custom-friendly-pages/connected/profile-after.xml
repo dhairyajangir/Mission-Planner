@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Config>
+  <APMFirmware>ArduCopter2</APMFirmware>
+  <AUTO_BAUD>115200</AUTO_BAUD>
+  <AutoConnect>[{"Label":"Mavlink sitl port","Enabled":true,"Port":5760,"Protocol":"Tcp","Format":"MAVLink","Direction":"Outbound","ConfigString":"127.0.0.1"}]</AutoConnect>
+  <beta_updates>false</beta_updates>
+  <comport>TCP</comport>
+  <DisabledPlugins>altitudeangelwings.dll;altitudeangelwings.plugin.dll;bulb.dll;example-watchbutton.cs;example.cs;example10-canlogfile.cs;example11-trace.cs;example12-forwarding.cs;example13-herelink2.cs;example14-mass.cs;example15-leds.cs;example16-donate.cs;example17-menuremove.cs;example18-externalapi.cs;example19-multiforward.cs;example2-menu.cs;example2.cs;example20-multiplepositions.cs;example21-persistentsimple.cs;example22-payloadconfig.cs;example23-switch.cs;example3-fencedist.cs;example3.cs;example4-herelink.cs;example4.cs;example5-latencytracker.cs;example5.cs;example6-mapicondesc.cs;example6.cs;example7-canrtcm.cs;example7.cs;example8-modechange.cs;example8.cs;example9-hudonoff.cs;facemap.dll;generator.cs;markdig.dll;mavlinkmessageplugin.dll;microsoft.bcl.asyncinterfaces.dll;microsoft.identitymodel.abstractions.dll;microsoft.identitymodel.jsonwebtokens.dll;microsoft.identitymodel.logging.dll;microsoft.identitymodel.tokens.dll;missionplanner.gridv2.dll;missionplanner.simplegrid.dll;missionplanner.stats.dll;nodatime.dll;nodatime.serialization.jsonnet.dll;opendroneid.dll;polly.dll;system.identitymodel.tokens.jwt.dll;system.text.encodings.web.dll;system.text.json.dll;terrainmakerplugin.dll;trackerhome.dll</DisabledPlugins>
+  <displayview>{
+  "displayRTKInject": true,
+  "displayGPSOrder": true,
+  "displayHWIDs": true,
+  "displayADSB": true,
+  "displayName": 2,
+  "displaySimulation": false,
+  "displayTerminal": true,
+  "displayDonate": true,
+  "displayHelp": true,
+  "displayAnenometer": true,
+  "displayQuickTab": true,
+  "displayPreFlightTab": true,
+  "displayAdvActionsTab": false,
+  "displaySimpleActionsTab": true,
+  "displayGaugesTab": true,
+  "displayStatusTab": false,
+  "displayServoTab": false,
+  "displayScriptsTab": false,
+  "displayTelemetryTab": true,
+  "displayDataflashTab": true,
+  "displayMessagesTab": true,
+  "displayTransponderTab": true,
+  "displayAuxFunctionTab": true,
+  "displayPayloadTab": true,
+  "displayRallyPointsMenu": true,
+  "displayGeoFenceMenu": true,
+  "displaySplineCircleAutoWp": true,
+  "displayTextAutoWp": true,
+  "displayCircleSurveyAutoWp": true,
+  "displayPoiMenu": true,
+  "displayTrackerHomeMenu": true,
+  "displayCheckHeightBox": true,
+  "displayPluginAutoWp": true,
+  "displayInstallFirmware": true,
+  "displayWizard": true,
+  "displayFrameType": true,
+  "displayAccelCalibration": true,
+  "displayCompassConfiguration": true,
+  "displayRadioCalibration": true,
+  "displayEscCalibration": true,
+  "displayFlightModes": true,
+  "displayFailSafe": true,
+  "displaySikRadio": true,
+  "displayBattMonitor": true,
+  "displayCAN": true,
+  "displayCompassMotorCalib": true,
+  "displayRangeFinder": true,
+  "displayAirSpeed": true,
+  "displayPx4Flow": true,
+  "displayOpticalFlow": true,
+  "displayOsd": true,
+  "displayCameraGimbal": true,
+  "displayMotorTest": true,
+  "displayBluetooth": true,
+  "displayParachute": true,
+  "displayEsp": true,
+  "displayAntennaTracker": true,
+  "displaySerialPorts": true,
+  "displayGeoFence": true,
+  "displayBasicTuning": true,
+  "displayExtendedTuning": true,
+  "displayStandardParams": true,
+  "displayAdvancedParams": true,
+  "displayMavFTP": true,
+  "displayFullParamList": true,
+  "displayFullParamTree": true,
+  "displayParamCommitButton": false,
+  "displayBaudCMB": true,
+  "displaySerialPortCMB": true,
+  "standardFlightModesOnly": false,
+  "autoHideMenuForce": false,
+  "displayInitialParams": true,
+  "isAdvancedMode": true,
+  "displayREPL": true,
+  "displayServoOutput": true,
+  "displayJoystick": true,
+  "displayOSD": true,
+  "displayUserParam": true,
+  "displayPlannerSettings": true,
+  "displayFFTSetup": true,
+  "displayPreFlightTabEdit": true,
+  "displayPlannerLayout": true,
+  "lockQuickView": false
+}</displayview>
+  <FPaltmode>3</FPaltmode>
+  <fw_check>11/22/2026</fw_check>
+  <GMapMarkerBase_DisplayCOG>True</GMapMarkerBase_DisplayCOG>
+  <GMapMarkerBase_DisplayHeading>True</GMapMarkerBase_DisplayHeading>
+  <GMapMarkerBase_DisplayNavBearing>True</GMapMarkerBase_DisplayNavBearing>
+  <GMapMarkerBase_DisplayRadius>True</GMapMarkerBase_DisplayRadius>
+  <GMapMarkerBase_DisplayTarget>True</GMapMarkerBase_DisplayTarget>
+  <GMapMarkerBase_InactiveDisplayStyle>Normal</GMapMarkerBase_InactiveDisplayStyle>
+  <GMapMarkerBase_length>500</GMapMarkerBase_length>
+  <groundColorToolStripMenuItem>False</groundColorToolStripMenuItem>
+  <guid>f055a953-9018-4ada-a6a6-95beac6132fe</guid>
+  <kindex>-1</kindex>
+  <kindexdate>11/22/2026</kindexdate>
+  <logdirectory>/home/test/.local/share/Mission Planner/logs</logdirectory>
+  <maplast_lat>-35.3632621</maplast_lat>
+  <maplast_lng>149.1652374</maplast_lng>
+  <maplast_zoom>17</maplast_zoom>
+  <MapType>GoogleSatelliteMap</MapType>
+  <menu_autohide>false</menu_autohide>
+  <severity>4</severity>
+  <TCP_BAUD>115200</TCP_BAUD>
+  <TCP_host>127.0.0.1</TCP_host>
+  <TCP_port>5760</TCP_port>
+  <terminaltheming>True</terminaltheming>
+  <theme>BurntKermit.mpsystheme</theme>
+  <Tuning_Graph_Selected>roll|pitch|nav_roll|nav_pitch|</Tuning_Graph_Selected>
+  <update_check>11/22/2026</update_check>
+</Config>
