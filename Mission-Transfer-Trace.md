@@ -59,3 +59,7 @@ A third fresh simulator case started with four stored items and sent a replaceme
 ## Connected original PLAN download
 
 In a disarmed Copter simulator, PLAN Read downloaded home and one stored waypoint. Home appeared separately from the grid row. A second read-only client received the same mission item fields. No upload or mission start occurred. [Window captures, both wire recordings and replay](gui-original-copter-plan-download/README.md)
+
+## Connected original PLAN upload
+
+With MAVFTP unchecked, the ordinary Write button sent the two records back to the simulator and received an accepted acknowledgement. The outgoing home altitude differed by one float32 step (about 0.061 mm). Every field in the independent readback matched the pre-write download. The matching firmware source builds item zero from AHRS home on read and accepts its replacement without writing it to mission storage. The recording contains 551 disarmed heartbeats. [GUI captures, transfer and independent readback](gui-original-copter-plan-upload-readback/README.md)

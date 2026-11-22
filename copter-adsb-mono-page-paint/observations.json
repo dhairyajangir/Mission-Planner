@@ -1,0 +1,509 @@
+{
+  "stages": {
+    "mandatory": {
+      "ticks": 5,
+      "posted": 1,
+      "wm_paint": 2,
+      "paint_callbacks": 2,
+      "width": 900,
+      "height": 650,
+      "writes": 0,
+      "controls": [
+        {
+          "name": "ConfigMandatory",
+          "kind": "MissionPlanner.GCSViews.ConfigurationView.ConfigMandatory",
+          "caption": "",
+          "xywh": [
+            0,
+            0,
+            900,
+            650
+          ],
+          "visible": true,
+          "enabled": true,
+          "wm_paint": 1,
+          "paint_callbacks": 1,
+          "requested_colors": 1,
+          "screen_colors": 201
+        },
+        {
+          "name": "label1",
+          "kind": "System.Windows.Forms.Label",
+          "caption": "The following pages are required to be configured before your autopilot will work. Please work though them all.",
+          "xywh": [
+            25,
+            25,
+            246,
+            78
+          ],
+          "visible": true,
+          "enabled": true,
+          "wm_paint": 1,
+          "paint_callbacks": 1,
+          "requested_colors": 1,
+          "screen_colors": 199
+        }
+      ],
+      "requested_rgb_sha256": "b6a704f655a826cddb750e0100476db13ac1e3f8e91d732fd77be2f28c6df0ff",
+      "requested_colors": 1,
+      "screen_origin": [
+        222,
+        22
+      ],
+      "screen_rgb_sha256": "db5c99cc06755835b7f7eceac0fba27d60e4becfe3cff3f45b52a55f993f6e5b",
+      "screen_colors": 201,
+      "label_style": [
+        {
+          "name": "label1",
+          "text": "The following pages are required to be configured before your autopilot will work. Please work though them all.",
+          "foreground": "FF000000",
+          "background": "FFECE9D8",
+          "font": "DejaVu Sans",
+          "points": "8.25",
+          "align": "TopLeft"
+        }
+      ]
+    },
+    "adsb": {
+      "ticks": 5,
+      "posted": 1,
+      "wm_paint": 25,
+      "paint_callbacks": 19,
+      "width": 900,
+      "height": 650,
+      "writes": 0,
+      "controls": [
+        {
+          "name": "ConfigADSB",
+          "kind": "MissionPlanner.GCSViews.ConfigurationView.ConfigADSB",
+          "caption": "",
+          "xywh": [
+            0,
+            0,
+            900,
+            650
+          ],
+          "visible": true,
+          "enabled": true,
+          "wm_paint": 1,
+          "paint_callbacks": 5,
+          "requested_colors": 1,
+          "screen_colors": 1091
+        },
+        {
+          "name": "panel1",
+          "kind": "System.Windows.Forms.Panel",
+          "caption": "",
+          "xywh": [
+            12,
+            36,
+            628,
+            25
+          ],
+          "visible": true,
+          "enabled": false,
+          "wm_paint": 1,
+          "paint_callbacks": 1,
+          "requested_colors": 1,
+          "screen_colors": 492
+        },
+        {
+          "name": "label2",
+          "kind": "System.Windows.Forms.Label",
+          "caption": "Flight Identification:",
+          "xywh": [
+            17,
+            40,
+            112,
+            17
+          ],
+          "visible": true,
+          "enabled": false,
+          "wm_paint": 1,
+          "paint_callbacks": 1,
+          "requested_colors": 1,
+          "screen_colors": 279
+        },
+        {
+          "name": "but_saveflid",
+          "kind": "MissionPlanner.Controls.MyButton",
+          "caption": "Save",
+          "xywh": [
+            213,
+            38,
+            103,
+            19
+          ],
+          "visible": true,
+          "enabled": false,
+          "wm_paint": 1,
+          "paint_callbacks": 0,
+          "requested_colors": 1,
+          "screen_colors": 130
+        },
+        {
+          "name": "txt_acreg",
+          "kind": "System.Windows.Forms.TextBox",
+          "caption": "",
+          "xywh": [
+            429,
+            41,
+            100,
+            20
+          ],
+          "visible": true,
+          "enabled": false,
+          "wm_paint": 1,
+          "paint_callbacks": 0,
+          "requested_colors": 1,
+          "screen_colors": 2
+        },
+        {
+          "name": "but_saveacreg",
+          "kind": "MissionPlanner.Controls.MyButton",
+          "caption": "Save",
+          "xywh": [
+            533,
+            39,
+            103,
+            19
+          ],
+          "visible": true,
+          "enabled": false,
+          "wm_paint": 1,
+          "paint_callbacks": 0,
+          "requested_colors": 1,
+          "screen_colors": 130
+        },
+        {
+          "name": "txt_flid",
+          "kind": "System.Windows.Forms.TextBox",
+          "caption": "",
+          "xywh": [
+            123,
+            40,
+            86,
+            20
+          ],
+          "visible": true,
+          "enabled": false,
+          "wm_paint": 1,
+          "paint_callbacks": 0,
+          "requested_colors": 1,
+          "screen_colors": 7
+        },
+        {
+          "name": "label1",
+          "kind": "System.Windows.Forms.Label",
+          "caption": "Aircraft Registration",
+          "xywh": [
+            322,
+            41,
+            114,
+            17
+          ],
+          "visible": true,
+          "enabled": false,
+          "wm_paint": 1,
+          "paint_callbacks": 1,
+          "requested_colors": 1,
+          "screen_colors": 323
+        },
+        {
+          "name": "BUT_Find",
+          "kind": "MissionPlanner.Controls.MyButton",
+          "caption": "Find",
+          "xywh": [
+            230,
+            11,
+            103,
+            19
+          ],
+          "visible": true,
+          "enabled": true,
+          "wm_paint": 1,
+          "paint_callbacks": 0,
+          "requested_colors": 1,
+          "screen_colors": 109
+        },
+        {
+          "name": "BUT_rerequestparams",
+          "kind": "MissionPlanner.Controls.MyButton",
+          "caption": "Refresh Params",
+          "xywh": [
+            121,
+            11,
+            103,
+            19
+          ],
+          "visible": true,
+          "enabled": true,
+          "wm_paint": 1,
+          "paint_callbacks": 0,
+          "requested_colors": 1,
+          "screen_colors": 222
+        },
+        {
+          "name": "BUT_writePIDS",
+          "kind": "MissionPlanner.Controls.MyButton",
+          "caption": "Write Params",
+          "xywh": [
+            12,
+            11,
+            103,
+            19
+          ],
+          "visible": true,
+          "enabled": true,
+          "wm_paint": 1,
+          "paint_callbacks": 0,
+          "requested_colors": 1,
+          "screen_colors": 245
+        },
+        {
+          "name": "tableLayoutPanel1",
+          "kind": "System.Windows.Forms.Panel",
+          "caption": "",
+          "xywh": [
+            12,
+            67,
+            858,
+            634
+          ],
+          "visible": true,
+          "enabled": true,
+          "wm_paint": 1,
+          "paint_callbacks": 1
+        },
+        {
+          "name": "ADSB_TYPE",
+          "kind": "MissionPlanner.Controls.ValuesControl",
+          "caption": "",
+          "xywh": [
+            12,
+            77,
+            808,
+            89
+          ],
+          "visible": true,
+          "enabled": true,
+          "wm_paint": 2,
+          "paint_callbacks": 2,
+          "requested_colors": 1,
+          "screen_colors": 280
+        },
+        {
+          "name": "comboBox1",
+          "kind": "System.Windows.Forms.ComboBox",
+          "caption": "Disabled",
+          "xywh": [
+            15,
+            142,
+            207,
+            21
+          ],
+          "visible": true,
+          "enabled": true,
+          "wm_paint": 1,
+          "paint_callbacks": 1,
+          "requested_colors": 1,
+          "screen_colors": 111
+        },
+        {
+          "name": "label1",
+          "kind": "System.Windows.Forms.Label",
+          "caption": "Description: Type of ADS-B hardware for ADSB-in and ADSB-out configuration and operation. If any type is selected then MAVLink based ADSB-in messages will  always be enabled ",
+          "xywh": [
+            15,
+            96,
+            801,
+            43
+          ],
+          "visible": true,
+          "enabled": true,
+          "wm_paint": 1,
+          "paint_callbacks": 1,
+          "requested_colors": 1,
+          "screen_colors": 225
+        },
+        {
+          "name": "myLabel1",
+          "kind": "System.Windows.Forms.Label",
+          "caption": "ADSB Type (ADSB_TYPE)",
+          "xywh": [
+            16,
+            80,
+            800,
+            16
+          ],
+          "visible": true,
+          "enabled": true,
+          "wm_paint": 1,
+          "paint_callbacks": 1,
+          "requested_colors": 1,
+          "screen_colors": 1,
+          "screen_rgb": [
+            38,
+            39,
+            40
+          ]
+        },
+        {
+          "name": "AVD_ENABLE",
+          "kind": "MissionPlanner.Controls.ValuesControl",
+          "caption": "",
+          "xywh": [
+            12,
+            166,
+            808,
+            89
+          ],
+          "visible": true,
+          "enabled": true,
+          "wm_paint": 2,
+          "paint_callbacks": 2,
+          "requested_colors": 1,
+          "screen_colors": 251
+        },
+        {
+          "name": "comboBox1",
+          "kind": "System.Windows.Forms.ComboBox",
+          "caption": "Disabled",
+          "xywh": [
+            15,
+            231,
+            207,
+            21
+          ],
+          "visible": true,
+          "enabled": true,
+          "wm_paint": 1,
+          "paint_callbacks": 1,
+          "requested_colors": 1,
+          "screen_colors": 111
+        },
+        {
+          "name": "label1",
+          "kind": "System.Windows.Forms.Label",
+          "caption": "Description: Enable Avoidance using ADSB ",
+          "xywh": [
+            15,
+            185,
+            801,
+            43
+          ],
+          "visible": true,
+          "enabled": true,
+          "wm_paint": 1,
+          "paint_callbacks": 1,
+          "requested_colors": 1,
+          "screen_colors": 192
+        },
+        {
+          "name": "myLabel1",
+          "kind": "System.Windows.Forms.Label",
+          "caption": "Enable Avoidance using ADSB (AVD_ENABLE)",
+          "xywh": [
+            16,
+            169,
+            800,
+            16
+          ],
+          "visible": true,
+          "enabled": true,
+          "wm_paint": 1,
+          "paint_callbacks": 1,
+          "requested_colors": 1,
+          "screen_colors": 1,
+          "screen_rgb": [
+            38,
+            39,
+            40
+          ]
+        }
+      ],
+      "requested_rgb_sha256": "b6a704f655a826cddb750e0100476db13ac1e3f8e91d732fd77be2f28c6df0ff",
+      "requested_colors": 1,
+      "screen_origin": [
+        222,
+        22
+      ],
+      "screen_rgb_sha256": "6f74811ebe70c50ed1b24d0e675650f1ad83601478091ff3930033cae1105c1f",
+      "screen_colors": 1091,
+      "label_style": [
+        {
+          "name": "label2",
+          "text": "Flight Identification:",
+          "foreground": "FF000000",
+          "background": "FFECE9D8",
+          "font": "DejaVu Sans",
+          "points": "8.25",
+          "align": "TopLeft"
+        },
+        {
+          "name": "label1",
+          "text": "Aircraft Registration",
+          "foreground": "FF000000",
+          "background": "FFECE9D8",
+          "font": "DejaVu Sans",
+          "points": "8.25",
+          "align": "TopLeft"
+        },
+        {
+          "name": "label1",
+          "text": "Description: Type of ADS-B hardware for ADSB-in and ADSB-out configuration and operation. If any type is selected then MAVLink based ADSB-in messages will  always be enabled ",
+          "foreground": "FFFFFFFF",
+          "background": "FF262728",
+          "font": "DejaVu Sans",
+          "points": "8.25",
+          "align": "TopLeft"
+        },
+        {
+          "name": "myLabel1",
+          "text": "ADSB Type (ADSB_TYPE)",
+          "foreground": "FFFFFFFF",
+          "background": "FF262728",
+          "font": "DejaVu Sans",
+          "points": "9.75",
+          "align": "TopLeft"
+        },
+        {
+          "name": "label1",
+          "text": "Description: Enable Avoidance using ADSB ",
+          "foreground": "FFFFFFFF",
+          "background": "FF262728",
+          "font": "DejaVu Sans",
+          "points": "8.25",
+          "align": "TopLeft"
+        },
+        {
+          "name": "myLabel1",
+          "text": "Enable Avoidance using ADSB (AVD_ENABLE)",
+          "foreground": "FFFFFFFF",
+          "background": "FF262728",
+          "font": "DejaVu Sans",
+          "points": "9.75",
+          "align": "TopLeft"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "architecture": "x64",
+    "clr": "v4.0.30319",
+    "runtime": "4.0.30319.42000",
+    "release": "1.3.9384.38250",
+    "backstage": "MissionPlanner.Controls"
+  },
+  "release_files": {
+    "MissionPlanner.exe": "a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a",
+    "MissionPlanner.Controls.dll": "7abb3f1300bc32751c2b94c252a727f2ae6a6ad5e58b241eedcc4473dc738336",
+    "MissionPlanner.ArduPilot.dll": "107fa88e20dbf4c6b2e23f4a71d79030867b61cfe7b596cbc9f63b7f86187c8c",
+    "MissionPlanner.Comms.dll": "90f727cfe0404c81ba332b7ddc23d43c3f025969cc9cac797986559eb947d814",
+    "MissionPlanner.Utilities.dll": "0ca12a6f602ec54f7ed087cd16f125db33b6f64b57a7108fbb151851c3168a71",
+    "Interfaces.dll": "04cab52e4da182d5aaf2dc11fb3041f8cd2b2fa275be43fbe088736640ec8205",
+    "MAVLink.dll": "122552511cfca19931f64ccbc148499d7073c295ff3480637132ab664a8969d6",
+    "ParameterMetaDataBackup.xml": "cd98e85916b12c70a13674b864fe429b0f15bd72eca123eb26226112e547e068"
+  },
+  "mono_version": "Mono JIT compiler version 6.8.0.105 (Debian 6.8.0.105+dfsg-3.6ubuntu2 Sun Mar 31 02:55:28 UTC 2024)"
+}

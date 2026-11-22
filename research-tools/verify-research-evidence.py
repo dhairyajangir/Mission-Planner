@@ -3260,6 +3260,36 @@ check('Copter battery monitor selector with lost and restored bindings',
       battery_rows['absent']['label'] == '' and battery_rows['present_then_absent']['key'] == '4' and
       not battery_rows['absent_then_present']['page_enabled'] and all(r['writes'] == 0 for r in battery_rows.values()),
       'The reused page retained a label on loss and remained disabled after the missing parameter returned.')
+report_rows = runpy.run_path(str(root / 'copter-log-report-results/replay.py'))['verify']()['cases']
+check('Copter log report reader and form omit the final XML result',
+      [len(report_rows[n]['formRows']) for n in ('original.xml', 'last-moved-first.xml', 'single.xml')] == [16, 16, 0]
+      and report_rows['last-moved-first.xml']['formRows'][0]['name'] == 'VCC',
+      'Moving VCC to the front made it appear. A one-result report produced no test lines in the stock form.')
+plan_roundtrip = runpy.run_path(str(root / 'gui-original-copter-plan-upload-readback/verify.py'))['verify']()
+check('Original PLAN Write accepted and independently read back in disarmed Copter',
+      plan_roundtrip['stored_pre_post_field_match'] and plan_roundtrip['mission_item_count'] == 2
+      and plan_roundtrip['upload_vehicle_ack'] == 'ACCEPTED' and plan_roundtrip['release_matching'] == 1317,
+      'The pre-write and post-write downloads matched for both items. Outgoing home altitude alone changed by one float32 step.')
+native_adsb = runpy.run_path(str(root / 'copter-adsb-native-page-paint/replay.py'))
+native_dir = root / 'copter-adsb-native-page-paint'
+native_record = native_adsb['check'](native_adsb['summarize'](native_dir))
+check('Native Windows ADS-B component paint and UI dispatch on a private desktop',
+      native_record == json.loads((native_dir / 'observations.json').read_text()) and
+      native_record['stages']['adsb']['paint_callbacks'] == 17 and native_record['stages']['adsb']['wm_paint'] == 20,
+      'All four labels received paint before an image was requested. This was a stock component in a separate host.')
+loading_page = runpy.run_path(str(root / 'gui-original-copter-param-loading/verify.py'))['verify']()
+check('Original Copter Loading page while parameter download is incomplete',
+      loading_page['stock_page_open_logged'] and loading_page['retry_control_visible'] and not loading_page['retry_clicked']
+      and (loading_page['visible_parameters_received'], loading_page['reported_parameters']) == (12, 1431)
+      and loading_page['armed_heartbeats'] == 0,
+      'The release showed Loading and Retry Now while only twelve of 1,431 distinct parameters had reached the application.')
+mono_component_dir = root / 'copter-adsb-mono-page-paint'
+mono_component = runpy.run_path(str(mono_component_dir / 'verify.py'))['observe']()
+mono_page = mono_component['stages']['adsb']
+check('Mono ADS-B component dispatch, framebuffer and heading rectangles',
+      mono_component == json.loads((mono_component_dir / 'observations.json').read_text()) and
+      mono_page['posted'] == 1 and mono_page['ticks'] == 5 and mono_page['screen_colors'] == 1091 and mono_page['requested_colors'] == 1,
+      'Two headings remained blank while the directly captured pane showed descriptions, dropdowns and identification fields.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

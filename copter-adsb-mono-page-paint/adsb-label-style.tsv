@@ -1,0 +1,6 @@
+label2	Flight Identification:	FF000000	FFECE9D8	DejaVu Sans	8.25	TopLeft
+label1	Aircraft Registration	FF000000	FFECE9D8	DejaVu Sans	8.25	TopLeft
+label1	Description: Type of ADS-B hardware for ADSB-in and ADSB-out configuration and operation. If any type is selected then MAVLink based ADSB-in messages will  always be enabled 	FFFFFFFF	FF262728	DejaVu Sans	8.25	TopLeft
+myLabel1	ADSB Type (ADSB_TYPE)	FFFFFFFF	FF262728	DejaVu Sans	9.75	TopLeft
+label1	Description: Enable Avoidance using ADSB 	FFFFFFFF	FF262728	DejaVu Sans	8.25	TopLeft
+myLabel1	Enable Avoidance using ADSB (AVD_ENABLE)	FFFFFFFF	FF262728	DejaVu Sans	9.75	TopLeft

@@ -1,0 +1,284 @@
+{
+  "assembly_sha256": "a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a",
+  "input_sha256": "d21dd0501d4b458358ddf85aaffae006417fab43e463243b559c50be0bf3ecb3",
+  "cases": {
+    "original.xml": {
+      "input": "original.xml",
+      "firmware": "72b23820",
+      "rows": [
+        {
+          "name": "Autotune",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "PM",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "OpticalFlow",
+          "status": "FAIL"
+        },
+        {
+          "name": "Vibration",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Event/Failsafe",
+          "status": "GOOD"
+        },
+        {
+          "name": "Compass",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Parameters",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Motor Balance",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Thrust",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Dupe Log Data",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "IMU Mismatch",
+          "status": "NA"
+        },
+        {
+          "name": "NaNs",
+          "status": "FAIL"
+        },
+        {
+          "name": "Brownout",
+          "status": "GOOD"
+        },
+        {
+          "name": "GPS",
+          "status": "GOOD"
+        },
+        {
+          "name": "Pitch/Roll",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Empty",
+          "status": "GOOD"
+        }
+      ],
+      "formRows": [
+        {
+          "name": "Autotune",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "PM",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "OpticalFlow",
+          "status": "FAIL"
+        },
+        {
+          "name": "Vibration",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Event/Failsafe",
+          "status": "GOOD"
+        },
+        {
+          "name": "Compass",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Parameters",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Motor Balance",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Thrust",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Dupe Log Data",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "IMU Mismatch",
+          "status": "NA"
+        },
+        {
+          "name": "NaNs",
+          "status": "FAIL"
+        },
+        {
+          "name": "Brownout",
+          "status": "GOOD"
+        },
+        {
+          "name": "GPS",
+          "status": "GOOD"
+        },
+        {
+          "name": "Pitch/Roll",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Empty",
+          "status": "GOOD"
+        }
+      ]
+    },
+    "last-moved-first.xml": {
+      "input": "last-moved-first.xml",
+      "firmware": "72b23820",
+      "rows": [
+        {
+          "name": "VCC",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Autotune",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "PM",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "OpticalFlow",
+          "status": "FAIL"
+        },
+        {
+          "name": "Vibration",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Event/Failsafe",
+          "status": "GOOD"
+        },
+        {
+          "name": "Compass",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Parameters",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Motor Balance",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Thrust",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Dupe Log Data",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "IMU Mismatch",
+          "status": "NA"
+        },
+        {
+          "name": "NaNs",
+          "status": "FAIL"
+        },
+        {
+          "name": "Brownout",
+          "status": "GOOD"
+        },
+        {
+          "name": "GPS",
+          "status": "GOOD"
+        },
+        {
+          "name": "Pitch/Roll",
+          "status": "UNKNOWN"
+        }
+      ],
+      "formRows": [
+        {
+          "name": "VCC",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Autotune",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "PM",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "OpticalFlow",
+          "status": "FAIL"
+        },
+        {
+          "name": "Vibration",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Event/Failsafe",
+          "status": "GOOD"
+        },
+        {
+          "name": "Compass",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Parameters",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Motor Balance",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Thrust",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "Dupe Log Data",
+          "status": "UNKNOWN"
+        },
+        {
+          "name": "IMU Mismatch",
+          "status": "NA"
+        },
+        {
+          "name": "NaNs",
+          "status": "FAIL"
+        },
+        {
+          "name": "Brownout",
+          "status": "GOOD"
+        },
+        {
+          "name": "GPS",
+          "status": "GOOD"
+        },
+        {
+          "name": "Pitch/Roll",
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    "single.xml": {
+      "input": "single.xml",
+      "firmware": "72b23820",
+      "rows": [],
+      "formRows": []
+    }
+  }
+}

@@ -60,3 +60,7 @@ A standalone library harness read two synthetic heartbeat records with timestamp
 The source explicitly excludes log playback from the signature verification branch (`MAVLinkInterface.cs:5057–5062`), while its preceding CRC check applies to the packet. In a standalone test, two synthetic MAVLink 2 heartbeat records had the signed flag set and identical valid CRCs, but different arbitrary 13-byte signature blocks: all zeros and all `0x55`. The public playback reader returned both packets. A third fixture changed one payload byte without changing its CRC; the reader rejected it. Inputs and output are in `sitl-evidence/tlog-signature-probe/`.
 
 The synthetic signature blocks were not generated from a signing key. This shows the observed playback behavior, not whether either block is cryptographically valid. It does not test live-link signing, key handling, replay protection or GUI playback, and should not be generalized to those paths.
+
+## Reading an existing Copter analysis report
+
+The release reader and its report form returned 16 of the 17 tests in an archived XML report. Moving the last test to the front changed which test disappeared. A single-test report produced no test lines. [Compared rows and replay](copter-log-report-results/README.md)

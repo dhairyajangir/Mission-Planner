@@ -1604,6 +1604,31 @@
       "name": "Copter battery monitor selector with lost and restored bindings",
       "passed": true,
       "detail": "The reused page retained a label on loss and remained disabled after the missing parameter returned."
+    },
+    {
+      "name": "Copter log report reader and form omit the final XML result",
+      "passed": true,
+      "detail": "Moving VCC to the front made it appear. A one-result report produced no test lines in the stock form."
+    },
+    {
+      "name": "Original PLAN Write accepted and independently read back in disarmed Copter",
+      "passed": true,
+      "detail": "The pre-write and post-write downloads matched for both items. Outgoing home altitude alone changed by one float32 step."
+    },
+    {
+      "name": "Native Windows ADS-B component paint and UI dispatch on a private desktop",
+      "passed": true,
+      "detail": "All four labels received paint before an image was requested. This was a stock component in a separate host."
+    },
+    {
+      "name": "Original Copter Loading page while parameter download is incomplete",
+      "passed": true,
+      "detail": "The release showed Loading and Retry Now while only twelve of 1,431 distinct parameters had reached the application."
+    },
+    {
+      "name": "Mono ADS-B component dispatch, framebuffer and heading rectangles",
+      "passed": true,
+      "detail": "Two headings remained blank while the directly captured pane showed descriptions, dropdowns and identification fields."
     }
   ],
   "passed": true
