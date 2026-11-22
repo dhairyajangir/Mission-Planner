@@ -117,3 +117,68 @@ Failed and partial attempts (all retained):
 - Pzero and Pneg needed SIGKILL after the panic.
 
 Not established: real tracker hardware or servos; how a non-debug firmware build responds to the bad pressure values; MAVLink routing through a real vehicle or Mission Planner; ALT_SOURCE 2; the onoff and continuous-rotation servo types; AUTO_OPTIONS bit 0; whether the simulated antenna body pointed at the target (limited by the simulator's mount model).
+
+## Mission Planner tracker drivers: fault injection on an in-memory port (22 November 2026)
+
+This section covers Mission Planner's own serial drivers (`ExtLibs/Antenna/Maestro.cs`, `ArduTracker.cs`, `DegreeTracker.cs`), not the ArduPilot AntennaTracker firmware in the two sections above. No tracker, servo controller, real COM port, network, vehicle or simulator was used, and SITL was neither started nor stopped.
+
+How it ran: `research-tools/mp-tracker-drivers-fault.ps1` compiles `research-tools/mp-tracker-drivers-fault.cs` with the .NET Framework `csc` and runs it against `MissionPlanner.Antenna.dll`, `MissionPlanner.Comms.dll` and `MissionPlanner.Utilities.dll` from `mission-planner-isolated`, using the application's own `MissionPlanner.exe.config` binding redirects. As in the library probe above, this is the data-redirected copy. The Antenna and Comms DLLs are unchanged, and the SHA-256 of all three is in `run-log.txt`. Each driver gets a `MissionPlanner.Comms.SerialPort` whose public `_baseport` is `FaultSerial`, an in-memory `ICommsSerial` in the harness. **The failure modes are emulations, not captures of a real port:** open throws, write throws (from the first write or after N writes), and a closed port throws `InvalidOperationException("The port is closed.")` on write and `DiscardInBuffer`, modelled on `System.IO.Ports.SerialPort`. A `CustomMessageBox.ShowEvent` recorder stands in for the hook that `MainV2` normally registers. The base configuration is the dialog default: pan range 360, tilt range 90, PWM range 1000, centre 1500, speed 20, accel 5.
+
+Evidence is in `mission-planner-binary-evidence/tracker-drivers-fault/`: `driver-faults.csv` (394 calls with driver, case, call, return value, exception, exact bytes written in hex, decoded command and any message box), `console.txt` (including the drivers' own `Console.Write` output) and `run-log.txt` (exit 0 and DLL hashes). `stderr.txt` is empty.
+
+Normal session (the `TrackerGeneric.BUT_connect_Click` order: `Init`, `Setup`, `PanAndTilt(0,0)`): Maestro `Setup` wrote `87 00 14 00 87 01 14 00 89 00 05 00 89 01 05 00`. Each `PanAndTilt` wrote the tilt target (channel 1) **before** the pan target (channel 0), e.g. `84 01 70 2E 84 00 70 2E` for 1500/1500. ArduTracker wrote `!!!PAN:1750,TLT:1611\n` for (90, 10), and DegreeTracker wrote `!!!PAN:0900,TLT:0100\n`. These values match the earlier golden output.
+
+Port faults (the same result for all three drivers unless noted):
+
+- **Open throws** (`UnauthorizedAccessException`): `Init` caught it, showed `Error Connecting` plus the exception text, and returned false. A later `PanAndTilt` threw `InvalidOperationException` out of the driver. With no `ShowEvent` registered, `Init` threw `System.Exception: ShowEvent Not Set` instead of returning false. `CustomMessageBox.Show` (`ExtLibs/Utilities/CustomMessageBox.cs:43`) throws when no hook is set.
+- **Write throws from the start:** Maestro `Setup` threw `IOException` (it writes, `Maestro.cs:92`). The ArduTracker and DegreeTracker `Setup` methods do not touch the port and returned true. Every `PanAndTilt` threw. No driver catches write errors (`Maestro.cs:222-223`, `ArduTracker.cs:150`, `DegreeTracker.cs:113`).
+- **Write fails part-way:** with Maestro's fifth write failing, `PanAndTilt(0,0)` wrote the complete tilt command `84 01 70 2E` and then threw on the pan write. A real Maestro would therefore have moved tilt but not pan. The text drivers write one line per call, so the line was either written whole or not at all.
+- **Closed mid-session** (`Close()` then `PanAndTilt`) and **port dropped underneath**: `InvalidOperationException` came out of `PanAndTilt`, with nothing written. Maestro fails earlier, in `DiscardInBuffer`. `Close()` itself swallows errors: with `_baseport` null it returned true.
+- In the dialog, the connect-time `PanAndTilt(0,0)` exception is caught and shown (`TrackerGeneric.cs` `BUT_connect_Click`). After that, `mainloop` catches and discards every exception. Because `Thread.Sleep(100)` is inside the same `try` after `PanAndTilt`, a port that fails on every call would make the loop retry with no delay. That conclusion comes from reading the source only; the dialog and `mainloop` were not run.
+
+Bad angles (open port, base configuration):
+
+- **NaN:**
+  - Maestro wrote target **0** (`84 00 00 00` for pan, `84 01 00 00` for tilt). `Constrain` (`Maestro.cs:204`) lets NaN through both comparisons, and `(short)NaN` gave 0. Pololu documents target 0 as "stop sending pulses". That was not checked on hardware.
+  - ArduTracker wrote 1500 (its `Constrain` returns `(short)NaN` = 0 degrees, the centre).
+  - DegreeTracker wrote `-2147483648` (`(int)(NaN*10)`).
+  - The same happened for a NaN tilt. NaN trims made every Maestro target 0 and every ArduTracker value 1500.
+- **+/-infinity, +/-1e9, double.MaxValue:**
+  - Maestro and ArduTracker clamped to 2000/1000.
+  - DegreeTracker wrote `-2147483648` for all of them, including +infinity and +1e9.
+- **Angles beyond one turn:** `wrap_180` subtracts or adds 360 only once. Pan 540 and 720 gave 2000 (full one way), and -540 and -720 gave 1000, in Maestro and ArduTracker. A pan of 720 (equivalent to 0) is therefore commanded to the end stop, not the centre. DegreeTracker sent the raw tenths (`7200`, `-7200`, `32768`) with no limit.
+- **Tilt beyond the range** (91, 180, 1000) clamped to 2000 in Maestro and ArduTracker. DegreeTracker sent `0910`, `1800`, `10000`.
+- **Maestro flip branch** (tilt range 180): pan NaN with tilt 10 gave tilt 1555 and pan target 0. Pan 135 with tilt NaN gave tilt target 0 and pan 1875. Pan 135 with tilt +infinity gave tilt 1000, because `Tilt(180 - inf)` is -infinity.
+
+Settings faults:
+
+- **Zero pan or tilt range:** Maestro and ArduTracker refuse in `Init` (`Invalid Pan Range` / `Invalid Tilt Range`, return false, port not opened). Every later write failed because the port was closed. DegreeTracker has no range check and ignores ranges: it opened and wrote normal lines.
+- **Range zeroed after a valid `Init`** (bypassing the check):
+  - Maestro: (90, 10) gave 2000/2000, and (0, 0) gave target 0 (0/0 is NaN).
+  - ArduTracker: wrote `PAN:-2147483648,TLT:-2147483648`.
+- **Inverted range** (start 180, end -180; tilt 45/-45):
+  - Maestro uses `Math.Abs` and the dialog's PWM limits, so its output was unchanged.
+  - ArduTracker's `Constrain(x, start, end)` with min > max returns the start value for almost every input. Pan was then always 2000, and tilt always 2000 whatever the target.
+  - DegreeTracker was unaffected.
+- **PWM range 0:** Maestro and ArduTracker wrote 1500 for every target.
+- **PWM range -1000:**
+  - Maestro's limits become min 2000, max 1000, so every target was 2000.
+  - ArduTracker has no output clamp and simply mirrored the output (90 gave 1250), acting as reversal.
+- **Maestro two-byte commands:** `SendCompactMaestroCommand` (`Maestro.cs:218`) sends only `cmd, channel` with no data bytes when the value is negative.
+  - Centre 0, target (270, -20): `84 01 84 00`, two bare 2-byte target commands. A device would then read the next command bytes as data. That was not tested on hardware.
+  - Centre 10000: `target *= 4` overflows the `short` (40000 becomes -25536), so every command was a 2-byte command.
+  - PWM range 70000: pan 90 wrapped to 2616 us, and tilt went negative and was sent as a 2-byte command.
+  - Speed 70000 was masked to 14 bits (4464). Speed -1 and accel `int.MinValue` were sent as 2-byte commands. Accel 256 was sent as-is.
+- **Text drivers with a large centre or range:** ArduTracker wrote unbounded values (`PAN:10250`, `PAN:-16000`, `TLT:24833`), some wider than the `0000` pattern. DegreeTracker ignores every PWM, trim, range and speed setting.
+
+Device reads: ArduTracker and DegreeTracker never read. Maestro's only read path is the private `getCenterPWs` (`Maestro.cs:104`), whose call in `Setup` is commented out in 1.3.83 (`:99`). It is therefore dead code in the shipped flow. It was run by reflection on a worker thread with a 2 s limit:
+
+- **No device:** it wrote `A2 93` (GoHome, GetState) and then spun on `BytesToRead` with no timeout (`:110` and `:227`, about 37 million polls in 2 s). Center values were unchanged.
+- **Reply already in the buffer before the write:** the same spin. `DiscardInBuffer` runs before every write (`:222`) and threw the reply away.
+- **Garbage reply streamed after each write** (`00`, `FF FF`, `34 12`): it returned and set `PanPWMCenter` to 65535 and `TiltPWMCenter` to 4660 with no range check.
+- **Device always reporting "moving"** (`01`): it read once and then spun forever, because the rest of the reply was discarded before the next GetState.
+- **Read throws `TimeoutException`:** the exception propagated out of `getCenterPWs`.
+
+The threads still spinning were abandoned, and the process exited with code 0.
+
+Not established: any real serial port's exception types or timing; how a Pololu Maestro, or the firmware behind the ArduTracker/DegreeTracker line formats, reacts to target 0, two-byte commands, out-of-pattern numbers or partial writes; the dialog and `mainloop` at run time; and `TXT_*` parsing of bad text (`int.Parse` in `BUT_connect_Click`, source only).
