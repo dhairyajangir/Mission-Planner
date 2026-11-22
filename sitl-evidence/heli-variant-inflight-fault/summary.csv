@@ -1,0 +1,8 @@
+variant,model,rsc_output,alt_at_injection_m,mode_at_injection,rpm_before,thrust_loss_text_after_s,ground_contact_after_s,min_alt_m,max_descent_mps,max_abs_roll_deg,max_abs_pitch_deg,rpm_first_last,modes_during_fault,armed_end_of_fault_window,after_clear_outcome_45s,texts_during_fault,result
+heli,heli,8,29.96,GUIDED,1500.0,2.6,21.6,-0.12,1.6,2.9,0.3,"[1431.0, 200.0]",GUIDED,True,disarmed,Potential Thrust Loss (1) | SIM Hit ground at 1.577828 m/s,completed
+heli-dual,heli-dual,8,29.99,GUIDED,1300.0,1.7,10.0,-0.29,3.62,0.1,0.1,"[1056.0, 164.0]",GUIDED,True,disarmed,Potential Thrust Loss (1) | SIM Hit ground at 3.601144 m/s,completed
+heli-quad,heli-quad:@ROMFS/models/heliquad.json,8,29.98,GUIDED,0.0,1.0,3.3,-1.14,15.24,0.8,0.1,"[0.0, 0.0]",GUIDED,True,disarmed,Potential Thrust Loss (1) | SIM Hit ground at 15.90868 m/s,completed
+heli-gas,heli-gas,8,29.97,GUIDED,1519.0,2.3,21.1,-0.13,1.6,3.3,0.5,"[1519.0, 198.0]",GUIDED,True,disarmed,Potential Thrust Loss (1) | SIM Hit ground at 1.577794 m/s,completed
+heli-ddvptail,heli-ddvptail,8,29.96,GUIDED,1500.0,2.6,21.5,-0.14,1.6,2.7,0.4,"[1383.0, 204.0]",GUIDED,True,disarmed,Potential Thrust Loss (1) | SIM Hit ground at 1.577425 m/s,completed
+heli-ddfptail,heli-ddfptail,8,29.99,GUIDED,1500.0,2.6,21.3,-0.13,1.6,2.8,0.5,"[1327.0, 207.0]",GUIDED,True,disarmed,Potential Thrust Loss (1) | SIM Hit ground at 1.577479 m/s,completed
+heli-blade360,heli-blade360,8,29.98,GUIDED,2100.0,2.6,15.3,-0.14,2.88,3.9,1.2,"[2083.0, 879.0]",GUIDED,True,disarmed,Potential Thrust Loss (1) | SIM Hit ground at 2.337785 m/s,completed

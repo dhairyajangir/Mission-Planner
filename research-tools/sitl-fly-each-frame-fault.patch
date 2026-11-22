@@ -1,0 +1,185 @@
+diff -ru -x __pycache__ ap-snapshot/Tools/autotest/arducopter.py ap-fault-autotest/Tools/autotest/arducopter.py
+--- ap-snapshot/Tools/autotest/arducopter.py	2026-11-03 23:09:38.000000000 +0000
++++ ap-fault-autotest/Tools/autotest/arducopter.py	2026-11-22 19:22:02.705045974 +0000
+@@ -17314,6 +17314,7 @@
+             'heli-quad': "wrong binary, different takeoff regime",
+             "quad-can" : "needs CAN periph",
+         }
++        fault_results = []  # FAULT-COPY PATCH
+         for frame in sorted(copter_vinfo_options["frames"].keys()):
+             self.start_subtest("Testing frame (%s)" % str(frame))
+             if frame in known_broken_frames:
+@@ -17355,6 +17356,97 @@
+             self.takeoff(10)
+             self.context_pop()
+             self.hover()
++            # FAULT-COPY PATCH: deliberate fault mid-flight, then the suite's own steps continue
++            depth = len(self.contexts)
++            fault = self.fef_inject_fault(frame)
++            fault_results.append(fault)
++            try:
++                self.fef_suite_steps(frame)
++            except Exception as e:
++                fault["suite_steps_after_fault"] = "raised %s: %s" % (type(e).__name__, str(e))
++                self.progress("FEF-FAULT %s suite steps after fault raised: %s" % (frame, str(e)))
++                while len(self.contexts) > depth:
++                    self.context_pop()
++                try:
++                    self.disarm_vehicle(force=True)
++                except Exception:
++                    pass
++            else:
++                fault["suite_steps_after_fault"] = "completed (ALT_HOLD yaw pulses with roll/pitch hook, RTL to disarm at home)"
++            fault["armed_at_end"] = self.armed()
++            self.fef_write(fault)
++            self.context_pop()
++        failed = [r["frame"] for r in fault_results if not r["suite_steps_after_fault"].startswith("completed")]
++        self.progress("FEF-FAULT summary: %u frames faulted, suite steps failed after fault on: %s" % (len(fault_results), failed))
++        if failed:
++            raise NotAchievedException("FlyEachFrame (fault copy): suite steps failed after fault on %s" % failed)
++
++    def fef_write(self, result):
++        '''FAULT-COPY PATCH: one JSON line per frame'''
++        import json
++        path = os.environ.get("FEF_FAULT_OUT", "fly-each-frame-fault.jsonl")
++        with open(path, "a") as f:
++            f.write(json.dumps(result, default=str) + "\n")
++        self.progress("FEF-FAULT %s" % json.dumps(result, default=str))
++
++    def fef_inject_fault(self, frame):
++        '''FAULT-COPY PATCH: SIM_ENGINE_MUL on servo output 1 for FEF_FAULT_S sim seconds, then cleared and watched'''
++        mul = float(os.environ.get("FEF_FAULT_MUL", "0.5"))
++        dur = float(os.environ.get("FEF_FAULT_S", "5"))
++        obs = {"att": [], "alt": [], "texts": [], "armed": [], "modes": []}
++
++        def collect(mav, m):
++            t = m.get_type()
++            if t == 'ATTITUDE':
++                obs["att"].append((math.degrees(m.roll), math.degrees(m.pitch), math.degrees(m.yawspeed)))
++            elif t == 'GLOBAL_POSITION_INT':
++                obs["alt"].append(m.relative_alt / 1000.0)
++            elif t == 'STATUSTEXT':
++                obs["texts"].append("%.1f %s" % (self.get_sim_time_cached() - t0, m.text))
++            elif t == 'HEARTBEAT' and m.get_srcComponent() == 1 and m.type not in (6, 27):
++                obs["armed"].append(bool(m.base_mode & 128))
++                obs["modes"].append(m.custom_mode)
++
++        def summarise(window):
++            att, alt = window["att"], window["alt"]
++            return {
++                "max_abs_roll_deg": round(max([abs(a[0]) for a in att] or [0]), 1),
++                "max_abs_pitch_deg": round(max([abs(a[1]) for a in att] or [0]), 1),
++                "max_abs_yawrate_dps": round(max([abs(a[2]) for a in att] or [0]), 1),
++                "min_alt_m": round(min(alt or [float('nan')]), 2),
++                "max_alt_m": round(max(alt or [float('nan')]), 2),
++                "last_alt_m": round(alt[-1], 2) if alt else None,
++                "disarmed_in_window": (False in window["armed"]),
++                "modes_seen": sorted(set(window["modes"])),
++            }
++
++        servo1 = self.get_parameter("SERVO1_FUNCTION")
++        pos = self.assert_receive_message('GLOBAL_POSITION_INT')
++        t0 = self.get_sim_time()
++        result = {"frame": frame, "fault": "SIM_ENGINE_MUL %g + SIM_ENGINE_FAIL 1 (servo output 1)" % mul,
++                  "SERVO1_FUNCTION": servo1, "fault_seconds_sim": dur, "alt_at_injection_m": round(pos.relative_alt / 1000.0, 2),
++                  "mode_at_injection": self.mav.flightmode}
++        self.progress("FEF-FAULT %s inject %s at %.2f m" % (frame, result["fault"], result["alt_at_injection_m"]))
++        self.install_message_hook(collect)
++        try:
++            self.set_parameters({"SIM_ENGINE_MUL": mul, "SIM_ENGINE_FAIL": 1})
++            self.delay_sim_time(dur, reason="FEF-FAULT fault active")
++            during = {k: list(v) for k, v in obs.items()}
++            for v in obs.values():
++                v.clear()
++            self.set_parameters({"SIM_ENGINE_FAIL": 0, "SIM_ENGINE_MUL": 1})
++            self.delay_sim_time(5, reason="FEF-FAULT watch after clearing")
++            after = {k: list(v) for k, v in obs.items()}
++        finally:
++            self.remove_message_hook(collect)
++        result["during_fault"] = summarise(during)
++        result["after_clear_5s"] = summarise(after)
++        result["texts"] = during["texts"] + after["texts"]
++        return result
++
++    def fef_suite_steps(self, frame):
++        '''the upstream FlyEachFrame steps that follow hover(), unchanged'''
++        if True:
+             self.change_mode('ALT_HOLD')
+             self.delay_sim_time(1, reason="attitude to stabilise in alt_hold")
+ 
+@@ -17380,8 +17472,6 @@
+ 
+             self.do_RTL()
+ 
+-            self.context_pop()
+-
+     def truncate_log_message(self, src, dst, name, drop_fields, drop_bytes):
+         '''copy dataflash log src to dst, removing the last drop_fields
+         fields (drop_bytes bytes) from every message called name.
+diff -ru -x __pycache__ ap-snapshot/Tools/autotest/autotest.py ap-fault-autotest/Tools/autotest/autotest.py
+--- ap-snapshot/Tools/autotest/autotest.py	2026-11-03 23:09:38.000000000 +0000
++++ ap-fault-autotest/Tools/autotest/autotest.py	2026-11-22 19:21:27.365057375 +0000
+@@ -279,7 +279,7 @@
+         util.pexpect_close_all()
+         convert_gpx()
+         write_fullresults()
+-        os.killpg(0, signal.SIGKILL)
++        pass  # FAULT-COPY PATCH: was os.killpg(0, SIGKILL); simulators are closed by pexpect_close_all above
+     except Exception:  # noqa: BLE001
+         pass
+     sys.exit(1)
+diff -ru -x __pycache__ ap-snapshot/Tools/autotest/pysim/util.py ap-fault-autotest/Tools/autotest/pysim/util.py
+--- ap-snapshot/Tools/autotest/pysim/util.py	2026-11-03 23:09:38.000000000 +0000
++++ ap-fault-autotest/Tools/autotest/pysim/util.py	2026-11-22 19:21:27.353057379 +0000
+@@ -448,8 +448,7 @@
+ 
+ 
+ def kill_screen_gdb():
+-    cmd = ["screen", "-X", "-S", "ardupilot-gdb", "quit"]
+-    subprocess.Popen(cmd)
++    return  # FAULT-COPY PATCH: no name-based kill on a shared host
+ 
+ 
+ def kill_mac_terminal():
+diff -ru -x __pycache__ ap-snapshot/Tools/autotest/sim_vehicle.py ap-fault-autotest/Tools/autotest/sim_vehicle.py
+--- ap-snapshot/Tools/autotest/sim_vehicle.py	2026-11-03 23:09:38.000000000 +0000
++++ ap-fault-autotest/Tools/autotest/sim_vehicle.py	2026-11-22 19:21:27.373057372 +0000
+@@ -259,6 +259,7 @@
+ 
+ def kill_tasks():
+     """Clean up stray processes by name.  This is a shotgun approach"""
++    return  # FAULT-COPY PATCH: no name-based kill on a shared host
+     progress("Killing tasks")
+ 
+     if cmd_opts.coverage:
+diff -ru -x __pycache__ ap-snapshot/Tools/autotest/vehicle_test_suite.py ap-fault-autotest/Tools/autotest/vehicle_test_suite.py
+--- ap-snapshot/Tools/autotest/vehicle_test_suite.py	2026-11-03 23:09:38.000000000 +0000
++++ ap-fault-autotest/Tools/autotest/vehicle_test_suite.py	2026-11-22 19:21:27.317057392 +0000
+@@ -2344,7 +2344,7 @@
+ 
+     def adjust_ardupilot_port(self, port):
+         '''adjust port in case we do not wish to use the default range (5760 and 5501 etc)'''
+-        return port
++        return port + 10 * int(os.environ.get("AP_FAULT_SITL_INSTANCE", "13"))  # FAULT-COPY PATCH: shared host, own SITL instance
+ 
+     def spare_network_port(self, offset=0):
+         '''returns a network port which should be able to be bound'''
+@@ -2374,7 +2374,7 @@
+     def sitl_rcin_port(self, offset=0):
+         if offset > 2:
+             raise ValueError("offset too large")
+-        return 5501 + offset
++        return 5501 + offset + 10 * int(os.environ.get("AP_FAULT_SITL_INSTANCE", "13"))  # FAULT-COPY PATCH
+ 
+     def sitl_rcin_endpoint(self, offset=0):
+         if self.unix_domain_socket:
+@@ -10479,6 +10479,9 @@
+             "unix_domain_socket": self.unix_domain_socket,
+         }
+         start_sitl_args.update(**sitl_args)
++        # FAULT-COPY PATCH: run the simulator as instance N (TCP 5760+10N, RC in 5501+10N)
++        start_sitl_args["customisations"] = list(start_sitl_args.get("customisations") or []) + [
++            "-I", os.environ.get("AP_FAULT_SITL_INSTANCE", "13")]
+         if "model" not in start_sitl_args or start_sitl_args["model"] is None:
+             start_sitl_args["model"] = self.frame
+         self.progress("Starting SITL", send_statustext=False)
