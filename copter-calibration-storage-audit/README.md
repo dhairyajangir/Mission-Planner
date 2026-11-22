@@ -1,0 +1,15 @@
+# Copter accelerometer calibration in saved simulator storage
+
+The completed run’s storage contained eleven accelerometer records holding 23 scalar values. All 23 match the values in the calibration session's downlink. The same eleven records were present at the same byte offsets with identical payloads after the simulator restarted. The separate restart client read back 14 of those values. [Per-field comparison](storage-values.csv) · [Calibration downlink](../sitl-evidence/command-ack-calibration_full/to_client_output.bin) · [Restart downlink](../sitl-evidence/accel-calibration-reboot/downlink.bin)
+
+| Sensor fields | Saved at calibration exit | After restart |
+|---|---|---|
+| First two accelerometers | Two IDs and twelve offset and scale components | All 14 matched both the stored bytes and the separate client's reads. |
+| Calibration temperature | Both sensors reported 27.40592384338379 °C. | Both stored values were unchanged. The restart capture contains no reads for them. |
+| Third accelerometer slot | The ID, three offsets and three scale components were zero. | All seven remained zero in storage. These entries give no evidence of a third active sensor. |
+
+The format declares a 4-byte parameter header with a split key, type and group index. The verifier walks each typed record from the storage header to its sentinel, identifies the Copter inertial-sensor key, and joins the group indexes to the pinned parameter definitions. It reads IDs as 32-bit integers, temperatures as floats and vectors as three consecutive floats. [Storage header](../ardupilot-source/ardupilot-master/libraries/AP_Param/AP_Param.h#L669) · [Copter key](../ardupilot-source/ardupilot-master/ArduCopter/Parameters.h#L59) · [Sensor definitions](../ardupilot-source/ardupilot-master/libraries/AP_InertialSensor/AP_InertialSensor.cpp#L211)
+
+The pre-restart copy matched the entire 16,384-byte file from the completed session. The parameter table grew from 41 to 44 records on restart. Seven pre-existing records changed, all outside the eleven calibration records. In two separate incomplete runs, the stored table contained the first two accelerometer IDs and none of the calibration vectors or temperatures. Those images came from other sessions. They establish which records were present at the end of each run. [Initial prompt image](../sitl-evidence/command-ack-calibration_start/eeprom.bin) · [First position response image](../sitl-evidence/command-ack-calibration_step/eeprom.bin) · [Completed image](../sitl-evidence/command-ack-calibration_full/eeprom.bin) · [Before restart](../sitl-evidence/accel-calibration-reboot/eeprom-before.bin) · [After restart](../sitl-evidence/accel-calibration-reboot/eeprom.bin)
+
+Run `python -B copter-calibration-storage-audit/verify.py` from the repository root. The comparison is offline. The original run reported calibration success in simulator firmware. Neither the storage files nor the two wire captures independently measure orientation or physical sensor accuracy. [Original calibration and restart observations](../Accelerometer-Calibration-Trace.md) · [Read-only verifier](verify.py)

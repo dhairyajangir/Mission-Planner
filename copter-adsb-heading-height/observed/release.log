@@ -1,0 +1,10 @@
+Could not set X locale modifiers
+Gtk not found (missing LD_LIBRARY_PATH to libgtk-x11-2.0.so.0?), using built-in colorscheme
+Activate 50.558
+Disposed 50.562
+Sorted 50.565
+next 50.565
+add ctl ADSB_TYPE 50.587
+add ctl AVD_ENABLE 50.589
+Add done50.602
+Activate Done 50.602

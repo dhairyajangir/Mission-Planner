@@ -1,13 +1,13 @@
 # Copter operator workflow evidence
 
-This audit follows the eleven operator rows in the [Copter scope report](../coverage/copter-scope.md#L149). Each row below identifies the runtime that produced the result. A second decoder can check packet contents, a separate client can read back simulator state, and the simulator’s onboard log can reveal events the client missed. These provide different kinds of confirmation. The report makes no physical-aircraft or end-to-end Windows GUI claim.
+This audit follows the eleven operator rows in the [Copter scope report](../coverage/copter-scope.md#L155). Each row below identifies the runtime that produced the result. A second decoder can check packet contents, a separate client can read back simulator state, and the simulator’s onboard log can reveal events the client missed. These provide different kinds of confirmation. The report makes no physical-aircraft or end-to-end Windows GUI claim.
 
 ## Connect and display telemetry
 
 - **Observed.** The original Linux/Mono application auto-connected to a disposable Copter over TCP, displayed the HUD and received 1,431 parameters. [Connected HUD](../gui-original-mono-evidence-20261122/connected/startup.png) · [Release log](../gui-original-mono-evidence-20261122/connected/release.log)
 - **Fault.** In a separate released-library test, the TCP relay reset the first connection. The library still reported its port open before the harness closed it. The harness explicitly reopened it and read the parameter again. [Library output](../sitl-evidence/mavlink-reconnect-probe/probe.log)
 - **Confirmation.** The relay recorded two distinct sessions, each with a request and vehicle reply for the same parameter. The GUI run also has a second-port vehicle recording. [Two-session decode](../sitl-evidence/mavlink-reconnect-probe/summary.json) · [Independent GUI-run observer](../gui-original-mono-evidence-20261122/connected/serial1-1.json)
-- **Open.** Capture the stock GUI’s operator-visible status through link loss and reconnection. Automatic setup on first connection and an explicit library reopen answer different questions.
+- **Open.** Capture the stock GUI’s operator-visible status through link loss and reconnection. An offline comparison showed the released HUD changing to 0% and recovering after the next packet. The transport stayed closed. [Released HUD and packet timing](../copter-offline-link-quality-hud/README.md)
 
 ## Read and write a mission
 
@@ -21,7 +21,7 @@ This audit follows the eleven operator rows in the [Copter scope report](../cove
 - **Observed.** A standalone client recorded a resumed Copter SITL mission. During the pause, 52 onboard relative-altitude samples lay between 4.961 m and 5.069 m. [Successful client report](../sitl-evidence/archive-copter-mission-resume-2/results.json)
 - **Fault.** A same-build run recorded a rejected resume. The first and last of 53 onboard samples were 5.064 m and −0.033 m. Ground contact preceded the rejection by 2.425 s. [Rejected client report](../sitl-evidence/archive-copter-mission-resume/results.json) · [Onboard measurements](../copter-mission-pause-log-review/observations.json)
 - **Confirmation.** Independent decoding of each simulator’s onboard log corroborates its client outcome. The comparison recovers altitude omitted from the first client’s report. [Log replay and input hashes](../copter-mission-pause-log-review/verify.py)
-- **Open.** The first run’s descent has no isolated cause here. The scope row still has an unclaimed fault field. Neither case exercised the stock GUI’s pause/resume controls.
+- **Open.** The stock GUI’s pause/resume controls and restart-specific fault behavior remain unverified. The onboard comparison measured different descent targets in the two runs. Separate evidence covers the firmware’s explicit pause and resume handler. [Flight records](../copter-mission-pause-log-review/control-evidence.md) · [Handler comparison](../copter-pause-handler-feedback/README.md)
 
 ## Read and restore parameters
 
@@ -34,7 +34,7 @@ This audit follows the eleven operator rows in the [Copter scope report](../cove
 
 - **Observed.** The original library and a disarmed Copter calibration model completed the six-position sequence. The vehicle reported “Calibration successful”. [Library output](../sitl-evidence/command-ack-calibration_full/probe.log) · [Decoded completion](../sitl-evidence/command-ack-calibration_full/summary.json)
 - **Fault.** In the separate armed-state simulator case, the vehicle returned a failed calibration acknowledgement and “Disarm to allow calibration”. The client method returned before that acknowledgement. [Rejection and client timing](../sitl-evidence/command-ack-calibration_armed_observed/summary.json)
-- **Confirmation.** A separate client read 14 calibration parameter values after rebooting a copy of the successful run’s simulator storage. [Reboot readback](../sitl-evidence/accel-calibration-reboot/summary.json)
+- **Confirmation.** A separate client read 14 calibration parameter values after rebooting a copy of the successful run’s simulator storage. The completed run’s storage contained eleven records matching all 23 calibration fields in its downlink. Each record persisted byte for byte. [Reboot readback](../sitl-evidence/accel-calibration-reboot/summary.json) · [Storage comparison](../copter-calibration-storage-audit/README.md)
 - **Open.** Complete calibration and its error feedback through the original GUI remain unobserved. Physical orientation, sensor accuracy and device persistence require peripheral evidence.
 
 ## Request and observe a mode change
@@ -77,8 +77,20 @@ This audit follows the eleven operator rows in the [Copter scope report](../cove
 - **Observed.** In the stock Linux/Mono Warning Manager, the operator added one rule with condition NONE, entered “Offline rule test” and selected Save. A fresh process displayed the same message when it opened the disposable profile. [Saved rule](../gui-original-offline-warning-rule/focused/client-saved.png) · [Reopened rule](../gui-original-offline-warning-rule/focused/client-reopened.png)
 - **Fault.** In the release-library comparison fixture, a NaN input produced false for equality and true for inequality at the same threshold. The earlier disconnected Ctrl+F route exposed the manager’s controls in the window tree but retained a black dialog image. [Numeric results](../coverage/golden/warnings-threshold.csv) · [Earlier GUI capture](../gui-original-warnings-help/README.md)
 - **Confirmation.** The XML matched byte-for-byte across the restart, and the reopened window tree contained the message. A separate Windows release-library test evaluated a saved compound rule on synthetic fields. [Fresh-process GUI verification](../gui-original-offline-warning-rule/verify.py) · [Release-library evaluation](../warnings-persistence-evidence/load.txt)
-- **Open.** The GUI rule was inactive. The remaining operator checks are triggering a rule and hearing the configured speech.
+- **Open.** Physical playback remains unverified. In later disconnected stock sessions, a coloring rule fired and cleared during archived telemetry playback, and a speech rule wrote three identical waveforms to a private sink. Its false control produced none. [Visible threshold crossings](../copter-stock-warning-display/playback/README.md) · [Speech recording](../copter-stock-warning-audio/README.md)
 
-Per the [feature plan](../feature-plan.md), T13 covers physical peripheral evidence. Physical serial-link behavior, actual accelerometer orientation and calibration, and sensor accuracy remain outside these local results.
+Device-only evidence (T13)
+-------------------------
+
+Physical testing remains deferred under the [feature plan](../feature-plan.md#L127). The last column identifies the missing observation for each claim.
+
+| Capability | Retained local observation | Physical observation still needed |
+| --- | --- | --- |
+| Device programming | The release uploader accepted a matching CRC from an in-memory bootloader and requested a reboot. A mismatched CRC produced `Program CRC failed` and no reboot request. [Paired uploader transcript](../sitl-evidence/mock-uploader-crc/probe.log) | A record tying an identified board and bootloader to the verified flash contents and the firmware identity reported by that same board after restart. |
+| Physical sensor calibration | Across 122 synthetic compass readings per case, the released fitter recovered the known vertical correction of −150 from directions spanning a sphere. Level-only readings gave −6.23. [Fit results](../copter-compass-orientation-study/fit-results.json) · [Fixture and comparison](../copter-compass-orientation-study/README.md) | Corrected readings from an identified sensor at independently known orientations, including orientations held out of the fit, with measured error against a reference. |
+| Radio and serial link | The release routine recognized the modeled SiK identity and timed out on a silent fake. The stock SiK page separately displayed blank version fields before any radio read. [Simulated replies](../radio-sim-evidence/sikradio-sim.csv) · [Initial radio form](../gui-original-copter-sik-radio/sik-settled.png) | Replies and timing from identified radio firmware over a physical serial link, matched to the application's reported identity or timeout. |
+| External input | The release joystick worker retained its last mapped values when the fake input device became invalid. Explicit clearing set the two observed channels to zero. The transport was closed. [Worker observations](../copter-joystick-loss-study/observations.json) | A timestamped real device-loss event correlated with the application's input state and an independent receiver record of any transmitted overrides. |
+| External receiver diagnostics | The stock CAN GPS Order page displayed column headers and no receiver rows on Copter SITL. The RTK page reported zero input and output rates. [CAN GPS screen](../gui-original-copter-peripheral-views/can-gps-order.png) · [RTK screen](../gui-original-copter-peripheral-views/rtk.png) | A receiver identity observed on a physical CAN bus that matches the displayed row. For RTK, an independent receiver record of correction receipt correlated with the displayed traffic. |
+| Real-aircraft effects | At the simulated low-battery warning the onboard log recorded 12.31 V, a healthy monitor and entry into LAND for the battery failsafe. The same-build comparison recorded no battery warning. [Paired onboard and client results](../copter-battery-warning-evidence/observations.json) | A time-aligned record from an identified aircraft linking independently measured battery voltage, onboard warning and mode history, and separately observed aircraft response. |
 
 Run `python -B copter-operator-workflow-audit/verify.py` from the repository root to check the mapping against the eleven scope rows, resolve the references, and compare recorded outcomes with their controls. The Warning Manager restart used a disconnected profile.

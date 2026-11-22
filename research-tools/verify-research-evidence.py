@@ -3581,6 +3581,12 @@ for folder, title in (
                             capture_output=True, text=True)
     check(title, result.returncode == 0, result.stderr.strip() or result.stdout.strip())
 for script, title, detail in (
+    ('copter-calibration-storage-audit/verify.py', 'Copter accelerometer calibration survives a simulated storage restart',
+     'Twenty-three fields in eleven stored records match the calibration downlink and fourteen have separate restart readbacks.'),
+    ('copter-adsb-heading-height/verify.py', 'Released ADS-B labels on Mono draw both known captions at 17 pixels',
+     'Both headings were blank at 16 pixels and disappeared again after restoring the original height.'),
+    ('copter-offline-link-quality-hud/verify.py', 'Offline Copter heartbeat reads drive the released link-quality display',
+     'A stale sample rendered zero and the next packet restored the populated HUD indicator.'),
     ('copter-downlink-prefix-attribution/verify.py', 'Archived Copter downlink separates 106 frames from four startup text spans',
      'Four non-frame spans account for all 53 bytes logged as bad prefixes when fed individually.'),
     ('copter-official-log-analyzer/matched-input/verify.py', 'Two analyzers read the same Copter log and return five different statuses',

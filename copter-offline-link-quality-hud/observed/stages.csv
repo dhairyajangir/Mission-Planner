@@ -1,0 +1,5 @@
+stage,read_count,last_valid_utc,age_ms,kept,lost,quality,hud,log_mode,open,armed
+fresh,2,2026-11-22T17:15:58.3857914Z,133.158,1.8,0,100,100,True,False,False
+two-seconds,2,2026-11-22T17:15:58.3857914Z,2762.272,1.8,0,100,100,True,False,False
+stale,2,2026-11-22T17:15:58.3857914Z,11791.931,1.8,0,0,0,True,False,False
+resumed,3,2026-11-22T17:16:10.1973894Z,0.000,2.44,0,100,100,True,False,False

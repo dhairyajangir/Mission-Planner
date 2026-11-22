@@ -1,0 +1,37 @@
+runtime	x64	v4.0.30319	4.0.30319.42000	1.3.9384.38250	MissionPlanner.Controls
+sample	original	ADSB_TYPE	label1	Description: Type of ADS-B hardware for ADSB-in and ADSB-out configuration and operation. If any type is selected then MAVLink based ADSB-in messages will  always be enabled 	237	118	801	43	DejaVu Sans	8.25	Regular	13	45	FFFFFFFF	FF262728	True	True	True	0
+sample	original	ADSB_TYPE	myLabel1	ADSB Type (ADSB_TYPE)	238	102	800	16	DejaVu Sans	9.75	Bold	16	20	FFFFFFFF	FF262728	True	True	True	0
+sample	original	AVD_ENABLE	label1	Description: Enable Avoidance using ADSB 	237	207	801	43	DejaVu Sans	8.25	Regular	13	17	FFFFFFFF	FF262728	True	True	True	0
+sample	original	AVD_ENABLE	myLabel1	Enable Avoidance using ADSB (AVD_ENABLE)	238	191	800	16	DejaVu Sans	9.75	Bold	16	20	FFFFFFFF	FF262728	True	True	True	0
+sample	repaint	ADSB_TYPE	label1	Description: Type of ADS-B hardware for ADSB-in and ADSB-out configuration and operation. If any type is selected then MAVLink based ADSB-in messages will  always be enabled 	237	118	801	43	DejaVu Sans	8.25	Regular	13	45	FFFFFFFF	FF262728	True	True	True	0
+sample	repaint	ADSB_TYPE	myLabel1	ADSB Type (ADSB_TYPE)	238	102	800	16	DejaVu Sans	9.75	Bold	16	20	FFFFFFFF	FF262728	True	True	True	0
+sample	repaint	AVD_ENABLE	label1	Description: Enable Avoidance using ADSB 	237	207	801	43	DejaVu Sans	8.25	Regular	13	17	FFFFFFFF	FF262728	True	True	True	0
+sample	repaint	AVD_ENABLE	myLabel1	Enable Avoidance using ADSB (AVD_ENABLE)	238	191	800	16	DejaVu Sans	9.75	Bold	16	20	FFFFFFFF	FF262728	True	True	True	0
+sample	h17	ADSB_TYPE	label1	Description: Type of ADS-B hardware for ADSB-in and ADSB-out configuration and operation. If any type is selected then MAVLink based ADSB-in messages will  always be enabled 	237	118	801	43	DejaVu Sans	8.25	Regular	13	45	FFFFFFFF	FF262728	True	True	True	0
+sample	h17	ADSB_TYPE	myLabel1	ADSB Type (ADSB_TYPE)	238	102	800	17	DejaVu Sans	9.75	Bold	16	20	FFFFFFFF	FF262728	True	True	True	0
+sample	h17	AVD_ENABLE	label1	Description: Enable Avoidance using ADSB 	237	207	801	43	DejaVu Sans	8.25	Regular	13	17	FFFFFFFF	FF262728	True	True	True	0
+sample	h17	AVD_ENABLE	myLabel1	Enable Avoidance using ADSB (AVD_ENABLE)	238	191	800	17	DejaVu Sans	9.75	Bold	16	20	FFFFFFFF	FF262728	True	True	True	0
+sample	h18	ADSB_TYPE	label1	Description: Type of ADS-B hardware for ADSB-in and ADSB-out configuration and operation. If any type is selected then MAVLink based ADSB-in messages will  always be enabled 	237	118	801	43	DejaVu Sans	8.25	Regular	13	45	FFFFFFFF	FF262728	True	True	True	0
+sample	h18	ADSB_TYPE	myLabel1	ADSB Type (ADSB_TYPE)	238	102	800	18	DejaVu Sans	9.75	Bold	16	20	FFFFFFFF	FF262728	True	True	True	0
+sample	h18	AVD_ENABLE	label1	Description: Enable Avoidance using ADSB 	237	207	801	43	DejaVu Sans	8.25	Regular	13	17	FFFFFFFF	FF262728	True	True	True	0
+sample	h18	AVD_ENABLE	myLabel1	Enable Avoidance using ADSB (AVD_ENABLE)	238	191	800	18	DejaVu Sans	9.75	Bold	16	20	FFFFFFFF	FF262728	True	True	True	0
+sample	h20	ADSB_TYPE	label1	Description: Type of ADS-B hardware for ADSB-in and ADSB-out configuration and operation. If any type is selected then MAVLink based ADSB-in messages will  always be enabled 	237	118	801	43	DejaVu Sans	8.25	Regular	13	45	FFFFFFFF	FF262728	True	True	True	0
+sample	h20	ADSB_TYPE	myLabel1	ADSB Type (ADSB_TYPE)	238	102	800	20	DejaVu Sans	9.75	Bold	16	20	FFFFFFFF	FF262728	True	True	True	0
+sample	h20	AVD_ENABLE	label1	Description: Enable Avoidance using ADSB 	237	207	801	43	DejaVu Sans	8.25	Regular	13	17	FFFFFFFF	FF262728	True	True	True	0
+sample	h20	AVD_ENABLE	myLabel1	Enable Avoidance using ADSB (AVD_ENABLE)	238	191	800	20	DejaVu Sans	9.75	Bold	16	20	FFFFFFFF	FF262728	True	True	True	0
+sample	h24	ADSB_TYPE	label1	Description: Type of ADS-B hardware for ADSB-in and ADSB-out configuration and operation. If any type is selected then MAVLink based ADSB-in messages will  always be enabled 	237	118	801	43	DejaVu Sans	8.25	Regular	13	45	FFFFFFFF	FF262728	True	True	True	0
+sample	h24	ADSB_TYPE	myLabel1	ADSB Type (ADSB_TYPE)	238	102	800	24	DejaVu Sans	9.75	Bold	16	20	FFFFFFFF	FF262728	True	True	True	0
+sample	h24	AVD_ENABLE	label1	Description: Enable Avoidance using ADSB 	237	207	801	43	DejaVu Sans	8.25	Regular	13	17	FFFFFFFF	FF262728	True	True	True	0
+sample	h24	AVD_ENABLE	myLabel1	Enable Avoidance using ADSB (AVD_ENABLE)	238	191	800	24	DejaVu Sans	9.75	Bold	16	20	FFFFFFFF	FF262728	True	True	True	0
+sample	restore	ADSB_TYPE	label1	Description: Type of ADS-B hardware for ADSB-in and ADSB-out configuration and operation. If any type is selected then MAVLink based ADSB-in messages will  always be enabled 	237	118	801	43	DejaVu Sans	8.25	Regular	13	45	FFFFFFFF	FF262728	True	True	True	0
+sample	restore	ADSB_TYPE	myLabel1	ADSB Type (ADSB_TYPE)	238	102	800	16	DejaVu Sans	9.75	Bold	16	20	FFFFFFFF	FF262728	True	True	True	0
+sample	restore	AVD_ENABLE	label1	Description: Enable Avoidance using ADSB 	237	207	801	43	DejaVu Sans	8.25	Regular	13	17	FFFFFFFF	FF262728	True	True	True	0
+sample	restore	AVD_ENABLE	myLabel1	Enable Avoidance using ADSB (AVD_ENABLE)	238	191	800	16	DejaVu Sans	9.75	Bold	16	20	FFFFFFFF	FF262728	True	True	True	0
+sample	smaller	ADSB_TYPE	label1	Description: Type of ADS-B hardware for ADSB-in and ADSB-out configuration and operation. If any type is selected then MAVLink based ADSB-in messages will  always be enabled 	237	118	801	43	DejaVu Sans	8.25	Regular	13	45	FFFFFFFF	FF262728	True	True	True	0
+sample	smaller	ADSB_TYPE	myLabel1	ADSB Type (ADSB_TYPE)	238	102	800	16	DejaVu Sans	8.25	Bold	13	17	FFFFFFFF	FF262728	True	True	True	0
+sample	smaller	AVD_ENABLE	label1	Description: Enable Avoidance using ADSB 	237	207	801	43	DejaVu Sans	8.25	Regular	13	17	FFFFFFFF	FF262728	True	True	True	0
+sample	smaller	AVD_ENABLE	myLabel1	Enable Avoidance using ADSB (AVD_ENABLE)	238	191	800	16	DejaVu Sans	8.25	Bold	13	17	FFFFFFFF	FF262728	True	True	True	0
+sample	font-restore	ADSB_TYPE	label1	Description: Type of ADS-B hardware for ADSB-in and ADSB-out configuration and operation. If any type is selected then MAVLink based ADSB-in messages will  always be enabled 	237	118	801	43	DejaVu Sans	8.25	Regular	13	45	FFFFFFFF	FF262728	True	True	True	0
+sample	font-restore	ADSB_TYPE	myLabel1	ADSB Type (ADSB_TYPE)	238	102	800	16	DejaVu Sans	9.75	Bold	16	20	FFFFFFFF	FF262728	True	True	True	0
+sample	font-restore	AVD_ENABLE	label1	Description: Enable Avoidance using ADSB 	237	207	801	43	DejaVu Sans	8.25	Regular	13	17	FFFFFFFF	FF262728	True	True	True	0
+sample	font-restore	AVD_ENABLE	myLabel1	Enable Avoidance using ADSB (AVD_ENABLE)	238	191	800	16	DejaVu Sans	9.75	Bold	16	20	FFFFFFFF	FF262728	True	True	True	0
