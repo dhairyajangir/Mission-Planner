@@ -1,0 +1,24 @@
+
+xwininfo: Window id: 0x2003ce "Warning Manager"
+
+  Absolute upper-left X:  22
+  Absolute upper-left Y:  22
+  Relative upper-left X:  22
+  Relative upper-left Y:  22
+  Width: 872
+  Height: 238
+  Depth: 24
+  Visual: 0x21
+  Visual Class: TrueColor
+  Border width: 0
+  Class: InputOutput
+  Colormap: 0x20 (installed)
+  Bit Gravity State: NorthWestGravity
+  Window Gravity State: NorthWestGravity
+  Backing Store State: NotUseful
+  Save Under State: no
+  Map State: IsViewable
+  Override Redirect State: no
+  Corners:  +22+22  -386+22  -386-540  +22-540
+  -geometry 872x238+22+22
+

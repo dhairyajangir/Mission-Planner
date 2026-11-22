@@ -3164,6 +3164,45 @@ check('original Copter camera mount and embedded antenna tracker displays',
       not mount_views['CAM_TRIGG_TYPE_present'] and mount_views['outbound_param_set'] == 0 and
       mount_views['release_members'] == 1317,
       'The disabled mount form and embedded tracker form rendered. No external hardware was connected.')
+status_history = runpy.run_path(str(root / 'copter-status-message-sources/replay.py'))['verify']()
+check('two-Copter status histories in the release and the prototype',
+      status_history['mixed']['by_source'] == {'1:1': 19, '2:1': 16} and
+      status_history['mixed']['visible_sources'] == {'1:1': 6, '2:1': 9} and
+      status_history['system_one']['visible_sources'] == {'1:1': 15} and
+      status_history['component_control']['messages'] == 8,
+      'The release retained a history for each system. The prototype combined the sources in the display state.')
+warning_form = runpy.run_path(str(root / 'copter-warning-window-ownership/verify.py'))['verify']()
+check('release Warning Manager form ownership and blank captures',
+      warning_form['type'] == 'MissionPlanner.Warnings.WarningsManager' and
+      warning_form['named_controls'] == 9 and not warning_form['rule_edited_or_saved'],
+      'The tools button opened a separate window. All pixels within its two captured rectangles were black.')
+combo_path = root / 'copter-setup-combo-availability'
+combo_record = json.loads((combo_path / 'results.json').read_text())
+combo_rows = combo_record['runtime']['rows']
+check('release Airspeed pin selector availability and rebinding',
+      [(r['case'], r['enabled'], r['key'], r['write_events']) for r in combo_rows] ==
+      [('fresh_present', 'True', '15', '0'), ('fresh_absent', 'False', '0', '0'), ('rebound_absent', 'True', '0', '0')] and
+      all(hashlib.sha256((combo_path / name).read_bytes()).hexdigest() == digest
+          for name, digest in combo_record['image_sha256'].items()),
+      'Fresh and rebound controls had the same fallback label and different enabled states after a missing binding.')
+field_units = runpy.run_path(str(root / 'copter-log-field-units/replay.py'))['verify']()
+check('released Log Browser GPS field units with and without the Copter mapping',
+      field_units['original']['GMS']['count'] == 391 and field_units['original']['GMS']['multiplier'] == 0 and
+      field_units['without_gps_fmtu']['GMS']['multiplier'] == 1 and
+      all(field_units['original'][name]['y_f64le_sha256'] == field_units['without_gps_fmtu'][name]['y_f64le_sha256']
+          for name in ('GMS', 'Alt')),
+      'Removing only the GPS mapping changed the lookup results while both plotted series remained identical.')
+gps_log_meta = runpy.run_path(str(root / 'copter-firmware-gps-log-metadata/verify.py'))['verify']()
+check('Copter GPS log schema and writer metadata in two independent runs',
+      sorted(entry['GPS_count'] for entry in gps_log_meta['runs'].values()) == [182, 391] and
+      sorted(entry['GPS_FMTU_offset'] for entry in gps_log_meta['runs'].values()) == [70479, 70665],
+      'The two recordings identify 72b23820 and contain the declared GPS unit and scaling mapping before the first GPS sample.')
+advanced_warnings = runpy.run_path(str(root / 'gui-original-advanced-warnings-route/verify.py'))['verify']()
+check('original Advanced setup and visible Warning Manager form',
+      advanced_warnings['release_files'] == 1317 and advanced_warnings['advanced_pane_colors'] == 1483 and
+      all(item['color_counts'] == {'screen': 345, 'framebuffer': 345, 'client': 345}
+          for item in advanced_warnings['manager'].values()),
+      'Both routes are documented. The Advanced route painted the empty rules grid in the original release.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

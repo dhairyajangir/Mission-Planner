@@ -1524,6 +1524,36 @@
       "name": "original Copter camera mount and embedded antenna tracker displays",
       "passed": true,
       "detail": "The disabled mount form and embedded tracker form rendered. No external hardware was connected."
+    },
+    {
+      "name": "two-Copter status histories in the release and the prototype",
+      "passed": true,
+      "detail": "The release retained a history for each system. The prototype combined the sources in the display state."
+    },
+    {
+      "name": "release Warning Manager form ownership and blank captures",
+      "passed": true,
+      "detail": "The tools button opened a separate window. All pixels within its two captured rectangles were black."
+    },
+    {
+      "name": "release Airspeed pin selector availability and rebinding",
+      "passed": true,
+      "detail": "Fresh and rebound controls had the same fallback label and different enabled states after a missing binding."
+    },
+    {
+      "name": "released Log Browser GPS field units with and without the Copter mapping",
+      "passed": true,
+      "detail": "Removing only the GPS mapping changed the lookup results while both plotted series remained identical."
+    },
+    {
+      "name": "Copter GPS log schema and writer metadata in two independent runs",
+      "passed": true,
+      "detail": "The two recordings identify 72b23820 and contain the declared GPS unit and scaling mapping before the first GPS sample."
+    },
+    {
+      "name": "original Advanced setup and visible Warning Manager form",
+      "passed": true,
+      "detail": "Both routes are documented. The Advanced route painted the empty rules grid in the original release."
     }
   ],
   "passed": true

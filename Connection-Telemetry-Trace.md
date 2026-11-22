@@ -52,6 +52,10 @@ One UI selection path is `GCSViews/FlightData.cs:6028`: on map mouse-up, a marke
 
 The matching source's `MAVList.Clear()` clears `masterlist` but not `hiddenlist`; the `logplaybackfile` setter calls `Clear()` (`MAVLinkInterface.cs:400`). In-memory runs confirmed that the hidden 2:100 entry remained detectable after `Clear()` and after setting `logplaybackfile` to null (`selection-events-clear.log` and `selection-events-playback.log`). No log file was loaded and the test does not establish whether the retained state causes a fault.
 
+## Status histories on the two-Copter relay
+
+The release parser kept all 19 system-1 and 16 system-2 status texts in separate vehicle histories. With the same interleaved frames, nine of the last 15 texts in the prototype web snapshot came from system 2 while system 1 was selected. Replaying system 1 alone preserved its original Mission Planner history. [Comparison and reproducible fixtures](copter-status-message-sources/README.md)
+
 # TCP transport close and explicit reconnect
 
 In one localhost test against the distributed `MissionPlanner.Comms.dll`, a scripted peer sent `FIRST`, received marker `X`, then shut down its sending half of the TCP connection. `TcpSerial.IsOpen` was still `True` before the next read; that read returned zero bytes, and `IsOpen` was still `True` immediately afterward. Calling `Close()` made `IsOpen` false and cleared the `Host` property. After the harness restored `Host` and explicitly called `Open()`, the same transport object received `SECOND` from the peer's second accepted connection. The separate peer event log records the first FIN and both client closes.
