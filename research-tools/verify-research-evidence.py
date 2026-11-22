@@ -3229,6 +3229,23 @@ check('original pop-out ADSB form and stale pixels after exposure',
       adsb_drawables['reference_sample_pixels'] == 282480 and adsb_drawables['decoded_packets'] == 7261 and
       adsb_drawables['disarmed_heartbeats'] == 89 and adsb_drawables['gcs_param_sets'] == 0,
       'A separately owned page window retained the covered image after exposure. Operator-visible page contents remain unverified.')
+adsb_runtime = runpy.run_path(str(root / 'gui-original-copter-adsb-runtime-trace/verify.py'))['verify']()
+check('ADSB page-switch return and subsequent paint observations',
+      adsb_runtime['mandatory_menu_paint_count'] == 21 and adsb_runtime['menu_paint_count_after_adsb_open'] == 0 and
+      adsb_runtime['pane_colors'] == {'mandatory': 198, 'adsb': 1, 'after': 1} and
+      adsb_runtime['release_files'] == 1317 and adsb_runtime['param_writes'] == 0,
+      'The normal page switch returned. Its traced menu-button paints stopped and the page contents remained unverified.')
+copter_health = runpy.run_path(str(root / 'copter-vehicle-health-reporting/verify.py'))['verify']()
+check('Copter estimator quality under recorded GPS loss and recovery',
+      copter_health['bad_fix_samples_per_core'] == {'nominal': 0, 'brief': 30, 'extended': 252} and
+      copter_health['nonzero_internal_fault_samples'] == 0,
+      'Both cores recorded bad-fix status during each controlled outage. In the extended run the status cleared after disarm.')
+mode_feedback = runpy.run_path(str(root / 'copter-flightmode-save-lost-link/replay.py'))['verify']()
+check('Copter Save Modes feedback after a closed-link save',
+      mode_feedback['changed']['button_after'] == mode_feedback['unchanged']['button_after'] == 'Complete' and
+      mode_feedback['changed']['writes'] == 0 and mode_feedback['changed']['timeout'] and
+      not mode_feedback['unchanged']['timeout'],
+      'Only the changed-slot case requested an error dialog. The completed caption alone did not establish a write.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

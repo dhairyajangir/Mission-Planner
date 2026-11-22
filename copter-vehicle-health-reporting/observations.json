@@ -1,0 +1,338 @@
+{
+  "brief": {
+    "archive": "archive-copter-gps-short-loss",
+    "arm_state_changes": [
+      [
+        42419692,
+        1
+      ],
+      [
+        64569162,
+        0
+      ]
+    ],
+    "bin_sha256": "58fc70a13b92707ff08ccd102fc53467f332d662f16dd7f88473b17b97275c85",
+    "client_ekf_status_report_counts": {
+      "0": 1,
+      "1024": 8,
+      "167": 143,
+      "831": 94
+    },
+    "client_json_sha256": "432225014551de3a5f754ce72ed4fab0c962cfbe74474b2175d4d9639bfa827e",
+    "firmware": "ArduCopter V4.8.0-dev (72b23820)",
+    "gps_enable_changes": [
+      [
+        26521887,
+        1
+      ],
+      [
+        48414793,
+        0
+      ],
+      [
+        51421923,
+        1
+      ]
+    ],
+    "gps_fix_satellite_changes": [
+      [
+        26609352,
+        [
+          6,
+          10
+        ]
+      ],
+      [
+        48809635,
+        [
+          1,
+          3
+        ]
+      ],
+      [
+        51809268,
+        [
+          6,
+          10
+        ]
+      ]
+    ],
+    "gps_status_counts": {
+      "1": 15,
+      "6": 178
+    },
+    "mode_reason_changes": [
+      [
+        26521887,
+        [
+          4,
+          2
+        ]
+      ],
+      [
+        52041675,
+        [
+          9,
+          2
+        ]
+      ]
+    ],
+    "xkf4_fs_counts_by_core": {
+      "0": {
+        "0": 385
+      },
+      "1": {
+        "0": 385
+      }
+    },
+    "xkf4_gps_changes_by_core": {
+      "0": [
+        [
+          26549376,
+          0
+        ],
+        [
+          48849619,
+          512
+        ],
+        [
+          51849252,
+          0
+        ]
+      ],
+      "1": [
+        [
+          26549376,
+          0
+        ],
+        [
+          48849619,
+          512
+        ],
+        [
+          51849252,
+          0
+        ]
+      ]
+    },
+    "xkf4_gps_counts_by_core": {
+      "0": {
+        "0": 355,
+        "512": 30
+      },
+      "1": {
+        "0": 355,
+        "512": 30
+      }
+    }
+  },
+  "extended": {
+    "archive": "archive-copter-gps-loss",
+    "arm_state_changes": [
+      [
+        42397201,
+        1
+      ],
+      [
+        73094084,
+        0
+      ]
+    ],
+    "bin_sha256": "94ac496fc55b635c76066af29a3c94a748f2a401a96c3aa4830dc87f4c405536",
+    "client_ekf_status_report_counts": {
+      "0": 2,
+      "1024": 8,
+      "167": 184,
+      "37": 32,
+      "831": 64
+    },
+    "client_json_sha256": "6e80c8c184f1c1d8a72879e0868b24df1234f791d150eafce4c69fc1dd75d9d8",
+    "firmware": "ArduCopter V4.8.0-dev (72b23820)",
+    "gps_enable_changes": [
+      [
+        26521887,
+        1
+      ],
+      [
+        48394801,
+        0
+      ],
+      [
+        73649695,
+        1
+      ]
+    ],
+    "gps_fix_satellite_changes": [
+      [
+        26609352,
+        [
+          6,
+          10
+        ]
+      ],
+      [
+        48809635,
+        [
+          1,
+          3
+        ]
+      ],
+      [
+        74009551,
+        [
+          6,
+          10
+        ]
+      ]
+    ],
+    "gps_status_counts": {
+      "1": 126,
+      "6": 121
+    },
+    "mode_reason_changes": [
+      [
+        26521887,
+        [
+          4,
+          2
+        ]
+      ],
+      [
+        56549038,
+        [
+          9,
+          6
+        ]
+      ]
+    ],
+    "xkf4_fs_counts_by_core": {
+      "0": {
+        "0": 495
+      },
+      "1": {
+        "0": 495
+      }
+    },
+    "xkf4_gps_changes_by_core": {
+      "0": [
+        [
+          26549376,
+          0
+        ],
+        [
+          48849619,
+          512
+        ],
+        [
+          74049535,
+          0
+        ]
+      ],
+      "1": [
+        [
+          26549376,
+          0
+        ],
+        [
+          48849619,
+          512
+        ],
+        [
+          74049535,
+          0
+        ]
+      ]
+    },
+    "xkf4_gps_counts_by_core": {
+      "0": {
+        "0": 243,
+        "512": 252
+      },
+      "1": {
+        "0": 243,
+        "512": 252
+      }
+    }
+  },
+  "nominal": {
+    "archive": "archive-copter-flight-3",
+    "arm_state_changes": [
+      [
+        43041943,
+        1
+      ],
+      [
+        63262185,
+        0
+      ]
+    ],
+    "bin_sha256": "90eab719cd208bb936b498a3e87db3c83f9b5ed96a1d583c74383cc70289e181",
+    "client_ekf_status_report_counts": {},
+    "client_json_sha256": "5841a0e8a433e5a574e02aaaa1a82c0577998a581bc38ce43eee0d08331b599c",
+    "firmware": "ArduCopter V4.8.0-dev (72b23820)",
+    "gps_enable_changes": [
+      [
+        27534815,
+        1
+      ]
+    ],
+    "gps_fix_satellite_changes": [
+      [
+        27609785,
+        [
+          6,
+          10
+        ]
+      ]
+    ],
+    "gps_status_counts": {
+      "6": 182
+    },
+    "mode_reason_changes": [
+      [
+        27534815,
+        [
+          4,
+          2
+        ]
+      ],
+      [
+        49069531,
+        [
+          9,
+          2
+        ]
+      ]
+    ],
+    "xkf4_fs_counts_by_core": {
+      "0": {
+        "0": 365
+      },
+      "1": {
+        "0": 365
+      }
+    },
+    "xkf4_gps_changes_by_core": {
+      "0": [
+        [
+          27549809,
+          0
+        ]
+      ],
+      "1": [
+        [
+          27549809,
+          0
+        ]
+      ]
+    },
+    "xkf4_gps_counts_by_core": {
+      "0": {
+        "0": 365
+      },
+      "1": {
+        "0": 365
+      }
+    }
+  }
+}

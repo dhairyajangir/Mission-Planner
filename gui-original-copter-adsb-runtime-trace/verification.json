@@ -1,0 +1,67 @@
+{
+  "release_files": 1317,
+  "ui_thread": "0x79d532dc0bc0",
+  "transition": [
+    [
+      "ENTER",
+      "MissionPlanner.Controls.BackstageView.BackstageView:ActivatePage",
+      "10.89022",
+      2414
+    ],
+    [
+      "ENTER",
+      "MissionPlanner.GCSViews.ConfigurationView.ConfigADSB:Activate",
+      "11.23703",
+      2434
+    ],
+    [
+      "ENTER",
+      "MissionPlanner.GCSViews.ConfigurationView.ConfigADSB:BindParamList",
+      "11.23914",
+      2436
+    ],
+    [
+      "LEAVE",
+      "MissionPlanner.GCSViews.ConfigurationView.ConfigADSB:BindParamList",
+      "21.56497",
+      2565
+    ],
+    [
+      "LEAVE",
+      "MissionPlanner.GCSViews.ConfigurationView.ConfigADSB:Activate",
+      "21.56514",
+      2567
+    ],
+    [
+      "ENTER",
+      "MissionPlanner.Controls.BackstageView.BackstageViewButton:set_IsSelected",
+      "21.56522",
+      2568
+    ],
+    [
+      "LEAVE",
+      "MissionPlanner.Controls.BackstageView.BackstageViewButton:set_IsSelected",
+      "21.56529",
+      2569
+    ],
+    [
+      "LEAVE",
+      "MissionPlanner.Controls.BackstageView.BackstageView:ActivatePage",
+      "21.56757",
+      2570
+    ]
+  ],
+  "mandatory_menu_paint_count": 21,
+  "menu_paint_count_after_adsb_open": 0,
+  "unknown_ui_stack_frames": 22,
+  "pane_colors": {
+    "mandatory": 198,
+    "adsb": 1,
+    "after": 1
+  },
+  "disarmed_heartbeats": 71,
+  "decoded_records": 6060,
+  "param_writes": 0,
+  "adsb_vehicle": 0,
+  "release_log_sha256": "2432196d9be52b024cdd06bfa825666c1045d8ff517a7f301640152f739327f4"
+}

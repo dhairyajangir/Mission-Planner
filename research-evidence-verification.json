@@ -1579,6 +1579,21 @@
       "name": "original pop-out ADSB form and stale pixels after exposure",
       "passed": true,
       "detail": "A separately owned page window retained the covered image after exposure. Operator-visible page contents remain unverified."
+    },
+    {
+      "name": "ADSB page-switch return and subsequent paint observations",
+      "passed": true,
+      "detail": "The normal page switch returned. Its traced menu-button paints stopped and the page contents remained unverified."
+    },
+    {
+      "name": "Copter estimator quality under recorded GPS loss and recovery",
+      "passed": true,
+      "detail": "Both cores recorded bad-fix status during each controlled outage. In the extended run the status cleared after disarm."
+    },
+    {
+      "name": "Copter Save Modes feedback after a closed-link save",
+      "passed": true,
+      "detail": "Only the changed-slot case requested an error dialog. The completed caption alone did not establish a write."
     }
   ],
   "passed": true
