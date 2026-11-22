@@ -21,3 +21,7 @@ The binary replay also checks five visible current/default pairs, including BATT
 The first guest received vehicle messages but stayed on the connecting dialog. Two CONFIG clicks and a click on Cancel left that dialog visible. The observed window did not reach a parameter page. The second guest used a fresh extraction and simulator with the same launcher. These observations do not establish why the first connection stalled. [First session screen](gui-original-copter-sensors/sensors-f0A9eZw6/cancel-connection.png) · [Window tree](gui-original-copter-sensors/sensors-f0A9eZw6/windows-cancel-connection.txt)
 
 The two guests used the existing [isolated launcher](research-tools/observe-original-copter-sensors.sh) with `--copter`. The [review helper](gui-original-copter-sensors/review.py) collected each screen and window tree. Replay the retained evidence with `python -B research-tools/verify-copter-parameter-views.py`. Native Windows and aircraft hardware require separate observations.
+
+## Writing and reopening one raw parameter
+
+In a later disarmed simulator session, the raw grid changed `NTF_LED_BRIGHT` from 3 to 2. The grid showed 2 after leaving and reopening the page. A second client read 2 twice. The same GUI restored the initial value, which the second client read as 3 twice. The recording contains two parameter writes with matching echoes. The draft and confirmation screenshots precede the first write. [Raw-grid edit and independent readback](gui-original-copter-led-readback/README.md)

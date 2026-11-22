@@ -1554,6 +1554,11 @@
       "name": "original Advanced setup and visible Warning Manager form",
       "passed": true,
       "detail": "Both routes are documented. The Advanced route painted the empty rules grid in the original release."
+    },
+    {
+      "name": "original raw parameter grid edit with independent Copter readback",
+      "passed": true,
+      "detail": "The raw grid saved a benign LED setting, then reopened at the value independently read from the simulator. Both writes were echoed."
     }
   ],
   "passed": true

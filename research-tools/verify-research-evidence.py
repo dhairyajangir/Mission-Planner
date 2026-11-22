@@ -3203,6 +3203,12 @@ check('original Advanced setup and visible Warning Manager form',
       all(item['color_counts'] == {'screen': 345, 'framebuffer': 345, 'client': 345}
           for item in advanced_warnings['manager'].values()),
       'Both routes are documented. The Advanced route painted the empty rules grid in the original release.')
+led_readback = runpy.run_path(str(root / 'gui-original-copter-led-readback/verify.py'))['verify']()
+check('original raw parameter grid edit with independent Copter readback',
+      led_readback['initial_reads'] == [3.0, 3.0] and led_readback['param_set_values'] == [2.0, 3.0] and
+      led_readback['echo_values'] == [2.0, 3.0] and led_readback['reopened_reads'] == [2.0, 2.0] and
+      led_readback['armed_heartbeats'] == 0 and led_readback['release_files'] == 1317,
+      'The raw grid saved a benign LED setting, then reopened at the value independently read from the simulator. Both writes were echoed.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:
