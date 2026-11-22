@@ -1,0 +1,13 @@
+proxy 127.0.0.1:55189 (all HTTP/HTTPS forced through it; external hosts refused)
+POI LoadFile(poi-good.txt) ok, added 2
+  loading flag after = False
+POI LoadFile(poi-short-lines.txt) ok, added 1
+  loading flag after = False
+POI LoadFile(poi-bad-number.txt) EXCEPTION System.FormatException: Input string was not in a correct format., added 1
+  loading flag after = True
+POIs: -35.3632,149.1652,0,home pad|-35.3632,149.1652,0, ; -35.37,149.17,0,field edge|-35.37,149.17,0, ; -35.1,149.1,0,kept|-35.1,149.1,0, ; -35.2,149.2,0,first ok|-35.2,149.2,0,
+POI SaveFile -> -35.3632	149.1652	home pad\n-35.37	149.17	field edge\n-35.1	149.1	kept\n-35.2	149.2	first ok\n
+XmlColor(ARGB 128,10,20,30) serialised: <XmlColor xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Web="#0A141E" Alpha="128" />
+XmlColor Web='Red' -> Color [Red]
+XmlColor Web='#0A141E' -> Color [A=255, R=10, G=20, B=30]
+XmlColor Web='not-a-colour' -> Color [Black]

@@ -1,0 +1,8 @@
+..........................................................               [100%]
+============================== warnings summary ===============================
+test\test_node.py:25
+  C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\DroneCAN\pydronecan\test\test_node.py:25: PytestCollectionWarning: cannot collect test class 'TestException' because it has a __init__ constructor (from: test/test_node.py)
+    class TestException(RuntimeError):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+58 passed, 1 warning in 47.38s

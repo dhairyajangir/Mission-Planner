@@ -1,0 +1,5 @@
+proxy 127.0.0.1:53000 (all HTTP/HTTPS forced through it; external hosts refused)
+GetRunningDirectory=C:\Users\think\AppData\Local\Temp\mp-lift\
+GetUserDataDirectory=C:\Users\think\OneDrive\Documents\ChatGPT\The Drone Project\mission-planner-runtime\isolated-data\
+GetDataDirectory=C:\Users\think\OneDrive\Documents\ChatGPT\The Drone Project\mission-planner-runtime\isolated-data\
+MissionPlanner.exe version=1.3.9384.38250

@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<options>
+  <Firmware>
+    <name>ArduCopter Quad (fixture)</name>
+    <desc>fixture copter</desc>
+    <urlfmuv3>{BASE}/fw/copter/fmuv3/arducopter.apj</urlfmuv3>
+    <k_format_version>1</k_format_version>
+  </Firmware>
+  <Firmware>
+    <name>ArduPlane (fixture, no APMVERSION line)</name>
+    <desc>fixture plane</desc>
+    <urlfmuv3>{BASE}/fw/plane/fmuv3/missing.apj</urlfmuv3>
+    <urlpx4v2>{BASE}/fw/plane/px4v2/arduplane.px4</urlpx4v2>
+    <k_format_version>1</k_format_version>
+  </Firmware>
+  <Firmware>
+    <name>Rover (fixture, no urls)</name>
+    <desc>fixture rover</desc>
+    <k_format_version>1</k_format_version>
+  </Firmware>
+</options>

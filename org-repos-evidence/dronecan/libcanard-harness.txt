@@ -1,0 +1,15 @@
+libcanard harness; error codes: BAD_CRC=-17 WRONG_TOGGLE=-14 MISSED_START=-13 SHORT_FRAME=-16 UNEXPECTED_TID=-15 NOT_WANTED=-12 INCOMPATIBLE=-10
+single_frame_ok                    frames= 1 rc=[0] callbacks=1 payload_len=5 payload_match=1
+multi_frame_ok                     frames= 6 rc=[0,0,0,0,0,0] callbacks=1 payload_len=40 payload_match=1
+multi_payload_bitflip              frames= 6 rc=[0,0,0,0,0,-17] callbacks=0 payload_len=0 payload_match=0
+multi_crc_byte_flip                frames= 6 rc=[0,0,0,0,0,-17] callbacks=0 payload_len=0 payload_match=0
+multi_drop_middle                  frames= 5 rc=[0,0,-14,0,-17] callbacks=0 payload_len=0 payload_match=0
+multi_duplicate_middle             frames= 7 rc=[0,0,0,-14,0,0,0] callbacks=1 payload_len=40 payload_match=1
+multi_missing_start                frames= 5 rc=[-13,-13,-13,-13,-13] callbacks=0 payload_len=0 payload_match=0
+multi_tail_toggle_flip             frames= 6 rc=[0,0,0,0,0,-14] callbacks=0 payload_len=0 payload_match=0
+zero_length_frame                  frames= 1 rc=[-10] callbacks=0 payload_len=0 payload_match=0
+multi_wrong_signature              frames= 6 rc=[0,0,0,0,0,-17] callbacks=0 payload_len=0 payload_match=0
+single_wrong_signature             frames= 1 rc=[0] callbacks=1 payload_len=5 payload_match=1
+non_extended_id                    frames= 1 rc=[-10] callbacks=0 payload_len=0 payload_match=0
+unwanted_data_type                 frames= 1 rc=[-12] callbacks=0 payload_len=0 payload_match=0
+multi_replayed_twice               frames=12 rc=[0,0,0,0,0,0,-15,-14,-15,-14,-15,-14] callbacks=1 payload_len=40 payload_match=1

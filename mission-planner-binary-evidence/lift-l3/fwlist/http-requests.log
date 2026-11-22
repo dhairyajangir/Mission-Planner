@@ -1,0 +1,8 @@
+21:59:47.908 GET /firmware2.xml -> SERVED fixture 720 bytes
+21:59:48.260 HEAD /fw/copter/fmuv3/arducopter.apj -> SERVED fixture 2 bytes
+21:59:48.285 HEAD /fw/plane/fmuv3/missing.apj -> 404 no fixture
+21:59:48.312 GET /fw/copter/fmuv3/git-version.txt -> SERVED fixture 53 bytes
+21:59:48.317 GET /fw/plane/px4v2/git-version.txt -> SERVED fixture 36 bytes
+21:59:48.518 GET /firmware2-malformed.xml -> SERVED fixture 83 bytes
+21:59:48.838 GET /nothere.xml -> 404 no fixture
+21:59:49.171 CONNECT firmware.ardupilot.org:443 -> REFUSED (external TLS tunnel)

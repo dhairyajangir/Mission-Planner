@@ -1,0 +1,12 @@
+proxy 127.0.0.1:59667 (all HTTP/HTTPS forced through it; external hosts refused)
+ConfigTerminal constructed
+plain line -> TXT_terminal.Text='ArduPilot NSH> help\n*NOTE* Please click connect above\nCLI Works only on first connect of power, log download only over USB\nNewer versions only support log download via mavlink, please see the flightdata > dataflahs logs\n'
+second line -> TXT_terminal.Text='ArduPilot NSH> help\nver 4.5.7\n*NOTE* Please click connect above\nCLI Works only on first connect of power, log download only over USB\nNewer versions only support log download via mavlink, please see the flightdata > dataflahs logs\n'
+FAULT injection: control bytes, NUL, 0xFF, ESC[K
+binary noise -> TXT_terminal.Text='ArduPilot NSH> help\nver 4.5.7\nAB\n*NOTE* Please click connect above\nCLI Works only on first connect of power, log download only over USB\nNewer versions only support log download via mavlink, please see the flightdata > dataflahs logs\n'
+backspace -> TXT_terminal.Text='ArduPilot NSH> help\nver 4.5.7\nAB\nabcdef\n*NOTE* Please click connect above\nCLI Works only on first connect of power, log download only over USB\nNewer versions only support log download via mavlink, please see the flightdata > dataflahs logs\n'
+line longer than the 256-byte read buffer -> TXT_terminal.Text='ArduPilot NSH> help\nver 4.5.7\nAB\nabcdef\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n*NOTE* Please click connect above\nCLI Works only on first connect of power, log download only over USB\nNewer versions only support log download via mavlink, please see the flightdata > dataflahs logs\n'
+System.IO.IOException: injected read failure
+   at MpLiftProbe.MemSerial.ReadByte()
+   at MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal.comPort_DataReceived(Object sender, Object e)
+FAULT ReadByte throws IOException (threadrun=true) -> tail '> dataflahs logs\nError reading com port\n'

@@ -1,0 +1,771 @@
+sssss.sssssssssssssssssssssssFsssFFFFssssssssssssssssssssssssss......... [ 12%]
+.......................F.......Fssssssssss.............................. [ 24%]
+.....ssssssssssss.....................ssssssssssssssssss.ssss.ss...s..ss [ 37%]
+ssss.................................................................... [ 49%]
+......................................................s.............s... [ 61%]
+.sssssssssssssssssssssssssssssssssssssssss..ss.s..s...ss....FFs......... [ 74%]
+............................................FFFsssssssssssssssssssssssss [ 86%]
+sssssssssssssssssssssssssssssssssssssssss.................F.F..F....F.....FF...                                                            [100%]
+=================================== ERRORS ====================================
+______________ ERROR collecting tests/test_camera_definition.py _______________
+ImportError while importing test module 'C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\MAVProxy-src\tests\test_camera_definition.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_camera_definition.py:20: in <module>
+    from MAVProxy.modules.mavproxy_camera.definition import (CameraDefinition, Parameter, decode_value, TYPES, equal_value,
+MAVProxy\modules\mavproxy_camera\__init__.py:14: in <module>
+    from MAVProxy.modules.lib import camera_projection
+MAVProxy\modules\lib\camera_projection.py:15: in <module>
+    import cv2
+E   ModuleNotFoundError: No module named 'cv2'
+______________ ERROR collecting tests/test_camera_projection.py _______________
+ImportError while importing test module 'C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\MAVProxy-src\tests\test_camera_projection.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_camera_projection.py:15: in <module>
+    from MAVProxy.modules.lib import camera_projection  # noqa: E402
+MAVProxy\modules\lib\camera_projection.py:15: in <module>
+    import cv2
+E   ModuleNotFoundError: No module named 'cv2'
+____________ ERROR collecting tests/test_camera_settings_dialog.py ____________
+ImportError while importing test module 'C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\MAVProxy-src\tests\test_camera_settings_dialog.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_camera_settings_dialog.py:7: in <module>
+    from MAVProxy.modules.mavproxy_camera.settings_dialog import CameraSettingsDialog, _DialogChannel
+MAVProxy\modules\mavproxy_camera\__init__.py:14: in <module>
+    from MAVProxy.modules.lib import camera_projection
+MAVProxy\modules\lib\camera_projection.py:15: in <module>
+    import cv2
+E   ModuleNotFoundError: No module named 'cv2'
+___________ ERROR collecting tests/test_console_component_names.py ____________
+ImportError while importing test module 'C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\MAVProxy-src\tests\test_console_component_names.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_console_component_names.py:8: in <module>
+    from MAVProxy.modules.mavproxy_console import ConsoleModule
+MAVProxy\modules\mavproxy_console.py:10: in <module>
+    from MAVProxy.modules.lib import wxconsole
+MAVProxy\modules\lib\wxconsole.py:11: in <module>
+    from MAVProxy.modules.lib import win_layout
+MAVProxy\modules\lib\win_layout.py:3: in <module>
+    import os, wx, pickle
+E   ModuleNotFoundError: No module named 'wx'
+__________________ ERROR collecting tests/test_editor_ftp.py __________________
+ImportError while importing test module 'C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\MAVProxy-src\tests\test_editor_ftp.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_editor_ftp.py:18: in <module>
+    from MAVProxy.modules.mavproxy_misseditor import mission_editor, me_event  # noqa: E402
+MAVProxy\modules\mavproxy_misseditor\mission_editor.py:10: in <module>
+    from MAVProxy.modules.lib import win_layout
+MAVProxy\modules\lib\win_layout.py:3: in <module>
+    import os, wx, pickle
+E   ModuleNotFoundError: No module named 'wx'
+__________________ ERROR collecting tests/test_map_follow.py __________________
+ImportError while importing test module 'C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\MAVProxy-src\tests\test_map_follow.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_map_follow.py:14: in <module>
+    from MAVProxy.modules.mavproxy_map import mp_slipmap_ui as ui
+MAVProxy\modules\mavproxy_map\__init__.py:20: in <module>
+    from PIL import ImageColor
+E   ModuleNotFoundError: No module named 'PIL'
+___________________ ERROR collecting tests/test_map_roi.py ____________________
+ImportError while importing test module 'C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\MAVProxy-src\tests\test_map_roi.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_map_roi.py:10: in <module>
+    from MAVProxy.modules.mavproxy_map import MapModule
+MAVProxy\modules\mavproxy_map\__init__.py:20: in <module>
+    from PIL import ImageColor
+E   ModuleNotFoundError: No module named 'PIL'
+_______________ ERROR collecting tests/test_mavproxy_camera.py ________________
+ImportError while importing test module 'C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\MAVProxy-src\tests\test_mavproxy_camera.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_mavproxy_camera.py:19: in <module>
+    from MAVProxy.modules.mavproxy_camera import CameraModule  # noqa: E402
+MAVProxy\modules\mavproxy_camera\__init__.py:14: in <module>
+    from MAVProxy.modules.lib import camera_projection
+MAVProxy\modules\lib\camera_projection.py:15: in <module>
+    import cv2
+E   ModuleNotFoundError: No module named 'cv2'
+______________ ERROR collecting tests/test_mavproxy_shutdown.py _______________
+ImportError while importing test module 'C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\MAVProxy-src\tests\test_mavproxy_shutdown.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_mavproxy_shutdown.py:25: in <module>
+    from MAVProxy import mavproxy
+MAVProxy\mavproxy.py:35: in <module>
+    from MAVProxy.modules.lib import rline
+MAVProxy\modules\lib\rline.py:19: in <module>
+    from prompt_toolkit import prompt, PromptSession
+E   ModuleNotFoundError: No module named 'prompt_toolkit'
+________________ ERROR collecting tests/test_mavproxy_siyi.py _________________
+ImportError while importing test module 'C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\MAVProxy-src\tests\test_mavproxy_siyi.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_mavproxy_siyi.py:15: in <module>
+    from MAVProxy.modules.mavproxy_SIYI import SIYIModule  # noqa: E402
+MAVProxy\modules\mavproxy_SIYI\__init__.py:12: in <module>
+    from MAVProxy.modules.lib import camera_projection
+MAVProxy\modules\lib\camera_projection.py:15: in <module>
+    import cv2
+E   ModuleNotFoundError: No module named 'cv2'
+______________ ERROR collecting tests/test_mission_editor_map.py ______________
+ImportError while importing test module 'C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\MAVProxy-src\tests\test_mission_editor_map.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_mission_editor_map.py:11: in <module>
+    from MAVProxy.modules.mavproxy_misseditor import get_mission_for_map, me_event, mission_editor
+MAVProxy\modules\mavproxy_misseditor\mission_editor.py:10: in <module>
+    from MAVProxy.modules.lib import win_layout
+MAVProxy\modules\lib\win_layout.py:3: in <module>
+    import os, wx, pickle
+E   ModuleNotFoundError: No module named 'wx'
+____________ ERROR collecting tests/test_mission_editor_startup.py ____________
+ImportError while importing test module 'C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\MAVProxy-src\tests\test_mission_editor_startup.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_mission_editor_startup.py:11: in <module>
+    from MAVProxy.modules.mavproxy_misseditor import mission_editor, me_event
+MAVProxy\modules\mavproxy_misseditor\mission_editor.py:10: in <module>
+    from MAVProxy.modules.lib import win_layout
+MAVProxy\modules\lib\win_layout.py:3: in <module>
+    import os, wx, pickle
+E   ModuleNotFoundError: No module named 'wx'
+________________ ERROR collecting tests/test_mp_image_video.py ________________
+ImportError while importing test module 'C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\MAVProxy-src\tests\test_mp_image_video.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_mp_image_video.py:6: in <module>
+    from MAVProxy.modules.lib import mp_image
+MAVProxy\modules\lib\mp_image.py:10: in <module>
+    from MAVProxy.modules.lib.wx_loader import wx
+MAVProxy\modules\lib\wx_loader.py:9: in <module>
+    import wx
+E   ModuleNotFoundError: No module named 'wx'
+_________________ ERROR collecting tests/test_raw_thermal.py __________________
+ImportError while importing test module 'C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\MAVProxy-src\tests\test_raw_thermal.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_raw_thermal.py:15: in <module>
+    from MAVProxy.modules.mavproxy_camera.thermal_stream import parse_metadata, projection_pose
+MAVProxy\modules\mavproxy_camera\__init__.py:14: in <module>
+    from MAVProxy.modules.lib import camera_projection
+MAVProxy\modules\lib\camera_projection.py:15: in <module>
+    import cv2
+E   ModuleNotFoundError: No module named 'cv2'
+____________________ ERROR collecting tests/test_rline.py _____________________
+ImportError while importing test module 'C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\MAVProxy-src\tests\test_rline.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_rline.py:14: in <module>
+    RLINE_SPEC.loader.exec_module(rline)
+MAVProxy\modules\lib\rline.py:19: in <module>
+    from prompt_toolkit import prompt, PromptSession
+E   ModuleNotFoundError: No module named 'prompt_toolkit'
+_______________ ERROR collecting tests/test_survey_coverage.py ________________
+ImportError while importing test module 'C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\MAVProxy-src\tests\test_survey_coverage.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_survey_coverage.py:8: in <module>
+    from MAVProxy.modules.mavproxy_map import mp_slipmap_util
+MAVProxy\modules\mavproxy_map\__init__.py:20: in <module>
+    from PIL import ImageColor
+E   ModuleNotFoundError: No module named 'PIL'
+______________ ERROR collecting tests/test_wxconsole_shutdown.py ______________
+ImportError while importing test module 'C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\MAVProxy-src\tests\test_wxconsole_shutdown.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_wxconsole_shutdown.py:8: in <module>
+    from MAVProxy.modules.lib import wxconsole
+MAVProxy\modules\lib\wxconsole.py:11: in <module>
+    from MAVProxy.modules.lib import win_layout
+MAVProxy\modules\lib\win_layout.py:3: in <module>
+    import os, wx, pickle
+E   ModuleNotFoundError: No module named 'wx'
+================================== FAILURES ===================================
+________________ TestToolbar.test_the_controls_tell_the_parent ________________
+
+self = <test_map3d_settings_sync.TestToolbar object at 0x000002A9FF4C0880>
+
+    def test_the_controls_tell_the_parent(self):
+>       import wx
+E       ModuleNotFoundError: No module named 'wx'
+
+tests\test_map3d_settings_sync.py:325: ModuleNotFoundError
+_____________ test_map_loads_and_labels_arc_waypoints[with-enum] ______________
+
+arc_dialect = None
+
+    def test_map_loads_and_labels_arc_waypoints(arc_dialect):
+>       from MAVProxy.modules import mavproxy_map
+
+tests\test_map_arc_compat.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    #!/usr/bin/env python3
+    '''
+    map display module
+    Andrew Tridgell
+    June 2012
+    '''
+    
+    import os
+    import math
+    import functools
+    import time
+    import datetime
+    import types
+    from MAVProxy.modules.lib import mp_util
+    from MAVProxy.modules.lib import mp_settings
+    from MAVProxy.modules.lib import mp_module
+    from MAVProxy.modules.mavproxy_misseditor import get_mission_for_map
+    from MAVProxy.modules.lib.mp_menu import *
+    from pymavlink import mavutil
+>   from PIL import ImageColor
+E   ModuleNotFoundError: No module named 'PIL'
+
+MAVProxy\modules\mavproxy_map\__init__.py:20: ModuleNotFoundError
+____________ test_map_loads_and_labels_arc_waypoints[without-enum] ____________
+
+arc_dialect = None
+
+    def test_map_loads_and_labels_arc_waypoints(arc_dialect):
+>       from MAVProxy.modules import mavproxy_map
+
+tests\test_map_arc_compat.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    #!/usr/bin/env python3
+    '''
+    map display module
+    Andrew Tridgell
+    June 2012
+    '''
+    
+    import os
+    import math
+    import functools
+    import time
+    import datetime
+    import types
+    from MAVProxy.modules.lib import mp_util
+    from MAVProxy.modules.lib import mp_settings
+    from MAVProxy.modules.lib import mp_module
+    from MAVProxy.modules.mavproxy_misseditor import get_mission_for_map
+    from MAVProxy.modules.lib.mp_menu import *
+    from pymavlink import mavutil
+>   from PIL import ImageColor
+E   ModuleNotFoundError: No module named 'PIL'
+
+MAVProxy\modules\mavproxy_map\__init__.py:20: ModuleNotFoundError
+___________ test_mission_arcs_recognizes_numeric_command[with-enum] ___________
+
+arc_dialect = None
+
+    def test_mission_arcs_recognizes_numeric_command(arc_dialect):
+>       from MAVProxy.modules.mavproxy_map import mp_slipmap_util
+
+tests\test_map_arc_compat.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    #!/usr/bin/env python3
+    '''
+    map display module
+    Andrew Tridgell
+    June 2012
+    '''
+    
+    import os
+    import math
+    import functools
+    import time
+    import datetime
+    import types
+    from MAVProxy.modules.lib import mp_util
+    from MAVProxy.modules.lib import mp_settings
+    from MAVProxy.modules.lib import mp_module
+    from MAVProxy.modules.mavproxy_misseditor import get_mission_for_map
+    from MAVProxy.modules.lib.mp_menu import *
+    from pymavlink import mavutil
+>   from PIL import ImageColor
+E   ModuleNotFoundError: No module named 'PIL'
+
+MAVProxy\modules\mavproxy_map\__init__.py:20: ModuleNotFoundError
+_________ test_mission_arcs_recognizes_numeric_command[without-enum] __________
+
+arc_dialect = None
+
+    def test_mission_arcs_recognizes_numeric_command(arc_dialect):
+>       from MAVProxy.modules.mavproxy_map import mp_slipmap_util
+
+tests\test_map_arc_compat.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    #!/usr/bin/env python3
+    '''
+    map display module
+    Andrew Tridgell
+    June 2012
+    '''
+    
+    import os
+    import math
+    import functools
+    import time
+    import datetime
+    import types
+    from MAVProxy.modules.lib import mp_util
+    from MAVProxy.modules.lib import mp_settings
+    from MAVProxy.modules.lib import mp_module
+    from MAVProxy.modules.mavproxy_misseditor import get_mission_for_map
+    from MAVProxy.modules.lib.mp_menu import *
+    from pymavlink import mavutil
+>   from PIL import ImageColor
+E   ModuleNotFoundError: No module named 'PIL'
+
+MAVProxy\modules\mavproxy_map\__init__.py:20: ModuleNotFoundError
+_____ TestConcurrentFTP.test_server_session_exhaustion_waits_and_retries ______
+
+self = <test_mavproxy_ftp.TestConcurrentFTP testMethod=test_server_session_exhaustion_waits_and_retries>
+
+    def test_server_session_exhaustion_waits_and_retries(self):
+        callbacks = []
+        self.ftp.cmd_get(['/params'], callback=callbacks.append)
+        worker = self.ftp.workers[0]
+    
+        self.ftp.mavlink_packet(reply(
+            0, mavproxy_ftp.OP_OpenFileRO,
+            opcode=mavproxy_ftp.OP_Nack,
+            payload=bytes([mavproxy_ftp.ERR_NoSessionsAvailable])))
+    
+        self.assertTrue(worker.session_waiting)
+        self.assertEqual(callbacks, [])
+        self.assertIs(self.ftp.workers[0], worker)
+    
+        self.ftp.ftp_settings.retry_time = 0
+        worker.last_op_time -= worker.retry_timeout()
+        sent_before = len(self.mpstate._master.mav.sent)
+        self.ftp.idle_task()
+>       self.assertEqual(len(self.mpstate._master.mav.sent), sent_before + 1)
+E       AssertionError: 1 != 2
+
+tests\test_mavproxy_ftp.py:352: AssertionError
+---------------------------- Captured stdout call -----------------------------
+FTP: no sessions available, waiting to retry
+______ PlaybackTests.test_restart_waits_for_decoder_before_end_detection ______
+
+self = <test_mavvidplay.PlaybackTests testMethod=test_restart_waits_for_decoder_before_end_detection>
+
+    def test_restart_waits_for_decoder_before_end_detection(self):
+>       from MAVProxy.modules.lib.mavvidplay import Player
+
+tests\test_mavvidplay.py:10: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    """Video/OSD window and synchronized terrain map for mavvidplay.py."""
+    import math
+    import queue
+    import threading
+    import time
+    
+>   import cv2
+E   ModuleNotFoundError: No module named 'cv2'
+
+MAVProxy\modules\lib\mavvidplay.py:7: ModuleNotFoundError
+____ VendorRecordingTests.test_flight_log_system_selection_clock_and_gaps _____
+
+self = <test_siyi_video.VendorRecordingTests testMethod=test_flight_log_system_selection_clock_and_gaps>
+
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.root = Path(self.temp.name)
+        self.video = self.root / 'vendor.mp4'
+        subtitles = []
+        for i in range(20):
+            text = vendor_text(i, second=50 if i < 10 else 55,
+                               latitude='S35\xb016\u203238.6\u2033' if i < 10 else 'S35\xb016\u203239.0\u2033')
+            start, end = i * 100, (i + 1) * 100
+            subtitles.append(f'{i+1}\n00:00:{start//1000:02d},{start%1000:03d} --> '
+                             f'00:00:{end//1000:02d},{end%1000:03d}\n{text}\n')
+        srt = self.root / 'vendor.srt'
+>       srt.write_text(''.join(subtitles))
+
+tests\test_siyi_video.py:83: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\pathlib.py:1155: in write_text
+    return f.write(data)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <encodings.cp1252.IncrementalEncoder object at 0x000002A9FF4BC670>
+input = '1\\r\\n00:00:00,000 --> 00:00:00,100\\r\\n2026-08-28_02-52-50 stream->FrameCnt:0\\r\\nfocal_len:4.500000mm\\r\\nmix_ratio:1.0...ongitude:E148\xb056\u203236.3\u2033\\r\\nrel_alt:651.650024\\r\\nabs_alt:651.650024\\r\\ngb_yaw:14.5, gb_pitch:-80.0, gb_roll:0.0\\r\\n\\r\\n'
+final = False
+
+    def encode(self, input, final=False):
+>       return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+E       UnicodeEncodeError: 'charmap' codec can't encode character '\u2032' in position 186: character maps to <undefined>
+
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\encodings\cp1252.py:19: UnicodeEncodeError
+__________ VendorRecordingTests.test_vendor_mp4_and_real_clock_speed __________
+
+self = <test_siyi_video.VendorRecordingTests testMethod=test_vendor_mp4_and_real_clock_speed>
+
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.root = Path(self.temp.name)
+        self.video = self.root / 'vendor.mp4'
+        subtitles = []
+        for i in range(20):
+            text = vendor_text(i, second=50 if i < 10 else 55,
+                               latitude='S35\xb016\u203238.6\u2033' if i < 10 else 'S35\xb016\u203239.0\u2033')
+            start, end = i * 100, (i + 1) * 100
+            subtitles.append(f'{i+1}\n00:00:{start//1000:02d},{start%1000:03d} --> '
+                             f'00:00:{end//1000:02d},{end%1000:03d}\n{text}\n')
+        srt = self.root / 'vendor.srt'
+>       srt.write_text(''.join(subtitles))
+
+tests\test_siyi_video.py:83: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\pathlib.py:1155: in write_text
+    return f.write(data)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <encodings.cp1252.IncrementalEncoder object at 0x000002A9FF034580>
+input = '1\\r\\n00:00:00,000 --> 00:00:00,100\\r\\n2026-08-28_02-52-50 stream->FrameCnt:0\\r\\nfocal_len:4.500000mm\\r\\nmix_ratio:1.0...ongitude:E148\xb056\u203236.3\u2033\\r\\nrel_alt:651.650024\\r\\nabs_alt:651.650024\\r\\ngb_yaw:14.5, gb_pitch:-80.0, gb_roll:0.0\\r\\n\\r\\n'
+final = False
+
+    def encode(self, input, final=False):
+>       return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+E       UnicodeEncodeError: 'charmap' codec can't encode character '\u2032' in position 186: character maps to <undefined>
+
+..\..\..\..\..\..\..\Programs\Python\Python310\lib\encodings\cp1252.py:19: UnicodeEncodeError
+____________ test_preview_coalesces_handles_map_reload_and_clears _____________
+
+    def test_preview_coalesces_handles_map_reload_and_clears():
+        preview = SurveyPreview()
+        a, b = mock.Mock(), mock.Mock()
+        preview.set_points([(0, 1), (0, 2)])
+        points = [(1, 1), (1, 2), (2, 2)]
+        event = me_event.MissionEditorEvent(me_event.MEE_SURVEY_PREVIEW, points=points)
+        preview.set_points(event.get_arg('points'))
+>       preview.draw([])
+
+tests\test_survey.py:94: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+MAVProxy\modules\mavproxy_misseditor\survey_preview.py:30: in draw
+    from MAVProxy.modules.mavproxy_map import mp_slipmap
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    #!/usr/bin/env python3
+    '''
+    map display module
+    Andrew Tridgell
+    June 2012
+    '''
+    
+    import os
+    import math
+    import functools
+    import time
+    import datetime
+    import types
+    from MAVProxy.modules.lib import mp_util
+    from MAVProxy.modules.lib import mp_settings
+    from MAVProxy.modules.lib import mp_module
+    from MAVProxy.modules.mavproxy_misseditor import get_mission_for_map
+    from MAVProxy.modules.lib.mp_menu import *
+    from pymavlink import mavutil
+>   from PIL import ImageColor
+E   ModuleNotFoundError: No module named 'PIL'
+
+MAVProxy\modules\mavproxy_map\__init__.py:20: ModuleNotFoundError
+__________________ test_preview_draws_open_route_in_rgb_blue __________________
+
+    def test_preview_draws_open_route_in_rgb_blue():
+        preview = SurveyPreview()
+        display = mock.Mock()
+        preview.set_points([(10, 10), (10, 30), (30, 30)])
+>       preview.draw([display])
+
+tests\test_survey.py:119: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+MAVProxy\modules\mavproxy_misseditor\survey_preview.py:30: in draw
+    from MAVProxy.modules.mavproxy_map import mp_slipmap
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    #!/usr/bin/env python3
+    '''
+    map display module
+    Andrew Tridgell
+    June 2012
+    '''
+    
+    import os
+    import math
+    import functools
+    import time
+    import datetime
+    import types
+    from MAVProxy.modules.lib import mp_util
+    from MAVProxy.modules.lib import mp_settings
+    from MAVProxy.modules.lib import mp_module
+    from MAVProxy.modules.mavproxy_misseditor import get_mission_for_map
+    from MAVProxy.modules.lib.mp_menu import *
+    from pymavlink import mavutil
+>   from PIL import ImageColor
+E   ModuleNotFoundError: No module named 'PIL'
+
+MAVProxy\modules\mavproxy_map\__init__.py:20: ModuleNotFoundError
+______ test_event_thread_hands_preview_to_idle_and_child_exit_cleans_up _______
+
+    def test_event_thread_hands_preview_to_idle_and_child_exit_cleans_up():
+>       from MAVProxy.modules.mavproxy_misseditor import mission_editor
+
+tests\test_survey.py:129: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+MAVProxy\modules\mavproxy_misseditor\mission_editor.py:10: in <module>
+    from MAVProxy.modules.lib import win_layout
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    #!/usr/bin/env python3
+    
+>   import os, wx, pickle
+E   ModuleNotFoundError: No module named 'wx'
+
+MAVProxy\modules\lib\win_layout.py:3: ModuleNotFoundError
+________________ TelemetryTests.test_nadir_pixel_and_footprint ________________
+
+self = <test_video_telemetry.TelemetryTests testMethod=test_nadir_pixel_and_footprint>
+
+    def test_nadir_pixel_and_footprint(self):
+        rec = record()
+        view = ViewProjection(640, 480, 60, FlatElevation(550))
+>       center = view.pixel(rec, 320, 240)
+
+tests\test_video_telemetry.py:109: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+MAVProxy\modules\lib\video_telemetry.py:407: in pixel
+    camera = self._camera(record)
+MAVProxy\modules\lib\video_telemetry.py:386: in _camera
+    from MAVProxy.modules.lib.camera_projection import CameraParams, CameraProjection
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    #!/usr/bin/env python3
+    '''
+    class to project a camera view onto the map
+    '''
+    
+    import json
+    import math
+    import time
+    
+    import numpy
+    from numpy import array, eye, zeros, uint64
+    from numpy import linalg, dot, transpose
+    from numpy import sin, cos, pi
+    from math import pi
+>   import cv2
+E   ModuleNotFoundError: No module named 'cv2'
+
+MAVProxy\modules\lib\camera_projection.py:15: ModuleNotFoundError
+_____ TelemetryTests.test_recorded_fov_tracks_frames_without_double_zoom ______
+
+self = <test_video_telemetry.TelemetryTests testMethod=test_recorded_fov_tracks_frames_without_double_zoom>
+
+    def test_recorded_fov_tracks_frames_without_double_zoom(self):
+        rec = record()
+        rec['zoom'] = 10
+        rec['hfov_deg'] = 60
+        view = ViewProjection(640, 480, None, FlatElevation(550), zoom_fov=True)
+>       first = view.pixel(rec, 600, 240)
+
+tests\test_video_telemetry.py:124: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+MAVProxy\modules\lib\video_telemetry.py:407: in pixel
+    camera = self._camera(record)
+MAVProxy\modules\lib\video_telemetry.py:386: in _camera
+    from MAVProxy.modules.lib.camera_projection import CameraParams, CameraProjection
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    #!/usr/bin/env python3
+    '''
+    class to project a camera view onto the map
+    '''
+    
+    import json
+    import math
+    import time
+    
+    import numpy
+    from numpy import array, eye, zeros, uint64
+    from numpy import linalg, dot, transpose
+    from numpy import sin, cos, pi
+    from math import pi
+>   import cv2
+E   ModuleNotFoundError: No module named 'cv2'
+
+MAVProxy\modules\lib\camera_projection.py:15: ModuleNotFoundError
+_____________________ TelemetryTests.test_zoom_and_range ______________________
+
+self = <test_video_telemetry.TelemetryTests testMethod=test_zoom_and_range>
+
+    def test_zoom_and_range(self):
+        rec = record()
+        view = ViewProjection(640, 480, 60, FlatElevation(550), zoom_fov=True)
+>       first = view.pixel(rec, 600, 240)
+
+tests\test_video_telemetry.py:142: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+MAVProxy\modules\lib\video_telemetry.py:407: in pixel
+    camera = self._camera(record)
+MAVProxy\modules\lib\video_telemetry.py:386: in _camera
+    from MAVProxy.modules.lib.camera_projection import CameraParams, CameraProjection
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    #!/usr/bin/env python3
+    '''
+    class to project a camera view onto the map
+    '''
+    
+    import json
+    import math
+    import time
+    
+    import numpy
+    from numpy import array, eye, zeros, uint64
+    from numpy import linalg, dot, transpose
+    from numpy import sin, cos, pi
+    from math import pi
+>   import cv2
+E   ModuleNotFoundError: No module named 'cv2'
+
+MAVProxy\modules\lib\camera_projection.py:15: ModuleNotFoundError
+________________ RecordingTests.test_index_and_decoder_seeking ________________
+
+self = <test_video_telemetry.RecordingTests testMethod=test_index_and_decoder_seeking>
+
+    def test_index_and_decoder_seeking(self):
+>       import cv2
+E       ModuleNotFoundError: No module named 'cv2'
+
+tests\test_video_telemetry.py:219: ModuleNotFoundError
+______ WPDrawTests.test_dialog_default_resolves_after_parameters_arrive _______
+
+self = <test_wp_draw.WPDrawTests testMethod=test_dialog_default_resolves_after_parameters_arrive>
+
+    @unittest.skipUnless(mavproxy_wp.mp_util.has_wxpython, 'requires wxPython')
+    def test_dialog_default_resolves_after_parameters_arrive(self):
+>       from MAVProxy.modules.lib import wx_loader
+
+tests\test_wp_draw.py:144: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    from MAVProxy.modules.lib import wx_util
+    
+    if not wx_util.safe:
+        print('Cannot access wx from main thread.')
+        import traceback
+        print(traceback.print_stack())
+        raise Exception('Cannot access wx from main thread')
+    
+>   import wx
+E   ModuleNotFoundError: No module named 'wx'
+
+MAVProxy\modules\lib\wx_loader.py:9: ModuleNotFoundError
+__ WPDrawTests.test_draw_dialog_remembers_choices_and_cancel_preserves_them ___
+
+self = <test_wp_draw.WPDrawTests testMethod=test_draw_dialog_remembers_choices_and_cancel_preserves_them>
+
+    @unittest.skipUnless(mavproxy_wp.mp_util.has_wxpython, 'requires wxPython')
+    def test_draw_dialog_remembers_choices_and_cancel_preserves_them(self):
+>       from MAVProxy.modules.lib import wx_loader
+
+tests\test_wp_draw.py:112: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    from MAVProxy.modules.lib import wx_util
+    
+    if not wx_util.safe:
+        print('Cannot access wx from main thread.')
+        import traceback
+        print(traceback.print_stack())
+        raise Exception('Cannot access wx from main thread')
+    
+>   import wx
+E   ModuleNotFoundError: No module named 'wx'
+
+MAVProxy\modules\lib\wx_loader.py:9: ModuleNotFoundError
+=========================== short test summary info ===========================
+FAILED tests/test_map3d_settings_sync.py::TestToolbar::test_the_controls_tell_the_parent
+FAILED tests/test_map_arc_compat.py::test_map_loads_and_labels_arc_waypoints[with-enum]
+FAILED tests/test_map_arc_compat.py::test_map_loads_and_labels_arc_waypoints[without-enum]
+FAILED tests/test_map_arc_compat.py::test_mission_arcs_recognizes_numeric_command[with-enum]
+FAILED tests/test_map_arc_compat.py::test_mission_arcs_recognizes_numeric_command[without-enum]
+FAILED tests/test_mavproxy_ftp.py::TestConcurrentFTP::test_server_session_exhaustion_waits_and_retries
+FAILED tests/test_mavvidplay.py::PlaybackTests::test_restart_waits_for_decoder_before_end_detection
+FAILED tests/test_siyi_video.py::VendorRecordingTests::test_flight_log_system_selection_clock_and_gaps
+FAILED tests/test_siyi_video.py::VendorRecordingTests::test_vendor_mp4_and_real_clock_speed
+FAILED tests/test_survey.py::test_preview_coalesces_handles_map_reload_and_clears
+FAILED tests/test_survey.py::test_preview_draws_open_route_in_rgb_blue - Modu...
+FAILED tests/test_survey.py::test_event_thread_hands_preview_to_idle_and_child_exit_cleans_up
+FAILED tests/test_video_telemetry.py::TelemetryTests::test_nadir_pixel_and_footprint
+FAILED tests/test_video_telemetry.py::TelemetryTests::test_recorded_fov_tracks_frames_without_double_zoom
+FAILED tests/test_video_telemetry.py::TelemetryTests::test_zoom_and_range - M...
+FAILED tests/test_video_telemetry.py::RecordingTests::test_index_and_decoder_seeking
+FAILED tests/test_wp_draw.py::WPDrawTests::test_dialog_default_resolves_after_parameters_arrive
+FAILED tests/test_wp_draw.py::WPDrawTests::test_draw_dialog_remembers_choices_and_cancel_preserves_them
+ERROR tests/test_camera_definition.py
+ERROR tests/test_camera_projection.py
+ERROR tests/test_camera_settings_dialog.py
+ERROR tests/test_console_component_names.py
+ERROR tests/test_editor_ftp.py
+ERROR tests/test_map_follow.py
+ERROR tests/test_map_roi.py
+ERROR tests/test_mavproxy_camera.py
+ERROR tests/test_mavproxy_shutdown.py
+ERROR tests/test_mavproxy_siyi.py
+ERROR tests/test_mission_editor_map.py
+ERROR tests/test_mission_editor_startup.py
+ERROR tests/test_mp_image_video.py
+ERROR tests/test_raw_thermal.py
+ERROR tests/test_rline.py
+ERROR tests/test_survey_coverage.py
+ERROR tests/test_wxconsole_shutdown.py
+18 failed, 339 passed, 229 skipped, 17 errors, 6 subtests passed in 356.98s (0:05:56)

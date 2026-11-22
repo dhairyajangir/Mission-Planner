@@ -1,0 +1,15 @@
+proxy 127.0.0.1:56627 (all HTTP/HTTPS forced through it; external hosts refused)
+SITL default sitldirectory C:\Users\think\OneDrive\Documents\ChatGPT\The Drone Project\mission-planner-runtime\isolated-data\sitl\ existed before construction: True
+SITL page constructed (not shown, Activate not called)
+BraceMatch('x = {a{b}c} tail') = {a{b}c}
+BraceMatch('no braces') = ''
+case 1: empty sitl directory, all downloads refused by proxy: GetDefaultConfig(quad) -> ''
+case 2: local vehicleinfo.py (ArduPilot snapshot vehicleinfo.json copy) + default_params/ and models/plane.parm, downloads refused:
+  GetDefaultConfig(quad) -> 'E:\DroneProject\The Drone Project\mission-planner-rea-upload\mission-planner-binary-evidence\lift-l3\sitl\sitl-work\default_params/copter.parm' (1957 bytes, first line: FRAME_TYPE	0)
+  GetDefaultConfig(plane) -> 'E:\DroneProject\The Drone Project\mission-planner-rea-upload\mission-planner-binary-evidence\lift-l3\sitl\sitl-work\models/plane.parm' (1758 bytes, first line: EK2_ENABLE      1)
+  GetDefaultConfig(rover) -> 'E:\DroneProject\The Drone Project\mission-planner-rea-upload\mission-planner-binary-evidence\lift-l3\sitl\sitl-work\default_params/rover.parm' (606 bytes, first line: ARSPD_PIN 1)
+  GetDefaultConfig(heli) -> 'E:\DroneProject\The Drone Project\mission-planner-rea-upload\mission-planner-binary-evidence\lift-l3\sitl\sitl-work\default_params/copter-heli.parm' (2389 bytes, first line: BATT_MONITOR 4.0000)
+  GetDefaultConfig(no-such-frame) -> ''
+  vehicleinfo.py after cleanupJson starts with: {\n    "ArduCopter": {\n        "default_frame": "quad",\n     
+FAULT case 3: corrupt vehicleinfo.py (unbalanced braces / not JSON):
+  GetDefaultConfig(quad) -> ''

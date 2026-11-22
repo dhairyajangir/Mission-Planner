@@ -1,0 +1,169 @@
+{
+ "ardupilotmega_xml": "C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/src/mavlink\\message_definitions\\v1.0\\ardupilotmega.xml",
+ "good_python": {
+  "cmd": "-m pymavlink.tools.mavgen --lang Python3 --wire-protocol 2.0 --output C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\py\\apm.py C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/src/mavlink\\message_definitions\\v1.0\\ardupilotmega.xml",
+  "rc": 0,
+  "tail": [
+   "Generating enums",
+   "Generating message IDs",
+   "Generating class definitions",
+   "Generating MAVLink class",
+   "Generating methods",
+   "Generated C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\py\\apm.py OK"
+  ]
+ },
+ "good_c": {
+  "cmd": "-m pymavlink.tools.mavgen --lang C --wire-protocol 2.0 --output C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\c C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/src/mavlink\\message_definitions\\v1.0\\ardupilotmega.xml",
+  "rc": 0,
+  "tail": [
+   "Generating C implementation in directory C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\c\\loweheiser",
+   "Generating C implementation in directory C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\c\\cubepilot",
+   "Generating C implementation in directory C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\c\\csAirLink",
+   "Generating C implementation in directory C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\c\\standard",
+   "Generating C implementation in directory C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\c\\minimal",
+   "Copying fixed headers for protocol 2.0 to C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\c"
+  ]
+ },
+ "malformed": {
+  "duplicate_message_id": {
+   "validate": {
+    "cmd": "-m pymavlink.tools.mavgen --lang Python3 --wire-protocol 2.0 --output C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_message_id.py C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_message_id.xml",
+    "rc": 1,
+    "tail": [
+     "Validating C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_message_id.xml",
+     "Parsing C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_message_id.xml",
+     "ERROR: Duplicate message id 42000 for A_TWO (C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_message_id.xml:5) also used by A_ONE (C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_message_id.xml:4)"
+    ]
+   },
+   "no_validate": {
+    "cmd": "-m pymavlink.tools.mavgen --no-validate --lang Python3 --wire-protocol 2.0 --output C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_nv_duplicate_message_id.py C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_message_id.xml",
+    "rc": 1,
+    "tail": [
+     "Validation skipped for C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_message_id.xml.",
+     "Parsing C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_message_id.xml",
+     "ERROR: Duplicate message id 42000 for A_TWO (C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_message_id.xml:5) also used by A_ONE (C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_message_id.xml:4)"
+    ]
+   }
+  },
+  "unknown_field_type": {
+   "validate": {
+    "cmd": "-m pymavlink.tools.mavgen --lang Python3 --wire-protocol 2.0 --output C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_unknown_field_type.py C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_unknown_field_type.xml",
+    "rc": 1,
+    "tail": [
+     "Validating C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_unknown_field_type.xml",
+     "ERROR: file:/C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work/bad_unknown_field_type.xml:4:0:ERROR:SCHEMASV:SCHEMAV_CVC_PATTERN_VALID: Element 'field', attribute 'type': [facet 'pattern'] The value 'uint7_t' is not accepted by the pattern 'uint64_t(\\[([0-9])+\\])?'."
+    ]
+   },
+   "no_validate": {
+    "cmd": "-m pymavlink.tools.mavgen --no-validate --lang Python3 --wire-protocol 2.0 --output C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_nv_unknown_field_type.py C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_unknown_field_type.xml",
+    "rc": 1,
+    "tail": [
+     "  File \"D:\\a\\1\\s\\Modules\\pyexpat.c\", line 416, in StartElement",
+     "  File \"C:\\Users\\think\\AppData\\Local\\Temp\\claude\\f3c04b1abf100216\\25d7205f-1853-4f03-bf67-1e4bcf441eac\\scratchpad\\venv-org\\lib\\site-packages\\pymavlink\\generator\\mavparse.py\", line 271, in start_element",
+     "    new_field = MAVField(attrs['name'], attrs['type'], print_format, self, enum=enum, display=display, units=units, multiplier=multiplier, instance=instance, invalid=invalid)",
+     "  File \"C:\\Users\\think\\AppData\\Local\\Temp\\claude\\f3c04b1abf100216\\25d7205f-1853-4f03-bf67-1e4bcf441eac\\scratchpad\\venv-org\\lib\\site-packages\\pymavlink\\generator\\mavparse.py\", line 80, in __init__",
+     "    raise MAVParseError(\"unknown type '%s'\" % type)",
+     "pymavlink.generator.mavparse.MAVParseError: unknown type 'uint7_t'"
+    ]
+   }
+  },
+  "payload_over_255": {
+   "validate": {
+    "cmd": "-m pymavlink.tools.mavgen --lang Python3 --wire-protocol 2.0 --output C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_payload_over_255.py C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_payload_over_255.xml",
+    "rc": 0,
+    "tail": [
+     "Generating enums",
+     "Generating message IDs",
+     "Generating class definitions",
+     "Generating MAVLink class",
+     "Generating methods",
+     "Generated C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_payload_over_255.py OK"
+    ]
+   },
+   "no_validate": {
+    "cmd": "-m pymavlink.tools.mavgen --no-validate --lang Python3 --wire-protocol 2.0 --output C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_nv_payload_over_255.py C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_payload_over_255.xml",
+    "rc": 0,
+    "tail": [
+     "Generating enums",
+     "Generating message IDs",
+     "Generating class definitions",
+     "Generating MAVLink class",
+     "Generating methods",
+     "Generated C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_nv_payload_over_255.py OK"
+    ]
+   }
+  },
+  "message_id_over_24bit": {
+   "validate": {
+    "cmd": "-m pymavlink.tools.mavgen --lang Python3 --wire-protocol 2.0 --output C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_message_id_over_24bit.py C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_message_id_over_24bit.xml",
+    "rc": 1,
+    "tail": [
+     "Validating C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_message_id_over_24bit.xml",
+     "ERROR: file:/C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work/bad_message_id_over_24bit.xml:4:0:ERROR:SCHEMASV:SCHEMAV_CVC_MAXINCLUSIVE_VALID: Element 'message', attribute 'id': [facet 'maxInclusive'] The value '16777300' is greater than the maximum value allowed ('16777215')."
+    ]
+   },
+   "no_validate": {
+    "cmd": "-m pymavlink.tools.mavgen --no-validate --lang Python3 --wire-protocol 2.0 --output C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_nv_message_id_over_24bit.py C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_message_id_over_24bit.xml",
+    "rc": 0,
+    "tail": [
+     "Generating enums",
+     "Generating message IDs",
+     "Generating class definitions",
+     "Generating MAVLink class",
+     "Generating methods",
+     "Generated C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_nv_message_id_over_24bit.py OK"
+    ]
+   }
+  },
+  "duplicate_field_name": {
+   "validate": {
+    "cmd": "-m pymavlink.tools.mavgen --lang Python3 --wire-protocol 2.0 --output C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_field_name.py C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_field_name.xml",
+    "rc": 1,
+    "tail": [
+     "Validating C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_field_name.xml",
+     "Parsing C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_field_name.xml",
+     "ERROR: Duplicate field a in message DUP_FIELD (C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_field_name.xml:4)"
+    ]
+   },
+   "no_validate": {
+    "cmd": "-m pymavlink.tools.mavgen --no-validate --lang Python3 --wire-protocol 2.0 --output C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_nv_duplicate_field_name.py C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_field_name.xml",
+    "rc": 1,
+    "tail": [
+     "Validation skipped for C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_field_name.xml.",
+     "Parsing C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_field_name.xml",
+     "ERROR: Duplicate field a in message DUP_FIELD (C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_duplicate_field_name.xml:4)"
+    ]
+   }
+  },
+  "not_well_formed_xml": {
+   "validate": {
+    "cmd": "-m pymavlink.tools.mavgen --lang Python3 --wire-protocol 2.0 --output C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_not_well_formed_xml.py C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_not_well_formed_xml.xml",
+    "rc": 1,
+    "tail": [
+     "  File \"src/lxml/parser.pxi\", line 1255, in lxml.etree._BaseParser._parseDocFromFilelike",
+     "  File \"src/lxml/parser.pxi\", line 647, in lxml.etree._ParserContext._handleParseResultDoc",
+     "  File \"src/lxml/parser.pxi\", line 765, in lxml.etree._handleParseResult",
+     "  File \"src/lxml/parser.pxi\", line 689, in lxml.etree._raiseParseError",
+     "  File \"C:\\Users\\think\\AppData\\Local\\Temp\\claude\\f3c04b1abf100216\\25d7205f-1853-4f03-bf67-1e4bcf441eac\\scratchpad\\mavgen-work\\bad_not_well_formed_xml.xml\", line 3",
+     "lxml.etree.XMLSyntaxError: Opening and ending tag mismatch: field line 3 and messages, line 3, column 87"
+    ]
+   },
+   "no_validate": {
+    "cmd": "-m pymavlink.tools.mavgen --no-validate --lang Python3 --wire-protocol 2.0 --output C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_nv_not_well_formed_xml.py C:/Users/think/AppData/Local/Temp/claude/f3c04b1abf100216/25d7205f-1853-4f03-bf67-1e4bcf441eac/scratchpad/mavgen-work\\bad_not_well_formed_xml.xml",
+    "rc": 1,
+    "tail": [
+     "    ok = mavgen.mavgen(args, args.definitions)",
+     "  File \"C:\\Users\\think\\AppData\\Local\\Temp\\claude\\f3c04b1abf100216\\25d7205f-1853-4f03-bf67-1e4bcf441eac\\scratchpad\\venv-org\\lib\\site-packages\\pymavlink\\generator\\mavgen.py\", line 235, in mavgen",
+     "    xml.append(mavparse.MAVXML(fname, opts.wire_protocol))",
+     "  File \"C:\\Users\\think\\AppData\\Local\\Temp\\claude\\f3c04b1abf100216\\25d7205f-1853-4f03-bf67-1e4bcf441eac\\scratchpad\\venv-org\\lib\\site-packages\\pymavlink\\generator\\mavparse.py\", line 369, in __init__",
+     "    p.ParseFile(f)",
+     "xml.parsers.expat.ExpatError: mismatched tag: line 3, column 77"
+    ]
+   }
+  }
+ },
+ "payload_over_255_use": {
+  "raised": "error",
+  "message": "ubyte format requires 0 <= number <= 255"
+ }
+}

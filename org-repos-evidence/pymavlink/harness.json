@@ -1,0 +1,526 @@
+{
+ "pymavlink_file": "C:\\Users\\think\\AppData\\Local\\Temp\\claude\\f3c04b1abf100216\\25d7205f-1853-4f03-bf67-1e4bcf441eac\\scratchpad\\venv-org\\lib\\site-packages\\pymavlink\\__init__.py",
+ "pymavlink_version": "2.4.50",
+ "mavlink_wire_protocol_v2": "2.0",
+ "native_ext": false,
+ "roundtrip_v2": [
+  {
+   "type": "HEARTBEAT",
+   "wire_len": 21,
+   "magic": "0xfd",
+   "match": true,
+   "rx_seq": 0
+  },
+  {
+   "type": "PARAM_SET",
+   "wire_len": 35,
+   "magic": "0xfd",
+   "match": true,
+   "rx_seq": 0
+  },
+  {
+   "type": "COMMAND_LONG",
+   "wire_len": 44,
+   "magic": "0xfd",
+   "match": true,
+   "rx_seq": 0
+  },
+  {
+   "type": "MISSION_ITEM_INT",
+   "wire_len": 49,
+   "magic": "0xfd",
+   "match": true,
+   "rx_seq": 0
+  },
+  {
+   "type": "GPS_RAW_INT",
+   "wire_len": 42,
+   "magic": "0xfd",
+   "match": true,
+   "rx_seq": 0
+  },
+  {
+   "type": "STATUSTEXT",
+   "wire_len": 25,
+   "magic": "0xfd",
+   "match": true,
+   "rx_seq": 0
+  }
+ ],
+ "roundtrip_v1": [
+  {
+   "type": "HEARTBEAT",
+   "wire_len": 17,
+   "magic": "0xfe",
+   "match": true,
+   "rx_seq": 0
+  },
+  {
+   "type": "PARAM_SET",
+   "wire_len": 31,
+   "magic": "0xfe",
+   "match": true,
+   "rx_seq": 0
+  },
+  {
+   "type": "COMMAND_LONG",
+   "wire_len": 41,
+   "magic": "0xfe",
+   "match": true,
+   "rx_seq": 0
+  },
+  {
+   "type": "MISSION_ITEM_INT",
+   "wire_len": 45,
+   "magic": "0xfe",
+   "match": true,
+   "rx_seq": 0
+  }
+ ],
+ "v2_zero_payload_truncation": {
+  "unpadded_payload_len": 33,
+  "wire_payload_len": 32,
+  "wire_total": 44,
+  "parsed": [
+   {
+    "type": "COMMAND_LONG",
+    "msgid": 76,
+    "fields": {
+     "target_system": 1,
+     "target_component": 1,
+     "command": 400,
+     "confirmation": 0,
+     "param1": 0.0,
+     "param2": 0.0,
+     "param3": 0.0,
+     "param4": 0.0,
+     "param5": 0.0,
+     "param6": 0.0,
+     "param7": 0.0
+    }
+   }
+  ]
+ },
+ "corruption": {
+  "bad_crc_strict": {
+   "result": "raised",
+   "exception": "MAVError",
+   "message": "invalid MAVLink CRC in msgID 0 0xd45c should be 0x2b5c"
+  },
+  "payload_bitflip_strict": {
+   "result": "raised",
+   "exception": "MAVError",
+   "message": "invalid MAVLink CRC in msgID 0 0x2b5c should be 0xd975"
+  },
+  "truncated_half_strict": {
+   "result": "returned",
+   "messages": []
+  },
+  "garbage_prefix_then_valid_strict": {
+   "result": "raised",
+   "exception": "MAVError",
+   "message": "invalid MAVLink prefix '0'"
+  },
+  "unknown_msgid_strict": {
+   "result": "returned",
+   "messages": [
+    {
+     "type": "UNKNOWN_703710",
+     "msgid": -2,
+     "fields": {
+      "data": "bytearray(b'\\xfd\\t\\x00\\x00\\x00\\xff\\xbe\\xde\\xbc\\n\\x00\\x00\\x00\\x00\\x06\\x08\\x00\\x00\\x03\\\\+')"
+     }
+    }
+   ]
+  },
+  "length_byte_inflated_strict": {
+   "result": "returned",
+   "messages": []
+  },
+  "length_byte_inflated_then_12_valid_strict": {
+   "result": "raised",
+   "exception": "MAVError",
+   "message": "invalid MAVLink CRC in msgID 0 0x09fd should be 0xf42e"
+  },
+  "incompat_flag_unknown_strict": {
+   "result": "raised",
+   "exception": "MAVError",
+   "message": "invalid incompat_flags 0x80"
+  },
+  "bad_crc_robust": {
+   "result": "returned",
+   "messages": [
+    {
+     "type": "BAD_DATA",
+     "reason": "invalid MAVLink CRC in msgID 0 0xd45c should be 0x2b5c",
+     "len": 21
+    }
+   ]
+  },
+  "payload_bitflip_robust": {
+   "result": "returned",
+   "messages": [
+    {
+     "type": "BAD_DATA",
+     "reason": "invalid MAVLink CRC in msgID 0 0x2b5c should be 0xd975",
+     "len": 21
+    }
+   ]
+  },
+  "truncated_half_robust": {
+   "result": "returned",
+   "messages": []
+  },
+  "garbage_prefix_then_valid_robust": {
+   "result": "returned",
+   "messages": [
+    {
+     "type": "BAD_DATA",
+     "reason": "Bad prefix",
+     "len": 10
+    },
+    {
+     "type": "HEARTBEAT",
+     "msgid": 0,
+     "fields": {
+      "type": 6,
+      "autopilot": 8,
+      "base_mode": 0,
+      "custom_mode": 0,
+      "system_status": 0,
+      "mavlink_version": 3
+     }
+    }
+   ]
+  },
+  "unknown_msgid_robust": {
+   "result": "returned",
+   "messages": [
+    {
+     "type": "UNKNOWN_703710",
+     "msgid": -2,
+     "fields": {
+      "data": "bytearray(b'\\xfd\\t\\x00\\x00\\x00\\xff\\xbe\\xde\\xbc\\n\\x00\\x00\\x00\\x00\\x06\\x08\\x00\\x00\\x03\\\\+')"
+     }
+    }
+   ]
+  },
+  "length_byte_inflated_robust": {
+   "result": "returned",
+   "messages": []
+  },
+  "length_byte_inflated_then_12_valid_robust": {
+   "result": "returned",
+   "messages": [
+    {
+     "type": "BAD_DATA",
+     "reason": "invalid MAVLink CRC in msgID 0 0x09fd should be 0xf42e",
+     "len": 212
+    },
+    {
+     "type": "BAD_DATA",
+     "reason": "Bad prefix",
+     "len": 19
+    },
+    {
+     "type": "HEARTBEAT",
+     "msgid": 0,
+     "fields": {
+      "type": 6,
+      "autopilot": 8,
+      "base_mode": 0,
+      "custom_mode": 0,
+      "system_status": 0,
+      "mavlink_version": 3
+     }
+    },
+    {
+     "type": "HEARTBEAT",
+     "msgid": 0,
+     "fields": {
+      "type": 6,
+      "autopilot": 8,
+      "base_mode": 0,
+      "custom_mode": 0,
+      "system_status": 0,
+      "mavlink_version": 3
+     }
+    }
+   ]
+  },
+  "incompat_flag_unknown_robust": {
+   "result": "returned",
+   "messages": [
+    {
+     "type": "BAD_DATA",
+     "reason": "invalid incompat_flags 0x80",
+     "len": 21
+    }
+   ]
+  },
+  "split_across_two_calls": {
+   "first": {
+    "result": "returned",
+    "messages": []
+   },
+   "second": {
+    "result": "returned",
+    "messages": [
+     {
+      "type": "HEARTBEAT",
+      "msgid": 0,
+      "fields": {
+       "type": 6,
+       "autopilot": 8,
+       "base_mode": 0,
+       "custom_mode": 0,
+       "system_status": 0,
+       "mavlink_version": 3
+      }
+     }
+    ]
+   }
+  },
+  "truncated_then_valid_robust": {
+   "result": "returned",
+   "messages": [
+    {
+     "type": "UNKNOWN_654592",
+     "msgid": -2,
+     "fields": {
+      "data": "bytearray(b'\\xfd\\t\\x00\\x00\\x00\\xff\\xbe\\x00\\xfd\\t\\x00\\x00\\x00\\xff\\xbe\\x00\\x00\\x00\\x00\\x00\\x00')"
+     }
+    },
+    {
+     "type": "BAD_DATA",
+     "reason": "Bad prefix",
+     "len": 8
+    }
+   ]
+  },
+  "truncated_then_valid_strict": {
+   "result": "raised",
+   "exception": "MAVError",
+   "message": "invalid MAVLink prefix '0'"
+  }
+ },
+ "signing": {
+  "signed_frame_len": 34,
+  "signed_flag_set": true,
+  "same_key": {
+   "result": "returned",
+   "messages": [
+    {
+     "type": "HEARTBEAT",
+     "msgid": 0,
+     "fields": {
+      "type": 6,
+      "autopilot": 8,
+      "base_mode": 0,
+      "custom_mode": 0,
+      "system_status": 0,
+      "mavlink_version": 3
+     }
+    }
+   ]
+  },
+  "wrong_key": {
+   "result": "raised",
+   "exception": "MAVError",
+   "message": "Invalid signature"
+  },
+  "wrong_key_robust": {
+   "result": "returned",
+   "messages": [
+    {
+     "type": "BAD_DATA",
+     "reason": "Invalid signature",
+     "len": 34
+    }
+   ]
+  },
+  "receiver_has_no_key": {
+   "result": "returned",
+   "messages": [
+    {
+     "type": "HEARTBEAT",
+     "msgid": 0,
+     "fields": {
+      "type": 6,
+      "autopilot": 8,
+      "base_mode": 0,
+      "custom_mode": 0,
+      "system_status": 0,
+      "mavlink_version": 3
+     }
+    }
+   ]
+  },
+  "unsigned_to_keyed_receiver_no_callback": {
+   "result": "raised",
+   "exception": "MAVError",
+   "message": "Invalid signature"
+  },
+  "unsigned_to_keyed_receiver_callback_false": {
+   "result": "raised",
+   "exception": "MAVError",
+   "message": "Invalid signature"
+  },
+  "unsigned_to_keyed_receiver_callback_true": {
+   "result": "returned",
+   "messages": [
+    {
+     "type": "HEARTBEAT",
+     "msgid": 0,
+     "fields": {
+      "type": 6,
+      "autopilot": 8,
+      "base_mode": 0,
+      "custom_mode": 0,
+      "system_status": 0,
+      "mavlink_version": 3
+     }
+    }
+   ]
+  },
+  "replay_first": {
+   "result": "returned",
+   "messages": [
+    {
+     "type": "HEARTBEAT",
+     "msgid": 0,
+     "fields": {
+      "type": 6,
+      "autopilot": 8,
+      "base_mode": 0,
+      "custom_mode": 0,
+      "system_status": 0,
+      "mavlink_version": 3
+     }
+    }
+   ]
+  },
+  "replay_second": {
+   "result": "raised",
+   "exception": "MAVError",
+   "message": "Invalid signature"
+  },
+  "signature_byte_flipped": {
+   "result": "raised",
+   "exception": "MAVError",
+   "message": "Invalid signature"
+  },
+  "stale_timestamp": {
+   "result": "raised",
+   "exception": "MAVError",
+   "message": "Invalid signature"
+  }
+ },
+ "out_of_range_encode": {
+  "uint8_300": {
+   "result": "raised",
+   "exception": "error",
+   "message": "ubyte format requires 0 <= number <= 255"
+  },
+  "uint8_negative": {
+   "result": "raised",
+   "exception": "error",
+   "message": "ubyte format requires 0 <= number <= 255"
+  },
+  "int32_lat_overflow": {
+   "result": "raised",
+   "exception": "error",
+   "message": "argument out of range"
+  },
+  "float_nan_param": {
+   "result": "encoded",
+   "wire_len": 35,
+   "parsed_back": [
+    {
+     "type": "PARAM_SET",
+     "msgid": 23,
+     "fields": {
+      "target_system": 1,
+      "target_component": 1,
+      "param_id": "X",
+      "param_value": "nan",
+      "param_type": 9
+     }
+    }
+   ]
+  },
+  "float_inf_param": {
+   "result": "encoded",
+   "wire_len": 35,
+   "parsed_back": [
+    {
+     "type": "PARAM_SET",
+     "msgid": 23,
+     "fields": {
+      "target_system": 1,
+      "target_component": 1,
+      "param_id": "X",
+      "param_value": "inf",
+      "param_type": 9
+     }
+    }
+   ]
+  },
+  "param_id_17_chars": {
+   "result": "encoded",
+   "wire_len": 35,
+   "parsed_back": [
+    {
+     "type": "PARAM_SET",
+     "msgid": 23,
+     "fields": {
+      "target_system": 1,
+      "target_component": 1,
+      "param_id": "ABCDEFGHIJKLMNOP",
+      "param_value": 1.0,
+      "param_type": 9
+     }
+    }
+   ]
+  },
+  "statustext_60_chars": {
+   "result": "encoded",
+   "wire_len": 63,
+   "parsed_back": [
+    {
+     "type": "STATUSTEXT",
+     "msgid": 253,
+     "fields": {
+      "severity": 6,
+      "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "id": 0,
+      "chunk_seq": 0
+     }
+    }
+   ]
+  },
+  "enum_value_not_in_enum": {
+   "result": "encoded",
+   "wire_len": 21,
+   "parsed_back": [
+    {
+     "type": "HEARTBEAT",
+     "msgid": 0,
+     "fields": {
+      "type": 250,
+      "autopilot": 250,
+      "base_mode": 0,
+      "custom_mode": 0,
+      "system_status": 0,
+      "mavlink_version": 3
+     }
+    }
+   ]
+  },
+  "float_for_int_field": {
+   "result": "raised",
+   "exception": "error",
+   "message": "required argument is not an integer"
+  }
+ }
+}

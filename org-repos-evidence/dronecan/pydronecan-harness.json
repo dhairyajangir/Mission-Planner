@@ -1,0 +1,69 @@
+{
+ "dronecan_file": "C:\\Users\\think\\AppData\\Local\\Temp\\claude\\f3c04b1abf100216\\25d7205f-1853-4f03-bf67-1e4bcf441eac\\scratchpad\\src\\DroneCAN\\pydronecan\\dronecan\\__init__.py",
+ "single_frames": 1,
+ "multi_frames": 8,
+ "single_ok": {
+  "result": "decoded",
+  "type": "uavcan.protocol.NodeStatus",
+  "payload": "uptime_sec: 1234\r\nhealth: 0 # OK\r\nmode: 0 # OPERATIONAL\r\nsub_mode: 0\r\nvendor_specific_status_code: 7"
+ },
+ "multi_ok": {
+  "result": "decoded",
+  "type": "uavcan.protocol.debug.LogMessage",
+  "payload": "level: \r\n  value: 0 # DEBUG\r\nsource: 'harness' # [104, 97, 114, 110, 101, 115, 115]\r\ntext: 'multi-frame transfer for fault injection' # [109, 117, 108, 116, 105, 45, 102, 114, 97, 109, 101, 32, 116, 114, 97, 110, 115, 102, 101, 114, 32, 102, 111, 114, 32, 102, 97, 117, 108, 116, 32, 105, 110, 106, 1"
+ },
+ "esc_rawcommand_ok": {
+  "result": "decoded",
+  "type": "uavcan.equipment.esc.RawCommand",
+  "payload": "cmd: [100, 200, -300, 8191]"
+ },
+ "multi_payload_bitflip": {
+  "result": "raised",
+  "exception": "TransferError",
+  "message": "CRC mismatch: expected 59e1, got 336b for payload bytearray(b'\\x07harndssmulti-frame transfer for fault injection') (DTID 16383)"
+ },
+ "multi_crc_bitflip": {
+  "result": "raised",
+  "exception": "TransferError",
+  "message": "CRC mismatch: expected 336b, got 336a for payload bytearray(b'\\x07harnessmulti-frame transfer for fault injection') (DTID 16383)"
+ },
+ "multi_drop_middle": {
+  "result": "raised",
+  "exception": "TransferError",
+  "message": "Toggle bit value 0 incorrect on frame 1"
+ },
+ "multi_drop_last": {
+  "result": "no_complete_transfer",
+  "pending_keys": 1
+ },
+ "multi_duplicate_middle": {
+  "result": "raised",
+  "exception": "TransferError",
+  "message": "Toggle bit value 32 incorrect on frame 2"
+ },
+ "multi_toggle_flip": {
+  "result": "raised",
+  "exception": "TransferError",
+  "message": "Toggle bit value 0 incorrect on frame 1"
+ },
+ "single_payload_bitflip": {
+  "result": "decoded",
+  "type": "uavcan.protocol.NodeStatus",
+  "payload": "uptime_sec: 1235\r\nhealth: 0 # OK\r\nmode: 0 # OPERATIONAL\r\nsub_mode: 0\r\nvendor_specific_status_code: 7"
+ },
+ "single_truncated_tail_only": {
+  "result": "raised",
+  "exception": "ValueError",
+  "message": "Not enough bits; need 32 but got 0"
+ },
+ "unknown_data_type_id": {
+  "result": "raised",
+  "exception": "TransferError",
+  "message": "Unrecognised message type ID 12345"
+ },
+ "out_of_range_int14_encode": {
+  "result": "decoded",
+  "type": "uavcan.equipment.esc.RawCommand",
+  "payload": "cmd: [8191]"
+ }
+}

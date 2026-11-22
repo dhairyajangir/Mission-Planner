@@ -1,0 +1,458 @@
+ssssssss.....................F......F.......................... [ 13%]
+.................................................................... [ 28%]
+..............FFF....................................................... [ 44%]
+........................................................................ [ 59%]
+........................................................................ [ 75%]
+........................................................................ [ 90%]
+FFFF..Fs...ssssssFssssssssssssss..........                               [100%]
+================================== FAILURES ===================================
+__ TestMAVFTPReplyCompletion.test_callback_failure_does_not_publish_download __
+
+self = <pymavlink.tests.test_mavftp.TestMAVFTPReplyCompletion testMethod=test_callback_failure_does_not_publish_download>
+
+    def test_callback_failure_does_not_publish_download(self):
+        """Regression: a failing callback must not publish its temporary download."""
+        with tempfile.TemporaryDirectory() as tempdir:
+            destination = f"{tempdir}/param.pck"
+            ftp, _master = self.make_ftp(
+                [
+                    ftp_reply(2, OP_Ack, OP_OpenFileRO, payload=[3, 0, 0, 0]),
+                    ftp_reply(
+                        3,
+                        OP_Ack,
+                        OP_BurstReadFile,
+                        payload=b"bad",
+                        burst_complete=1,
+                    ),
+                    ftp_reply(4, OP_Ack, OP_TerminateSession),
+                ]
+            )
+    
+            ftp.cmd_get(
+                ["@PARAM/param.pck", destination],
+                callback=lambda _fh: MAVFTPReturn("GetParams", FtpError.Fail),
+            )
+>           result = ftp.process_ftp_reply("getparams", timeout=1)
+
+tests\test_mavftp.py:1405: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\..\venv-org\lib\site-packages\pymavlink\mavftp.py:1897: in process_ftp_reply
+    packet_ret = self.__mavlink_packet(m)
+..\..\..\venv-org\lib\site-packages\pymavlink\mavftp.py:1658: in __mavlink_packet
+    return self.__handle_burst_read(op, m)
+..\..\..\venv-org\lib\site-packages\pymavlink\mavftp.py:1117: in __handle_burst_read
+    if self.__check_read_finished():
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <pymavlink.mavftp.MAVFTP object at 0x000001B8ACBCFD60>
+
+    def __check_read_finished(self) -> bool:  # pylint: disable=too-many-branches
+        """Check if download has completed."""
+        if self.fh is None:
+            return True
+        if self.op_start is None:
+            return True
+        if len(self.read_gaps) == 0 and (
+            self.reached_eof or (self.read_to_memory and self.read_total >= self.requested_size)
+        ):
+            ofs = self.__read_position()
+            dt = time.time() - self.op_start
+>           rate = (ofs / dt) / 1024.0
+E           ZeroDivisionError: float division by zero
+
+..\..\..\venv-org\lib\site-packages\pymavlink\mavftp.py:893: ZeroDivisionError
+_____ TestMAVFTPReplyCompletion.test_empty_put_reports_complete_progress ______
+
+self = <pymavlink.tests.test_mavftp.TestMAVFTPReplyCompletion testMethod=test_empty_put_reports_complete_progress>
+
+    def test_empty_put_reports_complete_progress(self):
+        """An empty upload completes from CreateFile without a WriteFile ACK."""
+        ftp, master = self.make_ftp([])
+        progress = []
+    
+        ftp.cmd_put(
+            ["local", "remote"],
+            fh=BytesIO(),
+            progress_callback=progress.append,
+        )
+>       result = ftp._MAVFTP__mavlink_packet(  # pylint: disable=protected-access
+            ftp_reply(2, OP_Ack, OP_CreateFile)
+        )
+
+tests\test_mavftp.py:1301: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\..\venv-org\lib\site-packages\pymavlink\mavftp.py:1672: in __mavlink_packet
+    return self.__handle_create_file_reply(op, m)
+..\..\..\venv-org\lib\site-packages\pymavlink\mavftp.py:1321: in __handle_create_file_reply
+    self.__send_more_writes(op)
+..\..\..\venv-org\lib\site-packages\pymavlink\mavftp.py:1332: in __send_more_writes
+    self.__put_finished(self.write_file_size)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <pymavlink.mavftp.MAVFTP object at 0x000001B8AD8D0CA0>, flen = 0
+
+    def __put_finished(self, flen: int) -> None:
+        """Finish a put."""
+        if self.put_callback_progress:
+            self.put_callback_progress(1.0)
+            self.put_callback_progress = None
+        if self.put_callback is not None:
+            self.put_callback(flen)
+            self.put_callback = None
+        elif self.op_start:
+            dt = time.time() - self.op_start
+>           rate = (flen / dt) / 1024.0
+E           ZeroDivisionError: float division by zero
+
+..\..\..\venv-org\lib\site-packages\pymavlink\mavftp.py:1305: ZeroDivisionError
+_____________________ TestUnixDomainSocket.test_reconnect _____________________
+
+self = <pymavlink.tests.test_mavutil.TestUnixDomainSocket testMethod=test_reconnect>
+
+    def test_reconnect(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            socket_path = os.path.join(temporary_directory, "mavlink.sock")
+>           listener = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+E           AttributeError: module 'socket' has no attribute 'AF_UNIX'
+
+tests\test_mavutil.py:65: AttributeError
+_________________ TestUnixDomainSocket.test_stream_transport __________________
+
+self = <pymavlink.tests.test_mavutil.TestUnixDomainSocket testMethod=test_stream_transport>
+
+    def test_stream_transport(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            socket_path = os.path.join(temporary_directory, "mavlink.sock")
+>           listener = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+E           AttributeError: module 'socket' has no attribute 'AF_UNIX'
+
+tests\test_mavutil.py:17: AttributeError
+____________________ TestUnixDomainSocket.test_unix_alias _____________________
+
+self = <pymavlink.tests.test_mavutil.TestUnixDomainSocket testMethod=test_unix_alias>
+
+    def test_unix_alias(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            socket_path = os.path.join(temporary_directory, "mavlink.sock")
+>           listener = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+E           AttributeError: module 'socket' has no attribute 'AF_UNIX'
+
+tests\test_mavutil.py:49: AttributeError
+__________________ test_c_generic_target_getter[False-False] __________________
+In file included from c:\users\think\appdata\local\temp\pytest-of-think\pytest-0\test_c_generic_target_getter_f0\c\mavlink_helpers.h:13:0,
+                 from c:\users\think\appdata\local\temp\pytest-of-think\pytest-0\test_c_generic_target_getter_f0\c\protocol.h:117,
+                 from C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_F0\c/common/common.h:29,
+                 from C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_F0\c/common/mavlink.h:32,
+                 from C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\sysid32\get-target.c:3:
+c:\users\think\appdata\local\temp\pytest-of-think\pytest-0\test_c_generic_target_getter_f0\c\mavlink_sha256.h: In function 'mavlink_sha256_calc':
+c:\users\think\appdata\local\temp\pytest-of-think\pytest-0\test_c_generic_target_getter_f0\c\mavlink_sha256.h:107:13: internal compiler error: in pp_format, at pretty-print.c:630
+ static void mavlink_sha256_calc(mavlink_sha256_ctx *m)
+             ^~~~~~~~~~~~~~~~~~~
+
+c:\users\think\appdata\local\temp\pytest-of-think\pytest-0\test_c_generic_target_getter_f0\c\mavlink_sha256.h:107:13: internal compiler error: Aborted
+gcc.exe: internal compiler error: Aborted (program cc1)
+Please submit a full bug report,
+with preprocessed source if appropriate.
+See <http://gcc.gnu.org/bugs.html> for instructions.
+
+---------------------------- Captured stdout call -----------------------------
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\common.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\common.xml
+CAMERA_TRACKING_STATUS_FLAGS_IDLE has invalid values (bitmask must have powers of 2)
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\standard.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\standard.xml
+MAV_BOOL_FALSE has invalid values (bitmask must have powers of 2)
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\minimal.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\minimal.xml
+Found 230 MAVLink message types in 3 XML files
+Generating C implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_F0\c\common
+Generating C implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_F0\c\standard
+Generating C implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_F0\c\minimal
+Copying fixed headers for protocol 2.0 to C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_F0\c
+__________________ test_c_generic_target_getter[False-True] ___________________
+C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\sysid32\get-target.c: In function 'main':
+C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\sysid32\get-target.c:9:5: internal compiler error: in pp_format, at pretty-print.c:630
+ int main(void)
+     ^~~~
+
+C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\sysid32\get-target.c:9:5: internal compiler error: Aborted
+gcc.exe: internal compiler error: Aborted (program cc1)
+Please submit a full bug report,
+with preprocessed source if appropriate.
+See <http://gcc.gnu.org/bugs.html> for instructions.
+
+---------------------------- Captured stdout call -----------------------------
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\common.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\common.xml
+CAMERA_TRACKING_STATUS_FLAGS_IDLE has invalid values (bitmask must have powers of 2)
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\standard.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\standard.xml
+MAV_BOOL_FALSE has invalid values (bitmask must have powers of 2)
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\minimal.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\minimal.xml
+Found 230 MAVLink message types in 3 XML files
+Generating C implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_F1\c\common
+Generating C implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_F1\c\standard
+Generating C implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_F1\c\minimal
+Copying fixed headers for protocol 2.0 to C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_F1\c
+__________________ test_c_generic_target_getter[True-False] ___________________
+In file included from c:\users\think\appdata\local\temp\pytest-of-think\pytest-0\test_c_generic_target_getter_t0\c\mavlink_helpers.h:13:0,
+                 from c:\users\think\appdata\local\temp\pytest-of-think\pytest-0\test_c_generic_target_getter_t0\c\protocol.h:117,
+                 from C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_T0\c/common/common.h:29,
+                 from C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_T0\c/common/mavlink.h:32,
+                 from C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\sysid32\get-target.c:3:
+c:\users\think\appdata\local\temp\pytest-of-think\pytest-0\test_c_generic_target_getter_t0\c\mavlink_sha256.h: In function 'mavlink_sha256_calc':
+c:\users\think\appdata\local\temp\pytest-of-think\pytest-0\test_c_generic_target_getter_t0\c\mavlink_sha256.h:107:13: internal compiler error: in pp_format, at pretty-print.c:630
+ static void mavlink_sha256_calc(mavlink_sha256_ctx *m)
+             ^~~~~~~~~~~~~~~~~~~
+
+c:\users\think\appdata\local\temp\pytest-of-think\pytest-0\test_c_generic_target_getter_t0\c\mavlink_sha256.h:107:13: internal compiler error: Aborted
+gcc.exe: internal compiler error: Aborted (program cc1)
+Please submit a full bug report,
+with preprocessed source if appropriate.
+See <http://gcc.gnu.org/bugs.html> for instructions.
+
+---------------------------- Captured stdout call -----------------------------
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\common.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\common.xml
+CAMERA_TRACKING_STATUS_FLAGS_IDLE has invalid values (bitmask must have powers of 2)
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\standard.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\standard.xml
+MAV_BOOL_FALSE has invalid values (bitmask must have powers of 2)
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\minimal.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\minimal.xml
+Found 230 MAVLink message types in 3 XML files
+Generating C implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_T0\c\common
+Generating C implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_T0\c\standard
+Generating C implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_T0\c\minimal
+Copying fixed headers for protocol 2.0 to C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_T0\c
+___________________ test_c_generic_target_getter[True-True] ___________________
+C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\sysid32\get-target.c: In function 'main':
+C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\sysid32\get-target.c:9:5: internal compiler error: in pp_format, at pretty-print.c:630
+ int main(void)
+     ^~~~
+
+C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\sysid32\get-target.c:9:5: internal compiler error: Aborted
+gcc.exe: internal compiler error: Aborted (program cc1)
+Please submit a full bug report,
+with preprocessed source if appropriate.
+See <http://gcc.gnu.org/bugs.html> for instructions.
+
+---------------------------- Captured stdout call -----------------------------
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\common.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\common.xml
+CAMERA_TRACKING_STATUS_FLAGS_IDLE has invalid values (bitmask must have powers of 2)
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\standard.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\standard.xml
+MAV_BOOL_FALSE has invalid values (bitmask must have powers of 2)
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\minimal.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\minimal.xml
+Found 230 MAVLink message types in 3 XML files
+Generating C implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_T1\c\common
+Generating C implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_T1\c\standard
+Generating C implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_T1\c\minimal
+Copying fixed headers for protocol 2.0 to C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_c_generic_target_getter_T1\c
+________________________ test_java_rejects_extensions _________________________
+
+tmp_path = WindowsPath('C:/Users/think/AppData/Local/Temp/pytest-of-think/pytest-0/test_java_rejects_extensions0')
+streams = WindowsPath('C:/Users/think/AppData/Local/Temp/pytest-of-think/pytest-0/sysid32-streams0')
+
+    def test_java_rejects_extensions(tmp_path, streams):
+        java = generate(tmp_path / 'java', 'Java')
+        sources = list(java.rglob('*.java'))
+>       run([tool('javac'), '-d', tmp_path / 'classes', *sources, RESOURCES / 'Reject.java'])
+
+tests\test_sysid32_generators.py:142: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_sysid32_generators.py:25: in run
+    result = subprocess.run([str(a) for a in args], text=True, capture_output=True, **kwargs)
+..\..\..\..\..\..\..\..\Programs\Python\Python310\lib\subprocess.py:503: in run
+    with Popen(*popenargs, **kwargs) as process:
+..\..\..\..\..\..\..\..\Programs\Python\Python310\lib\subprocess.py:971: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['C:\\Program Files\\Microsoft\\jdk-21.0.10.7...>
+args = '"C:\\Program Files\\Microsoft\\jdk-21.0.10.7-hotspot\\bin\\javac.EXE" -d C:\\Users\\think\\AppData\\Local\\Temp\\pyte...c04b1abf100216\\25d7205f-1853-4f03-bf67-1e4bcf441eac\\scratchpad\\src\\mavlink\\pymavlink\\tests\\sysid32\\Reject.java'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = None, env = None
+startupinfo = <subprocess.STARTUPINFO object at 0x000001B8AF8B6F20>
+creationflags = 0, shell = False, p2cread = Handle(2012), p2cwrite = -1
+c2pread = 11, c2pwrite = Handle(1920), errread = 12, errwrite = Handle(1972)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 206] The filename or extension is too long
+
+..\..\..\..\..\..\..\..\Programs\Python\Python310\lib\subprocess.py:1456: FileNotFoundError
+---------------------------- Captured stdout call -----------------------------
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\common.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\common.xml
+CAMERA_TRACKING_STATUS_FLAGS_IDLE has invalid values (bitmask must have powers of 2)
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\standard.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\standard.xml
+MAV_BOOL_FALSE has invalid values (bitmask must have powers of 2)
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\minimal.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\minimal.xml
+Found 230 MAVLink message types in 3 XML files
+Generating Java implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_java_rejects_extensions0\java\common
+Generating Java implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_java_rejects_extensions0\java\standard
+Generating Java implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_java_rejects_extensions0\java\minimal
+Copying fixed headers
+Not re-creating Messages directory
+Not re-creating Messages directory
+Not re-creating Messages directory
+Not re-creating Messages directory
+Not re-creating Messages directory
+Not re-creating Messages directory
+_________________________ test_cpp_rejects_extensions _________________________
+In file included from c:\users\think\appdata\local\temp\pytest-of-think\pytest-0\test_cpp_rejects_extensions0\cpp\message.hpp:35:0,
+                 from C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_cpp_rejects_extensions0\cpp/common/common.hpp:16,
+                 from C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\sysid32\reject.cpp:5:
+c:\users\think\appdata\local\temp\pytest-of-think\pytest-0\test_cpp_rejects_extensions0\cpp\msgmap.hpp:10:20: fatal error: endian.h: No such file or directory
+ #include <endian.h>
+                    ^
+compilation terminated.
+
+---------------------------- Captured stdout call -----------------------------
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\common.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\common.xml
+CAMERA_TRACKING_STATUS_FLAGS_IDLE has invalid values (bitmask must have powers of 2)
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\standard.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\standard.xml
+MAV_BOOL_FALSE has invalid values (bitmask must have powers of 2)
+Validation skipped for C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\minimal.xml.
+Parsing C:\Users\think\AppData\Local\Temp\claude\f3c04b1abf100216\25d7205f-1853-4f03-bf67-1e4bcf441eac\scratchpad\src\mavlink\pymavlink\tests\snapshottests\resources\minimal.xml
+Found 230 MAVLink message types in 3 XML files
+Generating C headers
+Generating C implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_cpp_rejects_extensions0\cpp\common
+Generating C implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_cpp_rejects_extensions0\cpp\standard
+Generating C implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_cpp_rejects_extensions0\cpp\minimal
+Copying fixed headers for protocol 2.0 to C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_cpp_rejects_extensions0\cpp
+Generating C++ implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_cpp_rejects_extensions0\cpp\common
+Generating C++ implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_cpp_rejects_extensions0\cpp\standard
+Generating C++ implementation in directory C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_cpp_rejects_extensions0\cpp\minimal
+Copying fixed C++ headers for protocol 2.0 to C:\Users\think\AppData\Local\Temp\pytest-of-think\pytest-0\test_cpp_rejects_extensions0\cpp
+=========================== short test summary info ===========================
+FAILED tests/test_mavftp.py::TestMAVFTPReplyCompletion::test_callback_failure_does_not_publish_download
+FAILED tests/test_mavftp.py::TestMAVFTPReplyCompletion::test_empty_put_reports_complete_progress
+FAILED tests/test_mavutil.py::TestUnixDomainSocket::test_reconnect - Attribut...
+FAILED tests/test_mavutil.py::TestUnixDomainSocket::test_stream_transport - A...
+FAILED tests/test_mavutil.py::TestUnixDomainSocket::test_unix_alias - Attribu...
+FAILED tests/test_sysid32_generators.py::test_c_generic_target_getter[False-False]
+FAILED tests/test_sysid32_generators.py::test_c_generic_target_getter[False-True]
+FAILED tests/test_sysid32_generators.py::test_c_generic_target_getter[True-False]
+FAILED tests/test_sysid32_generators.py::test_c_generic_target_getter[True-True]
+FAILED tests/test_sysid32_generators.py::test_java_rejects_extensions - FileN...
+FAILED tests/test_sysid32_generators.py::test_cpp_rejects_extensions - Failed...
+11 failed, 421 passed, 29 skipped, 13 subtests passed in 726.22s (0:12:06)

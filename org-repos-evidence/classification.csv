@@ -1,0 +1,87 @@
+repository,class,reason,local_path,fork,archived
+AirSim,relevant-not-reviewed,simulator fork,,True,False
+alceosd,relevant-not-reviewed,OSD firmware/config,,False,False
+AP_CameraGimbal,relevant-not-reviewed,camera/gimbal device firmware,,False,False
+AP_Cloud,relevant-not-reviewed,fleet management (README points to WebTools),,False,False
+AP_Conf_Wiki,irrelevant,conference attendee website,,False,False
+apm_planner,relevant-not-reviewed,alternative Qt ground station,,False,False
+APReview,irrelevant,AI review system for the project's PRs,,False,False
+APWeb,relevant-not-reviewed,on-board web server,,False,False
+archived-Bootloader,irrelevant,archived PX4 bootloader fork,,True,True
+archived-homebrew-px4,irrelevant,archived Homebrew formula,,True,True
+archived-libcanard,relevant-not-reviewed,"older fork; the snapshot pins DroneCAN/libcanard instead, which was executed (see trace)",,True,False
+archived-PX4Firmware,irrelevant,archived PX4 firmware fork,,True,True
+archived-PX4NuttX,irrelevant,archived NuttX fork,,True,True
+archived-pyuavcan,relevant-not-reviewed,"older fork; the snapshot pins DroneCAN/pydronecan instead, which was executed (see trace)",,True,False
+archived-uavcan,relevant-not-reviewed,older UAVCAN C++ stack fork; not used by the snapshot's DroneCAN path,,True,False
+ArduConfigurator,relevant-not-reviewed,configurator GUI,,False,False
+ardupilot,reviewed-elsewhere,firmware snapshot; many traces and SITL runs,ardupilot-source/ardupilot-master,False,False
+ardupilot-mavsdk,relevant-not-reviewed,MAVSDK test harness scripts,,False,False
+ardupilot_dev_docker,irrelevant,developer container images,,False,False
+ardupilot_gazebo,relevant-not-reviewed,Gazebo SITL plugins,,False,False
+ardupilot_gz,relevant-not-reviewed,ROS 2 / Gazebo integration,,False,False
+ardupilot_ros,relevant-not-reviewed,ROS integration,,True,False
+ardupilot_vscode_devenv,irrelevant,VS Code extension,,False,False
+ardupilot_wiki,irrelevant,wiki issues/website,,False,False
+ardupilot_wiki_copy,irrelevant,archived website source,,False,True
+ArduRemoteID,relevant-not-reviewed,RemoteID transmitter firmware,,False,False
+binary,relevant-not-reviewed,binary artifacts,,False,False
+ChibiOS,relevant-not-reviewed,RTOS for flight hardware; not built for SITL,ardupilot-source/ardupilot-master/modules/ChibiOS,False,False
+ChibiOS.svn,irrelevant,SVN mirror of ChibiOS,,False,False
+clj-ardupilot-utils,irrelevant,"Clojure utilities, no description",,False,False
+companion,relevant-not-reviewed,companion computer scripts,,False,False
+CppUTest,irrelevant,unit test framework fork,,True,False
+CrashCatcher,relevant-not-reviewed,Cortex-M crash dump fork (hardware),,True,False
+CrashDebug,relevant-not-reviewed,post-mortem Cortex-M debugging fork (hardware),,True,False
+CustomBuild,relevant-not-reviewed,firmware custom build server,,False,False
+Datasheets,irrelevant,"datasheets, no software",,False,False
+dema-rc,relevant-not-reviewed,Linux remote controller,,False,False
+dronecan-webtools,relevant-not-reviewed,browser DroneCAN tools; GCS-side CAN configuration,,False,False
+esp-idf,irrelevant,ESP32 SDK fork (ESP32 HAL not built here),,True,False
+fcpicker,irrelevant,flight-controller selector website,,False,False
+FWLoad,relevant-not-reviewed,factory firmware loader (Pixhawk2),,False,False
+googletest,irrelevant,unit test framework fork,,True,False
+gSOAP,relevant-not-reviewed,"AP_ONVIF dependency; opt-in, not built",ardupilot-source/ardupilot-master/modules/gsoap,False,False
+homebrew-ardupilot,irrelevant,macOS Homebrew recipes,,False,False
+jsbsim,relevant-not-reviewed,flight dynamics fork used by Plane SITL option,,True,False
+littlefs,relevant-not-reviewed,flash filesystem fork; ChibiOS boards only,ardupilot-source/ardupilot-master/modules/littlefs,True,False
+lwip,relevant-not-reviewed,TCP/IP stack fork; networking boards,ardupilot-source/ardupilot-master/modules/lwip,False,False
+MAVCesium,relevant-not-reviewed,MAVProxy 3D map module (also a gitlink not populated in the MAVProxy copy),,True,False
+mavesp8266,relevant-not-reviewed,WiFi MAVLink bridge firmware,,True,False
+mavlink,executed,mavgen on ardupilotmega.xml + malformed XML; generated C round-trip/faults,ardupilot-source/ardupilot-master/modules/mavlink,True,False
+MAVProxy,executed,own pytest suite (headless subset); SITL runs in MAVProxy-Architecture-Trace.md,ardupilot-mavproxy-source,False,False
+MethodicConfigurator,relevant-not-reviewed,parameter configuration GCS tool,,False,False
+Micro-CDR,relevant-not-reviewed,AP_DDS dependency; AP_DDS not built here,ardupilot-source/ardupilot-master/modules/Micro-CDR,True,False
+Micro-XRCE-DDS-Client,relevant-not-reviewed,AP_DDS dependency; AP_DDS not built here,ardupilot-source/ardupilot-master/modules/Micro-XRCE-DDS-Client,True,False
+Micro-XRCE-DDS-Gen,relevant-not-reviewed,"AP_DDS code generator (microxrceddsgen), failed to configure earlier",,True,False
+MissionPlanner,reviewed-elsewhere,Mission Planner 1.3.83 is the archive's main subject,mission-planner-1.3.83-source,False,False
+mri,relevant-not-reviewed,Cortex-M debug monitor fork (hardware debugging),,True,False
+node-mavlink,relevant-not-reviewed,TypeScript MAVLink bindings,,False,False
+node-mavlink-mappings,relevant-not-reviewed,generated mappings for node-mavlink,,False,False
+OctomapPlanner,irrelevant,3D mapping research demo,,False,False
+OMC,relevant-not-reviewed,OpenMissionControl ground station,,False,False
+OMC-docs,irrelevant,documentation,,False,False
+OMG-IDL-Parser,irrelevant,IDL parser fork (DDS tooling),,True,False
+ParameterRepository,relevant-not-reviewed,generated parameter metadata used by GCSs,,False,False
+picolibc,irrelevant,embedded C library fork,,True,False
+pidcodes.github.com,irrelevant,USB PID website fork,,True,False
+plot3d,irrelevant,aerobatics path plotter,,False,False
+plotjuggler-apbin-plugins,relevant-not-reviewed,dataflash plugin for PlotJuggler,,False,False
+pymavlink,executed,own pytest suite + org-pymavlink-harness.py faults,ardupilot-source/ardupilot-master/modules/mavlink/pymavlink,False,False
+redtail,irrelevant,NVIDIA research fork,,True,False
+renode,relevant-not-reviewed,embedded simulation fork,,True,False
+Schematics,irrelevant,"hardware schematics, no software",,False,False
+SiK,relevant-not-reviewed,telemetry radio firmware; real radio link layer,,False,False
+SITL_Models,relevant-not-reviewed,SITL aircraft models,,False,False
+SoloScripts,irrelevant,"3DR Solo scripts, no description",,False,False
+sphinx_rtd_theme,irrelevant,documentation theme fork,,True,False
+sphinxcontrib-youtube,irrelevant,documentation extension fork,,True,False
+sphinxcontrib.vimeo,irrelevant,documentation extension,,False,False
+sphinxcontrib.vimeo-defunct,irrelevant,documentation extension fork,,True,False
+SupportProxy,reviewed-elsewhere,SupportProxy-Architecture-Trace.md,supportproxy-source,False,False
+terraingen,relevant-not-reviewed,terrain data generator (terrain tiles used by AP_Terrain),,False,False
+UAVLogViewer,relevant-not-reviewed,web log viewer (dataflash/tlog),,False,False
+useralerts,relevant-not-reviewed,published safety alerts; relevant to firmware selection,,False,False
+waf,relevant-not-reviewed,build system; only exercised as the build tool of the SITL builds in other traces,ardupilot-source/ardupilot-master/modules/waf,True,False
+WebTools,relevant-not-reviewed,web log/parameter tools,,False,False
+wolfssl,irrelevant,TLS library fork,,True,False
