@@ -3568,6 +3568,14 @@ adsb_expose = subprocess.run(
 check('Ordinary ADS-B pane before and after a measured foreground cover',
       adsb_expose.returncode == 0, adsb_expose.stderr.strip() or
       'The pane first painted during an untouched interval. It was already populated before the cover.')
+for folder, title in (
+    ('copter-simulator-image-unavailable', 'Released offline Multirotor selector reports a firmware options error and returns on OK'),
+    ('copter-json-file-availability', 'Pinned JSON loader reads, reports missing file, and recovers after restoration'),
+    ('copter-library-sweep-availability', 'Pinned temperature getter expires its cached result at 5000 ms and recovers on the next sample'),
+):
+    result = subprocess.run([sys.executable, '-B', str(root / folder / 'verify.py')],
+                            capture_output=True, text=True)
+    check(title, result.returncode == 0, result.stderr.strip() or result.stdout.strip())
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

@@ -1091,3 +1091,9 @@ In the archived low-voltage threshold test, the monitor sample at the exact onbo
 ### AP_DAL replay origin records
 
 The Copter suite scanner counted two EKF2 origin records and one EKF3 origin record, all outside an open replay frame, when the primary GPS was unavailable and an external origin was supplied. Its transcript records restoration of the configuration. The case-specific BIN is unavailable for an independent count. [Archived lines, source comparison and verifier](copter-aerial-library-fault-attribution/README.md)
+
+### Temperature input and JSON file availability
+
+The 24-library Copter sweep recorded 962 entries into the temperature front end. In a separate host comparison the getter returned the last 21 °C sample at age 4,999 ms after the analog input became unavailable. At 5,000 ms it rejected the read and preserved the caller's output argument. The first update after input restoration supplied 41 °C. The control supplied fresh 31 °C readings at both times. The historical debugger did not record which backend was present. [Temperature comparison](copter-library-sweep-availability/README.md)
+
+The all-functions sweep recorded one entry each into the JSON file loader and parser. A host test using the pinned loader obtained `theme=blue`, received a null pointer after the file was removed from that path, then read the original setting after restoration. The archived debugger recorded neither the file path nor the loader result. [JSON comparison](copter-json-file-availability/README.md)

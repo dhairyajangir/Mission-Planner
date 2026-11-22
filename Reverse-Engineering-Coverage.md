@@ -172,3 +172,7 @@ In a separate disarmed Plane run, an error acknowledgment for a MANUAL-mode guid
 Two original-library Copter SITL runs uploaded a synthetic WPL waypoint with a NaN latitude. Integer encoding produced an invalid-latitude acknowledgment and preserved the observed prior count and item 1. In the floating-point run, the simulator connection closed and its log reported a floating-point exception; subsequent readback timed out. Its cause and reproducibility remain unverified. See `Mission-File-Trace.md`.
 
 The goal is not complete until scope is explicitly accounted for and the corresponding code, runtime behavior and test evidence have been reviewed. Neither the number of REA records nor successful simulator exchanges prove complete reverse engineering.
+
+## Disconnected selector and library availability
+
+On the original Linux/Mono Multirotor selector, an empty offline cache with Skip Download selected produced a handled firmware-options error. OK returned to the selector before simulator launch. Two host component comparisons established how the pinned Copter libraries respond to a missing settings file and to aging temperature data. The archived Copter breakpoint tables establish that the front-end functions ran in the earlier sweeps. The new failure and recovery measurements come from the host comparisons. [Simulator selector](copter-simulator-image-unavailable/README.md) · [JSON file handling](copter-json-file-availability/README.md) · [Temperature readout](copter-library-sweep-availability/README.md)

@@ -1884,6 +1884,21 @@
       "name": "Ordinary ADS-B pane before and after a measured foreground cover",
       "passed": true,
       "detail": "The pane first painted during an untouched interval. It was already populated before the cover."
+    },
+    {
+      "name": "Released offline Multirotor selector reports a firmware options error and returns on OK",
+      "passed": true,
+      "detail": "Stock Multirotor selector, handled options lookup error, and return to selector verified."
+    },
+    {
+      "name": "Pinned JSON loader reads, reports missing file, and recovers after restoration",
+      "passed": true,
+      "detail": "present: theme=blue\nNo such json file settings.json\nmissing: nullptr\nrestored: theme=blue\nOriginal Copter GDB: load_json=1 hit, parse=1 hit"
+    },
+    {
+      "name": "Pinned temperature getter expires its cached result at 5000 ms and recovers on the next sample",
+      "passed": true,
+      "detail": "PASS: archived Copter update 962 hits; host reproduced all 8 temperature rows."
     }
   ],
   "passed": true
