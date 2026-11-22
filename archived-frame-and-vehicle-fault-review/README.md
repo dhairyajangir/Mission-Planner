@@ -1,5 +1,7 @@
 # Archived faults in the frame and vehicle studies
 
+This review describes the archives available at its original checkpoint. Two later records at `79c761ff` meet the multicopter suite and helicopter variant criteria. The [updated target review](../coverage/open-target-review-20de60a8.md) records both verdicts.
+
 The matrix at `20de60a8` lacked a fault for eight secondary workflows. Completed records in Copter Batch B and Plane Batch C support four of those rows. Five independent multicopter frame flights also support the dedicated frame-variant row. Each verdict applies to the named portion of the workflow. [Input paths and SHA-256](inputs.json) · [Recorded observations](observations.json)
 
 The Rover, Sub and Blimp entries below describe the evidence available at `b1748ba0`. The [later output review](../archived-surface-output-fault-review/README.md) covers the additional archives committed at `d1a7cd7f`.

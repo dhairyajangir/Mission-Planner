@@ -3611,6 +3611,8 @@ for script, title, detail in (
      'Checks both byte counts, contiguous reads, parameter names, defaults and current-value differences against the saved stock application log.'),
     ('copter-stock-gps-status-playback/verify.py', 'Stock Copter GPS playback displayed loss and recovery against source packet time',
      'Checks the retained before, loss and recovery HUD frames against timestamped archived telemetry.'),
+    ('coverage/verify-frame-row-reconciliation.py', 'Archived frame records qualify the named Copter suite and seven helicopter runs',
+     'Compares the instrumented suite and recorded airborne variant events against the two original row criteria.'),
     ('copter-downlink-prefix-attribution/verify.py', 'Archived Copter downlink separates 106 frames from four startup text spans',
      'Four non-frame spans account for all 53 bytes logged as bad prefixes when fed individually.'),
     ('copter-official-log-analyzer/matched-input/verify.py', 'Two analyzers read the same Copter log and return five different statuses',

@@ -21,7 +21,7 @@ The matrix’s original-GUI target accepts a recorded window of the unmodified r
 
 ## Remaining evidence by vehicle and environment
 
-The [matrix](matrix.csv) has 14 open targets across all vehicles. The groups below retain each row's original target. The connected display checks use the existing disarmed multicopter build.
+The [matrix](matrix.csv) has 12 open targets across all vehicles. The groups below retain each row's original target. The connected display checks use the existing disarmed multicopter build.
 
 - **Helicopter page (1)**. `mp-page:ConfigTradHeli4`. The menu needs a helicopter identity and a complete parameter cache.
 - **Legacy Copter pages (2)**. `mp-page:ConfigFrameType`, `mp-page:ConfigHWCompass`. Frame Type needs connected Copter below 3.5. Legacy Compass needs a complete cache without COMPASS_PRIO1_ID. The archived 491-key profile plays back with the transport closed.
@@ -31,8 +31,6 @@ The [matrix](matrix.csv) has 14 open targets across all vehicles. The groups bel
   - Drivers. The Tools entry starts driver cleanup. The inspected installer tables show no driver-specific confirmation. The packaged [DPInst configuration](../mission-planner-portable/Drivers/dpinst.xml) requests quiet installation. [Installer audit](../copter-driver-entry-attribution/README.md)
   - SikRadio. The embedded radio page rendered. Both release packages lack the standalone form assembly. [Distribution audit](../copter-sikradio-distribution-audit/README.md)
   - Updater. The helper is a console executable. All 33 window samples were empty. Mission Planner owns the host progress window. [Process observations](../copter-offline-updater-display/README.md)
-- **Multicopter workflows (1)**. `ledger:copter-fly-each-frame`.
-- **Helicopter workflows (1)**. `ledger:heli-frame-variants-flown`.
 
 Page conditions come from the [release registration audit](../copter-page-applicability-audit/README.md) and the [legacy profile comparison](../copter-legacy-profile-applicability/README.md). The [tailsitter collector](../research-tools/sitl-plane-variants.py) ran ArduPlane for the reboot study despite its Copter ledger prefix.
 
