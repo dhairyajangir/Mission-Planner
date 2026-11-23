@@ -44,3 +44,7 @@ These are properties of the original code on synthetic data. They do not show wh
 ## Not established
 
 Behaviour with real magnetometer samples or logs, the collection filter, the save path, the dialog, interaction with ArduPilot's onboard calibration, and whether a current vehicle accepts the written parameters.
+
+## Onboard compass calibration in the Copter simulator
+
+The stock Compass page displayed six devices and three empty progress bars. Its recording contained no onboard magnetometer calibration command, progress or report. A separate ArduPilot suite client exercised onboard calibration. Across four cases, respectively three, one, two and three compasses returned successful reports. Each had `autosaved=0`. Before acceptance the suite read zero offsets and the original test values for the six matrix components. After acceptance, all nine components matched their reported fit for each report, giving 81 comparisons. These were reads within the suite session. A stock GUI completion screen, independent post-restart readback of these coefficients and physical calibration accuracy remain unverified. [Stock Compass capture](copter-compass-calibration-captures/README.md) · [Suite transcript](sitl-evidence/autotest/Copter-rerun1.log.gz) · [Report comparison](copter-compass-calibration-captures/suite_readbacks.py)

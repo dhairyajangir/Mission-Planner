@@ -1,0 +1,103 @@
+"""Check retained rally reports and packet captures offline."""
+
+from ast import literal_eval
+import json
+import re
+import sys
+from hashlib import sha256
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+ARCHIVE = ROOT / "sitl-evidence"
+sys.path.insert(0, str(ARCHIVE / "python"))
+from pymavlink.dialects.v20 import ardupilotmega
+
+FIELDS = ("seq", "frame", "command", "current", "autocontinue",
+          "param1", "param2", "param3", "param4", "x", "y", "z", "mission_type")
+
+
+def checked(name, digest):
+    data = (ARCHIVE / name).read_bytes()
+    assert sha256(data).hexdigest() == digest, name
+    return data
+
+
+def readback_lists(data):
+    decoder = ardupilotmega.MAVLink(None)
+    lists = []
+    counts = []
+    offset = 0
+    while offset < len(data):
+        start = offset + 8  # Each telemetry frame follows its eight-byte timestamp.
+        assert data[start] == 0xfd, start
+        size = 12 + data[start + 1] + (13 if data[start + 2] & 1 else 0)
+        offset = start + size
+        frame = data[start:offset]
+        assert len(frame) == size
+        msg = decoder.decode(bytearray(frame))
+        if getattr(msg, "mission_type", None) != 2:
+            continue
+        kind = msg.get_type()
+        if kind not in ("MISSION_COUNT", "MISSION_ITEM_INT"):
+            continue
+        assert (msg.get_srcSystem(), msg.get_srcComponent()) == (1, 1)
+        assert (msg.target_system, msg.target_component) == (255, 0)
+        if kind == "MISSION_COUNT":
+            counts.append(msg.count)
+            lists.append([])
+        else:
+            assert lists and msg.seq == len(lists[-1])
+            lists[-1].append(tuple(getattr(msg, field) for field in FIELDS))
+    assert counts == [len(items) for items in lists]
+    return lists
+
+
+def verify():
+    report = checked("custom-gcs-fence-rally/fence-rally-run.txt",
+                     "a7013229ddaf887f4cc9909bf874593d31de706cebba39f32c83836f567646fa").decode()
+    for line in ("OK   rally points uploaded (ack 0)", "OK   rally points download back equal (2 points)",
+                 "RALLY_TOTAL 2   [(6.0, 2.0)]", "OK   rally clear accepted and list empty",
+                 "OK   rally points re-uploaded"):
+        assert line in report, line
+
+    data = checked("custom-gcs-fault/fence-rally-bad.tlog",
+                   "23f36022502dc92d4f8c854d6d86251d44eda3f46f2ea34800583a2db23f8279")
+    lists = readback_lists(data)
+    baseline = [(0, 3, 5100, 0, 0, 0, 0, 0, 0, -353628568, 1491655274, 20, 2),
+                (1, 3, 5100, 0, 0, 0, 0, 0, 0, -353635574, 1491649326, 25, 2)]
+    assert lists == [baseline] * 4 + [baseline[:1]] * 2
+    log = checked("custom-gcs-fault/fence-rally-bad-mission-protocol.log",
+                  "7bc44ec2cfdfac7db9a13364e6f1776c1a8c7c597ce4638b50d1f647a058984d").decode()
+    initial_uploads = log.split("--- prototype check:", 1)[0]
+    calls = [literal_eval(args) for args in re.findall(r"TX mission_item_int_send(\([^\n]+\))", initial_uploads)]
+    rally_calls = [args for args in calls if args[-1] == 2]
+    assert all(args[:2] == (1, 0) for args in rally_calls)
+    assert [args[2:] for args in rally_calls] == lists[0]
+
+    checks = json.loads(checked("archive-fence-rally-rejection/results.json",
+                                "44c20a7216d82c04cbb8c77a5033142a55c17129305b59d4bb2a4756a5eaa05e"))["checks"]
+    before, after = (checks["rally_baseline"], checks["rally_rejection"])
+    assert (before["upload"]["ack"], after["upload"]["ack"]) == (0, 2)
+    old, new = before["readback"], after["readback"]
+    assert [r["seq"] for r in old] == [r["seq"] for r in new] == [0, 1]
+    assert all(set(r) == {"seq", "command", "lat", "lon", "alt", "param1"} for r in old + new)
+    differences = [{k for k in a if a[k] != b[k]} for a, b in zip(old, new)]
+    assert differences == [{"lat"}, set()]
+    assert new[0]["lat"] - old[0]["lat"] == 5000
+
+    for folder, digest in [
+        ("fence-mission-reboot", "38006c537236464b9c9d990eadf4e6b79866abcf820e19c4193aa6b8c5a6fdab"),
+        ("fence-mission-reboot-stable", "3b38b366d1ced2289db33e5c55f28dc05269bdb48542ef4a0faa67711307c129"),
+    ]:
+        data = checked(folder + "/downlink.bin", digest)
+        decoder = ardupilotmega.MAVLink(None)
+        decoder.robust_parsing = True  # The downlinks interleave boot text with protocol frames.
+        messages = decoder.parse_buffer(data)
+        assert all(bytes(msg.data).isascii() for msg in messages if msg.get_type() == "BAD_DATA")
+        assert messages and not any(getattr(msg, "mission_type", None) == 2 for msg in messages)
+    print("Rally list counts 2, 2, 2, 2, 1, 1. Thirteen fields checked per returned point. "
+          "Separate report: one of twelve field values changed. No rally replies in either fence restart.")
+
+
+if __name__ == "__main__":
+    verify()

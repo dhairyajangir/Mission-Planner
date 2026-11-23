@@ -1,0 +1,65 @@
+"""Compare reported calibration fits with the Copter suite's parameter readbacks."""
+import gzip
+import re
+from pathlib import Path
+
+ARCHIVE = Path(__file__).resolve().parents[1] / "sitl-evidence" / "autotest"
+
+
+def test_output(filename, test_name):
+    with gzip.open(ARCHIVE / filename, "rt", encoding="utf-8", errors="replace") as stream:
+        log = stream.read()
+    start = log.index(f"########## {test_name} (")
+    end = log.index(f'PASSED: "{test_name} (', start)
+    return log[start:end]
+
+
+def parameter_reads(text):
+    pairs = re.findall(
+        r"get_parameter\((COMPASS_\w+)\): PARAM_VALUE \{param_id : \1, param_value : ([\d.eE+-]+),", text
+    )
+    values = {}
+    for key, value in pairs:
+        number = float(value)
+        assert key not in values or values[key] == number, key
+        values[key] = number
+    return values
+
+
+def verify():
+    log = test_output("Copter-rerun1.log.gz", "SITLCompassCalibration")
+    cases = log.split("Preparing the vehicle for magcal")[1:]
+    expected_ids = [{0, 1, 2}, {0}, {0, 1}, {0, 1, 2}]
+    assert len(cases) == len(expected_ids)
+    field_count = 0
+    for case, active in zip(cases, expected_ids):
+        before, after = case.split("Send acceptation and check value")
+        reports, pending = before.split("Checking that value aren't changed without acceptation")
+        saved = after.split("Received expected text: arm: compass calibrated requires reboot")[0]
+        assert "COMMAND_ACK {command : 42425, result : 0," in saved
+        pending_values, saved_values = parameter_reads(pending), parameter_reads(saved)
+        seen = set()
+        for report in re.findall(r"Report: [^\n]+MAG_CAL_REPORT \(id=192\)[^\n]*\(src=1/1\)[^\n]*\n((?:    [^\n]+\n)+)", reports):
+            fields = dict(re.findall(r"^    (\w+): (\S+)", report, re.M))
+            sensor = int(fields["compass_id"])
+            assert sensor in active and sensor not in seen
+            seen.add(sensor)
+            assert int(fields["cal_mask"], 16) == sum(1 << n for n in active)
+            assert fields["cal_status"] == "4" and fields["autosaved"] == "0"
+            suffix = str(sensor + 1) if sensor else ""
+            for label, param in [("ofs", "OFS"), ("diag", "DIA"), ("offdiag", "ODI")]:
+                for axis in "xyz":
+                    name = f"COMPASS_{param}{suffix}_{axis.upper()}"
+                    assert pending_values[name] == (0 if label == "ofs" else 42), name
+                    assert saved_values[name] == float(fields[f"{label}_{axis}"]), name
+                    field_count += 1
+        assert seen == active
+    assert field_count == 81
+    reordering = test_output("Copter.log.gz", "SixCompassCalibrationAndReordering")
+    assert "Verifying all 6 compasses still present after reordering" in reordering
+    assert "SixCompassCalibrationAndReordering completed successfully" in reordering
+    return field_count
+
+
+if __name__ == "__main__":
+    print(f"{verify()} reported calibration components matched the suite client's reads after acceptance.")
