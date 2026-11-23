@@ -1,4 +1,6 @@
 """Check scope coverage, references, and retained results. Opens no vehicle connection."""
+from collections import Counter
+from datetime import datetime
 import csv
 import gzip
 import hashlib
@@ -100,7 +102,43 @@ def compare_mission_observers():
     assert control["items"] == items
 
 
+def check_sensor_page_traffic():
+    records = runpy.run_path(str(ROOT / "gui-original-copter-adsb-display/verify.py"))["records"]
+    cases = [
+        ("sensors-FjBlM50a", "accel", "compass", "ConfigAccelerometerCalibration Accel Calibration",
+         "17c5c9985d37dcf189e796ac14ce1e8f356b98e6aae7827625a888f611c647ae", 19, {0: 19, 111: 2}, {}),
+        ("sensors-cQ1U0M9J", "fence-view", "final-hud", "ConfigAC_Fence GeoFence",
+         "66cc11c0506e62856bccd173b4a6df646566dbcb5df0ea41397eb0894aa01647", 45,
+         {0: 45, 111: 5, 76: 4, 66: 2}, {512: 3, 511: 1}),
+    ]
+    for case, page, next_page, view, image_sha, seconds, expected_out, expected_commands in cases:
+        folder = ROOT / "gui-original-copter-sensors" / case
+        assert hashlib.sha256((folder / (page + ".png")).read_bytes()).hexdigest() == image_sha
+        assert ("Open MissionPlanner.GCSViews.ConfigurationView." + view) in (folder / "release.log").read_text(encoding="utf8")
+        actions = re.findall(r"(?m)^(\S+Z): click \([^)]*\) label ([\w-]+)$", (folder / "observation.log").read_text())
+        labels = [name for _, name in actions]
+        idx = labels.index(page)
+        assert labels[idx + 1] == next_page
+        start, end = [int(datetime.fromisoformat(ts.replace("Z", "+00:00")).timestamp()) * 1_000_000
+                      for ts, _ in actions[idx:idx + 2]]
+        assert end - start == seconds * 1_000_000
+        recording, = folder.glob("*.tlog.gz")
+        outgoing, commands = Counter(), Counter()
+        vehicle_heartbeats = []
+        for stamp, sender, component, kind, body in records(gzip.decompress(recording.read_bytes())):
+            if start <= stamp < end:
+                if sender == 255:
+                    outgoing[kind] += 1
+                    if kind == 76:
+                        commands[int.from_bytes(body[28:30], "little")] += 1
+                elif (sender, component, kind) == (1, 1, 0):
+                    vehicle_heartbeats.append(bool(body[6] & 128))
+        assert outgoing == expected_out and commands == expected_commands, page
+        assert vehicle_heartbeats == [False] * expected_out[0], page
+
+
 def check_results():
+    check_sensor_page_traffic()
     compare_mission_observers()
     check_log_selection()
     sessions = read_json(SITL / "mavlink-reconnect-probe/summary.json")

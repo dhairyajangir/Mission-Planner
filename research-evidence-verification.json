@@ -2031,6 +2031,16 @@
       "detail": "Compare the onboard item start, disarm, position samples and client observations from the archived session."
     },
     {
+      "name": "Copter accelerometer completion feedback in three archived client sessions",
+      "passed": true,
+      "detail": "Compare the sequence of prompts, position acknowledgments, status text and client verdict in the successful, partial and refused runs."
+    },
+    {
+      "name": "Copter fence item fields across archived transfers and reboot",
+      "passed": true,
+      "detail": "Compare each returned fence item with its proper baseline and distinguish a failed replacement from a reboot that never reached the fence download."
+    },
+    {
       "name": "Archived Copter downlink separates 106 frames from four startup text spans",
       "passed": true,
       "detail": "Four non-frame spans account for all 53 bytes logged as bad prefixes when fed individually."

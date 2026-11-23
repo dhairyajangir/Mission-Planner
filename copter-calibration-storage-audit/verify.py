@@ -71,7 +71,30 @@ def wire(path, expected_digest):
             if msg.param_id in values:
                 assert values[msg.param_id] == msg.param_value
             values[msg.param_id] = msg.param_value
-    return values
+    return values, messages
+
+
+def check_restart_messages(messages, values, summary):
+    result = json.loads((RESTART / "result.json").read_bytes())
+    assert not result["errors"]
+    assert result["observed_after_reboot"] == result["expected_from_prior_capture"] == values
+    assert hashlib.sha256((RESTART / "readback-source.py").read_bytes()).hexdigest() == summary["readback_source_sha256"]
+    ids = ["INS_ACC_ID", "INS_ACC2_ID"]
+    first_sensor = [f"INS_ACC{field}_{axis}" for field in ("OFFS", "SCAL") for axis in "XYZ"]
+    second_sensor = [f"INS_ACC2{field}_{axis}" for field in ("OFFS", "SCAL") for axis in "XYZ"]
+    assert list(result["observed_after_reboot"]) == ids + first_sensor + second_sensor
+    reports = [m for m in messages if m.get_type() in ("PARAM_VALUE", "STATUSTEXT")]
+    assert all((m.get_srcSystem(), m.get_srcComponent()) == (1, 1) for m in reports)
+    presses = {"BARO1_GND_PRESS": 94504.2578125, "BARO2_GND_PRESS": 94503.390625}
+    expected_order = (ids + first_sensor + ["Barometer 1 calibration complete", "Barometer 2 calibration complete"]
+                      + list(presses) + ids + second_sensor)
+    assert [m.param_id if m.get_type() == "PARAM_VALUE" else m.text for m in reports] == expected_order
+    for m in reports:
+        if m.get_type() == "PARAM_VALUE":
+            assert m.param_count == 1391
+            assert m.param_type == (mavlink.MAV_PARAM_TYPE_INT32 if m.param_id in ids else mavlink.MAV_PARAM_TYPE_REAL32)
+            if m.param_id in presses:
+                assert m.param_value == presses[m.param_id]
 
 
 def comparison():
@@ -84,8 +107,14 @@ def comparison():
     assert before.keys() <= after.keys()
     assert sum(before[k] != after[k] for k in before) == 7
     groups = named_fields()
-    completed = wire(CAL / "to_client_output.bin", summary["source_capture_sha256"])
-    restarted = wire(RESTART / "downlink.bin", summary["readback_capture_sha256"])
+    completed, calibration_messages = wire(CAL / "to_client_output.bin", summary["source_capture_sha256"])
+    restarted, restart_messages = wire(RESTART / "downlink.bin", summary["readback_capture_sha256"])
+    check_restart_messages(restart_messages, restarted, summary)
+    success, = [i for i, m in enumerate(calibration_messages)
+                if m.get_type() == "STATUSTEXT" and m.text == "Calibration successful"]
+    assert set(completed) == {m.param_id for m in calibration_messages[:success]
+                              if m.get_type() == "PARAM_VALUE" and m.param_id.startswith("INS_ACC")}
+    assert (3, 50) not in before and (3, 50) not in after
     assert len(completed) == 23 and len(restarted) == 14
     assert summary["parameter_values"] == restarted
     text = io.StringIO(newline="")

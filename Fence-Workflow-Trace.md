@@ -20,6 +20,10 @@ Two representation details matter. In these runs the simulator returned normal m
 
 The first probe attempt stopped at an incorrect assumption that normal mission item 0 would retain its uploaded coordinates. Its failed assertion and capture remain in `sitl-evidence/command-ack-fence_roundtrip/`; it never reached fence upload. `research-tools/summarize-fence-roundtrip.py` independently decodes all four attempts.
 
+## Field-by-field readback
+
+On the stable ordinary transfer, all four fence items matched the sent list in 12 of the 13 decoded item fields. Each transmitted autocontinue flag was 1 and each returned flag was 0. A separate client then read the rebooted copy of the same storage: all 13 returned fields matched the stored run's **readback** for each item. In the separate four-item failed replacement, 12 fields matched the *sent baseline*, and the same flag differed. That case has no pre-attempt vehicle download. The two-item rejection case has before and after reads, but its client report retains only six fields per item. [Field comparison, provenance and incomplete reboot](copter-fence-readback-fields/README.md)
+
 ## Copied-storage reboot
 
 A standalone MAVLink client restarted a copy of the first successful simulator's storage. The simulator returned normal mission count two and item zero, then returned a mission error rather than item one. The client did not reach fence readback. This incomplete attempt is retained in `sitl-evidence/fence-mission-reboot/`.

@@ -20,6 +20,16 @@ In `ardupilot-source/ardupilot-master/libraries/GCS_MAVLink/GCS_Common.cpp`, `ha
 
 Raw captures, binary hashes, simulator log and parsed records are in `sitl-evidence/command-ack-calibration_start/`; the decoder is `research-tools/summarize-accel-calibration-start.py`. Calibration was not completed. No UI button, physical motion, sensor quality, saved calibration values, armed rejection or calibration failure handling was tested.
 
+## Which response established completion?
+
+Six accepted position responses preceded the explicit success text. Between the last position acknowledgment and that text, the recorded downlink carried 29 frames. The client logged success after reading the text. In the partial session an accepted position acknowledgment was followed by another prompt, and in the refused session the client received no position prompt. The success text carried CRITICAL severity and the refusal NOTICE. The wording and message order identify the outcome. [Three captured downlinks and client transcripts](copter-calibration-completion-feedback/README.md)
+
+## Stock page and separate restart readback
+
+The captured stock page displayed the three calibration choices. Its 19-second navigation interval contains only heartbeats and time-sync messages from the GUI. Completion feedback was recorded in a different run using the released library. [Stock page and traffic](Copter-Original-Sensor-Pages-Trace.md#calibration-and-fence-screens-in-the-recorded-traffic)
+
+After a copy of the completed run's storage was restarted, the client reported 14 distinct accelerometer fields: two IDs, six offsets and six scale factors. Two calibration temperatures and seven fields for the third slot matched in storage but were absent from the restart downlink. The two calibration-complete messages during restart identified the barometers. [Packet order and saved values](copter-calibration-storage-audit/README.md)
+
 ## First position response
 
 A second disposable run used the original library and the same `sendPacket` construction as the control. After the level prompt (position 1), the probe sent position 2; SITL returned a failed ACK and repeated position 1 three times. The probe then sent position 1; SITL returned an accepted ACK and requested position 2. The probe log records that order, and independently decoded uplink and downlink captures contain the corresponding commands and ACKs. The position-response packets had target-system and target-component fields of **0, 0**: those fields were not assigned in the constructed payload, even though the `sendPacket` call was given vehicle identifiers 1, 1. SITL accepted this test's correctly matching response. Multi-vehicle routing and the full control were not tested.
