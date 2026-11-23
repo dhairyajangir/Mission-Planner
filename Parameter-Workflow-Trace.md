@@ -54,6 +54,10 @@ A second, fresh library/SITL run used a passive localhost TCP relay that saved b
 
 A byte-for-byte recheck found four text spans among 106 valid MAVLink frames. The 53 entries came from feeding the decoder one byte at a time. Larger chunks grouped the same bytes into fewer entries and preserved the same valid frames. The leading six bytes match the three startup byte pairs in the pinned serial initialization code. The other text matches logger and gyro startup output. The capture preserves the serial stream without identifying individual write calls. [Offsets, framing and attribution](copter-downlink-prefix-attribution/README.md)
 
+## Onboard record of the modified-app parameter edit
+
+The simulator used for test 6 identified itself in its DataFlash log as ArduCopter V4.8.0-dev (`72b23820`). Among 1,433 `PARM` records, the only `LOG_DISARMED` entry has `TimeUS=235021787`, value 1 and default 0. A separate client read 1 after the edit and 0 after restoration. The log contains no second entry for the restored value. These observations cover the modified application and a single running simulator. Stock GUI behavior and persistence across restart require separate evidence. [DataFlash log](sitl-evidence/integrated-ui-params-write/logs/00000001.BIN) · [Independent edit readback](sitl-evidence/integrated-ui-params-write/independent-readback.json) · [Independent restoration readback](sitl-evidence/integrated-ui-params-write/independent-restored.json) · [Offline verifier](sitl-evidence/integrated-ui-params-write/verify-dataflash-readbacks.py)
+
 ## Retrying an incomplete Copter parameter list
 
 With 12 of 1,431 parameters delivered, Mission Planner had already issued three whole-list requests in the background. Clicking Retry Now opened a foreground download. Another list request reached the simulator while the remaining parameters were still withheld. After the link delivered them, Mission Planner counted all 1,431 and reopened SETUP without another click. [Screen captures, request timing and replay](gui-original-copter-param-retry/README.md)

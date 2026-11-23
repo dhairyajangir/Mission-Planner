@@ -30,3 +30,22 @@ In a separate reordering test, the suite read all six `COMPASS_DEV_ID` slots thr
 | After giving the last three devices priority | 97283 | 97795 | 98051 | 97539 | 263178 | 131874 |
 
 After each priority change and reboot, the vehicle reported “PreArm: Compass not calibrated” before the suite read the six slots. The reordering transcript contains no reads of offset, diagonal or off-diagonal components, so whether those values followed a device into its new slot remains unverified. [Reordering transcript](../sitl-evidence/autotest/Copter.log.gz) · [Slot and warning checks](suite_readbacks.py)
+
+### Three-compass test with assigned values
+
+The separate `CompassReordering` test assigned 15 distinct fields per slot before reboot. Each profile contained the three-axis offset, diagonal, off-diagonal and motor-compensation values, plus scale, orientation and the external setting. The suite read all 45 values after each of four reboots. Each profile followed its associated priority ID. The initial ID order came from parameter reads. For the later orders the transcript records the priority parameter values returned before the reboot and the profile values read afterward. [Suite transcript](../sitl-evidence/autotest/Copter-rerun1.log.gz) · [Profile verifier](reorder_profiles.py)
+
+| Readback after reboot | Priority IDs, slots 1 to 3 | X offsets, rounded to one decimal |
+| --- | --- | --- |
+| Initial | 97539, 131874, 263178 | 1.1, 2.1, 3.1 |
+| First change | 131874, 263178, 97539 | 2.1, 3.1, 1.1 |
+| Initial order restored | 97539, 131874, 263178 | 1.1, 2.1, 3.1 |
+| Reversed | 263178, 131874, 97539 | 3.1, 2.1, 1.1 |
+
+The suite deliberately chose those numbers to identify the three profiles. Following a value fitted by onboard calibration through a slot change would require a calibration report and subsequent reads for the same device in the same run. [Profile verifier](reorder_profiles.py)
+
+In the separate `CompassLearnCopyFromSIM` test the suite read all nine offset components for three slots before and after the next reboot. Every value matched the value copied from the simulator. This test covered simulator offset copying. The saved fit from the onboard calibration still lacks a readback after a slot move. [Offset readback check](suite_readbacks.py)
+
+The release page sets a result indicator to green for both successful and failed reports. Its text and reboot prompt use separate fields. [Compiled result-display logic and recorded status codes](report-display.md)
+
+Across 43 compressed telemetry files under `gui-original*/` (distinct session count unknown), none of the 809,807 decoded records contained an onboard compass calibration start, accept or cancel command, progress update or result report. [Offline file inventory](stock_log_inventory.py)

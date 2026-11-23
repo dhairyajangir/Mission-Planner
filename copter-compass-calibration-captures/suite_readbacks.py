@@ -47,6 +47,20 @@ def verify_reordering():
     assert not re.search(r"get_parameter\(COMPASS_(?:OFS|DIA|ODI)", log)
 
 
+def verify_copy_offsets():
+    log = test_output("Copter-rerun1.log.gz", "CompassLearnCopyFromSIM")
+    stages = log.split("Reboot complete")
+    assert len(stages) == 4
+    replies = re.compile(r"get_parameter\((COMPASS_OFS[23]?_[XYZ])\): PARAM_VALUE "
+                         r"\{param_id : \1, param_value : ([\d.eE+-]+),")
+    names = [f"COMPASS_OFS{slot}_{axis}" for slot in ("", "2", "3") for axis in "XYZ"]
+    offsets = [120, -80, 60, -70, 110, -50, 90, 40, -100]
+    copied = list(zip(names, offsets))
+    earlier = [(name, value + 25) for name, value in copied]
+    for stage, expected in zip(stages[1:3], [earlier + copied, copied]):
+        assert [(name, float(value)) for name, value in replies.findall(stage)] == expected
+
+
 def verify():
     log = test_output("Copter-rerun1.log.gz", "SITLCompassCalibration")
     cases = log.split("Preparing the vehicle for magcal")[1:]
@@ -58,6 +72,10 @@ def verify():
         reports, pending = before.split("Checking that value aren't changed without acceptation")
         saved = after.split("Received expected text: arm: compass calibrated requires reboot")[0]
         assert "COMMAND_ACK {command : 42425, result : 0," in saved
+        failed = re.findall(r"Report: MAG_CAL_REPORT \{compass_id : (\d+), cal_mask : \d+, "
+                            r"cal_status : 10, autosaved : 0, fitness : [^,]+, ofs_x : ([^,]+),", reports)
+        assert len(failed) == len(active) and {int(sensor) for sensor, x in failed} == active
+        assert all(float(x) != 0 for _, x in failed)
         pending_values, saved_values = parameter_reads(pending), parameter_reads(saved)
         seen = set()
         for report in re.findall(r"Report: [^\n]+MAG_CAL_REPORT \(id=192\)[^\n]*\(src=1/1\)[^\n]*\n((?:    [^\n]+\n)+)", reports):
@@ -67,6 +85,7 @@ def verify():
             seen.add(sensor)
             assert int(fields["cal_mask"], 16) == sum(1 << n for n in active)
             assert fields["cal_status"] == "4" and fields["autosaved"] == "0"
+            assert float(fields["ofs_x"]) != 0
             suffix = str(sensor + 1) if sensor else ""
             for label, param in [("ofs", "OFS"), ("diag", "DIA"), ("offdiag", "ODI")]:
                 for axis in "xyz":
@@ -77,6 +96,7 @@ def verify():
         assert seen == active
     assert field_count == 81
     verify_reordering()
+    verify_copy_offsets()
     return field_count
 
 

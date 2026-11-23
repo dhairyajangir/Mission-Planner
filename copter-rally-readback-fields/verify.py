@@ -1,8 +1,10 @@
 """Check retained rally reports and packet captures offline."""
 
 from ast import literal_eval
+import gzip
 import json
 import re
+import runpy
 import sys
 from hashlib import sha256
 from pathlib import Path
@@ -16,8 +18,8 @@ FIELDS = ("seq", "frame", "command", "current", "autocontinue",
           "param1", "param2", "param3", "param4", "x", "y", "z", "mission_type")
 
 
-def checked(name, digest):
-    data = (ARCHIVE / name).read_bytes()
+def checked(name, digest, base=ARCHIVE):
+    data = (base / name).read_bytes()
     assert sha256(data).hexdigest() == digest, name
     return data
 
@@ -52,7 +54,34 @@ def readback_lists(data):
     return lists
 
 
+def verify_stock_plan_reads():
+    folder = ROOT / "gui-original-copter-plan-download"
+    release_messages = runpy.run_path(str(folder / "verify.py"))["release_messages"]
+    for capture, digest in [
+        (folder, "88e5942c7e7f534555f42c5c2258b9d025d3d450662017dc9cc504eaaa97faab"),
+        (ROOT / "gui-original-copter-plan-upload-readback",
+         "dcd14155b32e6010e5b550abc4b80f6fb6f46bccc0755cb841bb800215a68fb3"),
+    ]:
+        recording = checked("vehicle.tlog.gz", digest, base=capture)
+        messages = [msg for _, msg in release_messages(gzip.decompress(recording))]
+        requests = [m for m in messages if m.get_type() == "MISSION_REQUEST_LIST"]
+        assert [(m.get_srcSystem(), m.get_srcComponent(), m.target_system, m.target_component, m.mission_type)
+                for m in requests] == [(255, 190, 1, 1, 0)], capture
+        replies = [m for m in messages if (m.get_srcSystem(), m.get_srcComponent()) == (1, 1)
+                   and m.get_type() in ("MISSION_COUNT", "MISSION_ITEM_INT")]
+        assert [m.get_type() for m in replies] == ["MISSION_COUNT", "MISSION_ITEM_INT", "MISSION_ITEM_INT"]
+        assert all((m.target_system, m.target_component, m.mission_type) == (255, 190, 0) for m in replies)
+        assert replies[0].count == 2 and [m.seq for m in replies[1:]] == [0, 1]
+
+
 def verify():
+    library_log = checked("mission-types-probe/library-list.log",
+                          "ee8aee1d93de42edf37700454f323961a3556ea43e968b71eb779e3e2e84566e").decode()
+    assert "Init ArduCopter V4.7.2 (fb773567)" in library_log
+    assert [line for line in library_log.splitlines() if line.startswith("TYPE_COUNT=")] == [
+        "TYPE_COUNT=MISSION:0", "TYPE_COUNT=FENCE:0", "TYPE_COUNT=RALLY:0",
+    ]
+    verify_stock_plan_reads()
     transcripts = [
         ("custom-gcs-fence-rally-run1-fence-total-expectation-was-4",
          "75e68cbe2169ad01a50eab559ad2ed9c99aa72b2530284498e5ec76018bdd2db",
@@ -113,7 +142,8 @@ def verify():
     print("Two prototype transcripts each report two matching rally points, an empty list after clear, "
           "and an accepted re-upload. Rally list counts in the telemetry capture: 2, 2, 2, 2, 1, 1. "
           "Thirteen fields checked per returned point. "
-          "Separate report: one of twelve field values changed. No rally replies in either fence restart.")
+          "Separate report: one of twelve field values changed. No rally replies in either fence restart. "
+          "Released library reported an empty rally list. Both stock PLAN reads requested mission type 0.")
 
 
 if __name__ == "__main__":
