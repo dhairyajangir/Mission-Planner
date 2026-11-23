@@ -2,7 +2,9 @@
 import gzip
 import hashlib
 import json
+from datetime import datetime
 from pathlib import Path
+import re
 import runpy
 import struct
 
@@ -35,23 +37,26 @@ def verify():
           ("PARAM_REQUEST_READ", 1, 1, -1, NAME.decode()), "secondary request identity")
 
     writes, echoes, beats, armed = [], [], 0, 0
-    for _, sid, cid, kind, body in records(gzip.decompress((HERE / "vehicle.tlog.gz").read_bytes())):
+    sent_at, echoed_at = [], []
+    for stamp, sid, cid, kind, body in records(gzip.decompress((HERE / "vehicle.tlog.gz").read_bytes())):
         if kind == 0 and (sid, cid) == (1, 1):
             beats += 1
             armed += bool(body[6] & 128)
         elif kind == 23 and sid == 255:
             check(body[4:6] == b"\1\1" and body[6:22].rstrip(b"\0") == NAME, "unexpected parameter write")
             writes.append(struct.unpack_from("<f", body)[0])
+            sent_at.append(stamp)
             check(len(writes) == len(echoes)+1, "previous write without echo")
         elif kind == 22 and (sid, cid) == (1, 1) and body[8:24].rstrip(b"\0") == NAME and len(writes) > len(echoes):
             val = struct.unpack_from("<f", body)[0]
             check(val == writes[-1], "write echo value")
             echoes.append(val)
+            echoed_at.append(stamp)
     check(beats and not armed and writes == echoes == [2.0, 3.0], "session and ordered writes")
     observations = {key: readback(key) for key in ("filter-initial", "draft-two", "saved-two", "filter-reopened",
                                                    "draft-three", "saved-three", "filter-restored")}
     for key, expected in (("filter-initial", 3), ("draft-two", 3), ("saved-two", 3), ("filter-reopened", 2),
-                          ("draft-three", 2), ("filter-restored", 3)):
+                          ("draft-three", 2), ("saved-three", 3), ("filter-restored", 3)):
         check(observations[key] == [expected, expected], f"two independent reads for {key}")
     log = (HERE / "release.log").read_text(errors="replace")
     raw_page = "Open MissionPlanner.GCSViews.ConfigurationView.ConfigRawParams Full Parameter List"
@@ -66,8 +71,26 @@ def verify():
     hashes = json.loads((HERE / "reviewed-images.json").read_text())
     for name, value in hashes.items():
         check(hashlib.sha256((HERE / name).read_bytes()).hexdigest() == value, name)
+    actions = {}
+    pattern = r"^(\S+Z): click \([0-9]+,[0-9]+\) label (\S+)$"
+    for timestamp, label in re.findall(pattern, (HERE / "observation.log").read_text(), re.MULTILINE):
+        actions[label] = int(datetime.fromisoformat(timestamp.replace("Z", "+00:00")).timestamp()) * 1_000_000
+    # Clicks are logged at whole-second resolution before input. Frames are captured later.
+    check(actions["post-approve"] + 1_000_000 <= sent_at[0] < echoed_at[0] < actions["approve-ready"],
+          "the first change was already echoed before the approve-ready action")
+    check(actions["saved-three"] <= sent_at[1] < echoed_at[1] < actions["saved-three"] + 1_000_000
+          < actions["restore-result"], "restore write and echo share the logged saved-three second")
+    echo_delays = [end - start for start, end in zip(sent_at, echoed_at)]
+    check(echo_delays == [5688, 6077], "primary telemetry record intervals in microseconds")
+    check((HERE / "post-approve.png").read_bytes() == (HERE / "saved-result.png").read_bytes(),
+          "first review dialog stayed visually identical in both captures")
+    check((HERE / "saved-three.png").read_bytes() == (HERE / "restore-result.png").read_bytes(),
+          "the restore success dialog persisted across both captures")
+    check(hashlib.sha256((HERE / "filter-restored.png").read_bytes()).hexdigest() ==
+          "029be7b0f0645499fa2c70331028c6240f0c52204cd5904721a2ed5de4ef63f6", "final grid showing 3 and 3")
     return dict(param_set_values=writes, echo_values=echoes, initial_reads=observations["filter-initial"],
                 reopened_reads=observations["filter-reopened"], restored_reads=observations["filter-restored"],
+                write_to_echo_us=echo_delays, saved_three_reads=observations["saved-three"],
                 secondary_reads=observations, heartbeats=beats, armed_heartbeats=armed, release_files=archive["release_files"])
 
 

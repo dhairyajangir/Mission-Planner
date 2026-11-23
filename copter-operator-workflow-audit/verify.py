@@ -40,7 +40,34 @@ def check_mapping():
     return len(expected)
 
 
+def check_log_selection():
+    folder = SITL / "nonempty-log-probe"
+    cases = [
+        ("library-list-2.log", 1, 1183744),
+        ("download-attempt.log", 2, 5660672),
+        ("download-attempt-2.log", 3, 5660672),
+        ("download-attempt-3.log", 4, 5660672),
+    ]
+    transcripts = []
+    for filename, count, size in cases:
+        data = (folder / filename).read_bytes()
+        encoding = "utf-16" if data.startswith(bytes.fromhex("fffe")) else "utf-8"
+        lines = data.decode(encoding).splitlines()
+        assert [line for line in lines if line.startswith("LOG_LIST_COUNT=")] == [f"LOG_LIST_COUNT={count}"]
+        assert [line for line in lines if line.startswith("LOG_ENTRY=")] == [f"LOG_ENTRY=1,{size}"]
+        transcripts.append(lines)
+
+    _, stopped, timeout, finished = transcripts
+    assert "System.InvalidOperationException: Failed to stop disarmed logging" in stopped
+    retries = [line.split("GetLog Retry ")[1].split()[0] for line in timeout if "GetLog Retry " in line]
+    assert retries == ["3", "2", "1"] and "System.TimeoutException: Timeout on read - GetLog" in timeout
+    assert all(not line.startswith("LOG_DOWNLOAD_BYTES=") for lines in (stopped, timeout) for line in lines)
+    assert "LOG_DOWNLOAD_BYTES=5660672" in finished
+    assert any(line.endswith("current length 5660672") for line in finished)
+
+
 def check_results():
+    check_log_selection()
     sessions = read_json(SITL / "mavlink-reconnect-probe/summary.json")
     assert len(sessions["sessions"]) == 2 and "AFTER_DROP_BEFORE_CLOSE_OPEN=True" in sessions["verified_probe_lines"]
     assert all(s["requests"] and s["values"] for s in sessions["sessions"])

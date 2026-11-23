@@ -1,11 +1,14 @@
 """Verify the retained original GUI session and compare its input with the component trace."""
 import csv
+from datetime import datetime
 from decimal import Decimal
 import hashlib
 import json
 from pathlib import Path
 import re
 import struct
+
+from PIL import Image
 
 HERE = Path(__file__).resolve().parent
 EVIDENCE = HERE.parent / "sitl-evidence"
@@ -50,6 +53,22 @@ def verify():
     require(actions[3:] == ["dataflash-logs", "choose-log", "file-name", "open-log", "parsed",
             "gps-instance", "gps-fields", "gps-alt-time", "hide-errors", "hide-events",
             "clean-time-graph", "finish"], "Observed GUI operations")
+    stages = re.findall(r"^(\S+Z) ([789]) (\w+) (\d+) (\d+) (\S+)$", observation, re.M)
+    require([stage[1:] for stage in stages] == [
+        ("7", "click", "867", "531", "open-log"),
+        ("8", "observe", "0", "0", "parsed"),
+        ("9", "click", "1106", "304", "gps-instance"),
+    ], "File open, passive observation, first GPS selection")
+    opened, observed, selected = [datetime.fromisoformat(stage[0].replace("Z", "+00:00")) for stage in stages]
+    require((observed - opened).total_seconds() == 18 and (selected - observed).total_seconds() == 24,
+            "Observer action intervals")
+    # One horizontal row through the plateau, excluding the axes and annotations.
+    plateau_counts = []
+    for stage in ("parsed", "gps-alt-time", "clean-time-graph"):
+        with Image.open(HERE / (stage + ".png")) as frame:
+            colors = frame.convert("RGB").crop((166, 125, 949, 126)).getcolors(783)
+        plateau_counts.append(sum(count for count, color in colors if color == (255, 0, 0)))
+    require(plateau_counts == [0, 782, 782], "GPS curve before and after field selection")
     log = (HERE / "release-excerpt.log").read_text()
     require(all(s in log for s in ("appload time", "/evidence/downloaded.bin", "GraphItem: GPS Alt 0",
             "Graphing GPS - Alt", "GraphItem_GetList GPS Alt 0")), "Graph trace")
@@ -66,6 +85,8 @@ def verify():
     times = [Decimal(row["x"]) for row in rows]
     require(all(a < b for a, b in zip(times, times[1:])), "GPS time ordering")
     return {"release_files_matching": 1317, "screenshots": len(PNG), "gps_samples": len(rows),
+            "open_to_observe_action_seconds": int((observed - opened).total_seconds()),
+            "plateau_red_pixels_before_selected_clean": plateau_counts,
             "final_mag_offset": record_offset, "declared_bytes": declared, "available_bytes": available,
             "all_sample_min_m": str(min(heights)), "all_sample_mean_m": str(round(sum(heights) / len(heights), 2)),
             "all_sample_max_m": str(max(heights)), "observed_legend_min_m": "584.09"}

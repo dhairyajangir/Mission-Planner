@@ -4,6 +4,10 @@ Mission Planner 1.3.83 opened the archived Copter DataFlash log from **DATA → 
 
 The X window title was `Log Browser - downloaded.bin`. The app logged `GraphItem: GPS Alt 0` and `Graphing GPS - Alt`. After selecting Alt, the operator cleared the Errors, Events and MSG annotation checkboxes to expose the legend. The Time checkbox stayed selected. [Window title](window-titles.log) · [Application trace excerpt](release-excerpt.log) · [Input actions and guest details](observation.log)
 
+The first retained browser screen showed GPS, MAG and ERR in the message tree and an empty time plot. The observer logged the Open click at 19:50:21 UTC, a passive observation at 19:50:39 and the first click in the GPS tree at 19:51:03. No intervening operator dismissal was recorded. The observer waited two seconds after each action before taking its snapshot. The 18 seconds between the first two entries measure the observer's schedule. The exact load time and any transient loading dialog are unknown. [File picker](file-name.png) · [First browser screen](parsed.png) · [Action log](observation.log) · [Capture sequence](actions.sh)
+
+The altitude trace appeared after the operator selected `GPS → 0 → Alt`. On the horizontal part of that trace, a 783-pixel strip contained zero pure-red pixels in the first browser screen and 782 in each of the annotated and cleared graph screens. This ties the displayed curve to the field selection while keeping the initial message tree visible as a distinct stage. [Annotated graph](gps-alt-time.png) · [Cleared graph](clean-time-graph.png)
+
 The file the stock browser opened matches the simulator's closed log byte for byte. Its last MAG record starts at byte 5,660,641. The file ends after 31 of the 35 bytes declared in its format definition. The stock window still displayed the earlier GPS altitude data. The saved screens leave the browser's handling of the final MAG record and any loading warning unresolved. [Simulator original](../sitl-evidence/nonempty-log-probe/logs/00000001.BIN) · [Original file check](verify.py) · [Stock graph](clean-time-graph.png)
 
 ## Legend and recorded values

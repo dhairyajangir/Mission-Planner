@@ -16,6 +16,12 @@ In an earlier run, the guest shell found the genuine executable at `/usr/bin/fes
 
 The final equality and greater-than runs both included `/usr/bin:/bin` in their inherited `LD_LIBRARY_PATH`, alongside the packaged audio libraries. This allowed the application-launched Bash process to find Festival. Neither final run used the diagnostic Bash startup file. The same unmodified warning code and Festival binary ran in both. The three positive writes and zero negative writes apply to these bounded sessions. [Launcher](run.py) · [Guest observation](guest.sh)
 
+## Timing of repeated speech requests
+
+The positive run logged three speech-child starts at 15:53:55, 15:54:02 and 15:54:09 on 22 November 2026. Both intervals were seven seconds at the log's one-second resolution, matching the rule's repeat setting. The greater-than control logged zero starts in its 20-second observation window. [Positive timestamps](positive/release-excerpt.log) · [Control log](negative/release-excerpt.log) · [Control observation window](negative/guest.log)
+
+The earlier lookup failure and the separate successful diagnostic both recorded intervals of eight, seven and seven seconds with the same saved rule. Only the successful diagnostic wrote audio. The timestamp comes from the Bash child process’s `StartTime`, logged before Mission Planner sends the phrase to Festival. The sink retained hashes without timestamps, so the interval between generated waveforms and the time to audible speech remain unmeasured. [Lookup failure](matched-true/release-excerpt.log) · [Successful diagnostic](speech-enabled/release-excerpt.log) · [Diagnostic writes](speech-enabled/sink.log) · [Speech.cs](../mission-planner-1.3.83-source/Utilities/Speech.cs#L89)
+
 ## Verify and replay
 
 Run `python -B copter-stock-warning-audio/verify.py` from the repository root. It checks both application inputs, timing, archive comparisons, waveform samples, reference bytes and sink events.

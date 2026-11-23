@@ -59,6 +59,38 @@ def check_run(path, condition, positive):
     return len(events)
 
 
+def check_archived_launch_intervals():
+    """The logged time is the Bash child's StartTime, rendered to whole seconds."""
+    expected = {
+        "positive": (7, 7),
+        "negative": (),
+        "matched-true": (8, 7, 7),
+        "speech-enabled": (8, 7, 7),
+    }
+    for name, intervals in expected.items():
+        case = HERE / name
+        rule = ET.parse(case / "warnings.xml").find("CustomWarning")
+        assert rule.findtext("RepeatTime") == "7"
+        release = read(case, "release-excerpt.log")
+        events = re.findall(r"^INFO MissionPlanner\.Utilities\.Speech - TTS: (start|say) (.+)$",
+                            release, re.M)
+        count = len(intervals) + 1 if intervals else 0
+        assert [kind for kind, value in events] == ["start", "say"] * count, name
+        assert all(value == TEXT for kind, value in events if kind == "say"), name
+        times = [dt.datetime.strptime(value, "%m/%d/%Y %H:%M:%S")
+                 for kind, value in events if kind == "start"]
+        gaps = tuple((after - before).total_seconds() for before, after in zip(times, times[1:]))
+        assert gaps == intervals, (name, gaps)
+    # Same persisted EQ rule in the speech-lookup failure and both successful cases.
+    for name in ("matched-true", "speech-enabled"):
+        assert read(HERE / name, "warnings.xml") == read(HERE / "positive", "warnings.xml")
+    assert not (HERE / "matched-true" / "sink.log").exists()
+    speech = (HERE.parent / "mission-planner-1.3.83-source/Utilities/Speech.cs").read_text(encoding="utf-8-sig")
+    start = speech.index('_speechlinux.StartInfo.FileName = "/bin/bash"')
+    stamp = speech.index('log.Info("TTS: start " + _speechlinux.StartTime)', start)
+    assert start < speech.index("_speechlinux.Start();", start) < stamp < speech.index("(SayText", stamp)
+
+
 def verify(folder):
     first, second = folder / "positive", folder / "negative"
     count = check_run(first, "EQ", True)
@@ -81,6 +113,7 @@ def verify(folder):
             "a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a")
     if folder == HERE:
         assert count == 3 and len(read(HERE, "packages.sha256").splitlines()) == 71
+        check_archived_launch_intervals()
         failed = HERE / "matched-true"
         assert "festival: command not found" in read(failed, "release-excerpt.log")
         assert "WAV present at end: no" in read(failed, "guest.log")
