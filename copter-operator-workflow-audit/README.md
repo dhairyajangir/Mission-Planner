@@ -83,7 +83,7 @@ This audit follows the eleven operator rows in the [Copter scope report](../cove
 Device-only evidence (T13)
 -------------------------
 
-Physical testing remains deferred under the [feature plan](../feature-plan.md#L127). The last column identifies the missing observation for each claim.
+Physical testing remains deferred under the [feature plan](../feature-plan.md#t13-account-for-device-only-behavior). The last column identifies the missing observation for each claim.
 
 | Capability | Retained local observation | Physical observation still needed |
 | --- | --- | --- |

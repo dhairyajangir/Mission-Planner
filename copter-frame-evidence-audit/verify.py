@@ -155,6 +155,37 @@ def motor_sweeps():
     return matched
 
 
+def calibration_fixture(config):
+    assert config["external"] and "module load sitl_calibration" in config["extra_mavlink_cmds"]
+    assert config.get("model", "calibration") == "calibration"
+    run = EVIDENCE / "command-ack-calibration_full"
+    summary = run / "summary.json"
+    evidence = json.loads(summary.read_text())
+    relay = json.loads((run / "relay-result.json").read_text())
+    assert relay == evidence["relay"] and relay["case"] == "calibration_full" and not relay["errors"]
+    launcher = run / "relay-source.py"
+    assert hashlib.sha256(launcher.read_bytes()).hexdigest() == evidence["relay_source_sha256"]
+    assert "'--model', 'calibration' if case == 'calibration_full' else 'quad'" in launcher.read_text()
+    console = (run / "sitl.log").read_text()
+    assert "Starting sketch 'ArduCopter'" in console and f"Connection on serial port {relay['sitl_port']}" in console
+    assert [msg["param1"] for msg in evidence["position_responses"]] == list(range(1, 7))
+    assert [msg["text"] for msg in evidence["success_messages"]] == ["Calibration successful"]
+    assert evidence["heartbeats"] and all(not msg["base_mode"] & 128 for msg in evidence["heartbeats"])
+
+    restart = EVIDENCE / "accel-calibration-reboot"
+    result = restart / "result.json"
+    reads = json.loads(result.read_text())
+    assert "'--model', 'calibration'" in (restart / "readback-source.py").read_text()
+    assert reads["binary_sha256"] == relay["binary_sha256"] and not reads["errors"]
+    assert reads["original_capture_sha256"] == hashlib.sha256((run / "to_client_output.bin").read_bytes()).hexdigest()
+    assert reads["source_storage_sha256"] == hashlib.sha256((run / "eeprom.bin").read_bytes()).hexdigest()
+    assert reads["source_storage_sha256"] == reads["copied_storage_sha256"]
+    assert reads["copied_storage_sha256"] == hashlib.sha256((restart / "eeprom-before.bin").read_bytes()).hexdigest()
+    assert reads["downlink_sha256"] == hashlib.sha256((restart / "downlink.bin").read_bytes()).hexdigest()
+    assert len(reads["observed_after_reboot"]) == 14 and reads["observed_after_reboot"] == reads["expected_from_prior_capture"]
+    return ";".join(map(relative, (launcher, summary, result)))
+
+
 def inventory():
     vehicles = json.loads(INVENTORY.read_text())
     frames = vehicles["ArduCopter"]["frames"]
@@ -195,7 +226,8 @@ def inventory():
                    suite_line=line, suite_outcome=outcome, suite_skip_reason=reason,
                    dedicated_summary="", raw_file="", raw_sha256="", firmware="", VER_APJ="",
                    frame_class="", frame_type="", flight_seconds="", first_refused_summary="",
-                   first_refused_raw_sha256="", matched_motor_sequences=count, motor_summary=sweep_path)
+                   first_refused_raw_sha256="", matched_motor_sequences=count, motor_summary=sweep_path,
+                   nonflight_fixture_evidence=calibration_fixture(model) if name == "calibration" else "")
         if path.is_file():
             data, build, board, digest, params = flight(path, name, True, manifest)
             assert row["pinned_target"] == ("bin/arducopter-heli" if name in heli else "bin/arducopter")

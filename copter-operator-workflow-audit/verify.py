@@ -35,11 +35,15 @@ def check_mapping():
         assert re.findall(r"(?m)^- \*\*(\w+)\.\*\*", section) == ["Observed","Fault","Confirmation","Open"]
         assert len(set(re.findall(r"\]\(([^)]+)\)", section))) >= 3
     for link in re.findall(r"\[[^\]]+\]\(([^)]+)\)", doc):
-        path, _, anchor = link.partition("#L")
+        path, _, anchor = link.partition("#")
         target = (HERE / path).resolve()
         assert ROOT in target.parents and target.is_file(), link
-        if anchor:
-            assert 1 <= int(anchor) <= len(target.read_text(encoding="utf8").splitlines()), link
+        if re.fullmatch(r"L[0-9]+", anchor):
+            assert 1 <= int(anchor[1:]) <= len(target.read_text(encoding="utf8").splitlines()), link
+        elif anchor:
+            headings = re.findall(r"^#{1,6} (.+)$", target.read_text(encoding="utf8"), re.M)
+            slugs = {re.sub(r"[^\w -]", "", title.lower()).replace(" ", "-") for title in headings}
+            assert anchor in slugs, link
     return len(expected)
 
 

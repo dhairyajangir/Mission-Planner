@@ -7,9 +7,11 @@ Of the 44 frame names in the pinned ArduCopter catalog, 38 have a matching archi
 | Upstream flight and dedicated multicopter flight | 28 | Each upstream block records arming, attained altitude, RTL and disarming. Each independent run adds a flight summary and a DataFlash recording. |
 | Dedicated helicopter flight | 7 | The multicopter suite skipped these names. All seven have separate helicopter runs with a recorded mission start, RTL step, terminal disarm and one counted flight. |
 | Upstream flight only | 3 | `quad`, `copter-PPP` and `copter-periph-compass` have named flight records in the suite. The dedicated archive has no separate flight keyed to these names. |
-| Upstream skip only | 6 | `IrisRos`, `airsim-copter`, `calibration`, `gazebo-iris` and `scrimmage-copter` were classified as external simulations. The `quad-can` block reports “needs CAN periph.” |
+| No matched flight | 6 | `IrisRos`, `airsim-copter`, `calibration`, `gazebo-iris` and `scrimmage-copter` were classified as external simulations. The `quad-can` block reports “needs CAN periph.” |
 
 The upstream suite recorded 31 flights and 13 skips across the 44 names. It launched `arducopter` for the flights. For each helicopter it printed “wrong binary, different takeoff regime.” The dedicated runners select `arducopter-heli` for the baseline, Blade 360, direct-drive fixed-pitch tail, direct-drive variable-pitch tail, dual, gas and quad variants. In the baseline helicopter recording the DataFlash parameters report class 6 and type 1. The dual and quad helicopter records report classes 11 and 13. [Suite transcript](../sitl-evidence/autotest/Copter.log.gz) · [Helicopter baseline runner](../research-tools/sitl-heli-logged-flight.py) · [Helicopter variant runner](../research-tools/sitl-heli-variants.py) · [Multicopter runner](../research-tools/sitl-copter-variants.py)
+
+The `calibration` row also links two disarmed fixture observations. The [retained launcher](../sitl-evidence/command-ack-calibration_full/relay-source.py) selected the calibration model for the full accelerometer case. The vehicle returned “Calibration successful” after six position responses. A separate process selected the same model and read 14 saved values from a copy of the original storage. Both runs used the same simulator binary. The suite skipped this catalog name in its flight sweep. [Six-position capture](../sitl-evidence/command-ack-calibration_full/summary.json) · [Restart readback](../sitl-evidence/accel-calibration-reboot/result.json)
 
 ## Build and flight evidence
 
@@ -31,7 +33,7 @@ The motor-test records provide a second measurement for 26 catalog names. Across
 
 ## Remaining simulator evidence
 
-- The five external entries need a matched run with their external simulation or calibration fixture. The archived `quad-can` skip identifies a CAN peripheral dependency. It gives no flight result for a configured fixture.
+- The five external entries have no matched flight. The separate calibration and restart observations establish use of the calibration model on the ground. The archived `quad-can` skip identifies a CAN peripheral dependency. It gives no flight result for a configured fixture.
 - For the three suite-only entries, separate named recordings would tie a parameter set and firmware version to each run. The PPP and peripheral-compass flight records establish the flight sequence. They leave PPP traffic and the identity or use of the compass unverified.
 - The unmeasured motor-output combinations remain visible as blank motor columns. A successful mission gives no per-output comparison. The recorded missions also leave repeatability under disturbances and control performance across builds unanswered.
 

@@ -26,4 +26,6 @@ Another fake-bootloader run returned a failure response to the erase command. Th
 
 For a simulated revision-3 bootloader, the fake calculated a CRC over the 252 programmed bytes plus `0xff` padding to its manually configured 512-byte flash size. A matching CRC completed the mock upload and issued the fake reboot command; flipping one CRC bit caused `Program CRC failed` with no reboot (`sitl-evidence/mock-uploader-crc/probe.log`). This checks the uploader's response to two controlled CRC values from an in-memory fake. It does not test a real device's CRC, flash layout or recovery.
 
-No manifest request, board enumeration, download, real bootloader exchange, hardware flashing, hardware verification or firmware UI action was exercised in this trace. The source paths are starting points for separate tests with mocks or disposable test equipment.
+## Stock firmware screens under Linux/Mono
+
+The stock application opened ConfigFirmwareDisabled on the connected simulator. In a separate disconnected session, ConfigFirmwareManifest painted ten vehicle illustrations and an empty status bar. ConfigFirmware displayed the catalogue-host warning, which remained visible on the last frame. The archived release comparison matched all 1,317 files. A populated catalogue, physical board detection, firmware transfer and hardware verification remain unobserved in these sessions. [Connected notice](gui-original-copter-firmware-menu/README.md) · [Disconnected screens and verifier](gui-original-firmware-page-faces/README.md)

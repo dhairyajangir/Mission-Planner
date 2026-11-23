@@ -1938,7 +1938,7 @@
     {
       "name": "Copter onboard mission restart comparison",
       "passed": true,
-      "detail": "Compare onboard item starts, stored mission contents and client observations."
+      "detail": "Compare four pre-pause snapshots, all ten item starts on return and their timing relative to disarm."
     },
     {
       "name": "Copter stock compass annotation and Errors checkbox",

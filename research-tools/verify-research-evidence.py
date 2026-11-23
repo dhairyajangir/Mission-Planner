@@ -3589,7 +3589,7 @@ for script, title, detail in (
     ('copter-offline-link-quality-hud/verify.py', 'Offline Copter heartbeat reads drive the released link-quality display',
      'A stale sample rendered zero and the next packet restored the populated HUD indicator.'),
     ('copter-mission-restart-log-review/verify.py', 'Copter onboard mission restart comparison',
-     'Compare onboard item starts, stored mission contents and client observations.'),
+     'Compare four pre-pause snapshots, all ten item starts on return and their timing relative to disarm.'),
     ('copter-log-error-annotation/stock_context.py', 'Copter stock compass annotation and Errors checkbox',
      'Check archived pixels, healthy magnetometer records and firmware error semantics.'),
     ('copter-adsb-pane-binding-timing/verify.py', 'Copter stock ADS-B UI thread and whole-pane timing',
