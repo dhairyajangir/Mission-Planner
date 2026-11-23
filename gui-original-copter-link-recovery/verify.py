@@ -1,4 +1,5 @@
 """Replay the stock HUD frame, release and wire evidence offline."""
+from datetime import datetime, timezone
 import hashlib
 import json
 from pathlib import Path
@@ -102,7 +103,26 @@ def verify():
             clocks[stage] = rgb.crop((322, 180, 385, 193)).tobytes()
     assert clocks["stale"] == clocks["closed"]
     assert len(set(clocks.values())) == 4
+    # Transcriptions tied to the hashes of the rendered clock crops reviewed in this run.
+    clock_digits = {
+        "e481eb33f4d659e19129e634d64eedaa1f20863fcd19eeb0c357334756e1af11": "18:57:13",
+        "aa79911272fbb22db6618f6a26197672eeba9c17aac1f7ac27883d68c7d89468": "18:57:15",
+        "bd38d0602abfe0f81ab308cdebb855db31b8bba09f61a77459461ae4b21d3298": "18:58:09",
+        "3cd385e28c3d91fff852dc48be31733988988693d1cf6b068f57302923e007af": "18:58:14",
+    }
+    displayed = {stage: clock_digits[hashlib.sha256(crop).hexdigest()] for stage, crop in clocks.items()}
+    lag = {}
+    for stage, digits in displayed.items():
+        captured = datetime.fromtimestamp(actions[f"capture {stage}"], timezone.utc).replace(microsecond=0)
+        hud = datetime.combine(captured.date(), datetime.strptime(digits, "%H:%M:%S").time(), timezone.utc)
+        lag[stage] = int((captured - hud).total_seconds())
+    assert lag == {"healthy": 1, "stale": 15, "closed": 22, "restored": 0, "confirmed": 0}
     down = [decode(folder / f"{name}.bin.gz") for name in ("down-1", "during-1", "down-2")]
+    samples = [segment["vehicle_system_time_us"] for segment in down]
+    assert [len(series) for series in samples] == [22, 77, 41]
+    assert all(series == sorted(series) for series in samples)
+    assert [samples[0][-1], samples[1][0], samples[1][-1], samples[2][0], samples[2][-1]] == [
+        1795373814906687, 1795373816710965, 1795373854711606, 1795373855211406, 1795373875823991]
     assert [d["vehicle_heartbeats"] for d in down] == [16, 38, 22]
     assert all(d["armed_heartbeats"] == 0 for d in down)
     assert [d["bad_data"] for d in down] == [5, 0, 0]
@@ -121,6 +141,8 @@ def verify():
             "initial_disarmed_heartbeats": down[0]["vehicle_heartbeats"],
             "gap_disarmed_heartbeats": down[1]["vehicle_heartbeats"],
             "restored_disarmed_heartbeats": down[2]["vehicle_heartbeats"],
+            "hud_clock": displayed, "hud_clock_lag_whole_seconds": lag,
+            "withheld_vehicle_clock_samples": len(samples[1]),
             "stale_observation_after_withhold_s": round(actions["capture stale"] - hold, 3),
             "second_session_after_withhold_s": round(second - hold, 3)}
 

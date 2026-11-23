@@ -2,6 +2,12 @@
 
 These observations refer to Mission Planner 1.3.83 source and the selected 4.7.2 SITL tests. They do not establish behavior for every transport, firmware release or interface.
 
+## Stock Copter DATA captures
+
+In the auto-connected session, the HUD showed 12.60 V and 0.0 A. A separate receiver on the same simulator later recorded 12,600 mV and 0 cA. It started more than five minutes after the startup screenshot. The values agree at the displayed precision. [Startup frame and second-port sample](gui-original-mono-evidence-20261122/connected/README.md)
+
+In the manual reconnect session, the stale and closed DATA frames both showed 18:57:15. The relay recorded 77 vehicle time messages spanning 38 seconds during the interruption. After the operator reconnected, both captured HUD times matched the guest clock to the displayed second. The relay retained no guest arrival time per packet, so these images cannot date the last packet the GUI received. [Five frames and vehicle time samples](gui-original-copter-link-recovery/README.md)
+
 ## Source path
 
 1. `mission-planner-1.3.83-source/MainV2.cs:1432` chooses a transport for a connection. The branches at `:1458` onward include TCP, UDP, WebSocket and UDP-client variants. `doDisconnect` is at `:1373`.

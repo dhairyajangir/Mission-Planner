@@ -66,7 +66,30 @@ def check_log_selection():
     assert any(line.endswith("current length 5660672") for line in finished)
 
 
+def compare_mission_observers():
+    baseline = ROOT / "gui-original-copter-plan-download"
+    write_session = ROOT / "gui-original-copter-plan-upload-readback"
+    decoder = runpy.run_path(str(baseline / "verify.py"))
+    provenance = read_json(write_session / "home-source-provenance.json")
+    firmware = provenance["copter_binary_sha256"]
+    seed = hashlib.sha256(decoder["FIXTURE"].read_bytes()).hexdigest()
+    for session in (baseline, write_session):
+        observation = (session / "observation.log").read_text()
+        assert f"{firmware}  /sim/arducopter" in observation and f"{seed}  /sim/eeprom.bin" in observation
+
+    # The baseline verifier confirms its GUI read and independent reply agree, with no upload.
+    control = decoder["verify"]()
+    assert control["upload_messages"] == 0 and control["independent_count"] == 2
+    after = (write_session / "independent.bin").read_bytes()
+    assert after != (baseline / "independent.bin").read_bytes()
+    frames = decoder["MAV"].MAVLink(None).parse_buffer(after)
+    items = [decoder["fields"](m) for m in frames if m.get_type() == "MISSION_ITEM_INT"]
+    assert [row["seq"] for row in items] == [0, 1] and all(len(row) == 13 for row in items)
+    assert control["items"] == items
+
+
 def check_results():
+    compare_mission_observers()
     check_log_selection()
     sessions = read_json(SITL / "mavlink-reconnect-probe/summary.json")
     assert len(sessions["sessions"]) == 2 and "AFTER_DROP_BEFORE_CLOSE_OPEN=True" in sessions["verified_probe_lines"]

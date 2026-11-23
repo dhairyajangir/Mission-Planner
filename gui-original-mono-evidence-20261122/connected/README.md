@@ -11,6 +11,12 @@ Mission Planner connected to a fresh simulated quad through its own AutoConnect 
 
 On TCP 5762 a separate read-only telemetry client requested the vehicle system ID, frame class, flight-mode channel and six flight-mode assignments. The [decoded packets](serial1-1.json) and [raw stream](serial1-1.bin) record system 1, quad frame class 1, channel 5, and slots 7, 9, 6, 3, 5, 0. The target vehicle's sampled heartbeats were disarmed. The operator clicked only navigation during this session. The [post-run release audit](archive-comparison.json) found all 1,317 files unchanged from the original ZIP.
 
+## Battery reading on the two connections
+
+The startup DATA HUD shows **Bat1 12.60 V and 0.0 A**. The separate client on SERIAL1 later received one `SYS_STATUS` from system 1, component 1 reporting 12,600 mV and 0 cA. The order matters. The HUD snapshot preceded the first SETUP click at 19:02:25 UTC, and the observer started at 19:07:37 UTC, another 5 minutes 12 seconds later. The two observations agree at the displayed precision. The archive does not pair the screen to that packet or measure the battery between them. [HUD](startup.png) · [GUI actions](observation.log) · [Observer start](observer.log) · [Recorded packets](serial1-1.bin)
+
+Run `python -B gui-original-mono-evidence-20261122/connected/verify_hud_battery.py` from the repository root to check the reviewed HUD pixels, decode the separate status sample, and check the observation order. [Offline check](verify_hud_battery.py)
+
 ## Runtime and reproduction
 
 Ubuntu-E hosted the Windows release under Mono 6.8.0.105 and Xvfb. The guest's private network namespace contained loopback only. Its device directory contained only the synthetic device set. [Guest observations](observation.log), [release log](release.log) and [simulator log](copter.log) record the experiment.

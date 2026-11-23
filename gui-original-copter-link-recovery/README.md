@@ -2,15 +2,19 @@
 
 Mission Planner 1.3.83 showed a crossed link-quality indicator while the TCP socket was still open. The toolbar still read **DISCONNECT**. After the relay closed the GUI socket, the toolbar changed to **CONNECT**. The operator reconnected to the same running, disarmed multicopter simulator through the stock host and port dialogs. The HUD returned to **100%**, its clock advanced, and the toolbar again read **DISCONNECT**.
 
-| Stock framebuffer | Time from start of withholding | Link indicator | Connection toolbar |
-|---|---:|---|---|
-| [Healthy](visible-hud/healthy.png) | −0.558 s | Green, 100% | DISCONNECT |
-| [Stale](visible-hud/stale.png) | +14.999 s | Crossed | DISCONNECT |
-| [Closed](visible-hud/closed.png) | +22.131 s | Crossed, same HUD clock as stale | CONNECT |
-| [Restored](visible-hud/restored.png) | +54.406 s | Green, 100% | DISCONNECT |
-| [Confirmed](visible-hud/confirmed.png) | +59.514 s | Green, 100%, clock advanced | DISCONNECT |
+| Stock framebuffer | Time from start of withholding | Link indicator | Connection toolbar | HUD clock |
+|---|---:|---|---|---|
+| [Healthy](visible-hud/healthy.png) | −0.558 s | Green, 100% | DISCONNECT | 18:57:13 |
+| [Stale](visible-hud/stale.png) | +14.999 s | Crossed | DISCONNECT | 18:57:15 |
+| [Closed](visible-hud/closed.png) | +22.131 s | Crossed | CONNECT | 18:57:15 |
+| [Restored](visible-hud/restored.png) | +54.406 s | Green, 100% | DISCONNECT | 18:58:09 |
+| [Confirmed](visible-hud/confirmed.png) | +59.514 s | Green, 100% | DISCONNECT | 18:58:14 |
 
 These are screenshot times. The first crossed frame precedes socket closure by 0.189 s. The relay kept the simulator socket open and allowed a second GUI connection at +22.234 s. The operator clicked the toolbar at +33.205 s and submitted the private endpoint through the stock dialogs. The relay accepted the second session at +38.377 s. This records a manual reconnect. The captured frames bound the changes visible to the operator. They do not establish the instant the application first painted each state. [Relay events](visible-hud/link.log) · [GUI input and capture times](visible-hud/actions.log) · [Host](visible-hud/host-1-input.png) · [Port](visible-hud/port-1-input.png)
+
+The HUD clock was 15 whole seconds behind the guest capture time in the stale frame and 22 seconds behind in the closed frame. Both post-reconnect readings matched the guest capture time to the displayed second. In contrast, the vehicle’s last forwarded `SYSTEM_TIME` before withholding was 18:56:54.906687 UTC. During the combined outage the relay recorded 77 more vehicle time messages spanning 18:56:56.710965–18:57:34.711606 UTC and forwarded none of them. Even the final forwarded vehicle time in session two, 18:57:55.823991 UTC, preceded both restored HUD readings. The relay streams carry vehicle time fields but lack a guest arrival timestamp per message. [Capture times](visible-hud/actions.log) · [First downlink](visible-hud/down-1.bin.gz) · [Withheld messages](visible-hud/during-1.bin.gz) · [Second downlink](visible-hud/down-2.bin.gz)
+
+Mission Planner binds the HUD clock to `CurrentState.datetime`. On its live-link read path the application assigns the local clock before waiting for input. It stores `SYSTEM_TIME.time_unix_usec` separately as `gpstime`. This explains why the HUD clock can match the guest clock after reconnection even when the vehicle reports a different time. A displayed second cannot identify the precise receipt time of the last packet. [HUD binding](../mission-planner-1.3.83-source/GCSViews/FlightData.Designer.cs#L362) · [Live-link reader](../mission-planner-1.3.83-source/ExtLibs/ArduPilot/Mavlink/MAVLinkInterface.cs#L4718) · [Vehicle time handling](../mission-planner-1.3.83-source/ExtLibs/ArduPilot/CurrentState.cs#L2597)
 
 ## Independent traffic evidence
 

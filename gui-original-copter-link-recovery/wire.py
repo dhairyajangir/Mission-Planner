@@ -16,6 +16,7 @@ def decode(path):
     commands = Counter()
     heartbeats = []
     up_times = []
+    system_times = []
     errors = 0
     with gzip.open(path, "rb") as stream:
         while raw := stream.read(65536):
@@ -28,11 +29,13 @@ def decode(path):
                 if (m.get_srcSystem(), m.get_srcComponent()) == (1,1):
                     if name == "HEARTBEAT" and m.type == mav.MAV_TYPE_QUADROTOR:
                         heartbeats.append(bool(m.base_mode & mav.MAV_MODE_FLAG_SAFETY_ARMED))
+                    if name == "SYSTEM_TIME":
+                        system_times.append(m.time_unix_usec)
                     if name == "ATTITUDE":
                         up_times.append(m.time_boot_ms)
                 if name in ("COMMAND_INT", "COMMAND_LONG"):
                     commands[int(m.command)] += 1
-    return {"counts": dict(counts), "commands": dict(commands), "vehicle_heartbeats": len(heartbeats),
+    return {"vehicle_system_time_us": system_times, "counts": dict(counts), "commands": dict(commands), "vehicle_heartbeats": len(heartbeats),
             "armed_heartbeats": sum(heartbeats), "attitude_first_ms": min(up_times,default=None),
             "attitude_last_ms": max(up_times,default=None), "bad_data": errors}
 

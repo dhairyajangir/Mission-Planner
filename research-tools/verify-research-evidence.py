@@ -3620,6 +3620,8 @@ for script, title, detail in (
      'Checks release provenance, cache completion, the ConfigArduplane page and disarmed aircraft identity in archived telemetry.'),
     ('gui-original-copter-link-recovery/verify-recovery-attribution.py', 'Stock Copter TCP recovery paths and timing of the manual reconnection',
      'Checks release metadata against the retained application log and observer times.'),
+    ('gui-original-mono-evidence-20261122/connected/verify_hud_battery.py', 'Original Copter HUD battery and later independent sample',
+     'The HUD showed 12.60 V and 0.0 A. The second-port observation began over five minutes later and returned matching values.'),
     ('copter-downlink-prefix-attribution/verify.py', 'Archived Copter downlink separates 106 frames from four startup text spans',
      'Four non-frame spans account for all 53 bytes logged as bad prefixes when fed individually.'),
     ('copter-official-log-analyzer/matched-input/verify.py', 'Two analyzers read the same Copter log and return five different statuses',

@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import runpy
 import struct
+from PIL import Image
 
 HERE = Path(__file__).resolve().parent
 PREVIOUS = HERE.parent / "gui-original-copter-plan-download"
@@ -42,6 +43,27 @@ def check_home_source(gui, z_values, coords, observation):
     cm_products = [float32(z * 100.0) for z in z_values[:2]]
     require(cm_products == [58408.99609375, 58409.00390625] and
             [int(cm) for cm in cm_products] == [58408, home_cm], "hypothetical and transmitted m-to-cm conversions")
+
+
+def check_displayed_plan(stored):
+    """Reviewed header/row and home panel crops from the four stock screenshots."""
+    empty_row = "3ceac174921c8aaa55bb1a1f2d1ead4274453edb7fc51aee54e9f6c18770ab96"
+    populated_row = "8bf090c24192f6360f2ffc6079cf446675e9dcca9b385833ae805226e5c8551f"
+    home_fields = "e7709fa38764cd325418447c07f1abae38be5ee5513b07478540601f2601b2ca"
+    for stage in ("plan", "read", "write", "independent"):
+        with Image.open(HERE / (stage + ".png")) as image:
+            rgb = image.convert("RGB")
+        row = rgb.crop((89, 550, 958, 605))
+        home = rgb.crop((1055, 529, 1178, 608))
+        require(hashlib.sha256(row.tobytes()).hexdigest() ==
+                (empty_row if stage == "plan" else populated_row), stage + " waypoint table")
+        require(hashlib.sha256(home.tobytes()).hexdigest() == home_fields, stage + " home panel")
+    home, waypoint = stored
+    require(f'{home["z"]:.2f}' == "584.09", "visible home ASL")
+    require((waypoint["command"], waypoint["frame"], waypoint["z"]) == (16, 3, 25) and
+            [waypoint["param" + str(i)] for i in range(1, 5)] == [2, 0, 0, 0] and
+            (waypoint["x"] / 1e7, waypoint["y"] / 1e7) == (-35.3625, 149.166),
+            "independent item agrees with visible WAYPOINT cells")
 
 
 def verify():
@@ -83,6 +105,12 @@ def verify():
     sent = [fields(m) for _, m in upload if m.get_msgId() == 73]
     after = [fields(m) for m in post[1:]]
     require(before == after and [m["seq"] for m in after] == [0,1] and [m["command"] for m in after] == [16,16], "stored plan changed")
+    check_displayed_plan(after)
+    require(upload[-1][0] - upload[-2][0] == 17_401 and
+            times["independent"] - upload[-1][0] == 26_032_201, "ACK and observer-label timestamps")
+    script = (HERE / "capture.sh").read_text()
+    require('sleep 4\n    if [[ "$label" == independent ]]; then mission_read; fi\n    snapshot "$label"' in script,
+            "observer was called after the label and before the final screenshot")
     differences = [(i,k) for i in range(2) for k in before[i] if before[i][k] != sent[i][k]]
     require(differences == [(0,"z")], "outgoing differences")
     home_z = [item[0]["z"] for item in [before,sent,after]]
