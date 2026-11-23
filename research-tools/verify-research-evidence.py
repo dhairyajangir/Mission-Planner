@@ -3632,6 +3632,8 @@ for script, title, detail in (
      'Compare each returned fence item with its proper baseline and distinguish a failed replacement from a reboot that never reached the fence download.'),
     ('copter-switch-input-capture-review/verify.py', 'Stock switch assignment draft, button caption and vehicle readbacks',
      'Compare the pending restore with captured writes, echoes, active slot and vehicle-reported mode.'),
+    ('gui-original-copter-log-browser-loading/verify.py', 'Stock Log Browser loading window and recorded scan totals',
+     'Compare the matched opening frame, scan transcript and all 61 message-type counts with the archived input.'),
     ('copter-radio-input-capture-review/verify.py', 'Stock Copter Radio Calibration display against incoming RC samples',
      'Check each readable channel across the page visit and identify the number of inputs the simulator advertised.'),
     ('gui-original-copter-sensors/servo_readbacks.py', 'Stock Servo Output positions and settings in captured telemetry',

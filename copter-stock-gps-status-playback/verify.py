@@ -1,5 +1,6 @@
 """Decode the source TLOG and check its relationship to retained stock HUD frames."""
 from datetime import datetime, timezone
+from decimal import Decimal
 from itertools import groupby
 from pathlib import Path
 import hashlib
@@ -40,6 +41,23 @@ def telemetry():
     return gps, messages
 
 
+def check_playback_clock(frames):
+    # The capture script timestamps each framebuffer copy immediately before it starts.
+    tree = (HERE / "windows-started.txt").read_text()
+    assert all(f'"{caption}"' in tree for caption in ("x 1", "Pause", "6.63%"))
+    assert hashlib.sha256((HERE / "player.png").read_bytes()).hexdigest() == (
+        "43955521c481becb51ed388b0183e54da6de3aa2804f7120235dcb61f861bcd0"
+    )
+    assert [frame["frame"] for frame in frames] == [26, 34, 40]
+    stamps = [Decimal(frame["capture_epoch"]) for frame in frames]
+    clocks = [datetime.strptime(frame["displayed_utc"], "%H:%M:%S") for frame in frames]
+    elapsed = [end - start for start, end in zip(stamps, stamps[1:])]
+    displayed = [(end - start).total_seconds() for start, end in zip(clocks, clocks[1:])]
+    assert elapsed == [Decimal("16.882526158"), Decimal("13.174549225")]
+    assert displayed == [17, 13]
+    assert sum(elapsed) == Decimal("30.057075383")
+
+
 def verify():
     gps, messages = telemetry()
     groups = [(fix, list(group)) for fix, group in groupby(gps, key=lambda row: row[1])]
@@ -50,6 +68,7 @@ def verify():
         assert [t for t, text in messages if text == event] == [stamp]
     frames = json.loads((HERE / "frames.json").read_text())
     assert [x["fix"] for x in frames] == [6, 1, 6]
+    check_playback_clock(frames)
     for frame in frames:
         path = HERE / frame["image"]
         with Image.open(path) as image:

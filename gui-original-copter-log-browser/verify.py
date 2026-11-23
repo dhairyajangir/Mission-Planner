@@ -6,6 +6,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import runpy
 import struct
 
 from PIL import Image
@@ -25,6 +26,27 @@ PNG = {
 def require(ok, message):
     if not ok:
         raise ValueError(message)
+
+def check_altitude_units(data, plotted_heights):
+    # Byte offsets refer to the hash-pinned downloaded.bin verified by the caller.
+    record, gps_id, length, name, fmt, columns = struct.unpack_from("<3sBB4s16s64s", data, 720)
+    field = columns.rstrip(b"\0").split(b",").index(b"Alt")
+    require((record, gps_id, length, name, fmt[field:field + 1]) ==
+            (bytes.fromhex("a39580"), 95, 51, b"GPS\0", b"e"), "GPS Alt fixed-point format")
+    fmtu, _, fmt_id, units, multipliers = struct.unpack_from("<3sQB16s16s", data, 70665)
+    unit, _, unit_id, label = struct.unpack_from("<3sQB64s", data, 68473)
+    mult, _, mult_id, factor = struct.unpack_from("<3sQBd", data, 70265)
+    require(fmtu == bytes.fromhex("a39576") and fmt_id == gps_id, "GPS field metadata")
+    require(unit == bytes.fromhex("a39577") and units[field] == unit_id == ord("m")
+            and label.rstrip(b"\0") == b"m", "GPS Alt unit")
+    require(mult == bytes.fromhex("a39578") and multipliers[field] == mult_id == ord("B")
+            and round(factor, 9) == 0.01, "GPS Alt multiplier")
+    decoder = HERE.parent / "research-tools/verify-copter-log-gps-graph.py"
+    raw_heights = [sample[-1] for sample in runpy.run_path(str(decoder))["samples"]()]
+    require(raw_heights == [57812] + [58409] * 390, "Raw GPS altitude integers")
+    require([Decimal(height) / 100 for height in raw_heights] == plotted_heights,
+            "GPS altitude in metres agrees with all component points")
+
 
 def verify():
     for name, digest in PNG.items():
@@ -82,6 +104,7 @@ def verify():
         rows = [row for row in csv.DictReader(stream) if row["axis"] == "x_time"]
     heights = [Decimal(row["y"]) for row in rows]
     require(heights == [Decimal("578.12")] + [Decimal("584.09")] * 390, "GPS altitude sequence")
+    check_altitude_units(data, heights)
     times = [Decimal(row["x"]) for row in rows]
     require(all(a < b for a, b in zip(times, times[1:])), "GPS time ordering")
     return {"release_files_matching": 1317, "screenshots": len(PNG), "gps_samples": len(rows),

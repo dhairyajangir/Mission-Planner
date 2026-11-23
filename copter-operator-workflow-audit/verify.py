@@ -69,8 +69,33 @@ def check_log_selection():
     retries = [line.split("GetLog Retry ")[1].split()[0] for line in timeout if "GetLog Retry " in line]
     assert retries == ["3", "2", "1"] and "System.TimeoutException: Timeout on read - GetLog" in timeout
     assert all(not line.startswith("LOG_DOWNLOAD_BYTES=") for lines in (stopped, timeout) for line in lines)
-    assert "LOG_DOWNLOAD_BYTES=5660672" in finished
-    assert any(line.endswith("current length 5660672") for line in finished)
+    payload = (folder / "downloaded.bin").read_bytes()
+    assert payload == (folder / "logs/00000001.BIN").read_bytes()
+    digest = hashlib.sha256(payload).hexdigest()
+    assert digest == "80f2d22edb979b0e9fc219da3c2dbc3a0ff4b86a7d8611728276bc5732041d6d"
+    size = len(payload)
+    full_blocks, tail = divmod(size, 90)
+    assert (full_blocks, tail) == (62896, 32)
+    block_count = full_blocks + 1
+    counters = [
+        f"start fillin len {size} count {block_count} datalen {tail}",
+        f"set count {block_count}",
+        f"count total {block_count}",
+        f"totallength {size}",
+        f"current length {size}",
+    ]
+    for lines in (stopped, timeout):
+        assert not any(" - start fillin len " in line for line in lines)
+    messages = [line.partition(" - ")[2] for line in finished]
+    first = messages.index(counters[0])
+    assert messages[first:first + len(counters)] == counters
+    assert f"LOG_DOWNLOAD_BYTES={size}" in finished[first + len(counters):]
+    gui = ROOT / "gui-original-copter-log-browser"
+    launcher = (gui / "run.py").read_text(encoding="utf8")
+    assert 'SAMPLE = REPO / "sitl-evidence/nonempty-log-probe/downloaded.bin"' in launcher
+    assert '"--ro-bind", SAMPLE, "/evidence/downloaded.bin"' in launcher
+    assert digest + "  /evidence/downloaded.bin" in (gui / "observation.log").read_text(encoding="utf8")
+    assert read_json(SITL / "copter-log-gps-graph/verification.json")["input_sha256"] == digest
 
 
 def check_pause_report(document, observation):

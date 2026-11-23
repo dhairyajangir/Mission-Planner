@@ -2046,6 +2046,11 @@
       "detail": "Compare the pending restore with captured writes, echoes, active slot and vehicle-reported mode."
     },
     {
+      "name": "Stock Log Browser loading window and recorded scan totals",
+      "passed": true,
+      "detail": "Compare the matched opening frame, scan transcript and all 61 message-type counts with the archived input."
+    },
+    {
       "name": "Stock Copter Radio Calibration display against incoming RC samples",
       "passed": true,
       "detail": "Check each readable channel across the page visit and identify the number of inputs the simulator advertised."
