@@ -2041,6 +2041,21 @@
       "detail": "Compare each returned fence item with its proper baseline and distinguish a failed replacement from a reboot that never reached the fence download."
     },
     {
+      "name": "Stock switch assignment draft, button caption and vehicle readbacks",
+      "passed": true,
+      "detail": "Compare the pending restore with captured writes, echoes, active slot and vehicle-reported mode."
+    },
+    {
+      "name": "Stock Copter Radio Calibration display against incoming RC samples",
+      "passed": true,
+      "detail": "Check each readable channel across the page visit and identify the number of inputs the simulator advertised."
+    },
+    {
+      "name": "Stock Servo Output positions and settings in captured telemetry",
+      "passed": true,
+      "detail": "Compare all 16 displayed rows with the servo reports and earlier configuration values."
+    },
+    {
       "name": "Copter rally item fields across six archived downloads",
       "passed": true,
       "detail": "Compare recorded sent items and vehicle replies, and check the separate rejection report and restart coverage."
