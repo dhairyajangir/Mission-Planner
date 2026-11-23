@@ -1,0 +1,13 @@
+# Local elevation samples and the saved simulator terrain cache
+
+Three disarmed Copter captures retained both the ground-station library probe's local elevation result and the simulator's terrain file. The probes used synthetic HGT tiles and a data-path-modified Utilities assembly. The source label `SRTM` came from the local lookup. These runs provide no stock map screenshot or measurement of real terrain. [Terrain workflow and assembly provenance](../Terrain-Workflow-Trace.md)
+
+| Retained run | Local probe result | Last recorded vehicle report | Simulator file at exit |
+| --- | --- | --- | --- |
+| [Flat, without an explicit stream request](../sitl-evidence/command-ack-terrain_fixture/probe.log) | Valid, 321 m | 0 m, zero blocks loaded | The [terrain file](../sitl-evidence/command-ack-terrain_fixture/terrain/S36E149.DAT) was empty. The capture contained no terrain request or terrain-data response. |
+| [Flat, with streams](../sitl-evidence/command-ack-terrain_fixture_stream/probe.log) | Valid, 321 m | 321 m, 40 blocks loaded and 16 pending | The [terrain file](../sitl-evidence/command-ack-terrain_fixture_stream/terrain/S36E149.DAT) contained 40 marked blocks. All 640 saved heights matched the [captured responses](../sitl-evidence/command-ack-terrain_fixture_stream/to_sitl_output.bin). |
+| [Sloped, with streams](../sitl-evidence/command-ack-terrain_slope/probe.log) | Valid, 832.4652 m | 831.994873 m, 40 blocks loaded and 16 pending | The [terrain file](../sitl-evidence/command-ack-terrain_slope/terrain/S36E149.DAT) contained 41 marked blocks. All 656 saved heights matched the [captured responses](../sitl-evidence/command-ack-terrain_slope/to_sitl_output.bin). |
+
+Each nonempty file measured 2,031,616 bytes and contained just one nonzero 2,048-byte record. Its checksum, grid identity and bitmap matched the expected layout. The comparison covers the sixteen heights in each marked block. In the slope case the saved file contains one more block than the last report counted. The archive establishes the file contents at exit. It does not timestamp the disk write against that report or show the simulator reading this file after restart. [Record layout](../ardupilot-source/ardupilot-master/libraries/AP_Terrain/AP_Terrain.h#L233) · [Checksum](../ardupilot-source/ardupilot-master/libraries/AP_Terrain/TerrainUtil.cpp#L173) · [Height layout](../ardupilot-source/ardupilot-master/libraries/AP_Terrain/TerrainGCS.cpp#L304)
+
+Run `python -B copter-terrain-cache-readback/verify.py` from the repository root to compare the local probe, decoded captures and saved bytes. [Offline verifier](verify.py)

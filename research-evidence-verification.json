@@ -2046,6 +2046,16 @@
       "detail": "Compare the pending restore with captured writes, echoes, active slot and vehicle-reported mode."
     },
     {
+      "name": "Stock Copter map fallback during disconnected playback",
+      "passed": true,
+      "detail": "Compare the retained tile region and vehicle overlay across three frames, the renderer identity and the guest interface list."
+    },
+    {
+      "name": "Copter simulator terrain cache compared with archived elevation blocks",
+      "passed": true,
+      "detail": "Check the local elevation result, message counts and final saved cache contents of three ordinary synthetic-tile sessions."
+    },
+    {
       "name": "Stock Log Browser loading window and recorded scan totals",
       "passed": true,
       "detail": "Compare the matched opening frame, scan transcript and all 61 message-type counts with the archived input."
