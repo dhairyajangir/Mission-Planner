@@ -100,6 +100,10 @@ def verify():
     before, after = records
     assert list(before) == list(after)
     assert all(before[n][1] == after[n][1] for n in before)
+    # These names were edited in two separate stock GUI captures. In this
+    # reconnect capture each read returns the default as the current value.
+    for name, default in (("NTF_LED_BRIGHT", 3), ("FLTMODE1", 7)):
+        assert before[name] == after[name] == (default, default), name
     changes = {n: (before[n][0], after[n][0]) for n in before if before[n][0] != after[n][0]}
     assert changes == {"BARO1_GND_PRESS": (94502.828125, 101325.0625),
                        "BARO2_GND_PRESS": (94502.4765625, 101324.9453125),

@@ -3648,6 +3648,8 @@ for script, title, detail in (
      'Compare recorded sent items and vehicle replies, and check the separate rejection report and restart coverage.'),
     ('copter-compass-calibration-captures/verify.py', 'Stock Compass display and its parameter records',
      'Compare displayed device configuration and idle progress bars against the archived telemetry.'),
+    ('copter-compass-report-replay/verify.py', 'Released Compass result text and indicators for 18 archived reports',
+     'Check the retained control readbacks against reconstructed report payloads from four simulator suite cases.'),
     ('copter-compass-calibration-captures/reorder_profiles.py', 'Three assigned compass profiles across four priority orders',
      'Compare 45 assigned fields with each reboot readback and verify the priority IDs.'),
     ('copter-compass-calibration-captures/stock_log_inventory.py', 'Onboard compass calibration activity in retained stock GUI telemetry',

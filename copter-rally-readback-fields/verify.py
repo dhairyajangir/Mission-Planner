@@ -74,7 +74,32 @@ def verify_stock_plan_reads():
         assert replies[0].count == 2 and [m.seq for m in replies[1:]] == [0, 1]
 
 
+def verify_restart_storage():
+    firmware = ROOT / "ardupilot-source/ardupilot-master/libraries"
+    layout = (firmware / "StorageManager/StorageManager.cpp").read_text()
+    # The first StorageRally entry is for non-Copter builds.
+    copter_branch = layout.split("#if !APM_BUILD_COPTER_OR_HELI", 1)[1].split("#else", 1)[1]
+    regions = [(int(start), int(length)) for start, length in
+               re.findall(r"\{\s*StorageRally,\s*(\d+),\s*(\d+)\s*\}", copter_branch)]
+    assert regions == [(3958, 90), (5376, 300), (9472, 300)]
+    config = (firmware / "StorageManager/StorageManager.h").read_text()
+    assert "#elif HAL_STORAGE_SIZE >= 16384\n#define STORAGE_NUM_AREAS 15" in config
+    assert "ASSERT_STORAGE_SIZE(RallyLocation, 15)" in (firmware / "AP_Rally/AP_Rally.cpp").read_text()
+    snapshots = [
+        ("fence-mission-reboot/eeprom-before.bin", "bd3c86405bd3377425bd88e7f1e2171b4e615e03beca503766f5f528db4faa4b"),
+        ("fence-mission-reboot/eeprom.bin", "e18033c71bda6182c78c30d85000dbb840dc63186b12cbf6a696ce575897ff7e"),
+        ("fence-mission-reboot-stable/eeprom-before.bin", "ad7578018a907ce4ff8a898cc106efb686d2084f26eda8bbcf62133ff0b4613b"),
+        ("fence-mission-reboot-stable/eeprom.bin", "d9db020a79cf684c21898a6941b1fb587e28229a5703314fe894ce3d471c9fde"),
+    ]
+    for path, digest in snapshots:
+        data = checked(path, digest)
+        assert len(data) == 16384
+        assert all(data[start:start + size] == bytes(size) for start, size in regions), path
+        assert any(data[1536:3958]) and any(data[4048:4096]), path  # Mission and fence each held data.
+
+
 def verify():
+    verify_restart_storage()
     library_log = checked("mission-types-probe/library-list.log",
                           "ee8aee1d93de42edf37700454f323961a3556ea43e968b71eb779e3e2e84566e").decode()
     assert "Init ArduCopter V4.7.2 (fb773567)" in library_log

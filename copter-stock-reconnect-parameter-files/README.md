@@ -19,6 +19,17 @@ The application log names `2026-11-22 18-57-01.tlog` at line 1135 and `2026-11-2
 
 The launcher kept the application and evidence directories on disk but mounted the guest home on a temporary filesystem. The capture copied the initial profile configuration. Its archive comparison lists only application log files added to the release directory. No saved parameter cache or post-reconnect parameter-list screen was retained. [Guest mounts](../research-tools/observe-original-copter-sensors.sh#L29) · [Profile copy](../gui-original-copter-link-recovery/visible-hud/capture.sh#L44) · [Release directory comparison](../gui-original-copter-link-recovery/visible-hud/archive-comparison.json)
 
+## Stock edits and session boundaries
+
+| Parameter | Stock edit and restore in a separate run | Current / default before reconnect | Current / default after reconnect |
+| --- | --- | --- | --- |
+| `NTF_LED_BRIGHT` | Edited from 3 to 2. The reopened grid displayed 2, and a second simulator connection returned 2. After the GUI restored 3, two independent reads returned 3. [Edit capture](../gui-original-copter-led-readback/README.md) | 3 / 3 | 3 / 3 |
+| `FLTMODE1` | Saved from Circle (7) to Land (9), then restored to Circle. A second simulator connection confirmed each save, and the stock page showed each selection after reopening. [Slot capture](../gui-original-mono-flight-modes-save-restore-20261122/README.md) | 7 / 7 | 7 / 7 |
+
+Each edit and restoration occurred within one Mission Planner process and one running simulator. The LED observer reused its secondary socket across checkpoints, and the flight-mode observer sampled the second connection four times. The two packed reads in this reconnection study came from a third run. Both uplinks contained zero `PARAM_SET` messages. [LED read requests](../gui-original-copter-led-readback/capture.sh#L46) · [Flight-mode readbacks](../gui-original-mono-flight-modes-save-restore-20261122/verify.py) · [Reconnect wire verifier](verify.py)
+
+To establish persistence of a non-default edit across reconnect, one capture must link the stock GUI write and vehicle acknowledgement to a fresh read of the same non-default value from the same simulator after reconnect, before any new write. Persistence across a simulator restart also requires evidence of that process restart with the same stored settings. Both observations remain open.
+
 ## Why the lengths differ
 
 ArduPilot's virtual parameter file reports an estimated size of twelve bytes per parameter when queried through `stat` (line 482). Its FTP open reply copies that size, giving 17,172 bytes for 1,431 parameters. When the read exhausts the parameter iterator, the virtual file records the actual packed length (lines 425–436). [Virtual file implementation](../ardupilot-source/ardupilot-master/libraries/AP_Filesystem/AP_Filesystem_Param.cpp) · [FTP open reply, lines 469–488](../ardupilot-source/ardupilot-master/libraries/GCS_MAVLink/GCS_FTP.cpp)
