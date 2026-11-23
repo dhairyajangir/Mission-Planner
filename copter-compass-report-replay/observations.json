@@ -92,5 +92,17 @@
       "bar": 100,
       "indicator_argb": "FF008000"
     }
+  },
+  "ordered_case_2": {
+    "progress": {
+      "text": "id:0 99% \r\n",
+      "bar": 99,
+      "indicator_argb": "FFF0F0F0"
+    },
+    "result": {
+      "text": "id:0 99% \r\nid:0 x:100.0 y:200.0 z:300.0 fit:0.0 10\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    }
   }
 }

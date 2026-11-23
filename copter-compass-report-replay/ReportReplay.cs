@@ -18,6 +18,17 @@ class ReportReplay
         return (T)typeof(ConfigHWCompass2).GetField(name, PrivateInstance).GetValue(page);
     }
 
+    static void Observe(ConfigHWCompass2 page, byte compassId, string label)
+    {
+        string slot = (compassId + 1).ToString();
+        var bar = Field<Control>(page, "horizontalProgressBar" + slot);
+        object value = bar.GetType().GetProperty("Value").GetValue(bar, null);
+        var indicator = Field<PictureBox>(page, "pictureBox" + slot);
+        string text = Field<Control>(page, "lbl_obmagresult").Text;
+        Console.WriteLine("OBS\t{0}\t{1}\t{2:X8}\t{3}", label, value,
+            indicator.BackColor.ToArgb(), Convert.ToBase64String(Encoding.UTF8.GetBytes(text)));
+    }
+
     [STAThread]
     static void Main()
     {
@@ -43,17 +54,23 @@ class ReportReplay
                 var timer = Field<System.Windows.Forms.Timer>(page, "timer1");
                 if (progress.Count != 0 || results.Count != 0 || timer.Enabled)
                     throw new InvalidOperationException("Expected an idle component");
+                if (parts.Length == 3)
+                {
+                    var prior = new MAVLink.MAVLinkMessage(Convert.FromBase64String(parts[2]));
+                    var state = (MAVLink.mavlink_mag_cal_progress_t)prior.data;
+                    if (state.compass_id != report.compass_id || state.cal_mask != report.cal_mask)
+                        throw new InvalidDataException("Progress and report must belong to the same compass");
+                    if (!(bool)received.Invoke(page, new object[] { prior }) || results.Count != 0 ||
+                        progress.Count != 1 || !Object.ReferenceEquals(progress[0], prior))
+                        throw new InvalidOperationException("Unexpected progress dispatch");
+                    tick.Invoke(page, new object[] { null, EventArgs.Empty });
+                    Observe(page, state.compass_id, "ordered-progress");
+                }
                 bool handled = (bool)received.Invoke(page, new object[] { packet });
-                if (!handled || results.Count != 1 || !Object.ReferenceEquals(results[0], packet) || progress.Count != 0)
+                if (!handled || results.Count != 1 || !Object.ReferenceEquals(results[0], packet) || progress.Count != parts.Length - 2)
                     throw new InvalidOperationException("The stock callback did not queue the report as expected");
                 tick.Invoke(page, new object[] { null, EventArgs.Empty });
-                string slot = (report.compass_id + 1).ToString();
-                var bar = Field<Control>(page, "horizontalProgressBar" + slot);
-                object value = bar.GetType().GetProperty("Value").GetValue(bar, null);
-                var indicator = Field<PictureBox>(page, "pictureBox" + slot);
-                string text = Field<Control>(page, "lbl_obmagresult").Text;
-                Console.WriteLine("OBS\t{0}\t{1}\t{2:X8}\t{3}", parts[0], value,
-                    indicator.BackColor.ToArgb(), Convert.ToBase64String(Encoding.UTF8.GetBytes(text)));
+                Observe(page, report.compass_id, parts[0]);
             }
         }
     }

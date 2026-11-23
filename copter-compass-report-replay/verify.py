@@ -1,5 +1,6 @@
 """Verify saved Compass readbacks, optionally repeating the control replay on Windows."""
 import argparse
+import ast
 import base64
 import hashlib
 import json
@@ -22,6 +23,7 @@ ZIP_HASH = "ff3694f7a9038caf756545049dd7aef74e3d0d8fe3586e87aa881045704dd6f9"
 LOG_HASH = "2d83cea11a741ab1d10c91f9592cbd076ffd1960f21103e279bf6fd8e69fc461"
 RELEASE = ROOT / "mission-planner-portable.zip"
 LOG = ROOT / "sitl-evidence/autotest/Copter-rerun1.log.gz"
+ORDERED_REPORT = "case-2-status-10-id-0"
 
 
 def report_inputs():
@@ -30,7 +32,8 @@ def report_inputs():
     log = study["test_output"](LOG.name, "SITLCompassCalibration")
     codec = mav.MAVLink(None, srcSystem=1, srcComponent=1)
     result = {}
-    for index, case in enumerate(log.split("Preparing the vehicle for magcal")[1:], 1):
+    cases = log.split("Preparing the vehicle for magcal")[1:]
+    for index, case in enumerate(cases, 1):
         failed = re.findall(r"Report: MAG_CAL_REPORT \{([^}\n]+)\}", case)
         passed = re.findall(r"Report: [^\n]+MAG_CAL_REPORT \(id=192\)[^\n]+\n((?:    [^\n]+\n)+)", case)
         for status, group in [(10, failed), (4, passed)]:
@@ -51,7 +54,18 @@ def report_inputs():
                 assert key not in result
                 result[key] = (message, message.pack(codec))
     assert len(result) == 18
-    return result
+    # The final full progress message immediately precedes the first report in the single-sensor case.
+    case = cases[1]
+    start = case.index("Report: MAG_CAL_REPORT")
+    prior, = re.findall(r"AT-0097\.2: Mag CAL progress: MAG_CAL_PROGRESS \{([^}\n]+)\}\nAT-0097\.2: $", case[:start])
+    values = {name: ast.literal_eval(value) for name, value in re.findall(r"(\w+) : (\[[^\]]+\]|[^,]+)", prior)}
+    assert set(values) == set(mav.MAVLink_mag_cal_progress_message.fieldnames)
+    progress = mav.MAVLink_mag_cal_progress_message(**values)
+    report = result[ORDERED_REPORT][0]
+    assert (progress.compass_id, progress.cal_mask, progress.cal_status, progress.attempt, progress.completion_pct) == (0, 1, 3, 1, 99)
+    assert (report.compass_id, report.cal_mask, report.cal_status, report.autosaved) == (0, 1, 10, 0)
+    assert mav.enums["MAG_CAL_STATUS"][report.cal_status].name == "MAG_CAL_FAILED_RESIDUALS_HIGH"
+    return result, progress
 
 
 def verify_sources():
@@ -63,13 +77,15 @@ def verify_sources():
     sources = {
         ROOT / "mission-planner-1.3.83-source/GCSViews/ConfigurationView/ConfigHWCompass2.cs":
             "ad6bc761c70cb1315c8f6df750266db7204b6d1c2b0f0dc1439e0fcd795bae96",
-        HERE / "ReportReplay.cs": "9149250ce8fd09285218346da9c530d74303eb8e701826b66848a77109fbbe84",
+        HERE / "ReportReplay.cs": "1de2f121e7e92ee7f3f7daf53389d3199fa62da520e5dcfbf4cc45c09048eac9",
+        ROOT / "ardupilot-source/ardupilot-master/libraries/AP_Compass/CompassCalibrator.h":
+            "7e06366bc5b08df06ed78ded02556f70cf56045344e846f7d6c53166d0c3305c",
     }
     for path, expected in sources.items():
         assert hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest() == expected, path
 
 
-def replay(reports):
+def replay(reports, progress):
     if os.name != "nt":
         raise SystemExit("A fresh replay requires Windows and its .NET Framework compiler.")
     with tempfile.TemporaryDirectory() as directory, ZipFile(RELEASE) as archive:
@@ -78,8 +94,11 @@ def replay(reports):
             if "/" not in name and (name.lower().endswith(".dll") or name in ("MissionPlanner.exe", "MissionPlanner.exe.config")):
                 archive.extract(name, work)
         shutil.copyfile(work / "MissionPlanner.exe.config", work / "probe.exe.config")
-        (work / "inputs.tsv").write_text("".join(
-            f"{key}\t{base64.b64encode(frame).decode()}\n" for key, (_, frame) in reports.items()), encoding="ascii")
+        lines = [f"{key}\t{base64.b64encode(frame).decode()}" for key, (_, frame) in reports.items()]
+        progress_frame = progress.pack(mav.MAVLink(None, srcSystem=1, srcComponent=1))
+        lines.append("ordered-result\t" + base64.b64encode(reports[ORDERED_REPORT][1]).decode() +
+                     "\t" + base64.b64encode(progress_frame).decode())
+        (work / "inputs.tsv").write_text("\n".join(lines) + "\n", encoding="ascii")
         compiler = Path(os.environ["WINDIR"]) / "Microsoft.NET/Framework64/v4.0.30319/csc.exe"
         refs = ["MissionPlanner.exe", "MAVLink.dll", "MissionPlanner.Controls.dll", "MissionPlanner.Utilities.dll",
                 "Interfaces.dll", "System.Drawing.dll", "System.Windows.Forms.dll", str(compiler.parent / "netstandard.dll")]
@@ -95,10 +114,11 @@ def replay(reports):
         _, key, value, color, encoded = line.split("\t")
         assert key not in rows
         rows[key] = {"text": base64.b64decode(encoded).decode(), "bar": int(value), "indicator_argb": color}
-    return {"release_sha256": ZIP_HASH, "suite_log_sha256": LOG_HASH, "controls": rows}
+    ordered = {stage: rows.pop("ordered-" + stage) for stage in ("progress", "result")}
+    return {"release_sha256": ZIP_HASH, "suite_log_sha256": LOG_HASH, "controls": rows, "ordered_case_2": ordered}
 
 
-def verify_controls(observations, reports):
+def verify_controls(observations, reports, progress):
     assert observations["release_sha256"] == ZIP_HASH and observations["suite_log_sha256"] == LOG_HASH
     rows = observations["controls"]
     assert rows.keys() == reports.keys()
@@ -107,6 +127,12 @@ def verify_controls(observations, reports):
         expected = (f"\r\nid:{message.compass_id} x:{message.ofs_x:.1f} y:{message.ofs_y:.1f} "
                     f"z:{message.ofs_z:.1f} fit:{message.fitness:.1f} {status}\n")
         assert rows[key] == {"text": expected, "bar": 100, "indicator_argb": "FF008000"}, key
+    ordered = observations["ordered_case_2"]
+    progress_text = f"id:{progress.compass_id} {progress.completion_pct}% "
+    assert ordered["progress"]["text"] == progress_text + "\r\n"
+    assert ordered["progress"]["bar"] == progress.completion_pct
+    assert ordered["progress"]["indicator_argb"] == "FFF0F0F0"
+    assert ordered["result"] == dict(rows[ORDERED_REPORT], text=progress_text + rows[ORDERED_REPORT]["text"])
 
 
 if __name__ == "__main__":
@@ -116,14 +142,15 @@ if __name__ == "__main__":
     mode.add_argument("--record", action="store_true", help="save fresh Windows control readbacks")
     args = parser.parse_args()
     verify_sources()
-    reports = report_inputs()
+    reports, progress = report_inputs()
     saved = HERE / "observations.json"
     if args.fresh or args.record:
-        fresh = replay(reports)
-        verify_controls(fresh, reports)
+        fresh = replay(reports, progress)
+        verify_controls(fresh, reports, progress)
         if args.record:
             saved.write_text(json.dumps(fresh, indent=2) + "\n", encoding="utf-8")
         assert fresh == json.loads(saved.read_text(encoding="utf-8"))
-        print("Fresh Windows control replay matched all 18 saved rows.")
-    verify_controls(json.loads(saved.read_text(encoding="utf-8")), reports)
+        print("Fresh Windows replay matched all 18 single reports and both ordered control readings.")
+    verify_controls(json.loads(saved.read_text(encoding="utf-8")), reports, progress)
     print("Verified 18 saved rows against the archive: nine success labels, nine numeric failures, 18 green indicators at 100.")
+    print("Case 2: compass 0 progressed to 99 percent before the status-10 result set its bar to 100.")

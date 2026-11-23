@@ -2076,6 +2076,16 @@
       "detail": "Compare all 16 displayed rows with the servo reports and earlier configuration values."
     },
     {
+      "name": "Stock map overlay for two archived Copter rally items",
+      "passed": true,
+      "detail": "Compare the original item frames with two retained release marker positions, tags and altitude fields."
+    },
+    {
+      "name": "Stock scan windows for identical Copter log input in two sessions",
+      "passed": true,
+      "detail": "Check the captured window identities, time bounds, input hash, release and later completed scan."
+    },
+    {
       "name": "Copter rally item fields across six archived downloads",
       "passed": true,
       "detail": "Compare recorded sent items and vehicle replies, and check the separate rejection report and restart coverage."

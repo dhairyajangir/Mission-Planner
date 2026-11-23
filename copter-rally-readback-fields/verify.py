@@ -1,6 +1,7 @@
 """Check retained rally reports and packet captures offline."""
 
 from ast import literal_eval
+import argparse
 import gzip
 import json
 import re
@@ -72,6 +73,36 @@ def verify_stock_plan_reads():
         assert [m.get_type() for m in replies] == ["MISSION_COUNT", "MISSION_ITEM_INT", "MISSION_ITEM_INT"]
         assert all((m.target_system, m.target_component, m.mission_type) == (255, 190, 0) for m in replies)
         assert replies[0].count == 2 and [m.seq for m in replies[1:]] == [0, 1]
+
+
+def verify_stock_inventory():
+    shared = runpy.run_path(str(ROOT / "gui-original-copter-plan-download/verify.py"))
+    records = shared["SHARED"]["records"]
+    captures = sorted(ROOT.glob("gui-original*/**/*.tlog.gz"))
+    assert len(captures) == 43 and len({p.relative_to(ROOT).parts[0] for p in captures}) == 31
+    transfer_names = ("MISSION_REQUEST_PARTIAL_LIST", "MISSION_WRITE_PARTIAL_LIST", "MISSION_REQUEST_LIST",
+                      "MISSION_COUNT", "MISSION_REQUEST", "MISSION_REQUEST_INT", "MISSION_ITEM", "MISSION_ITEM_INT")
+    transfer_ids = {getattr(ardupilotmega, "MAVLINK_MSG_ID_" + name) for name in transfer_names}
+    legacy_ids = {ardupilotmega.MAVLINK_MSG_ID_RALLY_POINT, ardupilotmega.MAVLINK_MSG_ID_RALLY_FETCH_POINT}
+    transfers = set()
+    total_frames = 0
+    for capture in captures:
+        for _, _, _, kind, _ in records(gzip.decompress(capture.read_bytes())):
+            total_frames += 1
+            assert kind not in legacy_ids, capture
+            if kind in transfer_ids:
+                transfers.add(capture.relative_to(ROOT).as_posix())
+    assert transfers == {"gui-original-copter-plan-download/vehicle.tlog.gz",
+                         "gui-original-copter-plan-upload-readback/vehicle.tlog.gz"}, transfers
+    assert total_frames == 809807
+    for name in transfers:
+        for _, msg in shared["release_messages"](gzip.decompress((ROOT / name).read_bytes())):
+            if msg.get_msgId() in transfer_ids:
+                assert msg.mission_type == 0, (name, msg)
+    verify_stock_plan_reads()
+    print(f"{len(captures)} stock GUI telemetry files, {total_frames} decoded frames. "
+          "Only the two ordinary PLAN recordings contain list requests, counts or items. "
+          "No legacy rally point requests or replies.")
 
 
 def verify_restart_storage():
@@ -172,4 +203,10 @@ def verify():
 
 
 if __name__ == "__main__":
-    verify()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--stock-inventory", action="store_true",
+                        help="scan all compressed gui-original telemetry for mission and rally transfers")
+    if parser.parse_args().stock_inventory:
+        verify_stock_inventory()
+    else:
+        verify()

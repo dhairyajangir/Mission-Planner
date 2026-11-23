@@ -1,0 +1,70 @@
+{
+  "inputs": [
+    {
+      "lat": -35.362856799999996,
+      "lng": 149.1655274,
+      "alt": 20.0,
+      "id": 5100,
+      "frame": 3
+    },
+    {
+      "lat": -35.3635574,
+      "lng": 149.1649326,
+      "alt": 25.0,
+      "id": 5100,
+      "frame": 3
+    }
+  ],
+  "points": [
+    {
+      "Lat": -35.362856799999996,
+      "Lng": 149.1655274,
+      "Alt": 0.0,
+      "Tag": "1"
+    },
+    {
+      "Lat": -35.3635574,
+      "Lng": 149.1649326,
+      "Alt": 0.0,
+      "Tag": "2"
+    }
+  ],
+  "markers": [
+    {
+      "type": "GMapMarkerRallyPt",
+      "tag": "1",
+      "lat": -35.362856799999996,
+      "lng": 149.1655274,
+      "tooltip": null,
+      "alt": 0,
+      "inner": null
+    },
+    {
+      "type": "GMapMarkerRect",
+      "tag": "1",
+      "lat": -35.362856799999996,
+      "lng": 149.1655274,
+      "tooltip": null,
+      "alt": null,
+      "inner": 0
+    },
+    {
+      "type": "GMapMarkerRallyPt",
+      "tag": "2",
+      "lat": -35.3635574,
+      "lng": 149.1649326,
+      "tooltip": null,
+      "alt": 0,
+      "inner": null
+    },
+    {
+      "type": "GMapMarkerRect",
+      "tag": "2",
+      "lat": -35.3635574,
+      "lng": 149.1649326,
+      "tooltip": null,
+      "alt": null,
+      "inner": 2
+    }
+  ]
+}

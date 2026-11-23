@@ -15,3 +15,7 @@ A separate Mission Planner library probe reported a rally count of zero on ArduC
 The before and after storage images from both fence/mission restart runs contain zeros across all 690 bytes allocated to rally points by the 16 KiB Copter layout. The mission and fence regions each contain data in all four images. Neither run had a populated rally baseline from which to measure persistence. [First run images](../sitl-evidence/fence-mission-reboot/) · [Second run images](../sitl-evidence/fence-mission-reboot-stable/) · [Storage layout](../ardupilot-source/ardupilot-master/libraries/StorageManager/StorageManager.cpp#L62) · [Packed record size](../ardupilot-source/ardupilot-master/libraries/AP_Rally/AP_Rally.cpp#L57)
 
 Run `python -B copter-rally-readback-fields/verify.py` from the repository root to check the transcripts, decode the telemetry and verify the library count and stock PLAN request types. [Offline verifier](verify.py)
+
+The broader stock GUI archive contains 43 compressed telemetry files under 31 `gui-original*` directories. Of their 809,807 decoded frames, list requests, counts and items appeared only in the two ordinary PLAN recordings. No file contained a legacy `RALLY_FETCH_POINT` or `RALLY_POINT` message. Run `python -B copter-rally-readback-fields/verify.py --stock-inventory` to repeat the scan. [Archive scan](verify.py)
+
+The release binds PLAN **Read** and **Rally Points → Download** to different handlers. Only Read passes the downloaded list directly to the grid update. [Release read paths](stock-read-actions.md)
