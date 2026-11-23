@@ -3632,6 +3632,8 @@ for script, title, detail in (
      'Compare each returned fence item with its proper baseline and distinguish a failed replacement from a reboot that never reached the fence download.'),
     ('copter-switch-input-capture-review/verify.py', 'Stock switch assignment draft, button caption and vehicle readbacks',
      'Compare the pending restore with captured writes, echoes, active slot and vehicle-reported mode.'),
+    ('copter-partial-parameter-identities/verify.py', 'Names and values in two stock Copter partial parameter downloads',
+     'Compare the relayed and stock records for the staged names, numbered indices and completion values.'),
     ('copter-stock-offline-map-display/verify.py', 'Stock Copter map fallback during disconnected playback',
      'Compare the retained tile region and vehicle overlay across three frames, the renderer identity and the guest interface list.'),
     ('copter-terrain-cache-readback/verify.py', 'Copter simulator terrain cache compared with archived elevation blocks',

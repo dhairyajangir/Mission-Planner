@@ -26,6 +26,27 @@ def parameter_reads(text):
     return values
 
 
+def verify_reordering():
+    log = test_output("Copter.log.gz", "SixCompassCalibrationAndReordering")
+    stages = log.split("All 6 compass device IDs detected")
+    assert len(stages) == 4
+    expected_slots = [
+        (97539, 131874, 263178, 97283, 97795, 98051),
+        (97539, 131874, 97283, 263178, 97795, 98051),
+        (97283, 97795, 98051, 97539, 263178, 131874),
+    ]
+    for stage, expected in zip(stages[:3], expected_slots):
+        values = parameter_reads(stage)
+        slots = tuple(values[f"COMPASS_DEV_ID{slot if slot > 1 else ''}"] for slot in range(1, 7))
+        assert slots == expected
+    for stage in stages[1:3]:
+        reboot = stage.rindex("Reboot complete")
+        warning = stage.index("AP: PreArm: Compass not calibrated", reboot)
+        assert warning < stage.index("get_parameter(COMPASS_DEV_ID):")
+    assert "SixCompassCalibrationAndReordering completed successfully" in stages[3]
+    assert not re.search(r"get_parameter\(COMPASS_(?:OFS|DIA|ODI)", log)
+
+
 def verify():
     log = test_output("Copter-rerun1.log.gz", "SITLCompassCalibration")
     cases = log.split("Preparing the vehicle for magcal")[1:]
@@ -55,11 +76,10 @@ def verify():
                     field_count += 1
         assert seen == active
     assert field_count == 81
-    reordering = test_output("Copter.log.gz", "SixCompassCalibrationAndReordering")
-    assert "Verifying all 6 compasses still present after reordering" in reordering
-    assert "SixCompassCalibrationAndReordering completed successfully" in reordering
+    verify_reordering()
     return field_count
 
 
 if __name__ == "__main__":
     print(f"{verify()} reported calibration components matched the suite client's reads after acceptance.")
+    print("Verified six device-slot reads at each of three stages and both post-reorder warnings.")

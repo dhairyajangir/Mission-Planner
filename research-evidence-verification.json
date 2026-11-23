@@ -2046,6 +2046,11 @@
       "detail": "Compare the pending restore with captured writes, echoes, active slot and vehicle-reported mode."
     },
     {
+      "name": "Names and values in two stock Copter partial parameter downloads",
+      "passed": true,
+      "detail": "Compare the relayed and stock records for the staged names, numbered indices and completion values."
+    },
+    {
       "name": "Stock Copter map fallback during disconnected playback",
       "passed": true,
       "detail": "Compare the retained tile region and vehicle overlay across three frames, the renderer identity and the guest interface list."

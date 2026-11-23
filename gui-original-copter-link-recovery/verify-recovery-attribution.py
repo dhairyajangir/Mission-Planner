@@ -1,4 +1,4 @@
-"""Read the retained stdout, two observer clocks and release metadata. No transport."""
+"""Read retained logs, observer clocks, packet captures and release metadata offline."""
 import argparse
 from decimal import Decimal
 import gzip
@@ -8,6 +8,7 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+import sys
 import xml.etree.ElementTree as ET
 from zipfile import ZipFile
 
@@ -78,6 +79,36 @@ def metadata(fresh):
              "retrys--;", 'throw new Exception("The socket/serialproxy is closed")')
 
 
+def upstream_continuity():
+    sys.path.insert(0, str(ROOT / "sitl-evidence/python"))
+    from pymavlink.dialects.v20 import ardupilotmega as mav
+
+    lines = (RUN / "copter.log").read_text(encoding="utf-8").splitlines()
+    events = ["Starting sketch 'ArduCopter'", "Connection on serial port 5760", "Closed connection on SERIAL0"]
+    require([line for line in lines if line in events] == events, "Simulator start and SERIAL0 connection history")
+    expected = [
+        ("down-1", 878, 0, 109, [0, 0]),
+        ("during-1", 2424, 110, 229, []),
+        ("down-2", 1515, 230, 208, [0, 0]),
+    ]
+    previous = None
+    for name, count, first, last, expected_uids in expected:
+        parser = mav.MAVLink(None)
+        parser.robust_parsing = True
+        frames = parser.parse_buffer(gzip.decompress((RUN / f"{name}.bin.gz").read_bytes()))
+        vehicle = [frame for frame in frames if frame.get_type() != "BAD_DATA"
+                   and (frame.get_srcSystem(), frame.get_srcComponent()) == (1, 1)]
+        require(len(vehicle) == count, f"{name} vehicle frame count")
+        require((vehicle[0].get_seq(), vehicle[-1].get_seq()) == (first, last), f"{name} sequence endpoints")
+        for frame in vehicle:
+            sequence = frame.get_seq()
+            require(previous is None or sequence == (previous + 1) % 256, f"{name} sequence {previous} -> {sequence}")
+            previous = sequence
+        uids = [frame.uid for frame in vehicle if frame.get_type() == "AUTOPILOT_VERSION"]
+        require(uids == expected_uids, f"{name} AUTOPILOT_VERSION UIDs")
+        print(f"{name}: {count} vehicle frames, sequence {first} through {last} modulo 256.")
+
+
 def observations():
     data = gzip.decompress((RUN / "full-release.log.gz").read_bytes())
     require(sha256(data).hexdigest() == "60151ec15520716b7bc800307260438b169865f88cce6f4b828cd278fb406021",
@@ -127,3 +158,4 @@ if __name__ == "__main__":
     parser.add_argument("--fresh-il", action="store_true", help="read the release DLLs again with Mono.Cecil")
     metadata(parser.parse_args().fresh_il)
     observations()
+    upstream_continuity()

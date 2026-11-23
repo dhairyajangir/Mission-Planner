@@ -53,12 +53,27 @@ def readback_lists(data):
 
 
 def verify():
-    report = checked("custom-gcs-fence-rally/fence-rally-run.txt",
-                     "a7013229ddaf887f4cc9909bf874593d31de706cebba39f32c83836f567646fa").decode()
-    for line in ("OK   rally points uploaded (ack 0)", "OK   rally points download back equal (2 points)",
-                 "RALLY_TOTAL 2   [(6.0, 2.0)]", "OK   rally clear accepted and list empty",
-                 "OK   rally points re-uploaded"):
-        assert line in report, line
+    transcripts = [
+        ("custom-gcs-fence-rally-run1-fence-total-expectation-was-4",
+         "75e68cbe2169ad01a50eab559ad2ed9c99aa72b2530284498e5ec76018bdd2db",
+         "FAIL vehicle reports FENCE_TOTAL 4 and RALLY_TOTAL 2   [(6.0, 2.0)]"),
+        ("custom-gcs-fence-rally",
+         "a7013229ddaf887f4cc9909bf874593d31de706cebba39f32c83836f567646fa",
+         "OK   vehicle reports FENCE_TOTAL 6 (4 vertices + return and closing point) and RALLY_TOTAL 2   [(6.0, 2.0)]"),
+    ]
+    for folder, digest, totals_line in transcripts:
+        lines = checked(folder + "/fence-rally-run.txt", digest).decode().splitlines()
+        assert lines[0] == "== lists"
+        list_checks = lines[1:lines.index("== fence breach in flight")]
+        rally_checks = [line for line in list_checks if "rally" in line.lower()]
+        assert rally_checks == [
+            "OK   rally points uploaded (ack 0)",
+            "OK   rally points download back equal (2 points)   [[]]",
+            totals_line,
+            "OK   rally clear accepted and list empty",
+            "OK   rally points re-uploaded",
+        ], folder
+        assert list_checks[-1] == rally_checks[-1]
 
     data = checked("custom-gcs-fault/fence-rally-bad.tlog",
                    "23f36022502dc92d4f8c854d6d86251d44eda3f46f2ea34800583a2db23f8279")
@@ -95,7 +110,9 @@ def verify():
         messages = decoder.parse_buffer(data)
         assert all(bytes(msg.data).isascii() for msg in messages if msg.get_type() == "BAD_DATA")
         assert messages and not any(getattr(msg, "mission_type", None) == 2 for msg in messages)
-    print("Rally list counts 2, 2, 2, 2, 1, 1. Thirteen fields checked per returned point. "
+    print("Two prototype transcripts each report two matching rally points, an empty list after clear, "
+          "and an accepted re-upload. Rally list counts in the telemetry capture: 2, 2, 2, 2, 1, 1. "
+          "Thirteen fields checked per returned point. "
           "Separate report: one of twelve field values changed. No rally replies in either fence restart.")
 
 

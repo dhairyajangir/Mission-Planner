@@ -10,6 +10,18 @@ The original Mission Planner 1.3.83 session started through outbound AutoConnect
 
 The relay recorded the earlier close independently, before the closed-state screenshot. The application's TCP Close line falls inside the later operator connection sequence. The application output does not timestamp that line, so the observer timestamps cannot establish when the GUI itself first detected the closure. The full output contains zero occurrences of either stock transport retry marker. During the recorded availability interval the relay accepted no replacement session before the click. This finding covers one session and leaves unlogged checks unobserved. [Full release output](visible-hud/full-release.log.gz) · [Starting profile](visible-hud/initial-user-config.xml) · [HUD after the relay closed](visible-hud/closed.png)
 
+## Simulator telemetry across the two GUI connections
+
+The simulator log records one ArduCopter start, one accepted SERIAL0 connection and one close. The relay used that upstream connection for both GUI sockets. It saved vehicle traffic in three successive files, including the interval when it withheld traffic from Mission Planner. [Simulator log](visible-hud/copter.log) · [Relay events](visible-hud/link.log) · [Recorder source](relay.c)
+
+| Vehicle stream in capture order | Decoded frames from system 1, component 1 | First sequence | Last sequence |
+| --- | ---: | ---: | ---: |
+| [First GUI connection](visible-hud/down-1.bin.gz) | 878 | 0 | 109 |
+| [Withheld from the GUI](visible-hud/during-1.bin.gz) | 2,424 | 110 | 229 |
+| [Second GUI connection](visible-hud/down-2.bin.gz) | 1,515 | 230 | 208 |
+
+Across all 4,817 decoded vehicle frames the packet counter advances by one modulo 256, including at both file boundaries. That counter repeats every 256 frames, so it cannot rule out losses in exact multiples of 256. The two AUTOPILOT_VERSION reports in each GUI stream carry UID zero, which provides no unique vehicle identity. The counter, advancing ATTITUDE boot times and single upstream connection are consistent with one uninterrupted simulator run. The middle file records what the relay received while Mission Planner's HUD was stale. [Continuity check](verify-recovery-attribution.py) · [Boot-time and HUD checks](verify.py)
+
 ## Paths in the release
 
 - **Initial discovery.** The outbound AutoConnect worker creates and opens a TCP stream, reads a sample, and signals a new connection after recognizing a heartbeat. MainV2 adopts that stream as a preset connection. The compiled worker calls the TCP constructor, Open, Read, the packet parser and the new-connection event. [AutoConnect.cs](../mission-planner-1.3.83-source/ExtLibs/Utilities/AutoConnect.cs#L121) · [MainV2.cs](../mission-planner-1.3.83-source/MainV2.cs#L3307) · [Release metadata](recovery-methods.il.txt)
