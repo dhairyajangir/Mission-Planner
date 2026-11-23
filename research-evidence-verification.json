@@ -2021,6 +2021,11 @@
       "detail": "The HUD showed 12.60 V and 0.0 A. The second-port observation began over five minutes later and returned matching values."
     },
     {
+      "name": "Copter library return and later vehicle mode reports",
+      "passed": true,
+      "detail": "Compare five captured downlinks with 25 heartbeat reads after the library calls returned."
+    },
+    {
       "name": "Archived Copter downlink separates 106 frames from four startup text spans",
       "passed": true,
       "detail": "Four non-frame spans account for all 53 bytes logged as bad prefixes when fed individually."

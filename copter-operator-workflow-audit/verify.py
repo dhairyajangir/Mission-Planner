@@ -1,5 +1,6 @@
 """Check scope coverage, references, and retained results. Opens no vehicle connection."""
 import csv
+import gzip
 import hashlib
 import json
 from pathlib import Path
@@ -66,6 +67,17 @@ def check_log_selection():
     assert any(line.endswith("current length 5660672") for line in finished)
 
 
+def check_pause_report(document, observation):
+    section = document.split("## Pause and resume a mission", 1)[1].split("\n## ", 1)[0]
+    observed_line = next(line for line in section.splitlines() if line.startswith("- **Observed.**"))
+    reports = re.findall(r"\]\(([^)]+/results\.json)\)", observed_line)
+    assert len(reports) == 1, "expected one successful client report in the pause observation"
+    report = HERE / reports[0]
+    assert hashlib.sha256(report.read_bytes()).hexdigest() == observation["client_sha256"], "pause client report identity"
+    onboard = report.parent / "logs" / "00000001.BIN"
+    assert hashlib.sha256(onboard.read_bytes()).hexdigest() == observation["log_sha256"], "paired onboard log identity"
+
+
 def compare_mission_observers():
     baseline = ROOT / "gui-original-copter-plan-download"
     write_session = ROOT / "gui-original-copter-plan-upload-readback"
@@ -103,6 +115,7 @@ def check_results():
     pause = saved("copter-mission-pause-log-review")
     assert pause["rejected"]["samples"] == 53 and pause["resumed"]["samples"] == 52
     assert not pause["rejected"]["client_passed"] and pause["resumed"]["client_passed"]
+    check_pause_report((HERE / "README.md").read_text(encoding="utf8"), pause["resumed"])
 
     led = saved("gui-original-copter-led-readback")
     assert led["param_set_values"] == led["echo_values"] == [2,3]
@@ -118,6 +131,16 @@ def check_results():
         observed = read_json(SITL / ("flight-mode-" + case) / "summary.json")
         assert observed["final_observed_mode"] == mode
     mode_folder = ROOT / "gui-original-mono-flight-modes-save-restore-20261122"
+    frame_reader = runpy.run_path(str(mode_folder / "verify.py"))["frames"]
+    primary = gzip.decompress((mode_folder / "session.tlog.gz").read_bytes())
+    states = [(int.from_bytes(body[:4], "little"), bool(body[6] & 128))
+              for kind, sender, _, body in frame_reader(primary) if kind == 0 and sender == (1, 1)]
+    assert states == [(0, False)] * 754
+    for stage in ("initial-modes", "reopened-land", "reopened-circle"):
+        tree = (mode_folder / f"windows-{stage}.txt").read_text()
+        labels = re.findall(r'^.*?"([^"]+)": \(\)', tree, re.M)
+        current = labels.index("Current Mode:")
+        assert labels[current + 1] == "Stabilize", stage
     series = []
     for i in range(1,5):
         records = read_json(mode_folder / f"serial1-{i}.json")["records"]

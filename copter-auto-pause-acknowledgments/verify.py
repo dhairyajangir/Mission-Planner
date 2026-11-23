@@ -3,6 +3,7 @@ import ast
 import csv
 import gzip
 import hashlib
+from decimal import Decimal
 from itertools import groupby
 from pathlib import Path
 import re
@@ -30,6 +31,12 @@ def case_lines():
     raise AssertionError("Incomplete named test block")
 
 
+def transcript_time(line):
+    match = re.match(r"^AT-([0-9]+[.][0-9]):", line)
+    assert match, line
+    return Decimal(match[1])
+
+
 def verify():
     raw = SOURCE.read_bytes()
     assert hashlib.sha256(raw).hexdigest() == "db6cd5b1fcc0aeb1614a6034ab0a998c9bba9e966f6cae8a20adff94ea19f614"
@@ -45,6 +52,7 @@ def verify():
     lines = case_lines()
     requests = []
     pauses = []
+    check_intervals = []
     stages = []
     milestones = []
     for line_no, line in enumerate(lines):
@@ -55,6 +63,10 @@ def verify():
             requests.append(action)
             stages.append((line_no, action))
         elif "Attained groundspeed=" in line:
+            request_line, action = stages[-1]
+            assert action == "pause"
+            ack_time = transcript_time(lines[request_line + 1])
+            check_intervals.append(transcript_time(line) - ack_time)
             pauses.append(float(line.split("Attained groundspeed=")[1]))
             stages.append((line_no, "speed met"))
         elif match := re.search(r"AP: Mission: (\d+) ", line):
@@ -63,6 +75,7 @@ def verify():
     assert [action for _, action in stages] == [
         "pause", "speed met", "resume", "pause", "speed met", "resume",
         "pause", "pause", "speed met", "resume", "resume"]
+    assert check_intervals == [Decimal("1.2"), Decimal("1.1"), Decimal("1.0")]
     assert len(pauses) == 3 and all(0 <= speed <= 1 for speed in pauses)
     assert [round(speed, 3) for speed in pauses] == [0.156, 0.119, 0.125]
     setup = "\n".join(lines[:stages[0][0]])

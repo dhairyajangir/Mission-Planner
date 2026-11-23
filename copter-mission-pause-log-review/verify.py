@@ -1,4 +1,4 @@
-"""Measure the pause interval in two saved Copter DataFlash logs, using one vehicle clock."""
+"""Measure the paired Copter pause logs and distinguish a separate successful resume."""
 import argparse
 import hashlib
 import json
@@ -12,7 +12,7 @@ CASES = {"rejected": "archive-copter-mission-resume", "resumed": "archive-copter
 RECORD = HERE / "observations.json"
 
 
-def inspect_case(label, archive):
+def inspect_case(label, archive, pause_mode=5):
     sys.path.insert(0, str(ARCHIVES / "python"))
     try:
         from pymavlink import mavutil
@@ -46,7 +46,8 @@ def inspect_case(label, archive):
                 initial_items.setdefault(m.CNum, (m.TimeUS, fields))
     finally:
         stream.close()
-    start, = [t for t, mode in modes if mode == 5]
+    assert client["checks"]["pause_mode"] == {"passed": True, "mode": pause_mode}
+    start, = [t for t, mode in modes if mode == pause_mode]
     assert versions == {int("72b23820", 16)}
     assert sorted(initial_items) == [0, 1, 2, 3]
     assert all(stamp < start and fields[0] == 4 for stamp, fields in initial_items.values())
@@ -85,6 +86,13 @@ def observe():
 def verify():
     data = observe()
     assert data == json.loads(RECORD.read_text(encoding="utf8"))
+    brake = inspect_case("resumed", ARCHIVES / "archive-copter-mission-resume-2", pause_mode=17)
+    assert brake["log_sha256"] == "c747c074e7209926a2fcf665f20683f895a98bb110921ea8708a106d203a2035"
+    assert brake["client_sha256"] == "6ce7e197550c29815d517260a87feb335d8c9385a20b58447de359501224d5b5"
+    assert brake["binary_sha256"] == data["resumed"]["binary_sha256"]
+    assert (brake["start_us"], brake["end_us"]) == (50689716, 55939282)
+    assert brake["samples"] == 52 and brake["paused_sequence_observations"] == 20
+    assert (round(brake["minimum_m"], 3), round(brake["maximum_m"], 3)) == (4.958, 5.069)
     return data
 
 
