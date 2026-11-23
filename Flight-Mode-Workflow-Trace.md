@@ -41,6 +41,8 @@ A separate run called the string setter with only `not-a-mode`. The relay and an
 
 Across five archived library calls, the probe read 25 vehicle heartbeats after return. In the three cases that reached GUIDED it read STABILIZE twice first. Two cases without a mode-specific acknowledgment ended in different reported modes. The captures establish read order and reported state but do not give elapsed time from the return to a vehicle transition. [Five client logs and downlinks](copter-mode-return-heartbeat-audit/README.md)
 
+The unknown-name-only run logged a local lookup error and sent no mode request. In the separate numeric refusal, the simulator returned a failed mode acknowledgment and three matching warnings. The client also logged the warning in its high-priority message field. The string comparison used a data-redirected utility assembly. Neither capture records a painted GUI warning. [Client and vehicle diagnostics](copter-mode-return-heartbeat-audit/README.md#where-the-refusal-was-reported)
+
 ## Stock switch configuration and reported vehicle mode
 
 The stock Flight Modes page showed Stabilize as the current mode initially, after the inactive slot was saved as Land, and after its restoration to Circle. All 754 vehicle heartbeats in the primary recording reported disarmed STABILIZE. The page and the vehicle agree on the active mode at the observed checkpoints. This session changed a switch assignment and supplies no stock-GUI mode transition or refusal display. [Saved page](gui-original-mono-flight-modes-save-restore-20261122/reopened-land.png) · [Restored page](gui-original-mono-flight-modes-save-restore-20261122/reopened-circle.png) · [Primary recording](gui-original-mono-flight-modes-save-restore-20261122/session.tlog.gz)

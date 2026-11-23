@@ -83,9 +83,45 @@ def observe():
     return data
 
 
+def check_client_observations(onboard):
+    # Client seconds are reported to three decimal places; vehicle timestamps have a separate origin.
+    expected = {
+        "rejected": (51560, 76974, False, 21, 51805, 56803, 246, 252, 5247067),
+        "resumed": (51597, 56850, True, 20, 51840, 56594, 246, 256, 5252065),
+    }
+    for case, archive in CASES.items():
+        client = json.loads((ARCHIVES / archive / "results.json").read_text(encoding="utf8"))
+        events = client["events"]
+        loiter, = [e for e in events if e["type"] == "LOITER_observed"]
+        auto, = [e for e in events if e["type"] == "AUTO_resumed"]
+        assert loiter["observed"] is True
+        assert client["checks"]["resumed_mode"]["passed"] == auto["observed"]
+        assert [name for name, result in client["checks"].items() if "ack" in result] == ["upload"]
+        assert all(e["type"] != "COMMAND_ACK" for e in events)
+        paused = [e for e in events if e.get("phase") == "pause" and e["type"] == "MISSION_CURRENT"]
+        assert [e["seq"] for e in paused] == client["checks"]["paused_sequence"]["sequences"] == [2] * len(paused)
+        milliseconds = [round(e["seconds"] * 1000) for e in paused]
+        gaps = [b - a for a, b in zip(milliseconds, milliseconds[1:])]
+        observed = (round(loiter["seconds"] * 1000), round(auto["seconds"] * 1000), auto["observed"],
+                    len(paused), milliseconds[0], milliseconds[-1], min(gaps), max(gaps),
+                    onboard[case]["end_us"] - onboard[case]["start_us"])
+        assert observed == expected[case], (case, observed)
+        after = [e for e in events if e.get("phase") == "after_resume"]
+        if not auto["observed"]:
+            assert not after and "Mode change to Auto failed: init failed" in client["status_messages"]
+            assert any("resumed AUTO not observed" in text for text in client["errors"])
+            continue
+        current = [e for e in after if e["type"] == "MISSION_CURRENT"]
+        first_three = next(i for i, e in enumerate(current) if e["seq"] == 3)
+        assert (current[first_three - 1]["seq"], current[first_three - 1]["seconds"]) == (2, 70.843)
+        assert current[first_three]["seconds"] == 71.096
+        assert [(e["seq"], e["seconds"]) for e in after if e["type"] == "MISSION_ITEM_REACHED"] == [(2, 70.978)]
+
+
 def verify():
     data = observe()
     assert data == json.loads(RECORD.read_text(encoding="utf8"))
+    check_client_observations(data)
     brake = inspect_case("resumed", ARCHIVES / "archive-copter-mission-resume-2", pause_mode=17)
     assert brake["log_sha256"] == "c747c074e7209926a2fcf665f20683f895a98bb110921ea8708a106d203a2035"
     assert brake["client_sha256"] == "6ce7e197550c29815d517260a87feb335d8c9385a20b58447de359501224d5b5"

@@ -3624,6 +3624,8 @@ for script, title, detail in (
      'The HUD showed 12.60 V and 0.0 A. The second-port observation began over five minutes later and returned matching values.'),
     ('copter-mode-return-heartbeat-audit/verify.py', 'Copter library return and later vehicle mode reports',
      'Compare five captured downlinks with 25 heartbeat reads after the library calls returned.'),
+    ('copter-mission-post-disarm-status/verify.py', 'Copter mission item text after recorded disarm',
+     'Compare the onboard item start, disarm, position samples and client observations from the archived session.'),
     ('copter-downlink-prefix-attribution/verify.py', 'Archived Copter downlink separates 106 frames from four startup text spans',
      'Four non-frame spans account for all 53 bytes logged as bad prefixes when fed individually.'),
     ('copter-official-log-analyzer/matched-input/verify.py', 'Two analyzers read the same Copter log and return five different statuses',

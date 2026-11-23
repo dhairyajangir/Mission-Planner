@@ -38,6 +38,8 @@ def transcript_time(line):
 
 
 def verify():
+    helper = SOURCE.with_name("vehicle_test_suite.py")
+    assert hashlib.sha256(helper.read_bytes()).hexdigest() == "6429c2a91092b00690383c31133beb86e86a42963d8c736c9d7b21d18329d245"
     raw = SOURCE.read_bytes()
     assert hashlib.sha256(raw).hexdigest() == "db6cd5b1fcc0aeb1614a6034ab0a998c9bba9e966f6cae8a20adff94ea19f614"
     functions = [n for n in ast.walk(ast.parse(raw)) if isinstance(n, ast.FunctionDef) and n.name == "PAUSE_CONTINUE"]
@@ -50,6 +52,7 @@ def verify():
         assert [row for row in csv.reader(stream) if row[:2] == ["Copter", "PAUSE_CONTINUE"]] == [
             ["Copter", "PAUSE_CONTINUE", "PASSED", "Copter-speedup8-rerun1:PASSED"]]
     lines = case_lines()
+    hold_checks = []
     requests = []
     pauses = []
     check_intervals = []
@@ -65,6 +68,9 @@ def verify():
         elif "Attained groundspeed=" in line:
             request_line, action = stages[-1]
             assert action == "pause"
+            diagnostic = lines[request_line + 2:line_no]
+            hold_checks.append([match.group(1) for entry in diagnostic
+                                if (match := re.search(r"got between 0 and 1\) \(maintain=([0-9.]+/5[.]0)\)", entry))])
             ack_time = transcript_time(lines[request_line + 1])
             check_intervals.append(transcript_time(line) - ack_time)
             pauses.append(float(line.split("Attained groundspeed=")[1]))
@@ -76,6 +82,8 @@ def verify():
         "pause", "speed met", "resume", "pause", "speed met", "resume",
         "pause", "pause", "speed met", "resume", "resume"]
     assert check_intervals == [Decimal("1.2"), Decimal("1.1"), Decimal("1.0")]
+    ordinary = ["1.0/5.0", "2.0/5.0", "3.2/5.0", "4.2/5.0"]
+    assert hold_checks == [ordinary, ordinary, ["0.6/5.0", "1.6/5.0", "2.8/5.0", "3.8/5.0", "5.0/5.0"]]
     assert len(pauses) == 3 and all(0 <= speed <= 1 for speed in pauses)
     assert [round(speed, 3) for speed in pauses] == [0.156, 0.119, 0.125]
     setup = "\n".join(lines[:stages[0][0]])
