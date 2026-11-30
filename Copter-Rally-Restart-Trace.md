@@ -1,0 +1,5 @@
+# Copter rally persistence and stock PLAN display
+
+A disarmed Copter SITL booted a copy of a populated EEPROM from the archived fence/rally rejection case. It returned two rally points before receiving any write request, matching the six retained fields per point. The four rally storage regions were byte-identical before and after boot. [Restart readback](copter-rally-restart-readback/README.md)
+
+In a separate private guest, Mission Planner 1.3.83 automatically downloaded the two rally points on connect. Selecting **RALLY** in PLAN displayed the two cached rows and two markers without another list request. Pressing **Read** and confirming initiated a second download. Both transfers returned the same two records, including their relative altitudes of 20 m. The stock tlog contains 161 disarmed heartbeats and no mission or parameter write. [Grid after Read](copter-rally-restart-readback/stock-plan/rally-read-confirmed.png) · [Telemetry](copter-rally-restart-readback/stock-plan/vehicle.tlog.gz)

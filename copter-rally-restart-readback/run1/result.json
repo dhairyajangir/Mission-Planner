@@ -1,0 +1,93 @@
+{
+  "interfaces": [
+    "lo"
+  ],
+  "binary_sha256": "646e5b5a2d294a200dfeee25558963ca50141b6dc5c08c1dd6880607e0c35a57",
+  "archive_results_sha256": "44c20a7216d82c04cbb8c77a5033142a55c17129305b59d4bb2a4756a5eaa05e",
+  "archive_eeprom_sha256": "03c910efd0fd173b5facb3383b4fe2e05584e185a501e7fed87af8c4841cb9c0",
+  "input_eeprom_sha256": "03c910efd0fd173b5facb3383b4fe2e05584e185a501e7fed87af8c4841cb9c0",
+  "transmitted_messages": [
+    [
+      "HEARTBEAT"
+    ],
+    [
+      "MISSION_REQUEST_LIST",
+      2
+    ],
+    [
+      "MISSION_REQUEST_INT",
+      2,
+      0
+    ],
+    [
+      "MISSION_REQUEST_INT",
+      2,
+      1
+    ],
+    [
+      "MISSION_ACK",
+      2,
+      0
+    ]
+  ],
+  "heartbeat": {
+    "mavpackettype": "HEARTBEAT",
+    "type": 2,
+    "autopilot": 3,
+    "base_mode": 89,
+    "custom_mode": 0,
+    "system_status": 1,
+    "mavlink_version": 3
+  },
+  "count": {
+    "mavpackettype": "MISSION_COUNT",
+    "target_system": 255,
+    "target_component": 190,
+    "count": 2,
+    "mission_type": 2
+  },
+  "items": [
+    {
+      "seq": 0,
+      "frame": 3,
+      "command": 5100,
+      "current": 0,
+      "autocontinue": 0,
+      "param1": 0.0,
+      "param2": 0.0,
+      "param3": 0.0,
+      "param4": 0.0,
+      "x": -353627610,
+      "y": 1491652300,
+      "z": 20.0,
+      "mission_type": 2
+    },
+    {
+      "seq": 1,
+      "frame": 3,
+      "command": 5100,
+      "current": 0,
+      "autocontinue": 0,
+      "param1": 0.0,
+      "param2": 0.0,
+      "param3": 0.0,
+      "param4": 0.0,
+      "x": -353622610,
+      "y": 1491662300,
+      "z": 20.0,
+      "mission_type": 2
+    }
+  ],
+  "final_heartbeat": {
+    "mavpackettype": "HEARTBEAT",
+    "type": 2,
+    "autopilot": 3,
+    "base_mode": 89,
+    "custom_mode": 0,
+    "system_status": 1,
+    "mavlink_version": 3
+  },
+  "post_eeprom_sha256": "be81af47fb91aae4d43723bb11c1a3f97c4c7cc703fb833e4fc04be86bf824ca",
+  "source_eeprom_sha256_after": "03c910efd0fd173b5facb3383b4fe2e05584e185a501e7fed87af8c4841cb9c0",
+  "downlink_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
