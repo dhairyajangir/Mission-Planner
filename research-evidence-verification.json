@@ -1234,6 +1234,11 @@
       "name": "Terminal in-memory text command bytes and history boundaries",
       "passed": true,
       "detail": "Explicit backing-text and in-memory fixtures; Enter includes preinserted newline, not native keyboard proof."
+    },
+    {
+      "name": "Firmware manifest Copter label dispatch and shared controls",
+      "passed": true,
+      "detail": "Original label handler in an off-screen fixture; no catalogue or firmware operation."
     }
   ],
   "passed": true

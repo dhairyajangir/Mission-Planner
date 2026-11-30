@@ -2895,6 +2895,24 @@ check('Terminal in-memory text command bytes and history boundaries',
       'RICH-TEXT visible=True handle=True' in terminal_log and 'textLength=27' in terminal_log and
       'PASS closing clears synthetic run flag and closes memory stream' in terminal_log,
       'Explicit backing-text and in-memory fixtures; Enter includes preinserted newline, not native keyboard proof.')
+manifest_dir = root / 'gui-manifest-label-evidence-run2'
+label_files = json.loads((manifest_dir / 'manifest.json').read_text())
+label_method = json.loads((manifest_dir / 'rea.json').read_text())
+with sqlite3.connect(f'file:{(root / "mission-planner-binary-evidence/rea-main-index.sqlite").as_posix()}?mode=ro', uri=True) as db:
+    label_row = db.execute('SELECT token,name,il_sha256 FROM methods WHERE declaring_type LIKE ? AND name=?',
+                           ('%.ConfigFirmwareManifest', 'UpdateIconName')).fetchone()
+label_log = (manifest_dir / 'stdout.txt').read_text().splitlines()
+check('Firmware manifest Copter label dispatch and shared controls',
+      all(hashlib.sha256((root / name).read_bytes()).hexdigest() == digest for name, digest in label_files.items()) and
+      label_row == tuple(label_method[k] for k in ('token', 'name', 'il_sha256')) and
+      'SHA256 ' + hashlib.sha256((root / 'mission-planner-portable/MissionPlanner.exe').read_bytes()).hexdigest() in label_log and
+      (manifest_dir / 'exit-code.txt').read_text().strip() == '0' and
+      sum(line.startswith('PASS ') for line in label_log) == 7 and
+      all(line in label_log for line in (
+          'FALLBACK FixtureCopter 9.8.7 OFFICIAL', 'EXPLICIT FixtureCopter 9.8.7-fixture BETA',
+          'PASS first label enables shared controls but leaves sibling disabled', 'RESULT PASS')) and
+      (manifest_dir / 'labels.png').read_bytes().startswith(b'\x89PNG\r\n\x1a\n'),
+      'Original label handler in an off-screen fixture; no catalogue or firmware operation.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:
