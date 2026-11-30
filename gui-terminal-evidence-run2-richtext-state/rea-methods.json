@@ -1,0 +1,291 @@
+{
+  "types": [
+    {
+      "token": "0x020002a3",
+      "full_name": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "enclosing_token": null
+    }
+  ],
+  "methods": [
+    {
+      "token": "0x0600121d",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": ".ctor",
+      "return_type": "void",
+      "parameters_json": "[]",
+      "il_sha256": "be89a416f07e75d5d2a22c69d5ada487990139caf32c5d9b01aad6692b312855",
+      "body_status": "present"
+    },
+    {
+      "token": "0x0600121e",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "Activate",
+      "return_type": "void",
+      "parameters_json": "[]",
+      "il_sha256": "64659bfd16e671ad14e4444515663668d955ba5e9e17b7ffb15eb3ce4b5e02d2",
+      "body_status": "present"
+    },
+    {
+      "token": "0x0600121f",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "Deactivate",
+      "return_type": "void",
+      "parameters_json": "[]",
+      "il_sha256": "11169310089eeb9b64b57be29b0cf15fd70504b50a0dbc569f49d9cf6fe79592",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001220",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "comPort_DataReceived",
+      "return_type": "void",
+      "parameters_json": "[\"object\", \"object\"]",
+      "il_sha256": "405b24a275f7ddcc567842f2bfe8646c374e75dd11f1eb3f5cd3e906aa842481",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001221",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "addText",
+      "return_type": "void",
+      "parameters_json": "[\"string\"]",
+      "il_sha256": "0496c918f3e8b3e9264768e4666010da544335fb3135dc6f5110474de90db505",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001222",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "TXT_terminal_Click",
+      "return_type": "void",
+      "parameters_json": "[\"object\", \"class:401\"]",
+      "il_sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001223",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "TXT_terminal_KeyDown",
+      "return_type": "void",
+      "parameters_json": "[\"object\", \"class:1477\"]",
+      "il_sha256": "b6c9df0c1444257113e033728393e5f9aad30bad902eb4897239e4e1c6686b9d",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001224",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "Terminal_FormClosing",
+      "return_type": "void",
+      "parameters_json": "[\"object\", \"class:3637\"]",
+      "il_sha256": "4098898a9735f952d90495871394ee03c473eb34cd1ed8746a0b9a2e82ff0315",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001225",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "TXT_terminal_KeyPress",
+      "return_type": "void",
+      "parameters_json": "[\"object\", \"class:3169\"]",
+      "il_sha256": "884d752a660423878fba9bdd750359184f8c3245d361b3399c2e85a0a7bb5e0c",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001226",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "waitandsleep",
+      "return_type": "void",
+      "parameters_json": "[\"i4\"]",
+      "il_sha256": "0f2a7dd345a13e57766c23a3827ac196e6bfd831a96f5b3750ad392cf8eacbb6",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001227",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "readandsleep",
+      "return_type": "void",
+      "parameters_json": "[\"i4\"]",
+      "il_sha256": "994c0ecd53945d041a7e2e81124354af047c4aa5aa313863cef4e9995744e472",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001228",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "Terminal_Load",
+      "return_type": "void",
+      "parameters_json": "[\"object\", \"class:401\"]",
+      "il_sha256": "90b2ee335bd282fd572cf14880ecd5e67864a6958fa36239ac8c57e0925ff5e2",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001229",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "setcomport",
+      "return_type": "void",
+      "parameters_json": "[]",
+      "il_sha256": "34d44a6a8e3e990ff2997276b12ab80d997d74b8677509a87ad12262bd2ce3b8",
+      "body_status": "present"
+    },
+    {
+      "token": "0x0600122a",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "start_Terminal",
+      "return_type": "class:741",
+      "parameters_json": "[\"bool\"]",
+      "il_sha256": "a7fb792b7d3ead732aba6c4f8936b74a932ec9ef942a146895b6d09bd1602331",
+      "body_status": "present"
+    },
+    {
+      "token": "0x0600122b",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "startreadthread",
+      "return_type": "void",
+      "parameters_json": "[]",
+      "il_sha256": "0ab291bbd825f6f56e2cc97fddf9406336be1a23e4dc679bded8227a0958b403",
+      "body_status": "present"
+    },
+    {
+      "token": "0x0600122c",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "ChangeConnectStatus",
+      "return_type": "void",
+      "parameters_json": "[\"bool\"]",
+      "il_sha256": "9c8a15fed188c2751614c6d646554f563079a75dcc54b0397bff4df5e3114b94",
+      "body_status": "present"
+    },
+    {
+      "token": "0x0600122d",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "BUTsetupshow_Click",
+      "return_type": "void",
+      "parameters_json": "[\"object\", \"class:401\"]",
+      "il_sha256": "50bb62af10856fee318770070a0b49bf6258544daa04ea8e4d548c5755ce36fb",
+      "body_status": "present"
+    },
+    {
+      "token": "0x0600122e",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "BUTradiosetup_Click",
+      "return_type": "void",
+      "parameters_json": "[\"object\", \"class:401\"]",
+      "il_sha256": "72c934569dc750034cf7cdb568125bacb6854d378245c52a6b0ad4ebee8f6c86",
+      "body_status": "present"
+    },
+    {
+      "token": "0x0600122f",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "BUTtests_Click",
+      "return_type": "void",
+      "parameters_json": "[\"object\", \"class:401\"]",
+      "il_sha256": "1096bb367ab31540abc686c247eedcd2d0cbb34ffd58887bd7ef3ecb4abc5039",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001230",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "Logs_Click",
+      "return_type": "void",
+      "parameters_json": "[\"object\", \"class:401\"]",
+      "il_sha256": "bdc7e1fec498ed668e083f07367ad4e0da69dd4f88f8783ced1ec79d070ce299",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001231",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "BUT_logbrowse_Click",
+      "return_type": "void",
+      "parameters_json": "[\"object\", \"class:401\"]",
+      "il_sha256": "7503c8ca70c42bc7ef1a2d966abfc8f531d447897887b4e0423eb4e2659bfc30",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001232",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "BUT_RebootAPM_Click",
+      "return_type": "void",
+      "parameters_json": "[\"object\", \"class:401\"]",
+      "il_sha256": "f7cd427ca629b2ce5f3bdc15125d663b996e8f6dca8697f3e45504551a37754a",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001233",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "start_NSHTerminal",
+      "return_type": "void",
+      "parameters_json": "[]",
+      "il_sha256": "236211cd8e205019864d7ad8b917bb20548907681cc79c011b1b33eb82ca6819",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001234",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "BUT_disconnect_Click",
+      "return_type": "void",
+      "parameters_json": "[\"object\", \"class:401\"]",
+      "il_sha256": "76d5e78de4372d60aea8a7d7aa610ca5d148c7a501d1a8a3fa64f4289d6a37a3",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001235",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "Dispose",
+      "return_type": "void",
+      "parameters_json": "[\"bool\"]",
+      "il_sha256": "8f2b7ce9f873ff1f7f0cadc4a03311953d3dace3e484d6316e4430e6019c8545",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001236",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "InitializeComponent",
+      "return_type": "void",
+      "parameters_json": "[]",
+      "il_sha256": "35c4f7217d365b627428636da9f7ec05ea04d37f608e66f286ffd735a87c0c98",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001237",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": ".cctor",
+      "return_type": "void",
+      "parameters_json": "[]",
+      "il_sha256": "30bfc5a96a90f0bc7fd3a4d786d8a3f7efa7c61d3c6de30527428d986ad50a28",
+      "body_status": "present"
+    },
+    {
+      "token": "0x06001238",
+      "type_token": "0x020002a3",
+      "declaring_type": "MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal",
+      "name": "<startreadthread>b__25_0",
+      "return_type": "void",
+      "parameters_json": "[]",
+      "il_sha256": "f9c4588efa0c6935e901e8777a750837cfbdcf3082c91d0906e777bc96accf46",
+      "body_status": "present"
+    }
+  ]
+}

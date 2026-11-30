@@ -1,0 +1,12 @@
+SHA256 a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a
+TOKENS type=0x02000224 update=0x06000F08
+PASS quad and hexa tagged Copter
+PASS null leaves caption and disabled controls unchanged
+PASS callback queued before pump
+FALLBACK FixtureCopter 9.8.7 OFFICIAL
+PASS empty display version falls back to numeric version
+PASS first label enables shared controls but leaves sibling disabled
+EXPLICIT FixtureCopter 9.8.7-fixture BETA
+PASS explicit display version wins
+PASS previous caption remains unchanged
+RESULT PASS

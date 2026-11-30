@@ -1204,6 +1204,41 @@
       "name": "WPL NaN upload observation float",
       "passed": true,
       "detail": "Saved simulator observations; failure cause and physical behavior unproven."
+    },
+    {
+      "name": "DroneCAN disconnected capture integrity and retained attempts",
+      "passed": true,
+      "detail": "Two failed harness attempts retained; PNGs are off-screen modified-copy renders."
+    },
+    {
+      "name": "DroneCAN REA and portable executable provenance",
+      "passed": true,
+      "detail": "Original executable; redirected Utilities dependency, not unmodified GUI."
+    },
+    {
+      "name": "DroneCAN disconnected selection cancellation and teardown",
+      "passed": true,
+      "detail": "Harness-observed Cancel state mismatch; no CAN forwarding, vehicle, network-monitor or hardware claim."
+    },
+    {
+      "name": "Terminal page capture integrity and binary provenance",
+      "passed": true,
+      "detail": "Retained off-screen captures; RichTextBox bitmap contents are not claimed as rendered text."
+    },
+    {
+      "name": "Terminal REA handlers and null-shell Load observation",
+      "passed": true,
+      "detail": "Missing application shell warning intercepted; no connect or reboot handler invoked."
+    },
+    {
+      "name": "Terminal in-memory text command bytes and history boundaries",
+      "passed": true,
+      "detail": "Explicit backing-text and in-memory fixtures; Enter includes preinserted newline, not native keyboard proof."
+    },
+    {
+      "name": "Firmware manifest Copter label dispatch and shared controls",
+      "passed": true,
+      "detail": "Original label handler in an off-screen fixture; no catalogue or firmware operation."
     }
   ],
   "passed": true

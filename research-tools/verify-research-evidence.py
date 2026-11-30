@@ -2813,6 +2813,106 @@ for form in ('int', 'float'):
             not nan_summary['post_upload_readback_completed'] and nan_summary['probe_exit'] == 1 and
             'ERROR: Floating point exception - aborting' in (nan_dir/'sitl.log').read_text(errors='replace'))),
           'Saved simulator observations; failure cause and physical behavior unproven.')
+drone_dir = root / 'gui-dronecan-evidence-run3-initial-can'
+drone_manifest = json.loads((drone_dir / 'manifest.json').read_text())
+drone_provenance = json.loads((drone_dir / 'binary-provenance.json').read_text())
+drone_log = (drone_dir / 'probe-log.txt').read_text()
+check('DroneCAN disconnected capture integrity and retained attempts',
+      all(hashlib.sha256((root / name).read_bytes()).hexdigest() == digest for name, digest in drone_manifest.items()) and
+      (root / 'gui-dronecan-evidence-run1-null-stream/exit-code.txt').read_text().strip() == '1' and
+      (root / 'gui-dronecan-evidence-run2-closed-injection/exit-code.txt').read_text().strip() == '1' and
+      (drone_dir / 'exit-code.txt').read_text().strip() == '0' and
+      all((drone_dir / (name + '.png')).read_bytes().startswith(b'\x89PNG\r\n\x1a\n')
+          for name in ('activated', 'cancelled-slcan', 'deactivated')),
+      'Two failed harness attempts retained; PNGs are off-screen modified-copy renders.')
+with sqlite3.connect(f'file:{(root / "mission-planner-binary-evidence/rea-main-index.sqlite").as_posix()}?mode=ro', uri=True) as db:
+    drone_methods = db.execute('SELECT token,name,il_sha256 FROM methods WHERE declaring_type=?',
+                              ('MissionPlanner.GCSViews.ConfigurationView.ConfigDroneCAN',)).fetchall()
+drone_recorded = json.loads((drone_dir / 'rea-methods.json').read_text())
+check('DroneCAN REA and portable executable provenance',
+      sorted(drone_methods) == sorted((m['token'], m['name'], m['il_sha256']) for m in drone_recorded['methods']) and
+      all(hashlib.sha256((root / 'mission-planner-portable' / name).read_bytes()).hexdigest() == row['portable_sha256']
+          for name, row in drone_provenance.items()) and
+      all(drone_provenance[name]['isolated_sha256'] == drone_provenance[name]['portable_sha256']
+          for name in ('MissionPlanner.exe', 'MissionPlanner.Comms.dll', 'DroneCAN.dll')) and
+      drone_provenance['MissionPlanner.Utilities.dll']['isolated_sha256'] != drone_provenance['MissionPlanner.Utilities.dll']['portable_sha256'] and
+      all(('CALL ' + name + ' token=' + token) in drone_log for name, token in
+          [('Activate', '0x06000E15'), ('but_connect_Click', '0x06000E30'), ('Deactivate', '0x06000E1F')]),
+      'Original executable; redirected Utilities dependency, not unmodified GUI.')
+check('DroneCAN disconnected selection cancellation and teardown',
+      'RESULT failures=0 messageBoxes=1' in drone_log and ' FAIL ' not in drone_log and
+      drone_log.count(' PASS ') == 13 and
+      all(('SELECT ' + name + ' networkVisible=' + visible) in drone_log for name, visible in
+          [('SLCAN', 'False'), ('MAVLinkCAN1', 'False'), ('MAVLinkCAN2', 'False'), ('MCastCan1', 'True'), ('MCastCan2', 'True')]) and
+      'AFTER-CANCEL isConnected=True connect=Disconnect interfaceEnabled=False networkEnabled=False canNull=False' in drone_log and
+      'PASS cancel preserves initial CAN object and closed MAVLink stream' in drone_log and
+      'PASS second click restores disconnected state' in drone_log and
+      'PASS Deactivate stops timer and clears transport' in drone_log,
+      'Harness-observed Cancel state mismatch; no CAN forwarding, vehicle, network-monitor or hardware claim.')
+terminal_dir = root / 'gui-terminal-evidence-run2-richtext-state'
+terminal_manifest = json.loads((terminal_dir / 'manifest.json').read_text())
+terminal_provenance = json.loads((terminal_dir / 'binary-provenance.json').read_text())
+terminal_log = (terminal_dir / 'probe-log.txt').read_text()
+check('Terminal page capture integrity and binary provenance',
+      all(hashlib.sha256((root / name).read_bytes()).hexdigest() == digest for name, digest in terminal_manifest.items()) and
+      all(hashlib.sha256((root / 'mission-planner-portable' / name).read_bytes()).hexdigest() == row['portable_sha256']
+          for name, row in terminal_provenance.items()) and
+      terminal_provenance['MissionPlanner.exe']['isolated_sha256'] == terminal_provenance['MissionPlanner.exe']['portable_sha256'] and
+      terminal_provenance['MissionPlanner.Utilities.dll']['isolated_sha256'] != terminal_provenance['MissionPlanner.Utilities.dll']['portable_sha256'] and
+      (root / 'gui-terminal-evidence-run1-bitmap-text-omitted/exit-code.txt').read_text().strip() == '0' and
+      (terminal_dir / 'exit-code.txt').read_text().strip() == '0' and
+      all((terminal_dir / (name + '.png')).read_bytes().startswith(b'\x89PNG\r\n\x1a\n')
+          for name in ('baseline-load-warning-intercepted', 'output-and-draft', 'history-newest')),
+      'Retained off-screen captures; RichTextBox bitmap contents are not claimed as rendered text.')
+terminal_recorded = json.loads((terminal_dir / 'rea-methods.json').read_text())
+with sqlite3.connect(f'file:{(root / "mission-planner-binary-evidence/rea-main-index.sqlite").as_posix()}?mode=ro', uri=True) as db:
+    terminal_methods = db.execute('SELECT token,name,il_sha256 FROM methods WHERE declaring_type=?',
+                                 ('MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal',)).fetchall()
+check('Terminal REA handlers and null-shell Load observation',
+      sorted(terminal_methods) == sorted((m['token'], m['name'], m['il_sha256']) for m in terminal_recorded['methods']) and
+      all(('CALL ' + name + ' token=' + token) in terminal_log for name, token in
+          [('comPort_DataReceived', '0x06001220'), ('addText', '0x06001221'), ('TXT_terminal_KeyDown', '0x06001223'),
+           ('Terminal_FormClosing', '0x06001224'), ('TXT_terminal_KeyPress', '0x06001225')]) and
+      'FIXTURE MainV2.instanceNull=True connectionControlNull=True' in terminal_log and
+      'MESSAGEBOX answer=Cancel caption=Error text=Invalid BaudRate' in terminal_log and
+      'PASS baseline serial wrapper remains closed' in terminal_log and
+      'RESULT failures=0 messageBoxes=1 writes=5' in terminal_log and terminal_log.count(' PASS ') == 19 and ' FAIL ' not in terminal_log,
+      'Missing application shell warning intercepted; no connect or reboot handler invoked.')
+import csv
+terminal_tx = list(csv.DictReader((terminal_dir / 'tx.csv').open(encoding='utf-8', newline='')))
+terminal_states = {r['step']: r for r in csv.DictReader((terminal_dir / 'states.csv').open(encoding='utf-8', newline=''))}
+terminal_text = lambda name: base64.b64decode(terminal_states[name]['text_base64']).decode('utf-8')
+terminal_prefix = 'bootready\nnext\nsensor\n'
+check('Terminal in-memory text command bytes and history boundaries',
+      [base64.b64decode(r['bytes_base64']) for r in terminal_tx] == [b'status\r', b'status\r', b'help\r', b'+++', b'\r'] and
+      (terminal_dir / 'rx-fixture.bin').read_bytes() == b'sensor\0\x1b[K\r\n' and
+      terminal_text('sanitized-output') == 'bootreadytyped' and
+      all(terminal_text(name) == terminal_prefix + 'typed' for name in ('received-output', 'direct-backspace')) and
+      terminal_states['received-output']['input_start'] == '22' and
+      [terminal_states['submit-' + str(i)]['history_count'] for i in range(1, 6)] == ['1', '1', '2', '3', '3'] and
+      terminal_text('up-oldest') == terminal_prefix + 'status' and
+      terminal_text('down-newest') == terminal_prefix + '+++' and terminal_states['down-newest']['history_index'] == '2' and
+      'RICH-TEXT visible=True handle=True' in terminal_log and 'textLength=27' in terminal_log and
+      'PASS closing clears synthetic run flag and closes memory stream' in terminal_log,
+      'Explicit backing-text and in-memory fixtures; Enter includes preinserted newline, not native keyboard proof.')
+manifest_dir = root / 'gui-manifest-label-evidence-run2'
+label_files = json.loads((manifest_dir / 'manifest.json').read_text())
+label_method = json.loads((manifest_dir / 'rea.json').read_text())
+with sqlite3.connect(f'file:{(root / "mission-planner-binary-evidence/rea-main-index.sqlite").as_posix()}?mode=ro', uri=True) as db:
+    label_row = db.execute('SELECT token,name,il_sha256 FROM methods WHERE declaring_type LIKE ? AND name=?',
+                           ('%.ConfigFirmwareManifest', 'UpdateIconName')).fetchone()
+label_log = (manifest_dir / 'stdout.txt').read_text().splitlines()
+check('Firmware manifest Copter label dispatch and shared controls',
+      all(hashlib.sha256((root / name).read_bytes()).hexdigest() == digest for name, digest in label_files.items()) and
+      label_row == tuple(label_method[k] for k in ('token', 'name', 'il_sha256')) and
+      'SHA256 ' + hashlib.sha256((root / 'mission-planner-portable/MissionPlanner.exe').read_bytes()).hexdigest() in label_log and
+      (manifest_dir / 'exit-code.txt').read_text().strip() == '0' and
+      sum(line.startswith('PASS ') for line in label_log) == 7 and
+      all(line in label_log for line in (
+          'FALLBACK FixtureCopter 9.8.7 OFFICIAL', 'EXPLICIT FixtureCopter 9.8.7-fixture BETA',
+          'PASS first label enables shared controls but leaves sibling disabled', 'RESULT PASS')) and
+      (manifest_dir / 'labels.png').read_bytes().startswith(b'\x89PNG\r\n\x1a\n'),
+      'Original label handler in an off-screen fixture; no catalogue or firmware operation.')
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

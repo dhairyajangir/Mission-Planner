@@ -1,0 +1,14 @@
+{
+  "gui-manifest-label-evidence-run1-exit-capture/exit-code.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "gui-manifest-label-evidence-run1-exit-capture/labels.png": "300e0e073152ad0331fff35f370dbfe4e02367ad2cd5787bcc96574ef18dfdef",
+  "gui-manifest-label-evidence-run1-exit-capture/runner.ps1": "0c20b79d560db3701e26ebdb08e5f74fff1d7a14750aa44dfd933c1aaf80ae16",
+  "gui-manifest-label-evidence-run1-exit-capture/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "gui-manifest-label-evidence-run1-exit-capture/stdout.txt": "aea9a7ad996199a238781ffb1916276d9bfdb69b6cafb985ebe511ab54e09e47",
+  "gui-manifest-label-evidence-run2/exit-code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+  "gui-manifest-label-evidence-run2/labels.png": "300e0e073152ad0331fff35f370dbfe4e02367ad2cd5787bcc96574ef18dfdef",
+  "gui-manifest-label-evidence-run2/rea.json": "62cc31c44e484ef4490c5b0b0408a5d002a216b17748b0f076a619e784e3367c",
+  "gui-manifest-label-evidence-run2/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "gui-manifest-label-evidence-run2/stdout.txt": "aea9a7ad996199a238781ffb1916276d9bfdb69b6cafb985ebe511ab54e09e47",
+  "research-tools/PageFirmwareManifestLabelProbe.cs": "4db5f86216e9554f1169a6075e82c1eb70b91ce8c0a5d4378c565e104b45d022",
+  "research-tools/run-firmware-manifest-label-probe.ps1": "d7bdb1bea7d8e1c39fedcf9b39733ee2f0c39069abaac51108a6df8fda586dbb"
+}
