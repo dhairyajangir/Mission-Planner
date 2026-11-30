@@ -1,0 +1,49 @@
+2026-11-16T16:53:33.3538933Z ASSEMBLY MissionPlanner, Version=1.3.9384.38250, Culture=neutral, PublicKeyToken=null sha256=a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a mvid=b0e70e19-ad56-4dc7-bb0b-8e33a4ca21c0
+2026-11-16T16:53:35.8650016Z FIXTURE MainV2.instanceNull=True connectionControlNull=True
+2026-11-16T16:53:35.8660112Z PASS Windows non-MONO command branch
+2026-11-16T16:53:36.1913048Z TYPE MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal token=0x020002A3
+2026-11-16T16:53:36.1923180Z PASS baseline terminal transport null
+2026-11-16T16:53:36.9884547Z MESSAGEBOX answer=Cancel caption=Error text=Invalid BaudRate
+2026-11-16T16:53:37.3963943Z BASELINE portType=MissionPlanner.Comms.SerialPort
+2026-11-16T16:53:37.3973881Z PASS Load warning intercepted instead of blocking
+2026-11-16T16:53:37.3983888Z PASS baseline serial wrapper remains closed
+2026-11-16T16:53:37.4904455Z CALL Terminal_FormClosing token=0x06001224
+2026-11-16T16:53:37.9261393Z PASS in-memory Load raises no additional warning
+2026-11-16T16:53:37.9365350Z CALL addText token=0x06001221
+2026-11-16T16:53:38.2741132Z PASS addText strips NUL escape-K trailing CR and preserves draft
+2026-11-16T16:53:38.2741132Z CALL addText token=0x06001221
+2026-11-16T16:53:38.6146364Z PASS new output inserted before pending draft
+2026-11-16T16:53:38.6182167Z CALL comPort_DataReceived token=0x06001220
+2026-11-16T16:53:38.9592567Z PASS reader sanitizes memory bytes and preserves pending draft
+2026-11-16T16:53:38.9592567Z CALL addText token=0x06001221
+2026-11-16T16:53:39.2877893Z PASS direct addText backspace truncates itself and following text
+2026-11-16T16:53:39.3197968Z CALL TXT_terminal_KeyDown token=0x06001223
+2026-11-16T16:53:39.6468507Z PASS Back blocked at input boundary
+2026-11-16T16:53:39.6478310Z CALL TXT_terminal_KeyDown token=0x06001223
+2026-11-16T16:53:39.9598380Z PASS Left blocked at input boundary
+2026-11-16T16:53:39.9671246Z CALL TXT_terminal_KeyPress token=0x06001225
+2026-11-16T16:53:39.9879092Z TX 73-74-61-74-75-73-0D
+2026-11-16T16:53:40.3063022Z CALL TXT_terminal_KeyPress token=0x06001225
+2026-11-16T16:53:40.3123003Z TX 73-74-61-74-75-73-0D
+2026-11-16T16:53:40.6342070Z CALL TXT_terminal_KeyPress token=0x06001225
+2026-11-16T16:53:40.6412130Z TX 68-65-6C-70-0D
+2026-11-16T16:53:40.9640842Z CALL TXT_terminal_KeyPress token=0x06001225
+2026-11-16T16:53:40.9717412Z TX 2B-2B-2B
+2026-11-16T16:53:41.2952379Z CALL TXT_terminal_KeyPress token=0x06001225
+2026-11-16T16:53:41.3032410Z TX 0D
+2026-11-16T16:53:41.6392776Z PASS commands include CR except raw plus escape
+2026-11-16T16:53:41.6402803Z PASS history excludes empty and consecutive duplicate commands
+2026-11-16T16:53:41.6446031Z CALL TXT_terminal_KeyDown token=0x06001223
+2026-11-16T16:53:41.9803153Z PASS Up replaces draft with newest command
+2026-11-16T16:53:41.9803153Z CALL TXT_terminal_KeyDown token=0x06001223
+2026-11-16T16:53:42.3077032Z PASS Up reaches previous command
+2026-11-16T16:53:42.3077032Z CALL TXT_terminal_KeyDown token=0x06001223
+2026-11-16T16:53:42.6371336Z CALL TXT_terminal_KeyDown token=0x06001223
+2026-11-16T16:53:42.9520143Z PASS Up stays at oldest command
+2026-11-16T16:53:42.9520143Z CALL TXT_terminal_KeyDown token=0x06001223
+2026-11-16T16:53:43.2807192Z CALL TXT_terminal_KeyDown token=0x06001223
+2026-11-16T16:53:43.6079227Z CALL TXT_terminal_KeyDown token=0x06001223
+2026-11-16T16:53:43.9212946Z PASS Down at newest retains command rather than restoring draft
+2026-11-16T16:53:43.9645346Z CALL Terminal_FormClosing token=0x06001224
+2026-11-16T16:53:43.9665594Z PASS closing clears synthetic run flag and closes memory stream
+2026-11-16T16:53:43.9763213Z RESULT failures=0 messageBoxes=1 writes=5

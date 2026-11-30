@@ -1,0 +1,13 @@
+step,text_base64,input_start,history_index,history_count
+sanitized-output,Ym9vdHJlYWR5dHlwZWQ=,9,0,0
+second-output,Ym9vdHJlYWR5Cm5leHQKdHlwZWQ=,15,0,0
+received-output,Ym9vdHJlYWR5Cm5leHQKc2Vuc29yCnR5cGVk,22,0,0
+direct-backspace,Ym9vdHJlYWR5Cm5leHQKc2Vuc29yCnR5cGVk,22,0,0
+submit-1,Ym9vdHJlYWR5Cm5leHQKc2Vuc29yCg==,22,1,1
+submit-2,Ym9vdHJlYWR5Cm5leHQKc2Vuc29yCg==,22,1,1
+submit-3,Ym9vdHJlYWR5Cm5leHQKc2Vuc29yCg==,22,2,2
+submit-4,Ym9vdHJlYWR5Cm5leHQKc2Vuc29yCg==,22,3,3
+submit-5,Ym9vdHJlYWR5Cm5leHQKc2Vuc29yCg==,22,3,3
+up-newest,Ym9vdHJlYWR5Cm5leHQKc2Vuc29yCisrKw==,22,2,3
+up-oldest,Ym9vdHJlYWR5Cm5leHQKc2Vuc29yCnN0YXR1cw==,22,0,3
+down-newest,Ym9vdHJlYWR5Cm5leHQKc2Vuc29yCisrKw==,22,2,3
