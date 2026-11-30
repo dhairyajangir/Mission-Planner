@@ -1,0 +1,5 @@
+# Copter stock Log Browser tail
+
+Mission Planner 1.3.83 opened an archived Copter simulator log while disconnected in a private Mono guest. It indexed 140,848 records. After scrolling the source offset to the end, the Data Table showed a final MAG row at instance 2 with `S=0`. The preceding instance 1 had `S=87849846`. Both rows displayed `TimeUS=87849846` and `Health=1`. [Selected row](copter-stock-log-tail/final-mag.png) · [Health and S fields](copter-stock-log-tail/mag-right-columns.png)
+
+The archived log ends 31 bytes into a 35-byte MAG record. The absent four bytes are the final `S` field. Both released buffer indexers returned zero for that field in a separate probe. The original application used a fresh guest profile with startup plugins disabled. The archive comparison matched all 1,317 release files after playback. [Component probe](copter-log-final-row-component/README.md) · [Capture and failed attempts](copter-stock-log-tail/README.md) · [Earlier converter work](Log-Workflow-Trace.md)
