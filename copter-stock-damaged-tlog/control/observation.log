@@ -1,0 +1,62 @@
+Wed Dec  2 04:18:36 UTC 2026
+Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+total 0
+lrwxrwxrwx 1  1000  1000   11 Dec  2 04:18 core -> /proc/kcore
+lrwxrwxrwx 1  1000  1000   13 Dec  2 04:18 fd -> /proc/self/fd
+crw-rw-rw- 1 65534 65534 1, 7 Dec  2 04:15 full
+crw-rw-rw- 1 65534 65534 1, 3 Dec  2 04:15 null
+lrwxrwxrwx 1  1000  1000    8 Dec  2 04:18 ptmx -> pts/ptmx
+drwxr-xr-x 2  1000  1000    0 Dec  2 04:18 pts
+crw-rw-rw- 1 65534 65534 1, 8 Dec  2 04:15 random
+drwxr-xr-x 2  1000  1000   40 Dec  2 04:18 shm
+lrwxrwxrwx 1  1000  1000   15 Dec  2 04:18 stderr -> /proc/self/fd/2
+lrwxrwxrwx 1  1000  1000   15 Dec  2 04:18 stdin -> /proc/self/fd/0
+lrwxrwxrwx 1  1000  1000   15 Dec  2 04:18 stdout -> /proc/self/fd/1
+crw-rw-rw- 1 65534 65534 5, 0 Dec  2 04:15 tty
+crw-rw-rw- 1 65534 65534 1, 9 Dec  2 04:15 urandom
+crw-rw-rw- 1 65534 65534 1, 5 Dec  2 04:15 zero
+Mono JIT compiler version 6.8.0.105 (Debian 6.8.0.105+dfsg-3.6ubuntu2 Sun Mar 31 02:55:28 UTC 2024)
+Copyright (C) 2002-2014 Novell, Inc, Xamarin Inc and Contributors. www.mono-project.com
+	TLS:           __thread
+	SIGSEGV:       altstack
+	Notifications: epoll
+	Architecture:  amd64
+	Disabled:      none
+	Misc:          softdebug 
+	Interpreter:   yes
+	LLVM:          supported, not enabled.
+	Suspend:       hybrid
+	GC:            sgen (concurrent by default)
+a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a  MissionPlanner.exe
+0ca12a6f602ec54f7ed087cd16f125db33b6f64b57a7108fbb151851c3168a71  MissionPlanner.Utilities.dll
+90f727cfe0404c81ba332b7ddc23d43c3f025969cc9cac797986559eb947d814  MissionPlanner.Comms.dll
+7abb3f1300bc32751c2b94c252a727f2ae6a6ad5e58b241eedcc4473dc738336  MissionPlanner.Controls.dll
+Preloaded only DisabledPlugins in the fresh guest profile.
+xwininfo: can not set locale properly
+90d99ef07149db6c526bdb360f986e9b9f8d28620ff9a51185e7e11ca194decb  /evidence/control.tlog
+4e2498d82e84feeba86fc637295f5654c258a0b3846d4f0e851a0b817f2999e5  /evidence/damaged.tlog
+2026-12-02T04:19:00Z 1 repeat 376 385 control-middle
+xwininfo: can not set locale properly
+2026-12-02T04:19:04Z 2 click 376 385 control-scroll-2
+xwininfo: can not set locale properly
+2026-12-02T04:19:07Z 3 click 376 385 control-scroll-3
+xwininfo: can not set locale properly
+2026-12-02T04:19:11Z 4 click 376 385 control-scroll-4
+xwininfo: can not set locale properly
+2026-12-02T04:19:14Z 5 click 376 385 control-scroll-5
+xwininfo: can not set locale properly
+2026-12-02T04:19:17Z 6 click 132 397 control-tab
+xwininfo: can not set locale properly
+2026-12-02T04:19:20Z 7 click 132 434 control-chooser
+xwininfo: can not set locale properly
+2026-12-02T04:19:24Z 8 filename 0 0 control-path
+xwininfo: can not set locale properly
+2026-12-02T04:19:27Z 9 click 869 531 control-loaded
+xwininfo: can not set locale properly
+2026-12-02T04:19:31Z 10 click 260 559 control-fast
+xwininfo: can not set locale properly
+2026-12-02T04:19:54Z 11 observe 0 0 control-end
+xwininfo: can not set locale properly
+2026-12-02T04:20:18Z 12 done 0 0 finish
