@@ -98,3 +98,7 @@ In the wrong-key-only run, the library logged signature failures and an internal
 
 In a separate matching-key SERIAL1 run, the relay captured an authentic signed simulator heartbeat during bootstrap and delivered that exact frame twice to the library, followed by a copy with one signature byte altered. A handler subscribed to the original library's `OnPacketReceived` event recorded the authentic frame's SHA-256 twice and did not record the altered frame; the library logged one signature failure. The connection then opened and a signed parameter read returned 0. Captured bytes and signature checks are in `sitl-evidence/signing-serial1-replay-match/`, verified by `research-tools/summarize-signing-replay-sitl.py`. This confirms duplicate acceptance and altered-signature handling for one heartbeat through this local library connection, not full application behavior, other messages or every replay scenario.
 
+
+## Stock Copter TCP recovery window
+
+The stock Mission Planner 1.3.83 GUI opened a private TCP connection to disarmed Copter SITL. With its initial parameter progress dialog still visible, the relay withheld traffic and closed the GUI socket. Once the listener reopened, the stock app opened no replacement socket during 75.182 seconds without GUI input. It regained a 100% HUD link indication after the operator reconnected. A partial repeat retained the disconnected HUD at 30.009 seconds. [Stock TCP capture and verifier](copter-stock-tcp-auto-reconnect/README.md)
