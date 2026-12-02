@@ -1,0 +1,1 @@
+bwrap: Can't mkdir /fixture: Read-only file system

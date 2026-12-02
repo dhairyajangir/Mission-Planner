@@ -61,3 +61,7 @@ A further run repeated the disposal sequence, then started another calibration o
 ## Stock GUI after a synthetic start refusal
 
 On the released Mission Planner 1.3.83 window under Mono, clicking **Calibrate Accel** changed the caption to **Click when Done**. The capture taken four seconds after the click showed no refusal dialog. The stock telemetry log recorded a valid `DENIED` acknowledgment from the private relay. The relay intercepted the calibration request before it reached the disarmed Copter simulator. The stock screenshot shows the button state for this one synthetic refusal. [Capture and verifier](copter-stock-accel-refusal/README.md)
+
+## Stock GUI completion feedback from recorded SITL packets
+
+The released Mission Planner 1.3.83 window under Mono displayed six successive orientation prompts and sent a matching confirmation for each click. The replayed terminal text painted **Calibration successful** and a dimmed **Done** button. Clicking the dimmed control sent no further calibration command. The private relay withheld the start and all six confirmations from the live disarmed simulator and supplied eight unchanged frames from the archived successful run. This records the stock page's response to the completion sequence. [Screens, wire capture and verifier](copter-stock-accel-completion/README.md)

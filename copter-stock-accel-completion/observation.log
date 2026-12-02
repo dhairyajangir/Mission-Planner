@@ -1,0 +1,68 @@
+Wed Dec  2 14:38:36 UTC 2026
+Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+total 0
+lrwxrwxrwx 1  1000  1000   11 Dec  2 14:38 core -> /proc/kcore
+lrwxrwxrwx 1  1000  1000   13 Dec  2 14:38 fd -> /proc/self/fd
+crw-rw-rw- 1 65534 65534 1, 7 Dec  2 14:36 full
+crw-rw-rw- 1 65534 65534 1, 3 Dec  2 14:36 null
+lrwxrwxrwx 1  1000  1000    8 Dec  2 14:38 ptmx -> pts/ptmx
+drwxr-xr-x 2  1000  1000    0 Dec  2 14:38 pts
+crw-rw-rw- 1 65534 65534 1, 8 Dec  2 14:36 random
+drwxr-xr-x 2  1000  1000   40 Dec  2 14:38 shm
+lrwxrwxrwx 1  1000  1000   15 Dec  2 14:38 stderr -> /proc/self/fd/2
+lrwxrwxrwx 1  1000  1000   15 Dec  2 14:38 stdin -> /proc/self/fd/0
+lrwxrwxrwx 1  1000  1000   15 Dec  2 14:38 stdout -> /proc/self/fd/1
+crw-rw-rw- 1 65534 65534 5, 0 Dec  2 14:36 tty
+crw-rw-rw- 1 65534 65534 1, 9 Dec  2 14:36 urandom
+crw-rw-rw- 1 65534 65534 1, 5 Dec  2 14:36 zero
+Mono JIT compiler version 6.8.0.105 (Debian 6.8.0.105+dfsg-3.6ubuntu2 Sun Mar 31 02:55:28 UTC 2024)
+Copyright (C) 2002-2014 Novell, Inc, Xamarin Inc and Contributors. www.mono-project.com
+	TLS:           __thread
+	SIGSEGV:       altstack
+	Notifications: epoll
+	Architecture:  amd64
+	Disabled:      none
+	Misc:          softdebug 
+	Interpreter:   yes
+	LLVM:          supported, not enabled.
+	Suspend:       hybrid
+	GC:            sgen (concurrent by default)
+a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a  MissionPlanner.exe
+0ca12a6f602ec54f7ed087cd16f125db33b6f64b57a7108fbb151851c3168a71  MissionPlanner.Utilities.dll
+90f727cfe0404c81ba332b7ddc23d43c3f025969cc9cac797986559eb947d814  MissionPlanner.Comms.dll
+7abb3f1300bc32751c2b94c252a727f2ae6a6ad5e58b241eedcc4473dc738336  MissionPlanner.Controls.dll
+646e5b5a2d294a200dfeee25558963ca50141b6dc5c08c1dd6880607e0c35a57  /sim/arducopter
+Saved the exact test user profile as initial-user-config.xml.
+xwininfo: can not set locale properly
+2026-12-02T14:39:38Z: click (207,116) label setup
+xwininfo: can not set locale properly
+2026-12-02T14:39:46Z: click (163,194) label mandatory
+xwininfo: can not set locale properly
+2026-12-02T14:39:52Z: click (158,253) label accel-idle
+xwininfo: can not set locale properly
+2026-12-02T14:40:01Z: click (500,232) label prompt-level
+xwininfo: can not set locale properly
+2026-12-02T14:40:40Z: click (500,232) label prompt-left
+xwininfo: can not set locale properly
+2026-12-02T14:40:46Z: click (500,232) label prompt-right
+xwininfo: can not set locale properly
+2026-12-02T14:40:51Z: click (500,232) label prompt-nose-down
+xwininfo: can not set locale properly
+2026-12-02T14:40:56Z: click (500,232) label prompt-nose-up
+xwininfo: can not set locale properly
+2026-12-02T14:41:03Z: click (500,232) label prompt-back
+xwininfo: can not set locale properly
+2026-12-02T14:41:09Z: click (500,232) label success
+xwininfo: can not set locale properly
+2026-12-02T14:41:38Z: click (500,232) label done-click
+xwininfo: can not set locale properly
+2026-12-02T14:41:43Z: click (1144,120) label disconnect
+xwininfo: can not set locale properly
+.
+..
+.cache
+.config
+.local
+.mono
