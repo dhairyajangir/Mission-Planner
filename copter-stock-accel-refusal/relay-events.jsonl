@@ -1,0 +1,4 @@
+{"event": "listening", "us": 1796191811337188, "interfaces": ["lo"]}
+{"event": "accepted", "us": 1796191819936598, "peer": "127.0.0.1"}
+{"event": "refused-calibration", "us": 1796191878813614, "params": [0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0], "source": [255, 190], "command": 241, "result": 2}
+{"event": "disconnected", "us": 1796191916181029}
