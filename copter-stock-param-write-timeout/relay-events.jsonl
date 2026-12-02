@@ -1,0 +1,7 @@
+{"event": "listening", "us": 1796226020839364, "interfaces": ["lo"]}
+{"event": "connected", "us": 1796226027454283, "peer": "127.0.0.1"}
+{"event": "withheld", "us": 1796226199750554, "attempt": 1, "param": "BATT_CAPACITY", "value": 3400.0}
+{"event": "withheld", "us": 1796226200592905, "attempt": 2, "param": "BATT_CAPACITY", "value": 3400.0}
+{"event": "withheld", "us": 1796226201337900, "attempt": 3, "param": "BATT_CAPACITY", "value": 3400.0}
+{"event": "withheld", "us": 1796226202092745, "attempt": 4, "param": "BATT_CAPACITY", "value": 3400.0}
+{"event": "disconnected", "us": 1796226351332303, "withheld": 4}

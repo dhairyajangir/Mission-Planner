@@ -1,0 +1,9 @@
+# Stock Full Parameter List after a write timeout
+
+Mission Planner 1.3.83 under Mono displayed `BATT_CAPACITY = 3300` mAh. The operator edited the value to 3400 and confirmed **Write Params**. The stock client sent four identical-value `PARAM_SET` attempts over 2.342 seconds. The private relay recorded and withheld all four requests from the disarmed simulator, so the client received no matching echo. [Original value](search.png) · [Write confirmation](confirm.png) · [Relay events](relay-events.jsonl)
+
+The stock UI showed **Set BATT_CAPACITY Failed**, then **Not all parameters successfully saved.** After dismissal the grid still displayed the pending 3400 edit. An independent client read 3300 on the same simulator's second private telemetry port. Clicking **Refresh Params** restored 3300 on the stock grid. Both the original and refreshed MAVFTP downloads contained 1,431 parameters and decoded the capacity as 3300. [Per-parameter error](no-reply.png) · [Save summary](save-summary.png) · [Pending local edit](still-edited.png) · [Refreshed grid](refreshed.png) · [Independent read](independent.bin)
+
+The stock TLOG contains all four attempts. All other uplink bytes and the entire downlink matched across the relay. The stock client sent no parameter-storage command. All 325 live vehicle heartbeats were disarmed, and 1,317 files matched the distribution archive after the run. This checks an ordinary write with no reply and a subsequent refresh. It does not establish whether a write received by a vehicle would persist if its acknowledgment alone were lost. [Stock TLOG](vehicle-1.tlog.gz) · [Release comparison](archive-comparison.json)
+
+Run `python -B copter-stock-param-write-timeout/verify.py` from the repository root to compare wire streams, decode the two parameter files, check the independent response and verify the screen hashes.
