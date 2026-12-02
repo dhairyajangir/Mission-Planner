@@ -1,0 +1,8 @@
+{"event": "listening", "us": 1796222888950971, "interfaces": ["lo"]}
+{"event": "connected", "us": 1796222900889894, "peer": "127.0.0.1"}
+{"event": "withheld", "us": 1796222977368628, "message": "COMMAND_LONG"}
+{"event": "withheld", "us": 1796222977370930, "message": "SET_MODE"}
+{"event": "withheld", "us": 1796222977381308, "message": "SET_MODE"}
+{"event": "failed-ack", "us": 1796222977382560}
+{"event": "warning", "us": 1796223025419110}
+{"event": "disconnected", "us": 1796223076048937, "withheld": 3, "warning": true}
