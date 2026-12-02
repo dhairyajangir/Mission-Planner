@@ -1,0 +1,50 @@
+{
+  "input_eeprom_sha256": null,
+  "params": {
+    "BATT_LOW_VOLT": {
+      "mavpackettype": "PARAM_VALUE",
+      "param_id": "BATT_LOW_VOLT",
+      "param_value": 10.5,
+      "param_type": 9,
+      "param_count": 1431,
+      "param_index": 65535
+    },
+    "BATT_LOW_TIMER": {
+      "mavpackettype": "PARAM_VALUE",
+      "param_id": "BATT_LOW_TIMER",
+      "param_value": 10.0,
+      "param_type": 2,
+      "param_count": 1431,
+      "param_index": 65535
+    },
+    "BATT_FS_LOW_ACT": {
+      "mavpackettype": "PARAM_VALUE",
+      "param_id": "BATT_FS_LOW_ACT",
+      "param_value": 0.0,
+      "param_type": 2,
+      "param_count": 1431,
+      "param_index": 65535
+    }
+  },
+  "initial_heartbeat": {
+    "mavpackettype": "HEARTBEAT",
+    "type": 2,
+    "autopilot": 3,
+    "base_mode": 89,
+    "custom_mode": 0,
+    "system_status": 1,
+    "mavlink_version": 3
+  },
+  "final_heartbeat": {
+    "mavpackettype": "HEARTBEAT",
+    "type": 2,
+    "autopilot": 3,
+    "base_mode": 89,
+    "custom_mode": 0,
+    "system_status": 1,
+    "mavlink_version": 3
+  },
+  "post_eeprom_sha256": "85c46e6e58c1b326fd50446f4045cb8b4a363906bd92f910a0ab6559e4fd8f37",
+  "uplink_sha256": "9f785111700ceb699ea903b65cfdcce0fd4df6c34d98bcf073503408ca316ba0",
+  "downlink_sha256": "1a6d3a142b2ae67cd76fd6a1981c9ee57985c7807b73a507a6199dedeb32ad17"
+}

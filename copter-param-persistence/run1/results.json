@@ -1,0 +1,24 @@
+{
+  "interfaces": [
+    "lo"
+  ],
+  "binary_sha256": "646e5b5a2d294a200dfeee25558963ca50141b6dc5c08c1dd6880607e0c35a57",
+  "archive_report_sha256": "4b960d4f9eb4bc9fb121000eb0a2cecef08172369337c2d5788db71f942bcd16",
+  "archive_seed_sha256": "490462a2913310ff8debb6c1bb6e4b8a49a3a88aa1da06581fd925ac2ee7edb2",
+  "archive_seed_sha256_after": "490462a2913310ff8debb6c1bb6e4b8a49a3a88aa1da06581fd925ac2ee7edb2",
+  "fresh": {
+    "BATT_LOW_VOLT": 10.5,
+    "BATT_LOW_TIMER": 10.0,
+    "BATT_FS_LOW_ACT": 0.0
+  },
+  "seeded": {
+    "BATT_LOW_VOLT": 14.300000190734863,
+    "BATT_LOW_TIMER": 2.0,
+    "BATT_FS_LOW_ACT": 1.0
+  },
+  "expected": {
+    "BATT_LOW_VOLT": 14.300000190734863,
+    "BATT_LOW_TIMER": 2.0,
+    "BATT_FS_LOW_ACT": 1.0
+  }
+}
