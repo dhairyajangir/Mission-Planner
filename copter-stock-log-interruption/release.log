@@ -1,0 +1,1484 @@
+If your error is about Microsoft.DirectX.DirectInput, please install the latest directx redist from here http://www.microsoft.com/en-us/download/details.aspx?id=35 
+
+
+Debug under mono    MONO_LOG_LEVEL=debug mono MissionPlanner.exe
+To fix any filename case issues under mono use    export MONO_IOMAP=drive:case
+for pinvoke      MONO_LOG_LEVEL=debug MONO_LOG_MASK=dll mono MissionPlanner.exe
+watch -n 1 ls -l /proc/$(pidof mono)/fd
+watch -n 1 lsof -p $(pidof mono)
+Data Dir /home/test/.local/share/Mission Planner/
+Log Dir /home/test/.local/share/Mission Planner/logs
+Running Dir /opt/mp/
+User Data Dir /home/test/.local/share/Mission Planner/
+PlacesRecentDocuments Dir 
+PlacesDesktop Dir /home/test/Desktop
+PlacesPersonal Dir /home/test
+PlacesMyComputer Dir 
+Gtk not found (missing LD_LIBRARY_PATH to libgtk-x11-2.0.so.0?), using built-in colorscheme
+INFO MissionPlanner.Program - ******************* Logging Configured *******************
+INFO MissionPlanner.Program - /opt/mp/x64/libSkiaSharp
+ERROR MissionPlanner.Program - System.Runtime.InteropServices.MarshalDirectiveException: Return marshalling of stringbuilders is not implemented.
+  at (wrapper managed-to-native) MissionPlanner.Utilities.NativeLibrary.dlerror()
+  at MissionPlanner.Program.Start (System.String[] args) <0x64f45a289ac0 + 0x00436> in <b0e70e19ad564dc7bb0b8e33a4ca21c0>:0 
+4.0.0.0
+Splash .ctor
+IconFile
+Splash.Show()
+Debugger.IsAttached False
+Application.DoEvents
+Application.DoEvents
+Setup GMaps 1
+Setup GMaps 2
+Setup GoogleMapProvider API
+Setup Tracking.productName
+Setup Tracking.primaryScreenBitsPerPixel
+Setup Settings.Instance.UserAgent
+Setup check gdal dir
+Setup gdal
+INFO GDAL.GDAL - GDAL static ctor
+ERROR GDAL.GDAL - System.EntryPointNotFoundException: SetDllDirectory assembly:<unknown assembly> type:<unknown type> member:(null)
+  at (wrapper managed-to-native) GDAL.GDAL.SetDllDirectory(string)
+  at GDAL.GDAL..cctor () <0x64f45ac02630 + 0x000c6> in <56f62328a3444c2c8fe767f126f1f736>:0 
+ERROR GDAL.GDAL - System.TypeInitializationException: The type initializer for 'OSGeo.GDAL.GdalPINVOKE' threw an exception. ---> System.TypeInitializationException: The type initializer for 'SWIGExceptionHelper' threw an exception. ---> System.DllNotFoundException: gdal_wrap assembly:<unknown assembly> type:<unknown type> member:(null)
+  at (wrapper managed-to-native) OSGeo.GDAL.GdalPINVOKE+SWIGExceptionHelper.SWIGRegisterExceptionCallbacks_Gdal(OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate)
+  at OSGeo.GDAL.GdalPINVOKE+SWIGExceptionHelper..cctor () <0x64f45ac13120 + 0x0015c> in <48d1eae6ebd945f993d99bbd0863755c>:0 
+   --- End of inner exception stack trace ---
+  at OSGeo.GDAL.GdalPINVOKE..cctor () <0x64f45ac0eef0 + 0x00002> in <48d1eae6ebd945f993d99bbd0863755c>:0 
+   --- End of inner exception stack trace ---
+  at OSGeo.GDAL.Gdal.AllRegister () <0x64f45ac0e8d0 + 0x00004> in <48d1eae6ebd945f993d99bbd0863755c>:0 
+  at GDAL.GdalConfiguration.ConfigureGdal () <0x64f45ac0e0c0 + 0x0000e> in <56f62328a3444c2c8fe767f126f1f736>:0 
+  at GDAL.GDAL..cctor () <0x64f45ac02630 + 0x000ee> in <56f62328a3444c2c8fe767f126f1f736>:0 
+ERROR GDAL.GDAL - System.TypeInitializationException: The type initializer for 'OSGeo.OGR.Ogr' threw an exception. ---> System.TypeInitializationException: The type initializer for 'OSGeo.OGR.OgrPINVOKE' threw an exception. ---> System.TypeInitializationException: The type initializer for 'SWIGExceptionHelper' threw an exception. ---> System.DllNotFoundException: ogr_wrap assembly:<unknown assembly> type:<unknown type> member:(null)
+  at (wrapper managed-to-native) OSGeo.OGR.OgrPINVOKE+SWIGExceptionHelper.SWIGRegisterExceptionCallbacks_Ogr(OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate)
+  at OSGeo.OGR.OgrPINVOKE+SWIGExceptionHelper..cctor () <0x64f45ac29df0 + 0x0015c> in <1f4e8e1f025945059652f9c259c5a3b4>:0 
+   --- End of inner exception stack trace ---
+  at OSGeo.OGR.OgrPINVOKE..cctor () <0x64f45ac287f8 + 0x00002> in <1f4e8e1f025945059652f9c259c5a3b4>:0 
+   --- End of inner exception stack trace ---
+  at OSGeo.OGR.Ogr..cctor () <0x64f45ac1f588 + 0x00014> in <1f4e8e1f025945059652f9c259c5a3b4>:0 
+   --- End of inner exception stack trace ---
+  at GDAL.GdalConfiguration.ConfigureOgr () <0x64f45ac10e48 + 0x0000e> in <56f62328a3444c2c8fe767f126f1f736>:0 
+  at GDAL.GDAL..cctor () <0x64f45ac02630 + 0x00112> in <56f62328a3444c2c8fe767f126f1f736>:0 
+INFO GDAL.GDAL - GDAL static ctor - SpatialReference
+ERROR GDAL.GDAL - System.TypeInitializationException: The type initializer for 'OSGeo.OSR.OsrPINVOKE' threw an exception. ---> System.TypeInitializationException: The type initializer for 'SWIGExceptionHelper' threw an exception. ---> System.DllNotFoundException: osr_wrap assembly:<unknown assembly> type:<unknown type> member:(null)
+  at (wrapper managed-to-native) OSGeo.OSR.OsrPINVOKE+SWIGExceptionHelper.SWIGRegisterExceptionCallbacks_Osr(OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate)
+  at OSGeo.OSR.OsrPINVOKE+SWIGExceptionHelper..cctor () <0x64f45ac24b78 + 0x0015c> in <39e26f9222b3432085b408e97bb51b0d>:0 
+   --- End of inner exception stack trace ---
+  at OSGeo.OSR.OsrPINVOKE..cctor () <0x64f45ac2b530 + 0x00002> in <39e26f9222b3432085b408e97bb51b0d>:0 
+   --- End of inner exception stack trace ---
+  at OSGeo.OSR.SpatialReference..ctor (System.String wkt) <0x64f45ac2aef8 + 0x0000a> in <39e26f9222b3432085b408e97bb51b0d>:0 
+  at GDAL.GDAL..cctor () <0x64f45ac02630 + 0x00152> in <56f62328a3444c2c8fe767f126f1f736>:0 
+Setup proxy
+Setup proxy
+Setup CleanupFiles
+INFO MissionPlanner.Program - 64bit os True, 64bit process True, OS Arch X64, OS Desc Unix 6.6.87.2, FW Desc Mono 6.8.0.105 (Debian 6.8.0.105+dfsg-3.6ubuntu2 Sun Mar 31 02:55:28 UTC 2024)
+INFO MissionPlanner.Program - Runtime Version v4.0.30319
+INFO MissionPlanner.Program - 6.8.0.105 (Debian 6.8.0.105+dfsg-3.6ubuntu2 Sun Mar 31 02:55:28 UTC 2024)
+Application.Run(new MainV2())
+INFO MissionPlanner.MainV2 - Mainv2 ctor
+INFO MissionPlanner.MainV2 - Loading config
+INFO MissionPlanner.MAVLinkInterface - Subscribed .ctor at offset 0 in file:line:column <filename unknown>:0:0 adsb_UpdatePlanePosition MainV2 System.EventHandler`1[MissionPlanner.Utilities.adsb+PointLatLngAltHdg]
+INFO MissionPlanner.MAVLinkInterface - Subscribed .ctor at offset 0 in file:line:column <filename unknown>:0:0 <.ctor>b__106_0 MainV2 System.EventHandler`1[System.ValueTuple`2[System.String,MAVLink+MAV_COLLISION_THREAT_LEVEL]]
+INFO MissionPlanner.MainV2 - myview width 292 height 273
+INFO MissionPlanner.MainV2 - this   width 1109 height 604
+Background to Color [A=255, R=38, G=39, B=40]
+Control Background to Color [A=255, R=67, G=68, B=69]
+Text to Color [White]
+TextBox Background to Color [A=255, R=67, G=68, B=69]
+Button Text to Color [A=255, R=64, G=87, B=4]
+Button Background top to Color [A=255, R=148, G=193, B=31]
+Button Background bottom to Color [A=255, R=205, G=226, B=150]
+ProgressBar Top to Color [A=255, R=102, G=139, B=26]
+ProgressBar Bottom to Color [A=255, R=124, G=164, B=40]
+ProgressBar Outline to Color [A=255, R=150, G=174, B=112]
+BannerColor1 to Color [A=255, R=64, G=87, B=4]
+BannerColor2 to Color [A=255, R=148, G=193, B=31]
+Disabled Button to Color [A=150, R=43, G=58, B=3]
+Button Mouseover to Color [A=73, R=43, G=58, B=3]
+Button Mousedown to Color [A=73, R=43, G=58, B=3]
+CurrentPPM Background to Color [Green]
+Graph Chart Fill to Color [A=255, R=31, G=31, B=32]
+Graph Pane Fill to Color [A=255, R=55, G=55, B=56]
+Graph Legend Fill to Color [A=255, R=133, G=132, B=131]
+Rich Text Box text to Color [WhiteSmoke]
+BackStageView Button Area to Color [Black]
+BSV Unselected Text to Color [WhiteSmoke]
+Horizontal ProgressBar to Color [A=255, R=148, G=193, B=31]
+HUD text and drawings to Color [LightGray]
+HUD Ground top to Color [A=255, R=155, G=184, B=36]
+HUD Ground bottom to Color [A=255, R=65, G=79, B=7]
+HUD Sky top to Color [Blue]
+HUD Sky bottom to Color [LightBlue]
+BurntKermit.mpsystheme theme is loading
+Background to Color [A=255, R=38, G=39, B=40]
+Control Background to Color [A=255, R=67, G=68, B=69]
+Text to Color [White]
+TextBox Background to Color [A=255, R=67, G=68, B=69]
+Button Text to Color [A=255, R=64, G=87, B=4]
+Button Background top to Color [A=255, R=148, G=193, B=31]
+Button Background bottom to Color [A=255, R=205, G=226, B=150]
+ProgressBar Top to Color [A=255, R=102, G=139, B=26]
+ProgressBar Bottom to Color [A=255, R=124, G=164, B=40]
+ProgressBar Outline to Color [A=255, R=150, G=174, B=112]
+BannerColor1 to Color [A=255, R=64, G=87, B=4]
+BannerColor2 to Color [A=255, R=148, G=193, B=31]
+Disabled Button to Color [A=150, R=43, G=58, B=3]
+Button Mouseover to Color [A=73, R=43, G=58, B=3]
+Button Mousedown to Color [A=73, R=43, G=58, B=3]
+CurrentPPM Background to Color [Green]
+Graph Chart Fill to Color [A=255, R=31, G=31, B=32]
+Graph Pane Fill to Color [A=255, R=55, G=55, B=56]
+Graph Legend Fill to Color [A=255, R=133, G=132, B=131]
+Rich Text Box text to Color [WhiteSmoke]
+BackStageView Button Area to Color [Black]
+BSV Unselected Text to Color [WhiteSmoke]
+Horizontal ProgressBar to Color [A=255, R=148, G=193, B=31]
+HUD text and drawings to Color [LightGray]
+HUD Ground top to Color [A=255, R=155, G=184, B=36]
+HUD Ground bottom to Color [A=255, R=65, G=79, B=7]
+HUD Sky top to Color [Blue]
+HUD Sky bottom to Color [LightBlue]
+INFO MissionPlanner.Utilities.srtm - .cctor
+INFO MissionPlanner.Utilities.srtm - requestRunner start
+INFO MissionPlanner.Utilities.srtm - /home/test/.local/share/Mission Planner/srtm
+INFO MissionPlanner.Utilities.Speech - TTS: init, mono = True
+INFO MissionPlanner.MainV2 - Create FD
+INFO MissionPlanner.GCSViews.FlightData - Ctor Start
+INFO MissionPlanner.Controls.HUD - Static HUD ctor
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - Instance HUD ctor
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/SITL/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/AP_Periph/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/ArduSub/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/Rover/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/ArduCopter/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/ArduPlane/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/AntennaTracker/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/Blimp/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/Heli/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x64f45c4445c0 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x64f45bd1fb48 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x64f45c4445c0 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x64f45bd1fb48 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x64f45c4445c0 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x64f45bd1fb48 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x64f45c4445c0 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x64f45bd1fb48 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x64f45c4445c0 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x64f45bd1fb48 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x64f45c4445c0 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x64f45bd1fb48 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x64f45c4445c0 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x64f45bd1fb48 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x64f45c4445c0 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x64f45bd1fb48 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x64f45c4445c0 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x64f45bd1fb48 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+Using backup param data
+INFO MissionPlanner.GCSViews.FlightData - Components Done
+INFO MissionPlanner.GCSViews.FlightData - Tunning Graph Settings
+INFO MissionPlanner.GCSViews.FlightData - HUD Settings
+INFO MissionPlanner.GCSViews.FlightData - Graph Setup
+INFO MissionPlanner.GCSViews.FlightData - Map Setup
+INFO MissionPlanner.MainV2 - Create FP
+INFO MissionPlanner.GCSViews.FlightPlanner - Loading wp params
+INFO MissionPlanner.GCSViews.FlightPlanner - param WP_RADIUS 30
+INFO MissionPlanner.GCSViews.FlightPlanner - param LOITER_RADIUS 45
+INFO MissionPlanner.GCSViews.FlightPlanner - Reading MAV_CMD for ArduPlane
+INFO MissionPlanner.GCSViews.FlightPlanner - Command item count 0 orig list 55
+INFO MissionPlanner.GCSViews.FlightPlanner - Reading MAV_CMD for ArduPlane
+INFO MissionPlanner.GCSViews.FlightPlanner - Command item count 0 orig list 55
+INFO MissionPlanner.GCSViews.FlightPlanner - updateMapType invoke req? False
+INFO MissionPlanner.MainV2 - Create SIM
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.MAVLinkInterface - Subscribed .ctor at offset 0 in file:line:column <filename unknown>:0:0 comPort_MavChanged MainV2 System.EventHandler
+INFO MissionPlanner.MainV2 - Saving config
+INFO MissionPlanner.MainV2 - Load Pluggins
+INFO MissionPlanner.Plugin.PluginLoader - Plugin path: /opt/mp/plugins/
+INFO MissionPlanner.Plugin.PluginLoader - Plugin NodaTime.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example19-multiforward.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Polly.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example19-multiforward.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin MissionPlanner.Stats.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin MissionPlanner.SimpleGrid.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin TrackerHome.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example8-modechange.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin NodaTime.Serialization.JsonNet.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example8-modechange.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin FaceMap.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example16-donate.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin AltitudeAngelWings.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example16-donate.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example18-externalapi.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin AltitudeAngelWings.Plugin.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example18-externalapi.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin opendroneid.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example8.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Bulb.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example8.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example12-forwarding.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin MissionPlanner.Gridv2.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example12-forwarding.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin TerrainMakerPlugin.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example5-latencytracker.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example5-latencytracker.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Markdig.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example11-trace.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin MavlinkMessagePlugin.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example11-trace.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example3.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example3.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example2.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example2.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example6-mapicondesc.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example6-mapicondesc.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example5.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example5.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example9-hudonoff.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example9-hudonoff.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example15-leds.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example15-leds.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example17-menuremove.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example17-menuremove.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example10-canlogfile.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example10-canlogfile.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example22-payloadconfig.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example22-payloadconfig.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example4.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example4.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example7.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example7.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example6.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example6.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example21-persistentsimple.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example21-persistentsimple.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example-watchbutton.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example-watchbutton.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example14-mass.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example14-mass.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example13-herelink2.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example13-herelink2.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example2-menu.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example2-menu.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/generator.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin generator.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example3-fencedist.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example3-fencedist.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example7-canrtcm.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example7-canrtcm.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example4-herelink.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example4-herelink.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example23-switch.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example23-switch.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example20-multiplepositions.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example20-multiplepositions.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init Grid 1.3.9384.38250 by Michael Oborne
+INFO MissionPlanner.MainV2 - Load Pluggins... Done
+INFO MissionPlanner.MainV2 - show FlightData
+Open MissionPlanner.GCSViews.FlightData FlightData
+INFO MissionPlanner.GCSViews.FlightData - Activate Called
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnHandleCreated Start
+INFO MissionPlanner.Controls.HUD - OnLoad Start
+INFO MissionPlanner.Controls.HUD - Vendor: Mesa
+INFO MissionPlanner.Controls.HUD - Version: 4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.5
+INFO MissionPlanner.Controls.HUD - Device: llvmpipe (LLVM 20.1.2, 256 bits)
+INFO MissionPlanner.Controls.HUD - OnLoad Done
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize doing
+HUD resize 296 253
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize doing
+HUD resize 296 222
+HUD 1 hz drawtime 782 gl True
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize doing
+HUD resize 296 220
+HUD 1 hz drawtime 67 gl True
+INFO MissionPlanner.MainV2 - Saving config
+INFO MissionPlanner.MainV2 - show FlightData... Done
+INFO MissionPlanner.MainV2 - start http
+INFO MissionPlanner.MainV2 - start joystick
+INFO MissionPlanner.Utilities.httpserver - Listening for client
+ERROR MissionPlanner.MainV2 - Mono: closing joystick thread
+INFO MissionPlanner.MainV2 - start serialreader
+INFO MissionPlanner.MainV2 - start adsbsender
+INFO MissionPlanner.MainV2 - start plugin thread
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/LogMessages/Copter/LogMessages.xml.xz
+INFO MissionPlanner.MainV2 - start AutoConnect
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/LogMessages/Plane/LogMessages.xml.xz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/LogMessages/Rover/LogMessages.xml.xz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/LogMessages/Tracker/LogMessages.xml.xz
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x64f45c4445c0 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x64f45bd1fb48 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x64f45c4445c0 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x64f45bd1fb48 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x64f45c4445c0 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x64f45bd1fb48 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+ERROR MissionPlanner.Utilities.KIndex - System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) <0x64f45a486878 + 0x0008e> in <a85c1a570f9a4f9f9c3d2cfa5504e34f>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) <0x72123803cba8 + 0x00158> in <a85c1a570f9a4f9f9c3d2cfa5504e34f>:0 
+  at System.Net.WebOperation.Run () <0x721238034188 + 0x0011c> in <a85c1a570f9a4f9f9c3d2cfa5504e34f>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () <0x721240072b10 + 0x000fa> in <a85c1a570f9a4f9f9c3d2cfa5504e34f>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) <0x72124007f6c8 + 0x00184> in <a85c1a570f9a4f9f9c3d2cfa5504e34f>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) <0x72122c02bbd8 + 0x00038> in <a85c1a570f9a4f9f9c3d2cfa5504e34f>:0 
+  at MissionPlanner.Utilities.KIndex.kindexcallback (System.IAsyncResult ar) <0x7212d40fb410 + 0x0001e> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x64f45c4445c0 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x64f45bd1fb48 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.AutoConnect - {
+  "Label": "Mavlink sitl port",
+  "Enabled": true,
+  "Port": 5760,
+  "Protocol": "Tcp",
+  "Format": "MAVLink",
+  "Direction": "Outbound",
+  "ConfigString": "127.0.0.1"
+}
+INFO MissionPlanner.Comms.TcpSerial - TCP Open 127.0.0.1 5760
+INFO MissionPlanner.MainV2 - appload time
+HUD 2 hz drawtime 19 gl True
+INFO MissionPlanner.MainV2 - AutoConnect.NewMavlinkConnection TCP5760
+INFO MissionPlanner.MainV2 - We are connecting to preset TCP5760
+INFO MissionPlanner.MainV2 - Reset connection stats
+INFO MissionPlanner.MainV2 - Set Portname
+INFO MissionPlanner.MainV2 - Set Baudrate
+INFO MissionPlanner.MAVLinkInterface - set giveComport Base Thread current False new True
+INFO MissionPlanner.MainV2 - About to do dtr if needed
+INFO MissionPlanner.MAVLinkInterface - set giveComport Base Thread current True new False
+INFO MissionPlanner.MainV2 - creating logfile 2026-12-02 04-01-23.tlog
+INFO MissionPlanner.Controls.ProgressReporterDialogue - RunBackgroundOperation
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTENDED_STATUS at 2 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream POSITION at 2 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA1 at 4 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA2 at 4 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA3 at 2 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream RAW_SENSORS at 2 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream RC_CHANNELS at 2 hz for 0:0
+HUD 1 hz drawtime 18 gl True
+INFO MissionPlanner.Controls.ProgressReporterDialogue - Focus ctl 
+INFO MissionPlanner.Controls.ProgressReporterDialogue - in focus invoke
+INFO MissionPlanner.Controls.ProgressReporterDialogue - DoWork
+INFO MissionPlanner.Utilities.TerrainFollow - OnPacketReceived to packets
+INFO MissionPlanner.MAVLinkInterface - Open port with TCP5760 0
+WARN MissionPlanner.Comms.TcpSerial - tcpserial socket already open
+INFO MissionPlanner.Comms.TcpSerial - TcpSerial DiscardInBuffer 0
+INFO MissionPlanner.MAVLinkInterface - 75 Start connect loop 
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new True
+bps 0 loss 0 left 276 mem 52.533203125 mav2 False sign False mav1 0 mav2 0 signed 0      
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType DISTANCE_SENSOR System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType OBSTACLE_DISTANCE System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.Utilities.Proximity - created for 1 - 1
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:24 6 Barometer 1 calibration complete
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:24 6 Barometer 2 calibration complete
+Init Gyro*INFO MissionPlanner.MainV2 - Mav Changed 1
+INFO MissionPlanner.MAVLinkInterface - ID sys 1 comp 1 ver3 type QUADROTOR name ARDUPILOTMEGA
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new False
+INFO MissionPlanner.MAVLinkInterface - 334 Start connect loop 
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new True
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTENDED_STATUS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream POSITION at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA1 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA2 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA3 at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RAW_SENSORS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - ID sys 1 comp 1 ver3 type QUADROTOR name ARDUPILOTMEGA
+INFO MissionPlanner.MAVLinkInterface - Request stream RC_CHANNELS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new False
+INFO MissionPlanner.MAVLinkInterface - ID sys 1 comp 1 ver3 type QUADROTOR name ARDUPILOTMEGA
+INFO MissionPlanner.MAVLinkInterface - HB Selection 1-1 seen 2
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 280 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new True
+INFO MissionPlanner.MAVLinkInterface - set giveComport Base Thread current False new False
+INFO MissionPlanner.MAVLinkInterface - mav 1-1 seqno 12 exp 11 pkts lost 1
+*
+INFO MissionPlanner.MAVLinkInterface - Init Gyro**
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:24 6 ArduPilot Ready
+bps 1098 loss 1 left 0 mem 55.4658203125 mav2 True sign False mav1 0 mav2 31 signed 0      
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:25 6 RC7: SaveWaypoint LOW
+INFO MissionPlanner.MainV2 - Loaded 4855 airports
+HUD 4 hz drawtime 2 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - received TERRAIN_REQUEST -35.374769 149.1548424 space 100 11111111111111111111111111111111111111111111111111111111
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.374769 149.1548424 space 100 bit 0
+INFO MissionPlanner.Utilities.srtm - Getting S36E149.hgt
+INFO MissionPlanner.Utilities.srtm - S36E149.hgt
+INFO MissionPlanner.Utilities.srtm - srtm1sec 1
+INFO MissionPlanner.Utilities.srtm - srtm req https://terrain.ardupilot.org/SRTM3/
+ERROR MissionPlanner.Utilities.srtm - System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncBuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x7212b803fb38 + 0x00236> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.srtm.getListing (System.String url) <0x7212cc0fb548 + 0x00322> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+ERROR MissionPlanner.Utilities.srtm - System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncBuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x7212b803fb38 + 0x00236> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.srtm.getListing (System.String url) <0x7212cc0fb548 + 0x0080e> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+  at MissionPlanner.Utilities.srtm.get3secfile (System.Object name) <0x7212cc0dbc10 + 0x001c4> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+  at MissionPlanner.Utilities.srtm.requestRunner () <0x64f45b44a308 + 0x0027a> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747689200003 149.159249265008 space 100 bit 1
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.374768680001 149.163656129998 space 100 bit 2
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747682800023 149.168062994954 space 100 bit 3
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747677200041 149.172469859857 space 100 bit 4
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747670000065 149.17687672469 space 100 bit 5
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747661200093 149.181283589435 space 100 bit 6
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747650800127 149.185690454076 space 100 bit 7
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711757180187 149.1548424 space 100 bit 8
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711756380248 149.159249068796 space 100 bit 9
+bps 1913 loss 1 left 784 mem 57.6591796875 mav2 True sign False mav1 0 mav2 58 signed 0      
+INFO MissionPlanner.CurrentState - EKF red uninit EKF_UNINITIALIZED
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711753980434 149.163655737575 space 100 bit 10
+HUD 4 hz drawtime 3 gl True
+INFO MissionPlanner.MAVLinkInterface - ID sys 1 comp 1 ver3 type QUADROTOR name ARDUPILOTMEGA
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 148 0 0 0 0 0 0
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711749980742 149.168062406318 space 100 bit 11
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_AUTOPILOT_CAPABILITIES 0 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new False
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType AUTOPILOT_VERSION System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+MISSION_FLOAT, PARAM_FLOAT, MISSION_INT, COMMAND_INT, FTP, SET_ATTITUDE_TARGET, SET_POSITION_TARGET_LOCAL_NED, SET_POSITION_TARGET_GLOBAL_INT, TERRAIN, FLIGHT_TERMINATION, COMPASS_CALIBRATION, MAVLINK2, MISSION_FENCE, MISSION_RALLY
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711744381174 149.17246907501 space 100 bit 12
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd DO_SEND_BANNER 0 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new False
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new False
+INFO MissionPlanner.MAVLinkInterface - Done open 1 1
+INFO MissionPlanner.Controls.ProgressReporterDialogue - DoWork Done
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:26 6 ArduCopter V4.8.0-dev (72b23820)
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:26 6 Power
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:26 6 Frame: QUAD/PLUS
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.371173718173 149.176875743631 space 100 bit 13
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.371172838241 149.181282412165 space 100 bit 14
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711717983213 149.185689080594 space 100 bit 15
+INFO MissionPlanner.CurrentState - EKF red uninit EKF_UNINITIALIZED
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:26 6 EKF3 IMU0 initialised
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:26 6 EKF3 IMU1 initialised
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:26 6 AHRS: EKF3 active
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675824360373 149.1548424 space 100 bit 16
+INFO MissionPlanner.MAVLinkInterface - getParamList 1 1
+INFO MissionPlanner.Controls.ProgressReporterDialogue - RunBackgroundOperation
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675823560494 149.159248872613 space 100 bit 17
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675821160857 149.163655345209 space 100 bit 18
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675817161461 149.16806181777 space 100 bit 19
+INFO MissionPlanner.Controls.ProgressReporterDialogue - Focus ctl 
+INFO MissionPlanner.Controls.ProgressReporterDialogue - in focus invoke
+INFO MissionPlanner.Controls.ProgressReporterDialogue - DoWork
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType STATUSTEXT System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd DO_SEND_BANNER 0 0 0 0 0 0 0
+bps 2289 loss 0 left 92 mem 59.271484375 mav2 True sign False mav1 0 mav2 69 signed 0      
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new False
+INFO MissionPlanner.ArduPilot.Mavlink.MAVFtp - GetFile 1-1 @PARAM/param.pck?withdefaults=1
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:27 6 ArduCopter V4.8.0-dev (72b23820)
+INFO MissionPlanner.ArduPilot.Mavlink.MAVFtp - get kCmdResetSessions
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:27 6 Power
+HUD 4 hz drawtime 9 gl True
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType FILE_TRANSFER_PROTOCOL System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:27 6 Frame: QUAD/PLUS
+INFO MissionPlanner.ArduPilot.Mavlink.MAVFtp - kCmdResetSessions
+INFO MissionPlanner.ArduPilot.RetryTimeout - Retry kCmdResetSessions 0 - 1
+INFO MissionPlanner.ArduPilot.Mavlink.MAVFtp - kRspAck kCmdResetSessions 0
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675811562308 149.172468290279 space 100 bit 20
+INFO MissionPlanner.ArduPilot.Mavlink.MAVFtp - get kCmdOpenFileRO @PARAM/param.pck?withdefaults=1
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType FILE_TRANSFER_PROTOCOL System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.ArduPilot.RetryTimeout - Retry kCmdOpenFileRO 0 - 1
+INFO MissionPlanner.ArduPilot.Mavlink.MAVFtp - kCmdOpenFileRO @PARAM/param.pck?withdefaults=1 17172
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:27 6 ArduCopter V4.8.0-dev (72b23820)
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:27 6 Power
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675804363396 149.176874762718 space 100 bit 21
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:27 6 Frame: QUAD/PLUS
+INFO MissionPlanner.ArduPilot.Mavlink.MAVFtp - get kCmdBurstReadFile @PARAM/param.pck?withdefaults=1 17172
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType FILE_TRANSFER_PROTOCOL System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.ArduPilot.RetryTimeout - Retry kCmdBurstReadFile 0 - 1
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675795564726 149.181281235069 space 100 bit 22
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675785166299 149.185687707316 space 100 bit 23
+INFO MissionPlanner.ArduPilot.Mavlink.MAVFtp - Done 0 15972 
+ERROR MissionPlanner.ArduPilot.Mavlink.MAVFtp - kCmdBurstReadFile kErrEOF
+INFO MissionPlanner.Utilities.Airports - getAirports - regen list
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363989154056 149.1548424 space 100 bit 24
+INFO MissionPlanner.Utilities.Airports - getAirports done 0.018449 sec
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363989074074 149.15924867646 space 100 bit 25
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363988834128 149.163654952902 space 100 bit 26
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363988434218 149.168061229309 space 100 bit 27
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639878743441 149.172467505664 space 100 bit 28
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639871545061 149.17687378195 space 100 bit 29
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639862747043 149.181280058147 space 100 bit 30
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639852349384 149.18568633424 space 100 bit 31
+bps 20195 loss 0 left 46 mem 62.5068359375 mav2 True sign False mav1 0 mav2 157 signed 0      
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:28 6 EKF3 IMU0 tilt alignment complete
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:28 6 EKF3 IMU1 tilt alignment complete
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603958720746 149.1548424 space 100 bit 32
+HUD 2 hz drawtime 10 gl True
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:28 6 EKF3 IMU0 MAG0 initial yaw alignment complete
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:28 6 EKF3 IMU1 MAG0 initial yaw alignment complete
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603957920985 149.159248480335 space 100 bit 33
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603955521703 149.163654560653 space 100 bit 34
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603951522899 149.168060640936 space 100 bit 35
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603945924574 149.172466721166 space 100 bit 36
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603938726727 149.176872801326 space 100 bit 37
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603929929359 149.1812788814 space 100 bit 38
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603919532469 149.185684961368 space 100 bit 39
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568025900933 149.1548424 space 100 bit 40
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568025101231 149.159248284239 space 100 bit 41
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568022702126 149.163654168462 space 100 bit 42
+HUD 3 hz drawtime 14 gl True
+bps 2159 loss 0 left 182 mem 64.9599609375 mav2 True sign False mav1 0 mav2 61 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568018703618 149.168060052649 space 100 bit 43
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568013105706 149.172465936783 space 100 bit 44
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568005908392 149.176871820848 space 100 bit 45
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3567997111674 149.181277704826 space 100 bit 46
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 280 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 259 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new True
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd resp REQUEST_MESSAGE - ACCEPTED
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 269 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3567986715554 149.185683588699 space 100 bit 47
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532093081119 149.1548424 space 100 bit 48
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532092281477 149.159248088173 space 100 bit 49
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532089882549 149.163653776328 space 100 bit 50
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532085884337 149.168059464449 space 100 bit 51
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532080286839 149.172465152517 space 100 bit 52
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532073090057 149.176870840515 space 100 bit 53
+INFO MissionPlanner.Controls.ProgressReporterDialogue - DoWork Done
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.353206429399 149.181276528426 space 100 bit 54
+bps 2279 loss 0 left 182 mem 38.904296875 mav2 True sign False mav1 0 mav2 66 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532053898638 149.185682216233 space 100 bit 55
+HUD 5 hz drawtime 12 gl True
+INFO MissionPlanner.ArduPilot.APFirmware - https://firmware.ardupilot.org/manifest.json.gz
+ERROR MissionPlanner.ArduPilot.APFirmware - System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x64f45c4445c0 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.GetByteArrayAsyncCore (System.Threading.Tasks.Task`1[TResult] getTask) <0x7212c80c9cf0 + 0x000c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.ArduPilot.APFirmware.GetList (System.String url, System.Boolean force) <0x721238098818 + 0x000ba> in <3f469290027b4f4f9b9cce6b6c47604d>:0 
+INFO MissionPlanner.ArduPilot.APFirmware - https://firmware.ardupilot.org/manifest.json.gz
+INFO MissionPlanner.Utilities.TerrainFollow - received TERRAIN_REQUEST -35.374769 149.1548424 space 100 11111111111111111111111111111111111111111111111111111111
+ERROR MissionPlanner.ArduPilot.APFirmware - System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x64f45c4445c0 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.GetByteArrayAsyncCore (System.Threading.Tasks.Task`1[TResult] getTask) <0x7212c80c9cf0 + 0x000c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.ArduPilot.APFirmware.GetList (System.String url, System.Boolean force) <0x721238098818 + 0x000ba> in <3f469290027b4f4f9b9cce6b6c47604d>:0 
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.374769 149.1548424 space 100 bit 0
+ERROR MissionPlanner.MainV2 - System.NullReferenceException: Object reference not set to an instance of an object.
+  at MissionPlanner.ArduPilot.APFirmware.GetRelease (MissionPlanner.ArduPilot.APFirmware+RELEASE_TYPES reltype) <0x7212c80c65f0 + 0x0002c> in <3f469290027b4f4f9b9cce6b6c47604d>:0 
+  at MissionPlanner.ArduPilot.APFirmware.GetReleaseNewest (MissionPlanner.ArduPilot.APFirmware+RELEASE_TYPES reltype) <0x64f460000358 + 0x00006> in <3f469290027b4f4f9b9cce6b6c47604d>:0 
+  at MissionPlanner.MainV2+<>c__DisplayClass124_0.<doConnect>b__3 () <0x64f460010fe0 + 0x0003a> in <b0e70e19ad564dc7bb0b8e33a4ca21c0>:0 
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747689200003 149.159249265008 space 100 bit 1
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.374768680001 149.163656129998 space 100 bit 2
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747682800023 149.168062994954 space 100 bit 3
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747677200041 149.172469859857 space 100 bit 4
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747670000065 149.17687672469 space 100 bit 5
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747661200093 149.181283589435 space 100 bit 6
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747650800127 149.185690454076 space 100 bit 7
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711757180187 149.1548424 space 100 bit 8
+HUD 4 hz drawtime 12 gl True
+bps 2213 loss 0 left 182 mem 41.5732421875 mav2 True sign False mav1 0 mav2 63 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711756380248 149.159249068796 space 100 bit 9
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711753980434 149.163655737575 space 100 bit 10
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711749980742 149.168062406318 space 100 bit 11
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711744381174 149.17246907501 space 100 bit 12
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.371173718173 149.176875743631 space 100 bit 13
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.371172838241 149.181282412165 space 100 bit 14
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711717983213 149.185689080594 space 100 bit 15
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675824360373 149.1548424 space 100 bit 16
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675823560494 149.159248872613 space 100 bit 17
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675821160857 149.163655345209 space 100 bit 18
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675817161461 149.16806181777 space 100 bit 19
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675811562308 149.172468290279 space 100 bit 20
+bps 2213 loss 0 left 182 mem 45.5126953125 mav2 True sign False mav1 0 mav2 63 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675804363396 149.176874762718 space 100 bit 21
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:32 6 GPS 1: probing for u-blox at 230400 baud
+HUD 4 hz drawtime 20 gl True
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:32 6 GPS 1: detected u-blox
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675795564726 149.181281235069 space 100 bit 22
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675785166299 149.185687707316 space 100 bit 23
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363989154056 149.1548424 space 100 bit 24
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363989074074 149.15924867646 space 100 bit 25
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363988834128 149.163654952902 space 100 bit 26
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363988434218 149.168061229309 space 100 bit 27
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639878743441 149.172467505664 space 100 bit 28
+INFO MissionPlanner.Utilities.Airports - getAirports - regen list
+INFO MissionPlanner.Utilities.Airports - getAirports done 0.042504 sec
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639871545061 149.17687378195 space 100 bit 29
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639862747043 149.181280058147 space 100 bit 30
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639852349384 149.18568633424 space 100 bit 31
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603958720746 149.1548424 space 100 bit 32
+bps 2347 loss 0 left 182 mem 48.64453125 mav2 True sign False mav1 0 mav2 65 signed 0      
+HUD 4 hz drawtime 5 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603957920985 149.159248480335 space 100 bit 33
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603955521703 149.163654560653 space 100 bit 34
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603951522899 149.168060640936 space 100 bit 35
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603945924574 149.172466721166 space 100 bit 36
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603938726727 149.176872801326 space 100 bit 37
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603929929359 149.1812788814 space 100 bit 38
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603919532469 149.185684961368 space 100 bit 39
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568025900933 149.1548424 space 100 bit 40
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568025101231 149.159248284239 space 100 bit 41
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568022702126 149.163654168462 space 100 bit 42
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568018703618 149.168060052649 space 100 bit 43
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568013105706 149.172465936783 space 100 bit 44
+bps 2237 loss 0 left 182 mem 51.681640625 mav2 True sign False mav1 0 mav2 61 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568005908392 149.176871820848 space 100 bit 45
+HUD 5 hz drawtime 18 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3567997111674 149.181277704826 space 100 bit 46
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3567986715554 149.185683588699 space 100 bit 47
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532093081119 149.1548424 space 100 bit 48
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532092281477 149.159248088173 space 100 bit 49
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532089882549 149.163653776328 space 100 bit 50
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532085884337 149.168059464449 space 100 bit 51
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532080286839 149.172465152517 space 100 bit 52
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532073090057 149.176870840515 space 100 bit 53
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.353206429399 149.181276528426 space 100 bit 54
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532053898638 149.185682216233 space 100 bit 55
+bps 2266 loss 0 left 182 mem 52.3359375 mav2 True sign False mav1 0 mav2 62 signed 0      
+HUD 4 hz drawtime 27 gl True
+bps 2206 loss 0 left 180 mem 55.708984375 mav2 True sign False mav1 0 mav2 61 signed 0      
+HUD 3 hz drawtime 22 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - received TERRAIN_REQUEST -35.374769 149.1548424 space 100 11111111111111111111111111111111111111111111111111111111
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.374769 149.1548424 space 100 bit 0
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747689200003 149.159249265008 space 100 bit 1
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.374768680001 149.163656129998 space 100 bit 2
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747682800023 149.168062994954 space 100 bit 3
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747677200041 149.172469859857 space 100 bit 4
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747670000065 149.17687672469 space 100 bit 5
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747661200093 149.181283589435 space 100 bit 6
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747650800127 149.185690454076 space 100 bit 7
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711757180187 149.1548424 space 100 bit 8
+bps 2243 loss 0 left 181 mem 45.1728515625 mav2 True sign False mav1 0 mav2 62 signed 0      
+HUD 3 hz drawtime 20 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711756380248 149.159249068796 space 100 bit 9
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711753980434 149.163655737575 space 100 bit 10
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711749980742 149.168062406318 space 100 bit 11
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711744381174 149.17246907501 space 100 bit 12
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.371173718173 149.176875743631 space 100 bit 13
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.371172838241 149.181282412165 space 100 bit 14
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711717983213 149.185689080594 space 100 bit 15
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675824360373 149.1548424 space 100 bit 16
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675823560494 149.159248872613 space 100 bit 17
+INFO MissionPlanner.Utilities.Airports - getAirports - regen list
+INFO MissionPlanner.Utilities.Airports - getAirports done 0.019902 sec
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675821160857 149.163655345209 space 100 bit 18
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675817161461 149.16806181777 space 100 bit 19
+bps 2230 loss 0 left 181 mem 49.2783203125 mav2 True sign False mav1 0 mav2 61 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675811562308 149.172468290279 space 100 bit 20
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675804363396 149.176874762718 space 100 bit 21
+HUD 5 hz drawtime 17 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675795564726 149.181281235069 space 100 bit 22
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675785166299 149.185687707316 space 100 bit 23
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363989154056 149.1548424 space 100 bit 24
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363989074074 149.15924867646 space 100 bit 25
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363988834128 149.163654952902 space 100 bit 26
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363988434218 149.168061229309 space 100 bit 27
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639878743441 149.172467505664 space 100 bit 28
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639871545061 149.17687378195 space 100 bit 29
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639862747043 149.181280058147 space 100 bit 30
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639852349384 149.18568633424 space 100 bit 31
+HUD 3 hz drawtime 13 gl True
+bps 2260 loss 0 left 181 mem 55.0849609375 mav2 True sign False mav1 0 mav2 62 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603958720746 149.1548424 space 100 bit 32
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603957920985 149.159248480335 space 100 bit 33
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603955521703 149.163654560653 space 100 bit 34
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603951522899 149.168060640936 space 100 bit 35
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603945924574 149.172466721166 space 100 bit 36
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603938726727 149.176872801326 space 100 bit 37
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603929929359 149.1812788814 space 100 bit 38
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603919532469 149.185684961368 space 100 bit 39
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568025900933 149.1548424 space 100 bit 40
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568025101231 149.159248284239 space 100 bit 41
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568022702126 149.163654168462 space 100 bit 42
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568018703618 149.168060052649 space 100 bit 43
+bps 2231 loss 0 left 181 mem 58.1220703125 mav2 True sign False mav1 0 mav2 61 signed 0      
+HUD 4 hz drawtime 13 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568013105706 149.172465936783 space 100 bit 44
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568005908392 149.176871820848 space 100 bit 45
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3567997111674 149.181277704826 space 100 bit 46
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3567986715554 149.185683588699 space 100 bit 47
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532093081119 149.1548424 space 100 bit 48
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532092281477 149.159248088173 space 100 bit 49
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532089882549 149.163653776328 space 100 bit 50
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532085884337 149.168059464449 space 100 bit 51
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532080286839 149.172465152517 space 100 bit 52
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532073090057 149.176870840515 space 100 bit 53
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.353206429399 149.181276528426 space 100 bit 54
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532053898638 149.185682216233 space 100 bit 55
+bps 2260 loss 0 left 181 mem 60.69921875 mav2 True sign False mav1 0 mav2 62 signed 0      
+HUD 5 hz drawtime 17 gl True
+bps 2231 loss 0 left 181 mem 62.5224609375 mav2 True sign False mav1 0 mav2 61 signed 0      
+Open MissionPlanner.Log.LogDownloadMavLink Log Downloader
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new True
+INFO MissionPlanner.MAVLinkInterface - GetLogEntry 0-65535
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new False
+INFO MissionPlanner.Utilities.TerrainFollow - received TERRAIN_REQUEST -35.374769 149.1548424 space 100 11111111111111111111111111111111111111111111111111111111
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.374769 149.1548424 space 100 bit 0
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:42 6 EKF3 IMU0 origin set
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:42 6 Field Elevation Set: 584m
+HUD 4 hz drawtime 19 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747689200003 149.159249265008 space 100 bit 1
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.374768680001 149.163656129998 space 100 bit 2
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:01:42 6 EKF3 IMU1 origin set
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747682800023 149.168062994954 space 100 bit 3
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747677200041 149.172469859857 space 100 bit 4
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747670000065 149.17687672469 space 100 bit 5
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747661200093 149.181283589435 space 100 bit 6
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747650800127 149.185690454076 space 100 bit 7
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711757180187 149.1548424 space 100 bit 8
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711756380248 149.159249068796 space 100 bit 9
+bps 2621 loss 0 left 181 mem 51.15234375 mav2 True sign False mav1 0 mav2 72 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711753980434 149.163655737575 space 100 bit 10
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711749980742 149.168062406318 space 100 bit 11
+HUD 4 hz drawtime 13 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711744381174 149.17246907501 space 100 bit 12
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.371173718173 149.176875743631 space 100 bit 13
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.371172838241 149.181282412165 space 100 bit 14
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711717983213 149.185689080594 space 100 bit 15
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675824360373 149.1548424 space 100 bit 16
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675823560494 149.159248872613 space 100 bit 17
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675821160857 149.163655345209 space 100 bit 18
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675817161461 149.16806181777 space 100 bit 19
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675811562308 149.172468290279 space 100 bit 20
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675804363396 149.176874762718 space 100 bit 21
+bps 2231 loss 0 left 181 mem 54.87890625 mav2 True sign False mav1 0 mav2 61 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675795564726 149.181281235069 space 100 bit 22
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675785166299 149.185687707316 space 100 bit 23
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363989154056 149.1548424 space 100 bit 24
+HUD 4 hz drawtime 13 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363989074074 149.15924867646 space 100 bit 25
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363988834128 149.163654952902 space 100 bit 26
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363988434218 149.168061229309 space 100 bit 27
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639878743441 149.172467505664 space 100 bit 28
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639871545061 149.17687378195 space 100 bit 29
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639862747043 149.181280058147 space 100 bit 30
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639852349384 149.18568633424 space 100 bit 31
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603958720746 149.1548424 space 100 bit 32
+bps 2260 loss 0 left 181 mem 59.1005859375 mav2 True sign False mav1 0 mav2 62 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603957920985 149.159248480335 space 100 bit 33
+HUD 4 hz drawtime 15 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603955521703 149.163654560653 space 100 bit 34
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603951522899 149.168060640936 space 100 bit 35
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603945924574 149.172466721166 space 100 bit 36
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603938726727 149.176872801326 space 100 bit 37
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603929929359 149.1812788814 space 100 bit 38
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603919532469 149.185684961368 space 100 bit 39
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568025900933 149.1548424 space 100 bit 40
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568025101231 149.159248284239 space 100 bit 41
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568022702126 149.163654168462 space 100 bit 42
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568018703618 149.168060052649 space 100 bit 43
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568013105706 149.172465936783 space 100 bit 44
+bps 2231 loss 0 left 181 mem 62.1669921875 mav2 True sign False mav1 0 mav2 61 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568005908392 149.176871820848 space 100 bit 45
+HUD 3 hz drawtime 27 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3567997111674 149.181277704826 space 100 bit 46
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3567986715554 149.185683588699 space 100 bit 47
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532093081119 149.1548424 space 100 bit 48
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532092281477 149.159248088173 space 100 bit 49
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532089882549 149.163653776328 space 100 bit 50
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532085884337 149.168059464449 space 100 bit 51
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532080286839 149.172465152517 space 100 bit 52
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532073090057 149.176870840515 space 100 bit 53
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.353206429399 149.181276528426 space 100 bit 54
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532053898638 149.185682216233 space 100 bit 55
+bps 2260 loss 0 left 181 mem 65.4658203125 mav2 True sign False mav1 0 mav2 62 signed 0      
+HUD 4 hz drawtime 27 gl True
+bps 2231 loss 0 left 181 mem 67.501953125 mav2 True sign False mav1 0 mav2 61 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - received TERRAIN_REQUEST -35.374769 149.1548424 space 100 11111111111111111111111111111111111111111111111111111111
+HUD 3 hz drawtime 37 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.374769 149.1548424 space 100 bit 0
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747689200003 149.159249265008 space 100 bit 1
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.374768680001 149.163656129998 space 100 bit 2
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747682800023 149.168062994954 space 100 bit 3
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747677200041 149.172469859857 space 100 bit 4
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747670000065 149.17687672469 space 100 bit 5
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747661200093 149.181283589435 space 100 bit 6
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747650800127 149.185690454076 space 100 bit 7
+HUD 2 hz drawtime 41 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711757180187 149.1548424 space 100 bit 8
+bps 2260 loss 0 left 181 mem 70.09375 mav2 True sign False mav1 0 mav2 62 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711756380248 149.159249068796 space 100 bit 9
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711753980434 149.163655737575 space 100 bit 10
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711749980742 149.168062406318 space 100 bit 11
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711744381174 149.17246907501 space 100 bit 12
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.371173718173 149.176875743631 space 100 bit 13
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.371172838241 149.181282412165 space 100 bit 14
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711717983213 149.185689080594 space 100 bit 15
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675824360373 149.1548424 space 100 bit 16
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675823560494 149.159248872613 space 100 bit 17
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675821160857 149.163655345209 space 100 bit 18
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675817161461 149.16806181777 space 100 bit 19
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675811562308 149.172468290279 space 100 bit 20
+bps 2231 loss 0 left 181 mem 54.482421875 mav2 True sign False mav1 0 mav2 61 signed 0      
+HUD 3 hz drawtime 42 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675804363396 149.176874762718 space 100 bit 21
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675795564726 149.181281235069 space 100 bit 22
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675785166299 149.185687707316 space 100 bit 23
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363989154056 149.1548424 space 100 bit 24
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363989074074 149.15924867646 space 100 bit 25
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363988834128 149.163654952902 space 100 bit 26
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363988434218 149.168061229309 space 100 bit 27
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639878743441 149.172467505664 space 100 bit 28
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639871545061 149.17687378195 space 100 bit 29
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639862747043 149.181280058147 space 100 bit 30
+bps 2260 loss 0 left 181 mem 56.7548828125 mav2 True sign False mav1 0 mav2 62 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639852349384 149.18568633424 space 100 bit 31
+HUD 3 hz drawtime 23 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603958720746 149.1548424 space 100 bit 32
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603957920985 149.159248480335 space 100 bit 33
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603955521703 149.163654560653 space 100 bit 34
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603951522899 149.168060640936 space 100 bit 35
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603945924574 149.172466721166 space 100 bit 36
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603938726727 149.176872801326 space 100 bit 37
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603929929359 149.1812788814 space 100 bit 38
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603919532469 149.185684961368 space 100 bit 39
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568025900933 149.1548424 space 100 bit 40
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568025101231 149.159248284239 space 100 bit 41
+HUD 4 hz drawtime 16 gl True
+bps 2231 loss 0 left 181 mem 59.9951171875 mav2 True sign False mav1 0 mav2 61 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568022702126 149.163654168462 space 100 bit 42
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568018703618 149.168060052649 space 100 bit 43
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568013105706 149.172465936783 space 100 bit 44
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568005908392 149.176871820848 space 100 bit 45
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3567997111674 149.181277704826 space 100 bit 46
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3567986715554 149.185683588699 space 100 bit 47
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532093081119 149.1548424 space 100 bit 48
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532092281477 149.159248088173 space 100 bit 49
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532089882549 149.163653776328 space 100 bit 50
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532085884337 149.168059464449 space 100 bit 51
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532080286839 149.172465152517 space 100 bit 52
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532073090057 149.176870840515 space 100 bit 53
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.353206429399 149.181276528426 space 100 bit 54
+bps 2322 loss 0 left 181 mem 65.4580078125 mav2 True sign False mav1 0 mav2 64 signed 0      
+HUD 4 hz drawtime 36 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532053898638 149.185682216233 space 100 bit 55
+bps 2231 loss 0 left 181 mem 66.1494140625 mav2 True sign False mav1 0 mav2 61 signed 0      
+HUD 4 hz drawtime 28 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - received TERRAIN_REQUEST -35.374769 149.1548424 space 100 11111111111111111111111111111111111111111111111111111111
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.374769 149.1548424 space 100 bit 0
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747689200003 149.159249265008 space 100 bit 1
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.374768680001 149.163656129998 space 100 bit 2
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747682800023 149.168062994954 space 100 bit 3
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747677200041 149.172469859857 space 100 bit 4
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747670000065 149.17687672469 space 100 bit 5
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747661200093 149.181283589435 space 100 bit 6
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747650800127 149.185690454076 space 100 bit 7
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711757180187 149.1548424 space 100 bit 8
+bps 2260 loss 0 left 181 mem 68.0224609375 mav2 True sign False mav1 0 mav2 62 signed 0      
+HUD 3 hz drawtime 24 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711756380248 149.159249068796 space 100 bit 9
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711753980434 149.163655737575 space 100 bit 10
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711749980742 149.168062406318 space 100 bit 11
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711744381174 149.17246907501 space 100 bit 12
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.371173718173 149.176875743631 space 100 bit 13
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.371172838241 149.181282412165 space 100 bit 14
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711717983213 149.185689080594 space 100 bit 15
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675824360373 149.1548424 space 100 bit 16
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675823560494 149.159248872613 space 100 bit 17
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675821160857 149.163655345209 space 100 bit 18
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675817161461 149.16806181777 space 100 bit 19
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675811562308 149.172468290279 space 100 bit 20
+bps 2231 loss 0 left 181 mem 70.3779296875 mav2 True sign False mav1 0 mav2 61 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675804363396 149.176874762718 space 100 bit 21
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675795564726 149.181281235069 space 100 bit 22
+INFO MissionPlanner.Utilities.srtm - S36E149.hgt
+INFO MissionPlanner.Utilities.srtm - srtm1sec 1
+INFO MissionPlanner.Utilities.srtm - srtm req https://terrain.ardupilot.org/SRTM3/
+ERROR MissionPlanner.Utilities.srtm - System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncBuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x7212b803fb38 + 0x00236> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.srtm.getListing (System.String url) <0x7212cc0fb548 + 0x00322> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675785166299 149.185687707316 space 100 bit 23
+HUD 5 hz drawtime 16 gl True
+ERROR MissionPlanner.Utilities.srtm - System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncBuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x7212b803fb38 + 0x00236> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.srtm.getListing (System.String url) <0x7212cc0fb548 + 0x0080e> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+  at MissionPlanner.Utilities.srtm.get3secfile (System.Object name) <0x7212cc0dbc10 + 0x001c4> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+  at MissionPlanner.Utilities.srtm.requestRunner () <0x64f45b44a308 + 0x0027a> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363989154056 149.1548424 space 100 bit 24
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363989074074 149.15924867646 space 100 bit 25
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363988834128 149.163654952902 space 100 bit 26
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363988434218 149.168061229309 space 100 bit 27
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639878743441 149.172467505664 space 100 bit 28
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639871545061 149.17687378195 space 100 bit 29
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639862747043 149.181280058147 space 100 bit 30
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639852349384 149.18568633424 space 100 bit 31
+bps 2260 loss 0 left 181 mem 72.96484375 mav2 True sign False mav1 0 mav2 62 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603958720746 149.1548424 space 100 bit 32
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603957920985 149.159248480335 space 100 bit 33
+HUD 4 hz drawtime 12 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603955521703 149.163654560653 space 100 bit 34
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603951522899 149.168060640936 space 100 bit 35
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603945924574 149.172466721166 space 100 bit 36
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603938726727 149.176872801326 space 100 bit 37
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603929929359 149.1812788814 space 100 bit 38
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603919532469 149.185684961368 space 100 bit 39
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568025900933 149.1548424 space 100 bit 40
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568025101231 149.159248284239 space 100 bit 41
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568022702126 149.163654168462 space 100 bit 42
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568018703618 149.168060052649 space 100 bit 43
+bps 2231 loss 0 left 181 mem 75.359375 mav2 True sign False mav1 0 mav2 61 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568013105706 149.172465936783 space 100 bit 44
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568005908392 149.176871820848 space 100 bit 45
+HUD 4 hz drawtime 12 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3567997111674 149.181277704826 space 100 bit 46
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3567986715554 149.185683588699 space 100 bit 47
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532093081119 149.1548424 space 100 bit 48
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532092281477 149.159248088173 space 100 bit 49
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532089882549 149.163653776328 space 100 bit 50
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532085884337 149.168059464449 space 100 bit 51
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532080286839 149.172465152517 space 100 bit 52
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532073090057 149.176870840515 space 100 bit 53
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.353206429399 149.181276528426 space 100 bit 54
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532053898638 149.185682216233 space 100 bit 55
+bps 2260 loss 0 left 181 mem 77.9072265625 mav2 True sign False mav1 0 mav2 62 signed 0      
+HUD 3 hz drawtime 25 gl True
+bps 2231 loss 0 left 181 mem 46.87109375 mav2 True sign False mav1 0 mav2 61 signed 0      
+HUD 4 hz drawtime 11 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - received TERRAIN_REQUEST -35.374769 149.1548424 space 100 11111111111111111111111111111111111111111111111111111111
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.374769 149.1548424 space 100 bit 0
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747689200003 149.159249265008 space 100 bit 1
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.374768680001 149.163656129998 space 100 bit 2
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747682800023 149.168062994954 space 100 bit 3
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747677200041 149.172469859857 space 100 bit 4
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747670000065 149.17687672469 space 100 bit 5
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747661200093 149.181283589435 space 100 bit 6
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747650800127 149.185690454076 space 100 bit 7
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711757180187 149.1548424 space 100 bit 8
+bps 2260 loss 0 left 181 mem 48.607421875 mav2 True sign False mav1 0 mav2 62 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711756380248 149.159249068796 space 100 bit 9
+HUD 4 hz drawtime 12 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711753980434 149.163655737575 space 100 bit 10
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711749980742 149.168062406318 space 100 bit 11
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711744381174 149.17246907501 space 100 bit 12
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.371173718173 149.176875743631 space 100 bit 13
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.371172838241 149.181282412165 space 100 bit 14
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711717983213 149.185689080594 space 100 bit 15
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675824360373 149.1548424 space 100 bit 16
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675823560494 149.159248872613 space 100 bit 17
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675821160857 149.163655345209 space 100 bit 18
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675817161461 149.16806181777 space 100 bit 19
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675811562308 149.172468290279 space 100 bit 20
+bps 2229 loss 0 left 181 mem 48.953125 mav2 True sign False mav1 0 mav2 61 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675804363396 149.176874762718 space 100 bit 21
+HUD 4 hz drawtime 11 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675795564726 149.181281235069 space 100 bit 22
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675785166299 149.185687707316 space 100 bit 23
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363989154056 149.1548424 space 100 bit 24
+INFO MissionPlanner.MAVLinkInterface - Request stream RC_CHANNELS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 259 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 280 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd SET_MESSAGE_INTERVAL 271 500000 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new True
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd resp REQUEST_MESSAGE - ACCEPTED
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 269 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363989074074 149.15924867646 space 100 bit 25
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363988834128 149.163654952902 space 100 bit 26
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363988434218 149.168061229309 space 100 bit 27
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639878743441 149.172467505664 space 100 bit 28
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639871545061 149.17687378195 space 100 bit 29
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639862747043 149.181280058147 space 100 bit 30
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639852349384 149.18568633424 space 100 bit 31
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603958720746 149.1548424 space 100 bit 32
+bps 2371 loss 0 left 181 mem 48.98828125 mav2 True sign False mav1 0 mav2 67 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603957920985 149.159248480335 space 100 bit 33
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603955521703 149.163654560653 space 100 bit 34
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603951522899 149.168060640936 space 100 bit 35
+HUD 4 hz drawtime 11 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603945924574 149.172466721166 space 100 bit 36
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603938726727 149.176872801326 space 100 bit 37
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603929929359 149.1812788814 space 100 bit 38
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603919532469 149.185684961368 space 100 bit 39
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568025900933 149.1548424 space 100 bit 40
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568025101231 149.159248284239 space 100 bit 41
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568022702126 149.163654168462 space 100 bit 42
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:02:03 6 EKF3 IMU0 is using GPS
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568018703618 149.168060052649 space 100 bit 43
+INFO MissionPlanner.MAVLinkInterface - 12/02/2026 04:02:03 6 EKF3 IMU1 is using GPS
+HUD 3 hz drawtime 15 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568013105706 149.172465936783 space 100 bit 44
+bps 2299 loss 0 left 181 mem 49.0380859375 mav2 True sign False mav1 0 mav2 63 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568005908392 149.176871820848 space 100 bit 45
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3567997111674 149.181277704826 space 100 bit 46
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3567986715554 149.185683588699 space 100 bit 47
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532093081119 149.1548424 space 100 bit 48
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532092281477 149.159248088173 space 100 bit 49
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532089882549 149.163653776328 space 100 bit 50
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532085884337 149.168059464449 space 100 bit 51
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532080286839 149.172465152517 space 100 bit 52
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532073090057 149.176870840515 space 100 bit 53
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.353206429399 149.181276528426 space 100 bit 54
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532053898638 149.185682216233 space 100 bit 55
+HUD 4 hz drawtime 15 gl True
+bps 2372 loss 0 left 181 mem 49.0380859375 mav2 True sign False mav1 0 mav2 66 signed 0      
+HUD 4 hz drawtime 14 gl True
+bps 2343 loss 0 left 181 mem 49.0751953125 mav2 True sign False mav1 0 mav2 65 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - received TERRAIN_REQUEST -35.374769 149.1548424 space 100 11111111111111111111111111111111111111111111111111111111
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.374769 149.1548424 space 100 bit 0
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747689200003 149.159249265008 space 100 bit 1
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.374768680001 149.163656129998 space 100 bit 2
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747682800023 149.168062994954 space 100 bit 3
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747677200041 149.172469859857 space 100 bit 4
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747670000065 149.17687672469 space 100 bit 5
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747661200093 149.181283589435 space 100 bit 6
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3747650800127 149.185690454076 space 100 bit 7
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711757180187 149.1548424 space 100 bit 8
+bps 2372 loss 0 left 181 mem 49.1142578125 mav2 True sign False mav1 0 mav2 66 signed 0      
+HUD 4 hz drawtime 11 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711756380248 149.159249068796 space 100 bit 9
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711753980434 149.163655737575 space 100 bit 10
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711749980742 149.168062406318 space 100 bit 11
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711744381174 149.17246907501 space 100 bit 12
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.371173718173 149.176875743631 space 100 bit 13
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.371172838241 149.181282412165 space 100 bit 14
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3711717983213 149.185689080594 space 100 bit 15
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675824360373 149.1548424 space 100 bit 16
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675823560494 149.159248872613 space 100 bit 17
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675821160857 149.163655345209 space 100 bit 18
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675817161461 149.16806181777 space 100 bit 19
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675811562308 149.172468290279 space 100 bit 20
+bps 2343 loss 0 left 181 mem 49.154296875 mav2 True sign False mav1 0 mav2 65 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675804363396 149.176874762718 space 100 bit 21
+HUD 5 hz drawtime 11 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675795564726 149.181281235069 space 100 bit 22
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3675785166299 149.185687707316 space 100 bit 23
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363989154056 149.1548424 space 100 bit 24
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363989074074 149.15924867646 space 100 bit 25
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363988834128 149.163654952902 space 100 bit 26
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.363988434218 149.168061229309 space 100 bit 27
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639878743441 149.172467505664 space 100 bit 28
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639871545061 149.17687378195 space 100 bit 29
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639862747043 149.181280058147 space 100 bit 30
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3639852349384 149.18568633424 space 100 bit 31
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603958720746 149.1548424 space 100 bit 32
+bps 2372 loss 0 left 181 mem 49.154296875 mav2 True sign False mav1 0 mav2 66 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603957920985 149.159248480335 space 100 bit 33
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603955521703 149.163654560653 space 100 bit 34
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603951522899 149.168060640936 space 100 bit 35
+HUD 4 hz drawtime 11 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603945924574 149.172466721166 space 100 bit 36
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603938726727 149.176872801326 space 100 bit 37
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603929929359 149.1812788814 space 100 bit 38
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3603919532469 149.185684961368 space 100 bit 39
+INFO MissionPlanner.Log.LogDownloadMavLink - GetLog 1
+INFO MissionPlanner.MAVLinkInterface - set giveComport Log Download All thread current False new False
+INFO MissionPlanner.MAVLinkInterface - {
+  "Name": "Parent_OnPacketReceived",
+  "AssemblyName": "MissionPlanner.ArduPilot, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "ClassName": "MissionPlanner.CurrentState",
+  "Signature": "Void Parent_OnPacketReceived(System.Object, MAVLinkMessage)",
+  "Signature2": "System.Void Parent_OnPacketReceived(System.Object, MAVLink+MAVLinkMessage)",
+  "MemberType": 8,
+  "GenericArguments": null
+}
+INFO MissionPlanner.MAVLinkInterface - {
+  "Name": "<Start>b__8_0",
+  "AssemblyName": "MissionPlanner.ArduPilot, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "ClassName": "MissionPlanner.ArduPilot.AIS+<>c",
+  "Signature": "Void <Start>b__8_0(System.Object, MAVLinkMessage)",
+  "Signature2": "System.Void <Start>b__8_0(System.Object, MAVLink+MAVLinkMessage)",
+  "MemberType": 8,
+  "GenericArguments": null
+}
+INFO MissionPlanner.MAVLinkInterface - {
+  "Name": "_interface_OnPacketReceived",
+  "AssemblyName": "MissionPlanner.Utilities, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "ClassName": "MissionPlanner.Utilities.TerrainFollow",
+  "Signature": "Void _interface_OnPacketReceived(System.Object, MAVLinkMessage)",
+  "Signature2": "System.Void _interface_OnPacketReceived(System.Object, MAVLink+MAVLinkMessage)",
+  "MemberType": 8,
+  "GenericArguments": null
+}
+INFO MissionPlanner.MAVLinkInterface - {
+  "Name": "Parent_OnPacketReceived",
+  "AssemblyName": "MissionPlanner.ArduPilot, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "ClassName": "MissionPlanner.CurrentState",
+  "Signature": "Void Parent_OnPacketReceived(System.Object, MAVLinkMessage)",
+  "Signature2": "System.Void Parent_OnPacketReceived(System.Object, MAVLink+MAVLinkMessage)",
+  "MemberType": 8,
+  "GenericArguments": null
+}
+INFO MissionPlanner.MAVLinkInterface - {
+  "Name": "Parent_OnPacketReceived",
+  "AssemblyName": "MissionPlanner.ArduPilot, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "ClassName": "MissionPlanner.CurrentState",
+  "Signature": "Void Parent_OnPacketReceived(System.Object, MAVLinkMessage)",
+  "Signature2": "System.Void Parent_OnPacketReceived(System.Object, MAVLink+MAVLinkMessage)",
+  "MemberType": 8,
+  "GenericArguments": null
+}
+INFO MissionPlanner.MAVLinkInterface - {
+  "Name": "MessagesHandler",
+  "AssemblyName": "MissionPlanner.ArduPilot, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "ClassName": "MissionPlanner.ArduPilot.Mavlink.GimbalManagerProtocol",
+  "Signature": "Void MessagesHandler(System.Object, MAVLinkMessage)",
+  "Signature2": "System.Void MessagesHandler(System.Object, MAVLink+MAVLinkMessage)",
+  "MemberType": 8,
+  "GenericArguments": null
+}
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568025900933 149.1548424 space 100 bit 40
+INFO MissionPlanner.MAVLinkInterface - {
+  "Name": "ParseMessages",
+  "AssemblyName": "MissionPlanner.ArduPilot, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "ClassName": "MissionPlanner.ArduPilot.Mavlink.CameraProtocol",
+  "Signature": "Void ParseMessages(System.Object, MAVLinkMessage)",
+  "Signature2": "System.Void ParseMessages(System.Object, MAVLink+MAVLinkMessage)",
+  "MemberType": 8,
+  "GenericArguments": null
+}
+INFO MissionPlanner.MAVLinkInterface - {
+  "Name": "<GetLog>b__0",
+  "AssemblyName": "MissionPlanner.ArduPilot, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "ClassName": "MissionPlanner.MAVLinkInterface+<>c__DisplayClass277_0",
+  "Signature": "Void <GetLog>b__0(System.Object, MAVLinkMessage)",
+  "Signature2": "System.Void <GetLog>b__0(System.Object, MAVLink+MAVLinkMessage)",
+  "MemberType": 8,
+  "GenericArguments": null
+}
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568025101231 149.159248284239 space 100 bit 41
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568022702126 149.163654168462 space 100 bit 42
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568018703618 149.168060052649 space 100 bit 43
+bps 106418 loss 0 left 1820341 mem 49.3984375 mav2 True sign False mav1 0 mav2 1042 signed 0      
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568013105706 149.172465936783 space 100 bit 44
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3568005908392 149.176871820848 space 100 bit 45
+HUD 3 hz drawtime 12 gl True
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3567997111674 149.181277704826 space 100 bit 46
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3567986715554 149.185683588699 space 100 bit 47
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532093081119 149.1548424 space 100 bit 48
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532092281477 149.159248088173 space 100 bit 49
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532089882549 149.163653776328 space 100 bit 50
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532085884337 149.168059464449 space 100 bit 51
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532080286839 149.172465152517 space 100 bit 52
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532073090057 149.176870840515 space 100 bit 53
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.353206429399 149.181276528426 space 100 bit 54
+INFO MissionPlanner.Utilities.TerrainFollow - SendGrid -35.3532053898638 149.185682216233 space 100 bit 55
+bps 387642 loss 0 left 2499703 mem 49.96484375 mav2 True sign False mav1 0 mav2 3739 signed 0      
+HUD 1 hz drawtime 10 gl True
+bps 351738 loss 0 left 2475377 mem 50.6689453125 mav2 True sign False mav1 0 mav2 3379 signed 0      
+HUD 2 hz drawtime 10 gl True
+HUD 1 hz drawtime 18 gl True
+HUD 1 hz drawtime 14 gl True
+HUD 2 hz drawtime 11 gl True
+INFO MissionPlanner.MAVLinkInterface - GetLog Retry 3 - giv com False
+HUD 1 hz drawtime 10 gl True
+HUD 1 hz drawtime 11 gl True
+HUD 2 hz drawtime 14 gl True
+INFO MissionPlanner.MAVLinkInterface - GetLog Retry 2 - giv com False
+HUD 1 hz drawtime 12 gl True
+HUD 1 hz drawtime 9 gl True
+HUD 1 hz drawtime 14 gl True
+INFO MissionPlanner.MAVLinkInterface - GetLog Retry 1 - giv com False
+HUD 2 hz drawtime 22 gl True
+HUD 3 hz drawtime 10 gl True
+HUD 1 hz drawtime 19 gl True
+INFO MissionPlanner.MAVLinkInterface - set giveComport Log Download All thread current False new False
+HUD 1 hz drawtime 18 gl True
+HUD 1 hz drawtime 14 gl True
+HUD 1 hz drawtime 13 gl True
+INFO MissionPlanner.Utilities.srtm - S36E149.hgt
+INFO MissionPlanner.Utilities.srtm - srtm1sec 1
+INFO MissionPlanner.Utilities.srtm - srtm req https://terrain.ardupilot.org/SRTM3/
+ERROR MissionPlanner.Utilities.srtm - System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncBuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x7212b803fb38 + 0x00236> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.srtm.getListing (System.String url) <0x7212cc0fb548 + 0x00322> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+ERROR MissionPlanner.Utilities.srtm - System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncBuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x7212b803fb38 + 0x00236> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.srtm.getListing (System.String url) <0x7212cc0fb548 + 0x0080e> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+  at MissionPlanner.Utilities.srtm.get3secfile (System.Object name) <0x7212cc0dbc10 + 0x001c4> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+  at MissionPlanner.Utilities.srtm.requestRunner () <0x64f45b44a308 + 0x0027a> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+HUD 1 hz drawtime 17 gl True
+HUD 1 hz drawtime 13 gl True
+HUD 1 hz drawtime 11 gl True
+HUD 1 hz drawtime 14 gl True
+HUD 1 hz drawtime 12 gl True
+HUD 1 hz drawtime 20 gl True
+HUD 1 hz drawtime 9 gl True
+HUD 1 hz drawtime 10 gl True
+gMapControl1_MouseDown {Lat=-35.3634709708308, Lng=149.165432453156}
+gMapControl1_MouseUp {Lat=-35.3634709708308, Lng=149.165432453156}
+HUD 1 hz drawtime 10 gl True
+HUD 1 hz drawtime 9 gl True
+HUD 1 hz drawtime 10 gl True
+HUD 1 hz drawtime 11 gl True
+HUD 1 hz drawtime 21 gl True
+HUD 1 hz drawtime 18 gl True
+HUD 1 hz drawtime 14 gl True
+HUD 1 hz drawtime 14 gl True
+HUD 1 hz drawtime 16 gl True
+HUD 1 hz drawtime 6 gl True
+HUD 1 hz drawtime 20 gl True
+HUD 1 hz drawtime 12 gl True
+HUD 1 hz drawtime 16 gl True
+HUD 1 hz drawtime 17 gl True
+HUD 1 hz drawtime 26 gl True
+HUD 1 hz drawtime 16 gl True
+HUD 1 hz drawtime 17 gl True
+HUD 1 hz drawtime 20 gl True
+HUD 1 hz drawtime 36 gl True
+HUD 1 hz drawtime 15 gl True
+HUD 1 hz drawtime 16 gl True
+HUD 1 hz drawtime 16 gl True
+HUD 1 hz drawtime 11 gl True
+INFO MissionPlanner.Utilities.srtm - S36E149.hgt
+INFO MissionPlanner.Utilities.srtm - srtm1sec 1
+INFO MissionPlanner.Utilities.srtm - srtm req https://terrain.ardupilot.org/SRTM3/
+ERROR MissionPlanner.Utilities.srtm - System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncBuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x7212b803fb38 + 0x00236> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.srtm.getListing (System.String url) <0x7212cc0fb548 + 0x00322> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+ERROR MissionPlanner.Utilities.srtm - System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x64f45c42b368 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0df368 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c4245d0 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x64f45c43d3f8 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7212cc0dfb80 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x64f45c407480 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x64f45c3f3960 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncBuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x7212b803fb38 + 0x00236> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.srtm.getListing (System.String url) <0x7212cc0fb548 + 0x0080e> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+  at MissionPlanner.Utilities.srtm.get3secfile (System.Object name) <0x7212cc0dbc10 + 0x001c4> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+  at MissionPlanner.Utilities.srtm.requestRunner () <0x64f45b44a308 + 0x0027a> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+HUD 1 hz drawtime 12 gl True
+HUD 1 hz drawtime 10 gl True
+HUD 1 hz drawtime 10 gl True
+HUD 1 hz drawtime 13 gl True
+HUD 1 hz drawtime 16 gl True
+HUD 1 hz drawtime 12 gl True
+HUD 1 hz drawtime 10 gl True
+HUD 1 hz drawtime 22 gl True
+HUD 1 hz drawtime 12 gl True
+HUD 1 hz drawtime 12 gl True
+HUD 1 hz drawtime 13 gl True
+HUD 1 hz drawtime 18 gl True
+HUD 1 hz drawtime 17 gl True
