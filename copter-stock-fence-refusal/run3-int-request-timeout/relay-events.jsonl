@@ -1,0 +1,17 @@
+{"us": 1796224855596946, "event": "listening", "interfaces": ["lo"]}
+{"us": 1796224861712177, "event": "connected", "peer": "127.0.0.1"}
+{"us": 1796224946819482, "event": "withheld-count", "count": 4}
+{"us": 1796224946819689, "event": "request-item", "seq": 0}
+{"us": 1796224946830972, "event": "withheld-item", "seq": 0, "command": 5001, "param1": 3.0}
+{"us": 1796224946831096, "event": "request-item", "seq": 1}
+{"us": 1796224947355619, "event": "withheld-duplicate", "seq": 0}
+{"us": 1796224947855295, "event": "withheld-duplicate", "seq": 0}
+{"us": 1796224948353756, "event": "withheld-duplicate", "seq": 0}
+{"us": 1796224948857322, "event": "withheld-duplicate", "seq": 0}
+{"us": 1796224949356991, "event": "withheld-duplicate", "seq": 0}
+{"us": 1796224949854530, "event": "withheld-duplicate", "seq": 0}
+{"us": 1796224950353386, "event": "withheld-duplicate", "seq": 0}
+{"us": 1796224950857839, "event": "withheld-duplicate", "seq": 0}
+{"us": 1796224951353955, "event": "withheld-duplicate", "seq": 0}
+{"us": 1796224951858024, "event": "withheld-duplicate", "seq": 0}
+{"us": 1796225068341208, "event": "disconnected", "items": 1}

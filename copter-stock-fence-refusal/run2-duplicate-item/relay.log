@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/tmp/pyhost/relay.py", line 102, in <module>
+    bridge()
+  File "/tmp/pyhost/relay.py", line 78, in bridge
+    assert msg.seq == seq and 0 <= seq < 4
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

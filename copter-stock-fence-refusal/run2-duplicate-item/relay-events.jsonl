@@ -1,0 +1,6 @@
+{"us": 1796224686286957, "event": "listening", "interfaces": ["lo"]}
+{"us": 1796224692042310, "event": "connected", "peer": "127.0.0.1"}
+{"us": 1796224772502266, "event": "withheld-count", "count": 4}
+{"us": 1796224772502427, "event": "request-item", "seq": 0}
+{"us": 1796224772511634, "event": "withheld-item", "seq": 0, "command": 5001, "param1": 3.0}
+{"us": 1796224772512308, "event": "request-item", "seq": 1}

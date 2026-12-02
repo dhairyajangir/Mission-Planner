@@ -59,3 +59,7 @@ The middle-chunk relay was intended to drop both later writes, but its length ch
 ## Stock PLAN typed fence read
 
 Mission Planner 1.3.83 under Mono showed three inclusion-polygon rows and one 25 m exclusion circle from a disposable copy of the archived Copter fence storage. The connect-time read and the later confirmed **Read** each returned all four typed items. The 13 compared fields matched the independent read from the same simulator. No stock fence or parameter write occurred. [Stock screenshots and readback comparison](copter-stock-fence-readback/README.md)
+
+## Stock PLAN write denial and next-item timeout
+
+The stock PLAN window under Mono attempted to replace a 25 m exclusion circle with a 35 m circle. The relay withheld the upload and simulated a final denied ACK. The stock error window named the failed exclusion-circle item and reported MAV_MISSION_DENIED. An independent read from the disarmed simulator still returned the 25 m radius and the original four items' 13 fields. A separate INT next-item reply left the client retrying item 0 until the stock timeout. Legacy next-item replies allowed the otherwise blocked transfer to reach the synthetic denial. [Packet captures and error window trees](copter-stock-fence-refusal/README.md)
