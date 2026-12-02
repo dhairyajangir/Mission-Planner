@@ -1,0 +1,1979 @@
+ARCHIVE ff3694f7a9038caf756545049dd7aef74e3d0d8fe3586e87aa881045704dd6f9
+ASSEMBLY MissionPlanner.ArduPilot.dll 107fa88e20dbf4c6b2e23f4a71d79030867b61cfe7b596cbc9f63b7f86187c8c mvid=3f469290-027b-4f4f-9b9c-ce6b6c47604d
+ASSEMBLY MAVLink.dll 122552511cfca19931f64ccbc148499d7073c295ff3480637132ab664a8969d6 mvid=782ab6fe-d247-4243-a131-84481149573a
+PACKET MISSION_REQUEST 40
+PACKET MISSION_REQUEST_INT 51
+PACKET MISSION_ACK 47
+PACKET MISSION_ITEM_INT 73
+PACKET MISSION_COUNT 44
+METHOD upload.entry token=0x06000670 System.Threading.Tasks.Task MissionPlanner.ArduPilot.mav_mission::upload(MissionPlanner.MAVLinkInterface,System.Byte,System.Byte,MAVLink/MAV_MISSION_TYPE,System.Collections.Generic.List`1<MissionPlanner.Utilities.Locationwp>,System.Action`2<System.Int32,System.String>)
+0000 ldloca.s V_0
+0002 call System.Runtime.CompilerServices.AsyncTaskMethodBuilder System.Runtime.CompilerServices.AsyncTaskMethodBuilder::Create()
+0007 stfld System.Runtime.CompilerServices.AsyncTaskMethodBuilder MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>t__builder
+000c ldloca.s V_0
+000e ldarg.0
+000f stfld MissionPlanner.MAVLinkInterface MissionPlanner.ArduPilot.mav_mission/<upload>d__2::port
+0014 ldloca.s V_0
+0016 ldarg.1
+0017 stfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::sysid
+001c ldloca.s V_0
+001e ldarg.2
+001f stfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::compid
+0024 ldloca.s V_0
+0026 ldarg.3
+0027 stfld MAVLink/MAV_MISSION_TYPE MissionPlanner.ArduPilot.mav_mission/<upload>d__2::type
+002c ldloca.s V_0
+002e ldarg.s commandlist
+0030 stfld System.Collections.Generic.List`1<MissionPlanner.Utilities.Locationwp> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::commandlist
+0035 ldloca.s V_0
+0037 ldarg.s progress
+0039 stfld System.Action`2<System.Int32,System.String> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::progress
+003e ldloca.s V_0
+0040 ldc.i4.m1
+0041 stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>1__state
+0046 ldloca.s V_0
+0048 ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>t__builder
+004d ldloca.s V_0
+004f call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder::Start<MissionPlanner.ArduPilot.mav_mission/<upload>d__2>(!!0&)
+0054 ldloca.s V_0
+0056 ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>t__builder
+005b call System.Threading.Tasks.Task System.Runtime.CompilerServices.AsyncTaskMethodBuilder::get_Task()
+0060 ret
+END upload.entry
+METHOD upload.body token=0x06000916 System.Void MissionPlanner.ArduPilot.mav_mission/<upload>d__2::MoveNext()
+0000 ldarg.0
+0001 ldfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>1__state
+0006 stloc.0
+0007 ldloc.0
+0008 ldc.i4.5
+0009 pop
+000a pop
+000b nop
+000c ldloc.0
+000d switch IL_015c, IL_0264, IL_0303, IL_03a2, IL_041e, IL_0536
+002a ldarg.0
+002b ldfld MissionPlanner.MAVLinkInterface MissionPlanner.ArduPilot.mav_mission/<upload>d__2::port
+0030 callvirt MissionPlanner.Comms.ICommsSerial MissionPlanner.MAVLinkInterface::get_BaseStream()
+0035 callvirt System.Boolean MissionPlanner.Comms.ICommsSerial::get_IsOpen()
+003a brtrue.s IL_0047
+003c ldstr Please connect first!
+0041 newobj System.Void System.Exception::.ctor(System.String)
+0046 throw
+0047 ldarg.0
+0048 ldfld MissionPlanner.MAVLinkInterface MissionPlanner.ArduPilot.mav_mission/<upload>d__2::port
+004d ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+0052 ldarg.0
+0053 ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::sysid
+0058 ldarg.0
+0059 ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::compid
+005e callvirt MissionPlanner.MAVState MissionPlanner.Mavlink.MAVList::get_Item(System.Int32,System.Int32)
+0063 ldfld MissionPlanner.CurrentState MissionPlanner.MAVState::cs
+0068 callvirt System.UInt32 MissionPlanner.CurrentState::get_capabilities()
+006d ldc.i4 16384
+0072 and
+0073 ldc.i4.0
+0074 cgt.un
+0076 stloc.1
+0077 ldarg.0
+0078 ldarg.0
+0079 ldfld MissionPlanner.MAVLinkInterface MissionPlanner.ArduPilot.mav_mission/<upload>d__2::port
+007e ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+0083 ldarg.0
+0084 ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::sysid
+0089 ldarg.0
+008a ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::compid
+008f callvirt MissionPlanner.MAVState MissionPlanner.Mavlink.MAVList::get_Item(System.Int32,System.Int32)
+0094 ldfld MissionPlanner.CurrentState MissionPlanner.MAVState::cs
+0099 callvirt System.UInt32 MissionPlanner.CurrentState::get_capabilities()
+009e ldc.i4.4
+009f and
+00a0 ldc.i4.0
+00a1 cgt.un
+00a3 stfld System.Boolean MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<use_int>5__2
+00a8 ldloc.1
+00a9 brtrue.s IL_00bf
+00ab ldarg.0
+00ac ldfld MAVLink/MAV_MISSION_TYPE MissionPlanner.ArduPilot.mav_mission/<upload>d__2::type
+00b1 ldc.i4.1
+00b2 bne.un.s IL_00bf
+00b4 ldstr Fence mission items not supported, please use legacy geofence
+00b9 newobj System.Void System.Exception::.ctor(System.String)
+00be throw
+00bf ldloc.1
+00c0 brtrue.s IL_00f8
+00c2 ldarg.0
+00c3 ldfld MissionPlanner.MAVLinkInterface MissionPlanner.ArduPilot.mav_mission/<upload>d__2::port
+00c8 ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+00cd ldarg.0
+00ce ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::sysid
+00d3 ldarg.0
+00d4 ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::compid
+00d9 callvirt MissionPlanner.MAVState MissionPlanner.Mavlink.MAVList::get_Item(System.Int32,System.Int32)
+00de ldfld System.Boolean MissionPlanner.MAVState::mavlinkv2
+00e3 brtrue.s IL_00f8
+00e5 ldarg.0
+00e6 ldfld MAVLink/MAV_MISSION_TYPE MissionPlanner.ArduPilot.mav_mission/<upload>d__2::type
+00eb brfalse.s IL_00f8
+00ed ldstr Mission type only supported under mavlink2
+00f2 newobj System.Void System.Exception::.ctor(System.String)
+00f7 throw
+00f8 ldarg.0
+00f9 ldfld MissionPlanner.MAVLinkInterface MissionPlanner.ArduPilot.mav_mission/<upload>d__2::port
+00fe ldarg.0
+00ff ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::sysid
+0104 ldarg.0
+0105 ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::compid
+010a ldarg.0
+010b ldfld System.Collections.Generic.List`1<MissionPlanner.Utilities.Locationwp> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::commandlist
+0110 callvirt System.Int32 System.Collections.Generic.List`1<MissionPlanner.Utilities.Locationwp>::get_Count()
+0115 conv.u2
+0116 ldarg.0
+0117 ldfld MAVLink/MAV_MISSION_TYPE MissionPlanner.ArduPilot.mav_mission/<upload>d__2::type
+011c callvirt System.Threading.Tasks.Task MissionPlanner.MAVLinkInterface::setWPTotalAsync(System.Byte,System.Byte,System.UInt16,MAVLink/MAV_MISSION_TYPE)
+0121 ldc.i4.0
+0122 callvirt System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task::ConfigureAwait(System.Boolean)
+0127 stloc.3
+0128 ldloca.s V_3
+012a call System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter System.Runtime.CompilerServices.ConfiguredTaskAwaitable::GetAwaiter()
+012f stloc.2
+0130 ldloca.s V_2
+0132 call System.Boolean System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter::get_IsCompleted()
+0137 brtrue.s IL_0178
+0139 ldarg.0
+013a ldc.i4.0
+013b dup
+013c stloc.0
+013d stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>1__state
+0142 ldarg.0
+0143 ldloc.2
+0144 stfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__1
+0149 ldarg.0
+014a ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>t__builder
+014f ldloca.s V_2
+0151 ldarg.0
+0152 call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder::AwaitUnsafeOnCompleted<System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter,MissionPlanner.ArduPilot.mav_mission/<upload>d__2>(!!0&,!!1&)
+0157 leave IL_068d
+015c ldarg.0
+015d ldfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__1
+0162 stloc.2
+0163 ldarg.0
+0164 ldflda System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__1
+0169 initobj System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter
+016f ldarg.0
+0170 ldc.i4.m1
+0171 dup
+0172 stloc.0
+0173 stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>1__state
+0178 ldloca.s V_2
+017a call System.Void System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter::GetResult()
+017f ldarg.0
+0180 ldc.i4.0
+0181 stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<a>5__3
+0186 br IL_061a
+018b ldarg.0
+018c ldarg.0
+018d ldfld System.Collections.Generic.List`1<MissionPlanner.Utilities.Locationwp> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::commandlist
+0192 ldarg.0
+0193 ldfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<a>5__3
+0198 callvirt !0 System.Collections.Generic.List`1<MissionPlanner.Utilities.Locationwp>::get_Item(System.Int32)
+019d stfld MissionPlanner.Utilities.Locationwp MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<temp>5__4
+01a2 ldarg.0
+01a3 ldarg.0
+01a4 ldfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<a>5__3
+01a9 stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<uploadwpno>5__5
+01ae ldarg.0
+01af ldfld System.Action`2<System.Int32,System.String> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::progress
+01b4 dup
+01b5 brtrue.s IL_01ba
+01b7 pop
+01b8 br.s IL_01e9
+01ba ldarg.0
+01bb ldfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<a>5__3
+01c0 ldc.i4.s 100
+01c2 mul
+01c3 ldarg.0
+01c4 ldfld System.Collections.Generic.List`1<MissionPlanner.Utilities.Locationwp> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::commandlist
+01c9 callvirt System.Int32 System.Collections.Generic.List`1<MissionPlanner.Utilities.Locationwp>::get_Count()
+01ce div
+01cf ldstr Uploading WP
+01d4 ldarg.0
+01d5 ldflda System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<a>5__3
+01da call System.String System.Int32::ToString()
+01df call System.String System.String::Concat(System.String,System.String)
+01e4 callvirt System.Void System.Action`2<System.Int32,System.String>::Invoke(!0,!1)
+01e9 ldarg.0
+01ea ldfld MissionPlanner.MAVLinkInterface MissionPlanner.ArduPilot.mav_mission/<upload>d__2::port
+01ef ldarg.0
+01f0 ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::sysid
+01f5 ldarg.0
+01f6 ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::compid
+01fb ldarg.0
+01fc ldfld MissionPlanner.Utilities.Locationwp MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<temp>5__4
+0201 ldarg.0
+0202 ldfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<uploadwpno>5__5
+0207 conv.u2
+0208 ldarg.0
+0209 ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<temp>5__4
+020e ldfld System.Byte MissionPlanner.Utilities.Locationwp::frame
+0213 ldc.i4.0
+0214 ldc.i4.1
+0215 ldarg.0
+0216 ldfld System.Boolean MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<use_int>5__2
+021b ldarg.0
+021c ldfld MAVLink/MAV_MISSION_TYPE MissionPlanner.ArduPilot.mav_mission/<upload>d__2::type
+0221 callvirt System.Threading.Tasks.Task`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface::setWPAsync(System.Byte,System.Byte,MissionPlanner.Utilities.Locationwp,System.UInt16,MAVLink/MAV_FRAME,System.Byte,System.Byte,System.Boolean,MAVLink/MAV_MISSION_TYPE)
+0226 ldc.i4.0
+0227 callvirt System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1<!0> System.Threading.Tasks.Task`1<MAVLink/MAV_MISSION_RESULT>::ConfigureAwait(System.Boolean)
+022c stloc.s V_7
+022e ldloca.s V_7
+0230 call System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<!0> System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1<MAVLink/MAV_MISSION_RESULT>::GetAwaiter()
+0235 stloc.s V_6
+0237 ldloca.s V_6
+0239 call System.Boolean System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT>::get_IsCompleted()
+023e brtrue.s IL_0281
+0240 ldarg.0
+0241 ldc.i4.1
+0242 dup
+0243 stloc.0
+0244 stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>1__state
+0249 ldarg.0
+024a ldloc.s V_6
+024c stfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__2
+0251 ldarg.0
+0252 ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>t__builder
+0257 ldloca.s V_6
+0259 ldarg.0
+025a call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder::AwaitUnsafeOnCompleted<System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT>,MissionPlanner.ArduPilot.mav_mission/<upload>d__2>(!!0&,!!1&)
+025f leave IL_068d
+0264 ldarg.0
+0265 ldfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__2
+026a stloc.s V_6
+026c ldarg.0
+026d ldflda System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__2
+0272 initobj System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT>
+0278 ldarg.0
+0279 ldc.i4.m1
+027a dup
+027b stloc.0
+027c stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>1__state
+0281 ldloca.s V_6
+0283 call !0 System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT>::GetResult()
+0288 stloc.s V_5
+028a ldloc.s V_5
+028c stloc.s V_4
+028e ldloc.s V_4
+0290 ldc.i4.1
+0291 bne.un IL_03cc
+0296 ldarg.0
+0297 ldfld MissionPlanner.MAVLinkInterface MissionPlanner.ArduPilot.mav_mission/<upload>d__2::port
+029c ldarg.0
+029d ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::sysid
+02a2 ldarg.0
+02a3 ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::compid
+02a8 ldarg.0
+02a9 ldfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<uploadwpno>5__5
+02ae conv.u2
+02af ldarg.0
+02b0 ldfld System.Collections.Generic.List`1<MissionPlanner.Utilities.Locationwp> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::commandlist
+02b5 callvirt System.Int32 System.Collections.Generic.List`1<MissionPlanner.Utilities.Locationwp>::get_Count()
+02ba conv.u2
+02bb ldarg.0
+02bc ldfld MAVLink/MAV_MISSION_TYPE MissionPlanner.ArduPilot.mav_mission/<upload>d__2::type
+02c1 callvirt System.Threading.Tasks.Task MissionPlanner.MAVLinkInterface::setWPPartialUpdateAsync(System.Byte,System.Byte,System.UInt16,System.UInt16,MAVLink/MAV_MISSION_TYPE)
+02c6 ldc.i4.0
+02c7 callvirt System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task::ConfigureAwait(System.Boolean)
+02cc stloc.3
+02cd ldloca.s V_3
+02cf call System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter System.Runtime.CompilerServices.ConfiguredTaskAwaitable::GetAwaiter()
+02d4 stloc.s V_8
+02d6 ldloca.s V_8
+02d8 call System.Boolean System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter::get_IsCompleted()
+02dd brtrue.s IL_0320
+02df ldarg.0
+02e0 ldc.i4.2
+02e1 dup
+02e2 stloc.0
+02e3 stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>1__state
+02e8 ldarg.0
+02e9 ldloc.s V_8
+02eb stfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__1
+02f0 ldarg.0
+02f1 ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>t__builder
+02f6 ldloca.s V_8
+02f8 ldarg.0
+02f9 call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder::AwaitUnsafeOnCompleted<System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter,MissionPlanner.ArduPilot.mav_mission/<upload>d__2>(!!0&,!!1&)
+02fe leave IL_068d
+0303 ldarg.0
+0304 ldfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__1
+0309 stloc.s V_8
+030b ldarg.0
+030c ldflda System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__1
+0311 initobj System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter
+0317 ldarg.0
+0318 ldc.i4.m1
+0319 dup
+031a stloc.0
+031b stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>1__state
+0320 ldloca.s V_8
+0322 call System.Void System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter::GetResult()
+0327 ldarg.0
+0328 ldfld MissionPlanner.MAVLinkInterface MissionPlanner.ArduPilot.mav_mission/<upload>d__2::port
+032d ldarg.0
+032e ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::sysid
+0333 ldarg.0
+0334 ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::compid
+0339 ldarg.0
+033a ldfld MissionPlanner.Utilities.Locationwp MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<temp>5__4
+033f ldarg.0
+0340 ldfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<uploadwpno>5__5
+0345 conv.u2
+0346 ldarg.0
+0347 ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<temp>5__4
+034c ldfld System.Byte MissionPlanner.Utilities.Locationwp::frame
+0351 ldc.i4.0
+0352 ldc.i4.1
+0353 ldarg.0
+0354 ldfld System.Boolean MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<use_int>5__2
+0359 ldarg.0
+035a ldfld MAVLink/MAV_MISSION_TYPE MissionPlanner.ArduPilot.mav_mission/<upload>d__2::type
+035f callvirt System.Threading.Tasks.Task`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface::setWPAsync(System.Byte,System.Byte,MissionPlanner.Utilities.Locationwp,System.UInt16,MAVLink/MAV_FRAME,System.Byte,System.Byte,System.Boolean,MAVLink/MAV_MISSION_TYPE)
+0364 ldc.i4.0
+0365 callvirt System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1<!0> System.Threading.Tasks.Task`1<MAVLink/MAV_MISSION_RESULT>::ConfigureAwait(System.Boolean)
+036a stloc.s V_7
+036c ldloca.s V_7
+036e call System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<!0> System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1<MAVLink/MAV_MISSION_RESULT>::GetAwaiter()
+0373 stloc.s V_10
+0375 ldloca.s V_10
+0377 call System.Boolean System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT>::get_IsCompleted()
+037c brtrue.s IL_03bf
+037e ldarg.0
+037f ldc.i4.3
+0380 dup
+0381 stloc.0
+0382 stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>1__state
+0387 ldarg.0
+0388 ldloc.s V_10
+038a stfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__2
+038f ldarg.0
+0390 ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>t__builder
+0395 ldloca.s V_10
+0397 ldarg.0
+0398 call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder::AwaitUnsafeOnCompleted<System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT>,MissionPlanner.ArduPilot.mav_mission/<upload>d__2>(!!0&,!!1&)
+039d leave IL_068d
+03a2 ldarg.0
+03a3 ldfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__2
+03a8 stloc.s V_10
+03aa ldarg.0
+03ab ldflda System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__2
+03b0 initobj System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT>
+03b6 ldarg.0
+03b7 ldc.i4.m1
+03b8 dup
+03b9 stloc.0
+03ba stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>1__state
+03bf ldloca.s V_10
+03c1 call !0 System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT>::GetResult()
+03c6 stloc.s V_9
+03c8 ldloc.s V_9
+03ca stloc.s V_4
+03cc ldloc.s V_4
+03ce ldc.i4.4
+03cf bne.un.s IL_03dc
+03d1 ldstr Upload failed, please reduce the number of wp's
+03d6 newobj System.Void System.Exception::.ctor(System.String)
+03db throw
+03dc ldloc.s V_4
+03de ldc.i4.5
+03df bne.un.s IL_040e
+03e1 ldstr Upload failed, mission was rejected by the Mav,
+ item had a bad option wp#
+03e6 ldarg.0
+03e7 ldflda System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<a>5__3
+03ec call System.String System.Int32::ToString()
+03f1 ldstr
+03f6 ldloca.s V_4
+03f8 constrained. MAVLink/MAV_MISSION_RESULT
+03fe callvirt System.String System.Object::ToString()
+0403 call System.String System.String::Concat(System.String,System.String,System.String,System.String)
+0408 newobj System.Void System.Exception::.ctor(System.String)
+040d throw
+040e ldloc.s V_4
+0410 ldc.i4.s 13
+0412 bne.un IL_055f
+0417 ldarg.0
+0418 ldc.i4.0
+0419 stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>7__wrap5
+041e nop
+041f ldloc.0
+0420 ldc.i4.4
+0421 beq.s IL_0478
+0423 ldarg.0
+0424 ldfld MissionPlanner.MAVLinkInterface MissionPlanner.ArduPilot.mav_mission/<upload>d__2::port
+0429 ldarg.0
+042a ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::sysid
+042f ldarg.0
+0430 ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::compid
+0435 callvirt System.Threading.Tasks.Task`1<System.Int32> MissionPlanner.MAVLinkInterface::getRequestedWPNoAsync(System.Byte,System.Byte)
+043a ldc.i4.0
+043b callvirt System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1<!0> System.Threading.Tasks.Task`1<System.Int32>::ConfigureAwait(System.Boolean)
+0440 stloc.s V_14
+0442 ldloca.s V_14
+0444 call System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<!0> System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1<System.Int32>::GetAwaiter()
+0449 stloc.s V_13
+044b ldloca.s V_13
+044d call System.Boolean System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<System.Int32>::get_IsCompleted()
+0452 brtrue.s IL_0495
+0454 ldarg.0
+0455 ldc.i4.4
+0456 dup
+0457 stloc.0
+0458 stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>1__state
+045d ldarg.0
+045e ldloc.s V_13
+0460 stfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<System.Int32> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__3
+0465 ldarg.0
+0466 ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>t__builder
+046b ldloca.s V_13
+046d ldarg.0
+046e call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder::AwaitUnsafeOnCompleted<System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<System.Int32>,MissionPlanner.ArduPilot.mav_mission/<upload>d__2>(!!0&,!!1&)
+0473 leave IL_068d
+0478 ldarg.0
+0479 ldfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<System.Int32> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__3
+047e stloc.s V_13
+0480 ldarg.0
+0481 ldflda System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<System.Int32> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__3
+0486 initobj System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<System.Int32>
+048c ldarg.0
+048d ldc.i4.m1
+048e dup
+048f stloc.0
+0490 stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>1__state
+0495 ldloca.s V_13
+0497 call !0 System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<System.Int32>::GetResult()
+049c stloc.s V_12
+049e ldarg.0
+049f ldloc.s V_12
+04a1 ldc.i4.1
+04a2 sub
+04a3 stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<a>5__3
+04a8 leave.s IL_04b9
+04aa stloc.s V_15
+04ac ldloc.s V_15
+04ae stloc.s V_11
+04b0 ldarg.0
+04b1 ldc.i4.1
+04b2 stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>7__wrap5
+04b7 leave.s IL_04b9
+04b9 ldarg.0
+04ba ldfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>7__wrap5
+04bf stloc.s V_16
+04c1 ldloc.s V_16
+04c3 ldc.i4.1
+04c4 bne.un IL_0608
+04c9 ldarg.0
+04ca ldfld MissionPlanner.MAVLinkInterface MissionPlanner.ArduPilot.mav_mission/<upload>d__2::port
+04cf ldarg.0
+04d0 ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::sysid
+04d5 ldarg.0
+04d6 ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::compid
+04db ldarg.0
+04dc ldfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<uploadwpno>5__5
+04e1 conv.u2
+04e2 ldarg.0
+04e3 ldfld System.Collections.Generic.List`1<MissionPlanner.Utilities.Locationwp> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::commandlist
+04e8 callvirt System.Int32 System.Collections.Generic.List`1<MissionPlanner.Utilities.Locationwp>::get_Count()
+04ed conv.u2
+04ee ldarg.0
+04ef ldfld MAVLink/MAV_MISSION_TYPE MissionPlanner.ArduPilot.mav_mission/<upload>d__2::type
+04f4 callvirt System.Threading.Tasks.Task MissionPlanner.MAVLinkInterface::setWPPartialUpdateAsync(System.Byte,System.Byte,System.UInt16,System.UInt16,MAVLink/MAV_MISSION_TYPE)
+04f9 ldc.i4.0
+04fa callvirt System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task::ConfigureAwait(System.Boolean)
+04ff stloc.3
+0500 ldloca.s V_3
+0502 call System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter System.Runtime.CompilerServices.ConfiguredTaskAwaitable::GetAwaiter()
+0507 stloc.s V_17
+0509 ldloca.s V_17
+050b call System.Boolean System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter::get_IsCompleted()
+0510 brtrue.s IL_0553
+0512 ldarg.0
+0513 ldc.i4.5
+0514 dup
+0515 stloc.0
+0516 stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>1__state
+051b ldarg.0
+051c ldloc.s V_17
+051e stfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__1
+0523 ldarg.0
+0524 ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>t__builder
+0529 ldloca.s V_17
+052b ldarg.0
+052c call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder::AwaitUnsafeOnCompleted<System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter,MissionPlanner.ArduPilot.mav_mission/<upload>d__2>(!!0&,!!1&)
+0531 leave IL_068d
+0536 ldarg.0
+0537 ldfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__1
+053c stloc.s V_17
+053e ldarg.0
+053f ldflda System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>u__1
+0544 initobj System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter
+054a ldarg.0
+054b ldc.i4.m1
+054c dup
+054d stloc.0
+054e stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>1__state
+0553 ldloca.s V_17
+0555 call System.Void System.Runtime.CompilerServices.ConfiguredTaskAwaitable/ConfiguredTaskAwaiter::GetResult()
+055a br IL_0608
+055f ldloc.s V_4
+0561 brfalse IL_05fc
+0566 ldc.i4.6
+0567 newarr System.String
+056c dup
+056d ldc.i4.0
+056e ldstr Upload
+0573 stelem.ref
+0574 dup
+0575 ldc.i4.1
+0576 ldarg.0
+0577 ldflda MAVLink/MAV_MISSION_TYPE MissionPlanner.ArduPilot.mav_mission/<upload>d__2::type
+057c constrained. MAVLink/MAV_MISSION_TYPE
+0582 callvirt System.String System.Object::ToString()
+0587 stelem.ref
+0588 dup
+0589 ldc.i4.2
+058a ldstr  failed
+058f stelem.ref
+0590 dup
+0591 ldc.i4.3
+0592 ldtoken MAVLink/MAV_CMD
+0597 call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+059c ldarg.0
+059d ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<temp>5__4
+05a2 ldflda System.UInt16 MissionPlanner.Utilities.Locationwp::id
+05a7 call System.String System.UInt16::ToString()
+05ac call System.Object System.Enum::Parse(System.Type,System.String)
+05b1 dup
+05b2 brtrue.s IL_05b8
+05b4 pop
+05b5 ldnull
+05b6 br.s IL_05bd
+05b8 callvirt System.String System.Object::ToString()
+05bd stelem.ref
+05be dup
+05bf ldc.i4.4
+05c0 ldstr
+05c5 stelem.ref
+05c6 dup
+05c7 ldc.i4.5
+05c8 ldtoken MAVLink/MAV_MISSION_RESULT
+05cd call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+05d2 ldloca.s V_4
+05d4 constrained. MAVLink/MAV_MISSION_RESULT
+05da callvirt System.String System.Object::ToString()
+05df call System.Object System.Enum::Parse(System.Type,System.String)
+05e4 dup
+05e5 brtrue.s IL_05eb
+05e7 pop
+05e8 ldnull
+05e9 br.s IL_05f0
+05eb callvirt System.String System.Object::ToString()
+05f0 stelem.ref
+05f1 call System.String System.String::Concat(System.String[])
+05f6 newobj System.Void System.Exception::.ctor(System.String)
+05fb throw
+05fc ldarg.0
+05fd ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<temp>5__4
+0602 initobj MissionPlanner.Utilities.Locationwp
+0608 ldarg.0
+0609 ldfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<a>5__3
+060e stloc.s V_16
+0610 ldarg.0
+0611 ldloc.s V_16
+0613 ldc.i4.1
+0614 add
+0615 stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<a>5__3
+061a ldarg.0
+061b ldfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<a>5__3
+0620 ldarg.0
+0621 ldfld System.Collections.Generic.List`1<MissionPlanner.Utilities.Locationwp> MissionPlanner.ArduPilot.mav_mission/<upload>d__2::commandlist
+0626 callvirt System.Int32 System.Collections.Generic.List`1<MissionPlanner.Utilities.Locationwp>::get_Count()
+062b blt IL_018b
+0630 ldarg.0
+0631 ldfld MissionPlanner.MAVLinkInterface MissionPlanner.ArduPilot.mav_mission/<upload>d__2::port
+0636 ldarg.0
+0637 ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::sysid
+063c ldarg.0
+063d ldfld System.Byte MissionPlanner.ArduPilot.mav_mission/<upload>d__2::compid
+0642 ldarg.0
+0643 ldfld MAVLink/MAV_MISSION_TYPE MissionPlanner.ArduPilot.mav_mission/<upload>d__2::type
+0648 callvirt System.Void MissionPlanner.MAVLinkInterface::setWPACK(System.Byte,System.Byte,MAVLink/MAV_MISSION_TYPE)
+064d leave.s IL_065f
+064f stloc.s V_18
+0651 ldsfld log4net.ILog MissionPlanner.ArduPilot.mav_mission::log
+0656 ldloc.s V_18
+0658 callvirt System.Void log4net.ILog::Error(System.Object)
+065d rethrow
+065f leave.s IL_067a
+0661 stloc.s V_19
+0663 ldarg.0
+0664 ldc.i4.s -2
+0666 stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>1__state
+066b ldarg.0
+066c ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>t__builder
+0671 ldloc.s V_19
+0673 call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder::SetException(System.Exception)
+0678 leave.s IL_068d
+067a ldarg.0
+067b ldc.i4.s -2
+067d stfld System.Int32 MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>1__state
+0682 ldarg.0
+0683 ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder MissionPlanner.ArduPilot.mav_mission/<upload>d__2::<>t__builder
+0688 call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder::SetResult()
+068d ret
+END upload.body
+METHOD count.entry token=0x0600047d System.Threading.Tasks.Task MissionPlanner.MAVLinkInterface::setWPTotalAsync(System.Byte,System.Byte,System.UInt16,MAVLink/MAV_MISSION_TYPE)
+0000 ldloca.s V_0
+0002 call System.Runtime.CompilerServices.AsyncTaskMethodBuilder System.Runtime.CompilerServices.AsyncTaskMethodBuilder::Create()
+0007 stfld System.Runtime.CompilerServices.AsyncTaskMethodBuilder MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<>t__builder
+000c ldloca.s V_0
+000e ldarg.0
+000f stfld MissionPlanner.MAVLinkInterface MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<>4__this
+0014 ldloca.s V_0
+0016 ldarg.1
+0017 stfld System.Byte MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::sysid
+001c ldloca.s V_0
+001e ldarg.2
+001f stfld System.Byte MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::compid
+0024 ldloca.s V_0
+0026 ldarg.3
+0027 stfld System.UInt16 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::wp_total
+002c ldloca.s V_0
+002e ldarg.s type
+0030 stfld MAVLink/MAV_MISSION_TYPE MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::type
+0035 ldloca.s V_0
+0037 ldc.i4.m1
+0038 stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<>1__state
+003d ldloca.s V_0
+003f ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<>t__builder
+0044 ldloca.s V_0
+0046 call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder::Start<MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235>(!!0&)
+004b ldloca.s V_0
+004d ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<>t__builder
+0052 call System.Threading.Tasks.Task System.Runtime.CompilerServices.AsyncTaskMethodBuilder::get_Task()
+0057 ret
+END count.entry
+METHOD count.body token=0x0600081a System.Void MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::MoveNext()
+0000 ldarg.0
+0001 ldfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<>1__state
+0006 stloc.0
+0007 ldarg.0
+0008 ldfld MissionPlanner.MAVLinkInterface MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<>4__this
+000d stloc.1
+000e ldloc.0
+000f brfalse IL_0178
+0014 ldloc.1
+0015 ldc.i4.1
+0016 call System.Void MissionPlanner.MAVLinkInterface::set_giveComport(System.Boolean)
+001b ldarg.0
+001c ldloca.s V_2
+001e initobj MAVLink/mavlink_mission_count_t
+0024 ldloca.s V_2
+0026 ldarg.0
+0027 ldfld System.Byte MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::sysid
+002c stfld System.Byte MAVLink/mavlink_mission_count_t::target_system
+0031 ldloca.s V_2
+0033 ldarg.0
+0034 ldfld System.Byte MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::compid
+0039 stfld System.Byte MAVLink/mavlink_mission_count_t::target_component
+003e ldloca.s V_2
+0040 ldarg.0
+0041 ldfld System.UInt16 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::wp_total
+0046 stfld System.UInt16 MAVLink/mavlink_mission_count_t::count
+004b ldloca.s V_2
+004d ldarg.0
+004e ldfld MAVLink/MAV_MISSION_TYPE MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::type
+0053 stfld System.Byte MAVLink/mavlink_mission_count_t::mission_type
+0058 ldloc.2
+0059 stfld MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+005e ldsfld log4net.ILog MissionPlanner.MAVLinkInterface::log
+0063 ldstr setWPTotal req MISSION_COUNT
+0068 ldarg.0
+0069 ldfld MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+006e box MAVLink/mavlink_mission_count_t
+0073 ldc.i4.0
+0074 call System.String MissionPlanner.Utilities.Extensions::ToJSON(System.Object,Newtonsoft.Json.Formatting)
+0079 call System.String System.String::Concat(System.String,System.String)
+007e callvirt System.Void log4net.ILog::Info(System.Object)
+0083 ldloc.1
+0084 ldc.i4.s 44
+0086 ldarg.0
+0087 ldfld MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+008c box MAVLink/mavlink_mission_count_t
+0091 call System.Void MissionPlanner.MAVLinkInterface::generatePacket(System.Int32,System.Object)
+0096 ldarg.0
+0097 call System.DateTime System.DateTime::get_Now()
+009c stfld System.DateTime MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<start>5__3
+00a1 ldarg.0
+00a2 ldc.i4.3
+00a3 stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<retrys>5__4
+00a8 ldarg.0
+00a9 ldflda System.DateTime MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<start>5__3
+00ae ldc.r8 700
+00b7 call System.DateTime System.DateTime::AddMilliseconds(System.Double)
+00bc call System.DateTime System.DateTime::get_Now()
+00c1 call System.Boolean System.DateTime::op_GreaterThan(System.DateTime,System.DateTime)
+00c6 brtrue.s IL_0134
+00c8 ldarg.0
+00c9 ldfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<retrys>5__4
+00ce ldc.i4.0
+00cf ble.s IL_0122
+00d1 ldsfld log4net.ILog MissionPlanner.MAVLinkInterface::log
+00d6 ldstr setWPTotal Retry
+00db ldarg.0
+00dc ldflda System.Int32 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<retrys>5__4
+00e1 call System.String System.Int32::ToString()
+00e6 call System.String System.String::Concat(System.String,System.String)
+00eb callvirt System.Void log4net.ILog::Info(System.Object)
+00f0 ldloc.1
+00f1 ldc.i4.s 44
+00f3 ldarg.0
+00f4 ldfld MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+00f9 box MAVLink/mavlink_mission_count_t
+00fe call System.Void MissionPlanner.MAVLinkInterface::generatePacket(System.Int32,System.Object)
+0103 ldarg.0
+0104 call System.DateTime System.DateTime::get_Now()
+0109 stfld System.DateTime MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<start>5__3
+010e ldarg.0
+010f ldfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<retrys>5__4
+0114 stloc.s V_4
+0116 ldarg.0
+0117 ldloc.s V_4
+0119 ldc.i4.1
+011a sub
+011b stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<retrys>5__4
+0120 br.s IL_00a8
+0122 ldloc.1
+0123 ldc.i4.0
+0124 call System.Void MissionPlanner.MAVLinkInterface::set_giveComport(System.Boolean)
+0129 ldstr Timeout on read - setWPTotal
+012e newobj System.Void System.TimeoutException::.ctor(System.String)
+0133 throw
+0134 ldloc.1
+0135 call System.Threading.Tasks.Task`1<MAVLink/MAVLinkMessage> MissionPlanner.MAVLinkInterface::readPacketAsync()
+013a ldc.i4.0
+013b callvirt System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1<!0> System.Threading.Tasks.Task`1<MAVLink/MAVLinkMessage>::ConfigureAwait(System.Boolean)
+0140 stloc.s V_7
+0142 ldloca.s V_7
+0144 call System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<!0> System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1<MAVLink/MAVLinkMessage>::GetAwaiter()
+0149 stloc.s V_6
+014b ldloca.s V_6
+014d call System.Boolean System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAVLinkMessage>::get_IsCompleted()
+0152 brtrue.s IL_0195
+0154 ldarg.0
+0155 ldc.i4.0
+0156 dup
+0157 stloc.0
+0158 stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<>1__state
+015d ldarg.0
+015e ldloc.s V_6
+0160 stfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAVLinkMessage> MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<>u__1
+0165 ldarg.0
+0166 ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<>t__builder
+016b ldloca.s V_6
+016d ldarg.0
+016e call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder::AwaitUnsafeOnCompleted<System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAVLinkMessage>,MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235>(!!0&,!!1&)
+0173 leave IL_0655
+0178 ldarg.0
+0179 ldfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAVLinkMessage> MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<>u__1
+017e stloc.s V_6
+0180 ldarg.0
+0181 ldflda System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAVLinkMessage> MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<>u__1
+0186 initobj System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAVLinkMessage>
+018c ldarg.0
+018d ldc.i4.m1
+018e dup
+018f stloc.0
+0190 stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<>1__state
+0195 ldloca.s V_6
+0197 call !0 System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAVLinkMessage>::GetResult()
+019c stloc.s V_5
+019e ldloc.s V_5
+01a0 stloc.3
+01a1 ldloc.3
+01a2 callvirt System.Int32 MAVLink/MAVLinkMessage::get_Length()
+01a7 ldc.i4.s 9
+01a9 ble IL_00a8
+01ae ldloc.3
+01af callvirt System.UInt32 MAVLink/MAVLinkMessage::get_msgid()
+01b4 ldc.i4.s 40
+01b6 bne.un IL_038e
+01bb ldloc.3
+01bc callvirt System.Byte MAVLink/MAVLinkMessage::get_sysid()
+01c1 ldarg.0
+01c2 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+01c7 ldfld System.Byte MAVLink/mavlink_mission_count_t::target_system
+01cc bne.un IL_038e
+01d1 ldloc.3
+01d2 callvirt System.Byte MAVLink/MAVLinkMessage::get_compid()
+01d7 ldarg.0
+01d8 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+01dd ldfld System.Byte MAVLink/mavlink_mission_count_t::target_component
+01e2 bne.un IL_038e
+01e7 ldloc.3
+01e8 callvirt !!0 MAVLink/MAVLinkMessage::ToStructure<MAVLink/mavlink_mission_request_t>()
+01ed stloc.s V_8
+01ef ldloc.s V_8
+01f1 ldfld System.Byte MAVLink/mavlink_mission_request_t::target_system
+01f6 call System.Byte MissionPlanner.MAVLinkInterface::get_gcssysid()
+01fb bne.un IL_00a8
+0200 ldloc.s V_8
+0202 ldfld System.Byte MAVLink/mavlink_mission_request_t::target_component
+0207 ldc.i4 190
+020c bne.un IL_00a8
+0211 ldloc.s V_8
+0213 ldfld System.UInt16 MAVLink/mavlink_mission_request_t::seq
+0218 brfalse.s IL_0227
+021a ldloc.s V_8
+021c ldfld System.UInt16 MAVLink/mavlink_mission_request_t::seq
+0221 ldc.i4.1
+0222 bne.un IL_00a8
+0227 ldarg.0
+0228 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+022d ldfld System.Byte MAVLink/mavlink_mission_count_t::mission_type
+0232 brtrue IL_0310
+0237 ldloc.1
+0238 call MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+023d callvirt MAVLink/MAVLinkParamList MissionPlanner.MAVState::get_param()
+0242 ldstr WP_TOTAL
+0247 callvirt MAVLink/MAVLinkParam MAVLink/MAVLinkParamList::get_Item(System.String)
+024c brfalse.s IL_0271
+024e ldloc.1
+024f call MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+0254 callvirt MAVLink/MAVLinkParamList MissionPlanner.MAVState::get_param()
+0259 ldstr WP_TOTAL
+025e callvirt MAVLink/MAVLinkParam MAVLink/MAVLinkParamList::get_Item(System.String)
+0263 ldarg.0
+0264 ldfld System.UInt16 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::wp_total
+0269 ldc.i4.1
+026a sub
+026b conv.r8
+026c callvirt System.Void MAVLink/MAVLinkParam::set_Value(System.Double)
+0271 ldloc.1
+0272 call MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+0277 callvirt MAVLink/MAVLinkParamList MissionPlanner.MAVState::get_param()
+027c ldstr CMD_TOTAL
+0281 callvirt MAVLink/MAVLinkParam MAVLink/MAVLinkParamList::get_Item(System.String)
+0286 brfalse.s IL_02ab
+0288 ldloc.1
+0289 call MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+028e callvirt MAVLink/MAVLinkParamList MissionPlanner.MAVState::get_param()
+0293 ldstr CMD_TOTAL
+0298 callvirt MAVLink/MAVLinkParam MAVLink/MAVLinkParamList::get_Item(System.String)
+029d ldarg.0
+029e ldfld System.UInt16 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::wp_total
+02a3 ldc.i4.1
+02a4 sub
+02a5 conv.r8
+02a6 callvirt System.Void MAVLink/MAVLinkParam::set_Value(System.Double)
+02ab ldloc.1
+02ac call MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+02b1 callvirt MAVLink/MAVLinkParamList MissionPlanner.MAVState::get_param()
+02b6 ldstr MIS_TOTAL
+02bb callvirt MAVLink/MAVLinkParam MAVLink/MAVLinkParamList::get_Item(System.String)
+02c0 brfalse.s IL_02e5
+02c2 ldloc.1
+02c3 call MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+02c8 callvirt MAVLink/MAVLinkParamList MissionPlanner.MAVState::get_param()
+02cd ldstr MIS_TOTAL
+02d2 callvirt MAVLink/MAVLinkParam MAVLink/MAVLinkParamList::get_Item(System.String)
+02d7 ldarg.0
+02d8 ldfld System.UInt16 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::wp_total
+02dd ldc.i4.1
+02de sub
+02df conv.r8
+02e0 callvirt System.Void MAVLink/MAVLinkParam::set_Value(System.Double)
+02e5 ldloc.1
+02e6 ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+02eb ldarg.0
+02ec ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+02f1 ldfld System.Byte MAVLink/mavlink_mission_count_t::target_system
+02f6 ldarg.0
+02f7 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+02fc ldfld System.Byte MAVLink/mavlink_mission_count_t::target_component
+0301 callvirt MissionPlanner.MAVState MissionPlanner.Mavlink.MAVList::get_Item(System.Int32,System.Int32)
+0306 ldfld System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t> MissionPlanner.MAVState::wps
+030b callvirt System.Void System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t>::Clear()
+0310 ldarg.0
+0311 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+0316 ldfld System.Byte MAVLink/mavlink_mission_count_t::mission_type
+031b ldc.i4.1
+031c bne.un.s IL_0349
+031e ldloc.1
+031f ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+0324 ldarg.0
+0325 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+032a ldfld System.Byte MAVLink/mavlink_mission_count_t::target_system
+032f ldarg.0
+0330 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+0335 ldfld System.Byte MAVLink/mavlink_mission_count_t::target_component
+033a callvirt MissionPlanner.MAVState MissionPlanner.Mavlink.MAVList::get_Item(System.Int32,System.Int32)
+033f ldfld System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t> MissionPlanner.MAVState::fencepoints
+0344 callvirt System.Void System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t>::Clear()
+0349 ldarg.0
+034a ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+034f ldfld System.Byte MAVLink/mavlink_mission_count_t::mission_type
+0354 ldc.i4.2
+0355 bne.un.s IL_0382
+0357 ldloc.1
+0358 ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+035d ldarg.0
+035e ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+0363 ldfld System.Byte MAVLink/mavlink_mission_count_t::target_system
+0368 ldarg.0
+0369 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+036e ldfld System.Byte MAVLink/mavlink_mission_count_t::target_component
+0373 callvirt MissionPlanner.MAVState MissionPlanner.Mavlink.MAVList::get_Item(System.Int32,System.Int32)
+0378 ldfld System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t> MissionPlanner.MAVState::rallypoints
+037d callvirt System.Void System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t>::Clear()
+0382 ldloc.1
+0383 ldc.i4.0
+0384 call System.Void MissionPlanner.MAVLinkInterface::set_giveComport(System.Boolean)
+0389 leave IL_0642
+038e ldloc.3
+038f callvirt System.UInt32 MAVLink/MAVLinkMessage::get_msgid()
+0394 ldc.i4.s 51
+0396 bne.un IL_056e
+039b ldloc.3
+039c callvirt System.Byte MAVLink/MAVLinkMessage::get_sysid()
+03a1 ldarg.0
+03a2 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+03a7 ldfld System.Byte MAVLink/mavlink_mission_count_t::target_system
+03ac bne.un IL_056e
+03b1 ldloc.3
+03b2 callvirt System.Byte MAVLink/MAVLinkMessage::get_compid()
+03b7 ldarg.0
+03b8 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+03bd ldfld System.Byte MAVLink/mavlink_mission_count_t::target_component
+03c2 bne.un IL_056e
+03c7 ldloc.3
+03c8 callvirt !!0 MAVLink/MAVLinkMessage::ToStructure<MAVLink/mavlink_mission_request_int_t>()
+03cd stloc.s V_9
+03cf ldloc.s V_9
+03d1 ldfld System.Byte MAVLink/mavlink_mission_request_int_t::target_system
+03d6 call System.Byte MissionPlanner.MAVLinkInterface::get_gcssysid()
+03db bne.un IL_00a8
+03e0 ldloc.s V_9
+03e2 ldfld System.Byte MAVLink/mavlink_mission_request_int_t::target_component
+03e7 ldc.i4 190
+03ec bne.un IL_00a8
+03f1 ldloc.s V_9
+03f3 ldfld System.UInt16 MAVLink/mavlink_mission_request_int_t::seq
+03f8 brfalse.s IL_0407
+03fa ldloc.s V_9
+03fc ldfld System.UInt16 MAVLink/mavlink_mission_request_int_t::seq
+0401 ldc.i4.1
+0402 bne.un IL_00a8
+0407 ldarg.0
+0408 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+040d ldfld System.Byte MAVLink/mavlink_mission_count_t::mission_type
+0412 brtrue IL_04f0
+0417 ldloc.1
+0418 call MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+041d callvirt MAVLink/MAVLinkParamList MissionPlanner.MAVState::get_param()
+0422 ldstr WP_TOTAL
+0427 callvirt MAVLink/MAVLinkParam MAVLink/MAVLinkParamList::get_Item(System.String)
+042c brfalse.s IL_0451
+042e ldloc.1
+042f call MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+0434 callvirt MAVLink/MAVLinkParamList MissionPlanner.MAVState::get_param()
+0439 ldstr WP_TOTAL
+043e callvirt MAVLink/MAVLinkParam MAVLink/MAVLinkParamList::get_Item(System.String)
+0443 ldarg.0
+0444 ldfld System.UInt16 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::wp_total
+0449 ldc.i4.1
+044a sub
+044b conv.r8
+044c callvirt System.Void MAVLink/MAVLinkParam::set_Value(System.Double)
+0451 ldloc.1
+0452 call MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+0457 callvirt MAVLink/MAVLinkParamList MissionPlanner.MAVState::get_param()
+045c ldstr CMD_TOTAL
+0461 callvirt MAVLink/MAVLinkParam MAVLink/MAVLinkParamList::get_Item(System.String)
+0466 brfalse.s IL_048b
+0468 ldloc.1
+0469 call MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+046e callvirt MAVLink/MAVLinkParamList MissionPlanner.MAVState::get_param()
+0473 ldstr CMD_TOTAL
+0478 callvirt MAVLink/MAVLinkParam MAVLink/MAVLinkParamList::get_Item(System.String)
+047d ldarg.0
+047e ldfld System.UInt16 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::wp_total
+0483 ldc.i4.1
+0484 sub
+0485 conv.r8
+0486 callvirt System.Void MAVLink/MAVLinkParam::set_Value(System.Double)
+048b ldloc.1
+048c call MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+0491 callvirt MAVLink/MAVLinkParamList MissionPlanner.MAVState::get_param()
+0496 ldstr MIS_TOTAL
+049b callvirt MAVLink/MAVLinkParam MAVLink/MAVLinkParamList::get_Item(System.String)
+04a0 brfalse.s IL_04c5
+04a2 ldloc.1
+04a3 call MissionPlanner.MAVState MissionPlanner.MAVLinkInterface::get_MAV()
+04a8 callvirt MAVLink/MAVLinkParamList MissionPlanner.MAVState::get_param()
+04ad ldstr MIS_TOTAL
+04b2 callvirt MAVLink/MAVLinkParam MAVLink/MAVLinkParamList::get_Item(System.String)
+04b7 ldarg.0
+04b8 ldfld System.UInt16 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::wp_total
+04bd ldc.i4.1
+04be sub
+04bf conv.r8
+04c0 callvirt System.Void MAVLink/MAVLinkParam::set_Value(System.Double)
+04c5 ldloc.1
+04c6 ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+04cb ldarg.0
+04cc ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+04d1 ldfld System.Byte MAVLink/mavlink_mission_count_t::target_system
+04d6 ldarg.0
+04d7 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+04dc ldfld System.Byte MAVLink/mavlink_mission_count_t::target_component
+04e1 callvirt MissionPlanner.MAVState MissionPlanner.Mavlink.MAVList::get_Item(System.Int32,System.Int32)
+04e6 ldfld System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t> MissionPlanner.MAVState::wps
+04eb callvirt System.Void System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t>::Clear()
+04f0 ldarg.0
+04f1 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+04f6 ldfld System.Byte MAVLink/mavlink_mission_count_t::mission_type
+04fb ldc.i4.1
+04fc bne.un.s IL_0529
+04fe ldloc.1
+04ff ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+0504 ldarg.0
+0505 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+050a ldfld System.Byte MAVLink/mavlink_mission_count_t::target_system
+050f ldarg.0
+0510 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+0515 ldfld System.Byte MAVLink/mavlink_mission_count_t::target_component
+051a callvirt MissionPlanner.MAVState MissionPlanner.Mavlink.MAVList::get_Item(System.Int32,System.Int32)
+051f ldfld System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t> MissionPlanner.MAVState::fencepoints
+0524 callvirt System.Void System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t>::Clear()
+0529 ldarg.0
+052a ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+052f ldfld System.Byte MAVLink/mavlink_mission_count_t::mission_type
+0534 ldc.i4.2
+0535 bne.un.s IL_0562
+0537 ldloc.1
+0538 ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+053d ldarg.0
+053e ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+0543 ldfld System.Byte MAVLink/mavlink_mission_count_t::target_system
+0548 ldarg.0
+0549 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+054e ldfld System.Byte MAVLink/mavlink_mission_count_t::target_component
+0553 callvirt MissionPlanner.MAVState MissionPlanner.Mavlink.MAVList::get_Item(System.Int32,System.Int32)
+0558 ldfld System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t> MissionPlanner.MAVState::rallypoints
+055d callvirt System.Void System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t>::Clear()
+0562 ldloc.1
+0563 ldc.i4.0
+0564 call System.Void MissionPlanner.MAVLinkInterface::set_giveComport(System.Boolean)
+0569 leave IL_0642
+056e ldloc.3
+056f callvirt System.UInt32 MAVLink/MAVLinkMessage::get_msgid()
+0574 ldc.i4.s 47
+0576 bne.un IL_00a8
+057b ldloc.3
+057c callvirt System.Byte MAVLink/MAVLinkMessage::get_sysid()
+0581 ldarg.0
+0582 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+0587 ldfld System.Byte MAVLink/mavlink_mission_count_t::target_system
+058c bne.un IL_00a8
+0591 ldloc.3
+0592 callvirt System.Byte MAVLink/MAVLinkMessage::get_compid()
+0597 ldarg.0
+0598 ldflda MAVLink/mavlink_mission_count_t MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<req>5__2
+059d ldfld System.Byte MAVLink/mavlink_mission_count_t::target_component
+05a2 bne.un IL_00a8
+05a7 ldloc.3
+05a8 callvirt !!0 MAVLink/MAVLinkMessage::ToStructure<MAVLink/mavlink_mission_ack_t>()
+05ad stloc.s V_10
+05af ldsfld log4net.ILog MissionPlanner.MAVLinkInterface::log
+05b4 ldstr setWPTotal ACK 47 :
+05b9 ldloc.3
+05ba callvirt System.UInt32 MAVLink/MAVLinkMessage::get_msgid()
+05bf stloc.s V_11
+05c1 ldloca.s V_11
+05c3 call System.String System.UInt32::ToString()
+05c8 ldstr  ans
+05cd ldtoken MAVLink/MAV_MISSION_RESULT
+05d2 call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+05d7 ldloca.s V_10
+05d9 ldflda System.Byte MAVLink/mavlink_mission_ack_t::type
+05de call System.String System.Byte::ToString()
+05e3 call System.Object System.Enum::Parse(System.Type,System.String)
+05e8 dup
+05e9 brtrue.s IL_05ef
+05eb pop
+05ec ldnull
+05ed br.s IL_05f4
+05ef callvirt System.String System.Object::ToString()
+05f4 call System.String System.String::Concat(System.String,System.String,System.String,System.String)
+05f9 callvirt System.Void log4net.ILog::Info(System.Object)
+05fe ldloc.s V_10
+0600 ldfld System.Byte MAVLink/mavlink_mission_ack_t::target_system
+0605 call System.Byte MissionPlanner.MAVLinkInterface::get_gcssysid()
+060a bne.un IL_00a8
+060f ldloc.s V_10
+0611 ldfld System.Byte MAVLink/mavlink_mission_ack_t::target_component
+0616 ldc.i4 190
+061b bne.un IL_00a8
+0620 ldloc.1
+0621 ldc.i4.0
+0622 call System.Void MissionPlanner.MAVLinkInterface::set_giveComport(System.Boolean)
+0627 leave.s IL_0642
+0629 stloc.s V_12
+062b ldarg.0
+062c ldc.i4.s -2
+062e stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<>1__state
+0633 ldarg.0
+0634 ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<>t__builder
+0639 ldloc.s V_12
+063b call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder::SetException(System.Exception)
+0640 leave.s IL_0655
+0642 ldarg.0
+0643 ldc.i4.s -2
+0645 stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<>1__state
+064a ldarg.0
+064b ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder MissionPlanner.MAVLinkInterface/<setWPTotalAsync>d__235::<>t__builder
+0650 call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder::SetResult()
+0655 ret
+END count.body
+METHOD dispatch.entry token=0x06000482 System.Threading.Tasks.Task`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface::setWPAsync(System.Byte,System.Byte,MissionPlanner.Utilities.Locationwp,System.UInt16,MAVLink/MAV_FRAME,System.Byte,System.Byte,System.Boolean,MAVLink/MAV_MISSION_TYPE)
+0000 ldloca.s V_0
+0002 call System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<!0> System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT>::Create()
+0007 stfld System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>t__builder
+000c ldloca.s V_0
+000e ldarg.0
+000f stfld MissionPlanner.MAVLinkInterface MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>4__this
+0014 ldloca.s V_0
+0016 ldarg.1
+0017 stfld System.Byte MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::sysid
+001c ldloca.s V_0
+001e ldarg.2
+001f stfld System.Byte MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::compid
+0024 ldloca.s V_0
+0026 ldarg.3
+0027 stfld MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+002c ldloca.s V_0
+002e ldarg.s index
+0030 stfld System.UInt16 MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::index
+0035 ldloca.s V_0
+0037 ldarg.s frame
+0039 stfld MAVLink/MAV_FRAME MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::frame
+003e ldloca.s V_0
+0040 ldarg.s current
+0042 stfld System.Byte MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::current
+0047 ldloca.s V_0
+0049 ldarg.s autocontinue
+004b stfld System.Byte MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::autocontinue
+0050 ldloca.s V_0
+0052 ldarg.s use_int
+0054 stfld System.Boolean MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::use_int
+0059 ldloca.s V_0
+005b ldarg.s mission_type
+005d stfld MAVLink/MAV_MISSION_TYPE MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::mission_type
+0062 ldloca.s V_0
+0064 ldc.i4.m1
+0065 stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>1__state
+006a ldloca.s V_0
+006c ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>t__builder
+0071 ldloca.s V_0
+0073 call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT>::Start<MissionPlanner.MAVLinkInterface/<setWPAsync>d__241>(!!0&)
+0078 ldloca.s V_0
+007a ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>t__builder
+007f call System.Threading.Tasks.Task`1<!0> System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT>::get_Task()
+0084 ret
+END dispatch.entry
+METHOD dispatch.body token=0x06000810 System.Void MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::MoveNext()
+0000 ldarg.0
+0001 ldfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>1__state
+0006 stloc.0
+0007 ldarg.0
+0008 ldfld MissionPlanner.MAVLinkInterface MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>4__this
+000d stloc.1
+000e ldloc.0
+000f brfalse IL_01b2
+0014 ldloc.0
+0015 ldc.i4.1
+0016 beq IL_031d
+001b ldarg.0
+001c ldfld System.Boolean MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::use_int
+0021 brfalse IL_01e0
+0026 ldloca.s V_4
+0028 initobj MAVLink/mavlink_mission_item_int_t
+002e ldloca.s V_4
+0030 ldarg.0
+0031 ldfld System.Byte MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::sysid
+0036 stfld System.Byte MAVLink/mavlink_mission_item_int_t::target_system
+003b ldloca.s V_4
+003d ldarg.0
+003e ldfld System.Byte MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::compid
+0043 stfld System.Byte MAVLink/mavlink_mission_item_int_t::target_component
+0048 ldloca.s V_4
+004a ldarg.0
+004b ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+0050 ldfld System.UInt16 MissionPlanner.Utilities.Locationwp::id
+0055 stfld System.UInt16 MAVLink/mavlink_mission_item_int_t::command
+005a ldloca.s V_4
+005c ldarg.0
+005d ldfld System.Byte MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::current
+0062 stfld System.Byte MAVLink/mavlink_mission_item_int_t::current
+0067 ldloca.s V_4
+0069 ldarg.0
+006a ldfld System.Byte MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::autocontinue
+006f stfld System.Byte MAVLink/mavlink_mission_item_int_t::autocontinue
+0074 ldloca.s V_4
+0076 ldarg.0
+0077 ldfld MAVLink/MAV_MISSION_TYPE MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::mission_type
+007c stfld System.Byte MAVLink/mavlink_mission_item_int_t::mission_type
+0081 ldloca.s V_4
+0083 ldarg.0
+0084 ldfld MAVLink/MAV_FRAME MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::frame
+0089 stfld System.Byte MAVLink/mavlink_mission_item_int_t::frame
+008e ldloc.s V_4
+0090 stloc.3
+0091 ldarg.0
+0092 ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+0097 ldfld System.UInt16 MissionPlanner.Utilities.Locationwp::id
+009c call System.Boolean MissionPlanner.Utilities.Locationwp::isLocationCommand(System.UInt16)
+00a1 brtrue.s IL_00cb
+00a3 ldloca.s V_3
+00a5 ldarg.0
+00a6 ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+00ab ldfld System.Double MissionPlanner.Utilities.Locationwp::lng
+00b0 conv.i4
+00b1 stfld System.Int32 MAVLink/mavlink_mission_item_int_t::y
+00b6 ldloca.s V_3
+00b8 ldarg.0
+00b9 ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+00be ldfld System.Double MissionPlanner.Utilities.Locationwp::lat
+00c3 conv.i4
+00c4 stfld System.Int32 MAVLink/mavlink_mission_item_int_t::x
+00c9 br.s IL_0105
+00cb ldloca.s V_3
+00cd ldarg.0
+00ce ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+00d3 ldfld System.Double MissionPlanner.Utilities.Locationwp::lng
+00d8 ldc.r8 10000000
+00e1 mul
+00e2 conv.i4
+00e3 stfld System.Int32 MAVLink/mavlink_mission_item_int_t::y
+00e8 ldloca.s V_3
+00ea ldarg.0
+00eb ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+00f0 ldfld System.Double MissionPlanner.Utilities.Locationwp::lat
+00f5 ldc.r8 10000000
+00fe mul
+00ff conv.i4
+0100 stfld System.Int32 MAVLink/mavlink_mission_item_int_t::x
+0105 ldloca.s V_3
+0107 ldarg.0
+0108 ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+010d ldfld System.Single MissionPlanner.Utilities.Locationwp::alt
+0112 conv.r4
+0113 stfld System.Single MAVLink/mavlink_mission_item_int_t::z
+0118 ldloca.s V_3
+011a ldarg.0
+011b ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+0120 ldfld System.Single MissionPlanner.Utilities.Locationwp::p1
+0125 stfld System.Single MAVLink/mavlink_mission_item_int_t::param1
+012a ldloca.s V_3
+012c ldarg.0
+012d ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+0132 ldfld System.Single MissionPlanner.Utilities.Locationwp::p2
+0137 stfld System.Single MAVLink/mavlink_mission_item_int_t::param2
+013c ldloca.s V_3
+013e ldarg.0
+013f ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+0144 ldfld System.Single MissionPlanner.Utilities.Locationwp::p3
+0149 stfld System.Single MAVLink/mavlink_mission_item_int_t::param3
+014e ldloca.s V_3
+0150 ldarg.0
+0151 ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+0156 ldfld System.Single MissionPlanner.Utilities.Locationwp::p4
+015b stfld System.Single MAVLink/mavlink_mission_item_int_t::param4
+0160 ldloca.s V_3
+0162 ldarg.0
+0163 ldfld System.UInt16 MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::index
+0168 stfld System.UInt16 MAVLink/mavlink_mission_item_int_t::seq
+016d ldloc.1
+016e ldloc.3
+016f call System.Threading.Tasks.Task`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface::setWPAsync(MAVLink/mavlink_mission_item_int_t)
+0174 ldc.i4.0
+0175 callvirt System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1<!0> System.Threading.Tasks.Task`1<MAVLink/MAV_MISSION_RESULT>::ConfigureAwait(System.Boolean)
+017a stloc.s V_7
+017c ldloca.s V_7
+017e call System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<!0> System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1<MAVLink/MAV_MISSION_RESULT>::GetAwaiter()
+0183 stloc.s V_6
+0185 ldloca.s V_6
+0187 call System.Boolean System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT>::get_IsCompleted()
+018c brtrue.s IL_01cf
+018e ldarg.0
+018f ldc.i4.0
+0190 dup
+0191 stloc.0
+0192 stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>1__state
+0197 ldarg.0
+0198 ldloc.s V_6
+019a stfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>u__1
+019f ldarg.0
+01a0 ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>t__builder
+01a5 ldloca.s V_6
+01a7 ldarg.0
+01a8 call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT>::AwaitUnsafeOnCompleted<System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT>,MissionPlanner.MAVLinkInterface/<setWPAsync>d__241>(!!0&,!!1&)
+01ad leave IL_0375
+01b2 ldarg.0
+01b3 ldfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>u__1
+01b8 stloc.s V_6
+01ba ldarg.0
+01bb ldflda System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>u__1
+01c0 initobj System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT>
+01c6 ldarg.0
+01c7 ldc.i4.m1
+01c8 dup
+01c9 stloc.0
+01ca stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>1__state
+01cf ldloca.s V_6
+01d1 call !0 System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT>::GetResult()
+01d6 stloc.s V_5
+01d8 ldloc.s V_5
+01da stloc.2
+01db leave IL_0361
+01e0 ldloca.s V_9
+01e2 initobj MAVLink/mavlink_mission_item_t
+01e8 ldloca.s V_9
+01ea ldarg.0
+01eb ldfld System.Byte MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::sysid
+01f0 stfld System.Byte MAVLink/mavlink_mission_item_t::target_system
+01f5 ldloca.s V_9
+01f7 ldarg.0
+01f8 ldfld System.Byte MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::compid
+01fd stfld System.Byte MAVLink/mavlink_mission_item_t::target_component
+0202 ldloca.s V_9
+0204 ldarg.0
+0205 ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+020a ldfld System.UInt16 MissionPlanner.Utilities.Locationwp::id
+020f stfld System.UInt16 MAVLink/mavlink_mission_item_t::command
+0214 ldloca.s V_9
+0216 ldarg.0
+0217 ldfld System.Byte MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::current
+021c stfld System.Byte MAVLink/mavlink_mission_item_t::current
+0221 ldloca.s V_9
+0223 ldarg.0
+0224 ldfld System.Byte MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::autocontinue
+0229 stfld System.Byte MAVLink/mavlink_mission_item_t::autocontinue
+022e ldloca.s V_9
+0230 ldarg.0
+0231 ldfld MAVLink/MAV_MISSION_TYPE MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::mission_type
+0236 stfld System.Byte MAVLink/mavlink_mission_item_t::mission_type
+023b ldloca.s V_9
+023d ldarg.0
+023e ldfld MAVLink/MAV_FRAME MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::frame
+0243 stfld System.Byte MAVLink/mavlink_mission_item_t::frame
+0248 ldloca.s V_9
+024a ldarg.0
+024b ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+0250 ldfld System.Double MissionPlanner.Utilities.Locationwp::lng
+0255 conv.r4
+0256 stfld System.Single MAVLink/mavlink_mission_item_t::y
+025b ldloca.s V_9
+025d ldarg.0
+025e ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+0263 ldfld System.Double MissionPlanner.Utilities.Locationwp::lat
+0268 conv.r4
+0269 stfld System.Single MAVLink/mavlink_mission_item_t::x
+026e ldloca.s V_9
+0270 ldarg.0
+0271 ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+0276 ldfld System.Single MissionPlanner.Utilities.Locationwp::alt
+027b conv.r4
+027c stfld System.Single MAVLink/mavlink_mission_item_t::z
+0281 ldloca.s V_9
+0283 ldarg.0
+0284 ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+0289 ldfld System.Single MissionPlanner.Utilities.Locationwp::p1
+028e stfld System.Single MAVLink/mavlink_mission_item_t::param1
+0293 ldloca.s V_9
+0295 ldarg.0
+0296 ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+029b ldfld System.Single MissionPlanner.Utilities.Locationwp::p2
+02a0 stfld System.Single MAVLink/mavlink_mission_item_t::param2
+02a5 ldloca.s V_9
+02a7 ldarg.0
+02a8 ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+02ad ldfld System.Single MissionPlanner.Utilities.Locationwp::p3
+02b2 stfld System.Single MAVLink/mavlink_mission_item_t::param3
+02b7 ldloca.s V_9
+02b9 ldarg.0
+02ba ldflda MissionPlanner.Utilities.Locationwp MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::loc
+02bf ldfld System.Single MissionPlanner.Utilities.Locationwp::p4
+02c4 stfld System.Single MAVLink/mavlink_mission_item_t::param4
+02c9 ldloca.s V_9
+02cb ldarg.0
+02cc ldfld System.UInt16 MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::index
+02d1 stfld System.UInt16 MAVLink/mavlink_mission_item_t::seq
+02d6 ldloc.s V_9
+02d8 stloc.s V_8
+02da ldloc.1
+02db ldloc.s V_8
+02dd call System.Threading.Tasks.Task`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface::setWPAsync(MAVLink/mavlink_mission_item_t)
+02e2 ldc.i4.0
+02e3 callvirt System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1<!0> System.Threading.Tasks.Task`1<MAVLink/MAV_MISSION_RESULT>::ConfigureAwait(System.Boolean)
+02e8 stloc.s V_7
+02ea ldloca.s V_7
+02ec call System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<!0> System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1<MAVLink/MAV_MISSION_RESULT>::GetAwaiter()
+02f1 stloc.s V_11
+02f3 ldloca.s V_11
+02f5 call System.Boolean System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT>::get_IsCompleted()
+02fa brtrue.s IL_033a
+02fc ldarg.0
+02fd ldc.i4.1
+02fe dup
+02ff stloc.0
+0300 stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>1__state
+0305 ldarg.0
+0306 ldloc.s V_11
+0308 stfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>u__1
+030d ldarg.0
+030e ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>t__builder
+0313 ldloca.s V_11
+0315 ldarg.0
+0316 call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT>::AwaitUnsafeOnCompleted<System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT>,MissionPlanner.MAVLinkInterface/<setWPAsync>d__241>(!!0&,!!1&)
+031b leave.s IL_0375
+031d ldarg.0
+031e ldfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>u__1
+0323 stloc.s V_11
+0325 ldarg.0
+0326 ldflda System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>u__1
+032b initobj System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT>
+0331 ldarg.0
+0332 ldc.i4.m1
+0333 dup
+0334 stloc.0
+0335 stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>1__state
+033a ldloca.s V_11
+033c call !0 System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAV_MISSION_RESULT>::GetResult()
+0341 stloc.s V_10
+0343 ldloc.s V_10
+0345 stloc.2
+0346 leave.s IL_0361
+0348 stloc.s V_12
+034a ldarg.0
+034b ldc.i4.s -2
+034d stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>1__state
+0352 ldarg.0
+0353 ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>t__builder
+0358 ldloc.s V_12
+035a call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT>::SetException(System.Exception)
+035f leave.s IL_0375
+0361 ldarg.0
+0362 ldc.i4.s -2
+0364 stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>1__state
+0369 ldarg.0
+036a ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__241::<>t__builder
+036f ldloc.2
+0370 call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT>::SetResult(!0)
+0375 ret
+END dispatch.body
+METHOD integer-item.entry token=0x06000484 System.Threading.Tasks.Task`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface::setWPAsync(MAVLink/mavlink_mission_item_int_t)
+0000 ldloca.s V_0
+0002 call System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<!0> System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT>::Create()
+0007 stfld System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<>t__builder
+000c ldloca.s V_0
+000e ldarg.0
+000f stfld MissionPlanner.MAVLinkInterface MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<>4__this
+0014 ldloca.s V_0
+0016 ldarg.1
+0017 stfld MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+001c ldloca.s V_0
+001e ldc.i4.m1
+001f stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<>1__state
+0024 ldloca.s V_0
+0026 ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<>t__builder
+002b ldloca.s V_0
+002d call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT>::Start<MissionPlanner.MAVLinkInterface/<setWPAsync>d__243>(!!0&)
+0032 ldloca.s V_0
+0034 ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<>t__builder
+0039 call System.Threading.Tasks.Task`1<!0> System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT>::get_Task()
+003e ret
+END integer-item.entry
+METHOD integer-item.body token=0x06000814 System.Void MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::MoveNext()
+0000 ldarg.0
+0001 ldfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<>1__state
+0006 stloc.0
+0007 ldarg.0
+0008 ldfld MissionPlanner.MAVLinkInterface MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<>4__this
+000d stloc.1
+000e ldloc.0
+000f brfalse IL_0147
+0014 ldloc.1
+0015 ldc.i4.1
+0016 call System.Void MissionPlanner.MAVLinkInterface::set_giveComport(System.Boolean)
+001b ldarg.0
+001c ldarg.0
+001d ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0022 ldfld System.UInt16 MAVLink/mavlink_mission_item_int_t::seq
+0027 stfld System.UInt16 MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<index>5__2
+002c ldsfld log4net.ILog MissionPlanner.MAVLinkInterface::log
+0031 ldstr setWPint req MISSION_ITEM_INT
+0036 ldarg.0
+0037 ldfld MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+003c box MAVLink/mavlink_mission_item_int_t
+0041 ldc.i4.0
+0042 call System.String MissionPlanner.Utilities.Extensions::ToJSON(System.Object,Newtonsoft.Json.Formatting)
+0047 call System.String System.String::Concat(System.String,System.String)
+004c callvirt System.Void log4net.ILog::Info(System.Object)
+0051 ldloc.1
+0052 ldc.i4.s 73
+0054 ldarg.0
+0055 ldfld MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+005a box MAVLink/mavlink_mission_item_int_t
+005f call System.Void MissionPlanner.MAVLinkInterface::generatePacket(System.Int32,System.Object)
+0064 ldarg.0
+0065 call System.DateTime System.DateTime::get_Now()
+006a stfld System.DateTime MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<start>5__3
+006f ldarg.0
+0070 ldc.i4.s 10
+0072 stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<retrys>5__4
+0077 ldarg.0
+0078 ldflda System.DateTime MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<start>5__3
+007d ldc.r8 450
+0086 call System.DateTime System.DateTime::AddMilliseconds(System.Double)
+008b call System.DateTime System.DateTime::get_Now()
+0090 call System.Boolean System.DateTime::op_GreaterThan(System.DateTime,System.DateTime)
+0095 brtrue.s IL_0103
+0097 ldarg.0
+0098 ldfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<retrys>5__4
+009d ldc.i4.0
+009e ble.s IL_00f1
+00a0 ldsfld log4net.ILog MissionPlanner.MAVLinkInterface::log
+00a5 ldstr setWP Retry
+00aa ldarg.0
+00ab ldflda System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<retrys>5__4
+00b0 call System.String System.Int32::ToString()
+00b5 call System.String System.String::Concat(System.String,System.String)
+00ba callvirt System.Void log4net.ILog::Info(System.Object)
+00bf ldloc.1
+00c0 ldc.i4.s 73
+00c2 ldarg.0
+00c3 ldfld MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+00c8 box MAVLink/mavlink_mission_item_int_t
+00cd call System.Void MissionPlanner.MAVLinkInterface::generatePacket(System.Int32,System.Object)
+00d2 ldarg.0
+00d3 call System.DateTime System.DateTime::get_Now()
+00d8 stfld System.DateTime MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<start>5__3
+00dd ldarg.0
+00de ldfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<retrys>5__4
+00e3 stloc.s V_4
+00e5 ldarg.0
+00e6 ldloc.s V_4
+00e8 ldc.i4.1
+00e9 sub
+00ea stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<retrys>5__4
+00ef br.s IL_0077
+00f1 ldloc.1
+00f2 ldc.i4.0
+00f3 call System.Void MissionPlanner.MAVLinkInterface::set_giveComport(System.Boolean)
+00f8 ldstr Timeout on read - setWP
+00fd newobj System.Void System.TimeoutException::.ctor(System.String)
+0102 throw
+0103 ldloc.1
+0104 call System.Threading.Tasks.Task`1<MAVLink/MAVLinkMessage> MissionPlanner.MAVLinkInterface::readPacketAsync()
+0109 ldc.i4.0
+010a callvirt System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1<!0> System.Threading.Tasks.Task`1<MAVLink/MAVLinkMessage>::ConfigureAwait(System.Boolean)
+010f stloc.s V_7
+0111 ldloca.s V_7
+0113 call System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<!0> System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1<MAVLink/MAVLinkMessage>::GetAwaiter()
+0118 stloc.s V_6
+011a ldloca.s V_6
+011c call System.Boolean System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAVLinkMessage>::get_IsCompleted()
+0121 brtrue.s IL_0164
+0123 ldarg.0
+0124 ldc.i4.0
+0125 dup
+0126 stloc.0
+0127 stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<>1__state
+012c ldarg.0
+012d ldloc.s V_6
+012f stfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAVLinkMessage> MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<>u__1
+0134 ldarg.0
+0135 ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<>t__builder
+013a ldloca.s V_6
+013c ldarg.0
+013d call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT>::AwaitUnsafeOnCompleted<System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAVLinkMessage>,MissionPlanner.MAVLinkInterface/<setWPAsync>d__243>(!!0&,!!1&)
+0142 leave IL_0629
+0147 ldarg.0
+0148 ldfld System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAVLinkMessage> MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<>u__1
+014d stloc.s V_6
+014f ldarg.0
+0150 ldflda System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAVLinkMessage> MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<>u__1
+0155 initobj System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAVLinkMessage>
+015b ldarg.0
+015c ldc.i4.m1
+015d dup
+015e stloc.0
+015f stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<>1__state
+0164 ldloca.s V_6
+0166 call !0 System.Runtime.CompilerServices.ConfiguredTaskAwaitable`1/ConfiguredTaskAwaiter<MAVLink/MAVLinkMessage>::GetResult()
+016b stloc.s V_5
+016d ldloc.s V_5
+016f stloc.3
+0170 ldloc.3
+0171 callvirt System.Int32 MAVLink/MAVLinkMessage::get_Length()
+0176 ldc.i4.5
+0177 ble IL_0077
+017c ldloc.3
+017d callvirt System.UInt32 MAVLink/MAVLinkMessage::get_msgid()
+0182 ldc.i4.s 47
+0184 bne.un IL_0363
+0189 ldloc.3
+018a callvirt System.Byte MAVLink/MAVLinkMessage::get_sysid()
+018f ldarg.0
+0190 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0195 ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_system
+019a bne.un IL_0363
+019f ldloc.3
+01a0 callvirt System.Byte MAVLink/MAVLinkMessage::get_compid()
+01a5 ldarg.0
+01a6 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+01ab ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_component
+01b0 bne.un IL_0363
+01b5 ldloc.3
+01b6 callvirt !!0 MAVLink/MAVLinkMessage::ToStructure<MAVLink/mavlink_mission_ack_t>()
+01bb stloc.s V_8
+01bd ldsfld log4net.ILog MissionPlanner.MAVLinkInterface::log
+01c2 ldstr setWPint resp MISSION_ACK
+01c7 ldloc.3
+01c8 ldc.i4.0
+01c9 call System.String MissionPlanner.Utilities.Extensions::ToJSON(System.Object,Newtonsoft.Json.Formatting)
+01ce call System.String System.String::Concat(System.String,System.String)
+01d3 callvirt System.Void log4net.ILog::Info(System.Object)
+01d8 ldloc.s V_8
+01da ldfld System.Byte MAVLink/mavlink_mission_ack_t::target_system
+01df call System.Byte MissionPlanner.MAVLinkInterface::get_gcssysid()
+01e4 bne.un IL_0077
+01e9 ldloc.s V_8
+01eb ldfld System.Byte MAVLink/mavlink_mission_ack_t::target_component
+01f0 ldc.i4 190
+01f5 bne.un IL_0077
+01fa ldarg.0
+01fb ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0200 ldfld System.Byte MAVLink/mavlink_mission_item_int_t::current
+0205 ldc.i4.2
+0206 bne.un.s IL_0243
+0208 ldloc.1
+0209 ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+020e ldarg.0
+020f ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0214 ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_system
+0219 ldarg.0
+021a ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+021f ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_component
+0224 callvirt MissionPlanner.MAVState MissionPlanner.Mavlink.MAVList::get_Item(System.Int32,System.Int32)
+0229 ldarg.0
+022a ldfld MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+022f call MissionPlanner.Utilities.Locationwp MissionPlanner.Utilities.Locationwp::op_Implicit(MAVLink/mavlink_mission_item_int_t)
+0234 call MAVLink/mavlink_mission_item_int_t MissionPlanner.Utilities.Locationwp::op_Implicit(MissionPlanner.Utilities.Locationwp)
+0239 stfld MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVState::GuidedMode
+023e br IL_034f
+0243 ldarg.0
+0244 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0249 ldfld System.Byte MAVLink/mavlink_mission_item_int_t::current
+024e ldc.i4.3
+024f beq IL_034f
+0254 ldarg.0
+0255 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+025a ldfld System.Byte MAVLink/mavlink_mission_item_int_t::mission_type
+025f brtrue.s IL_02a7
+0261 ldloc.1
+0262 ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+0267 ldarg.0
+0268 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+026d ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_system
+0272 ldarg.0
+0273 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0278 ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_component
+027d callvirt MissionPlanner.MAVState MissionPlanner.Mavlink.MAVList::get_Item(System.Int32,System.Int32)
+0282 ldfld System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t> MissionPlanner.MAVState::wps
+0287 ldarg.0
+0288 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+028d ldfld System.UInt16 MAVLink/mavlink_mission_item_int_t::seq
+0292 ldarg.0
+0293 ldfld MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0298 call MissionPlanner.Utilities.Locationwp MissionPlanner.Utilities.Locationwp::op_Implicit(MAVLink/mavlink_mission_item_int_t)
+029d call MAVLink/mavlink_mission_item_int_t MissionPlanner.Utilities.Locationwp::op_Implicit(MissionPlanner.Utilities.Locationwp)
+02a2 callvirt System.Void System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t>::set_Item(!0,!1)
+02a7 ldarg.0
+02a8 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+02ad ldfld System.Byte MAVLink/mavlink_mission_item_int_t::mission_type
+02b2 ldc.i4.1
+02b3 bne.un.s IL_02fb
+02b5 ldloc.1
+02b6 ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+02bb ldarg.0
+02bc ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+02c1 ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_system
+02c6 ldarg.0
+02c7 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+02cc ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_component
+02d1 callvirt MissionPlanner.MAVState MissionPlanner.Mavlink.MAVList::get_Item(System.Int32,System.Int32)
+02d6 ldfld System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t> MissionPlanner.MAVState::fencepoints
+02db ldarg.0
+02dc ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+02e1 ldfld System.UInt16 MAVLink/mavlink_mission_item_int_t::seq
+02e6 ldarg.0
+02e7 ldfld MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+02ec call MissionPlanner.Utilities.Locationwp MissionPlanner.Utilities.Locationwp::op_Implicit(MAVLink/mavlink_mission_item_int_t)
+02f1 call MAVLink/mavlink_mission_item_int_t MissionPlanner.Utilities.Locationwp::op_Implicit(MissionPlanner.Utilities.Locationwp)
+02f6 callvirt System.Void System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t>::set_Item(!0,!1)
+02fb ldarg.0
+02fc ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0301 ldfld System.Byte MAVLink/mavlink_mission_item_int_t::mission_type
+0306 ldc.i4.2
+0307 bne.un.s IL_034f
+0309 ldloc.1
+030a ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+030f ldarg.0
+0310 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0315 ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_system
+031a ldarg.0
+031b ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0320 ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_component
+0325 callvirt MissionPlanner.MAVState MissionPlanner.Mavlink.MAVList::get_Item(System.Int32,System.Int32)
+032a ldfld System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t> MissionPlanner.MAVState::rallypoints
+032f ldarg.0
+0330 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0335 ldfld System.UInt16 MAVLink/mavlink_mission_item_int_t::seq
+033a ldarg.0
+033b ldfld MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0340 call MissionPlanner.Utilities.Locationwp MissionPlanner.Utilities.Locationwp::op_Implicit(MAVLink/mavlink_mission_item_int_t)
+0345 call MAVLink/mavlink_mission_item_int_t MissionPlanner.Utilities.Locationwp::op_Implicit(MissionPlanner.Utilities.Locationwp)
+034a callvirt System.Void System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t>::set_Item(!0,!1)
+034f ldloc.1
+0350 ldc.i4.0
+0351 call System.Void MissionPlanner.MAVLinkInterface::set_giveComport(System.Boolean)
+0356 ldloc.s V_8
+0358 ldfld System.Byte MAVLink/mavlink_mission_ack_t::type
+035d stloc.2
+035e leave IL_0615
+0363 ldloc.3
+0364 callvirt System.UInt32 MAVLink/MAVLinkMessage::get_msgid()
+0369 ldc.i4.s 40
+036b bne.un IL_0077
+0370 ldloc.3
+0371 callvirt System.Byte MAVLink/MAVLinkMessage::get_sysid()
+0376 ldarg.0
+0377 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+037c ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_system
+0381 bne.un IL_0077
+0386 ldloc.3
+0387 callvirt System.Byte MAVLink/MAVLinkMessage::get_compid()
+038c ldarg.0
+038d ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0392 ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_component
+0397 bne.un IL_0077
+039c ldloc.3
+039d callvirt !!0 MAVLink/MAVLinkMessage::ToStructure<MAVLink/mavlink_mission_request_t>()
+03a2 stloc.s V_9
+03a4 ldloc.s V_9
+03a6 ldfld System.Byte MAVLink/mavlink_mission_request_t::target_system
+03ab call System.Byte MissionPlanner.MAVLinkInterface::get_gcssysid()
+03b0 bne.un IL_0077
+03b5 ldloc.s V_9
+03b7 ldfld System.Byte MAVLink/mavlink_mission_request_t::target_component
+03bc ldc.i4 190
+03c1 bne.un IL_0077
+03c6 ldloc.s V_9
+03c8 ldfld System.UInt16 MAVLink/mavlink_mission_request_t::seq
+03cd ldarg.0
+03ce ldfld System.UInt16 MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<index>5__2
+03d3 ldc.i4.1
+03d4 add
+03d5 bne.un IL_0558
+03da ldsfld log4net.ILog MissionPlanner.MAVLinkInterface::log
+03df ldstr setWPint resp MISSION_REQUEST
+03e4 ldloc.3
+03e5 ldc.i4.0
+03e6 call System.String MissionPlanner.Utilities.Extensions::ToJSON(System.Object,Newtonsoft.Json.Formatting)
+03eb call System.String System.String::Concat(System.String,System.String)
+03f0 callvirt System.Void log4net.ILog::Info(System.Object)
+03f5 ldarg.0
+03f6 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+03fb ldfld System.Byte MAVLink/mavlink_mission_item_int_t::current
+0400 ldc.i4.2
+0401 bne.un.s IL_043e
+0403 ldloc.1
+0404 ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+0409 ldarg.0
+040a ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+040f ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_system
+0414 ldarg.0
+0415 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+041a ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_component
+041f callvirt MissionPlanner.MAVState MissionPlanner.Mavlink.MAVList::get_Item(System.Int32,System.Int32)
+0424 ldarg.0
+0425 ldfld MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+042a call MissionPlanner.Utilities.Locationwp MissionPlanner.Utilities.Locationwp::op_Implicit(MAVLink/mavlink_mission_item_int_t)
+042f call MAVLink/mavlink_mission_item_int_t MissionPlanner.Utilities.Locationwp::op_Implicit(MissionPlanner.Utilities.Locationwp)
+0434 stfld MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVState::GuidedMode
+0439 br IL_054a
+043e ldarg.0
+043f ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0444 ldfld System.Byte MAVLink/mavlink_mission_item_int_t::current
+0449 ldc.i4.3
+044a beq IL_054a
+044f ldarg.0
+0450 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0455 ldfld System.Byte MAVLink/mavlink_mission_item_int_t::mission_type
+045a brtrue.s IL_04a2
+045c ldloc.1
+045d ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+0462 ldarg.0
+0463 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0468 ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_system
+046d ldarg.0
+046e ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0473 ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_component
+0478 callvirt MissionPlanner.MAVState MissionPlanner.Mavlink.MAVList::get_Item(System.Int32,System.Int32)
+047d ldfld System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t> MissionPlanner.MAVState::wps
+0482 ldarg.0
+0483 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0488 ldfld System.UInt16 MAVLink/mavlink_mission_item_int_t::seq
+048d ldarg.0
+048e ldfld MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0493 call MissionPlanner.Utilities.Locationwp MissionPlanner.Utilities.Locationwp::op_Implicit(MAVLink/mavlink_mission_item_int_t)
+0498 call MAVLink/mavlink_mission_item_int_t MissionPlanner.Utilities.Locationwp::op_Implicit(MissionPlanner.Utilities.Locationwp)
+049d callvirt System.Void System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t>::set_Item(!0,!1)
+04a2 ldarg.0
+04a3 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+04a8 ldfld System.Byte MAVLink/mavlink_mission_item_int_t::mission_type
+04ad ldc.i4.1
+04ae bne.un.s IL_04f6
+04b0 ldloc.1
+04b1 ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+04b6 ldarg.0
+04b7 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+04bc ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_system
+04c1 ldarg.0
+04c2 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+04c7 ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_component
+04cc callvirt MissionPlanner.MAVState MissionPlanner.Mavlink.MAVList::get_Item(System.Int32,System.Int32)
+04d1 ldfld System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t> MissionPlanner.MAVState::fencepoints
+04d6 ldarg.0
+04d7 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+04dc ldfld System.UInt16 MAVLink/mavlink_mission_item_int_t::seq
+04e1 ldarg.0
+04e2 ldfld MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+04e7 call MissionPlanner.Utilities.Locationwp MissionPlanner.Utilities.Locationwp::op_Implicit(MAVLink/mavlink_mission_item_int_t)
+04ec call MAVLink/mavlink_mission_item_int_t MissionPlanner.Utilities.Locationwp::op_Implicit(MissionPlanner.Utilities.Locationwp)
+04f1 callvirt System.Void System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t>::set_Item(!0,!1)
+04f6 ldarg.0
+04f7 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+04fc ldfld System.Byte MAVLink/mavlink_mission_item_int_t::mission_type
+0501 ldc.i4.2
+0502 bne.un.s IL_054a
+0504 ldloc.1
+0505 ldfld MissionPlanner.Mavlink.MAVList MissionPlanner.MAVLinkInterface::MAVlist
+050a ldarg.0
+050b ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0510 ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_system
+0515 ldarg.0
+0516 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+051b ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_component
+0520 callvirt MissionPlanner.MAVState MissionPlanner.Mavlink.MAVList::get_Item(System.Int32,System.Int32)
+0525 ldfld System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t> MissionPlanner.MAVState::rallypoints
+052a ldarg.0
+052b ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+0530 ldfld System.UInt16 MAVLink/mavlink_mission_item_int_t::seq
+0535 ldarg.0
+0536 ldfld MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+053b call MissionPlanner.Utilities.Locationwp MissionPlanner.Utilities.Locationwp::op_Implicit(MAVLink/mavlink_mission_item_int_t)
+0540 call MAVLink/mavlink_mission_item_int_t MissionPlanner.Utilities.Locationwp::op_Implicit(MissionPlanner.Utilities.Locationwp)
+0545 callvirt System.Void System.Collections.Concurrent.ConcurrentDictionary`2<System.Int32,MAVLink/mavlink_mission_item_int_t>::set_Item(!0,!1)
+054a ldloc.1
+054b ldc.i4.0
+054c call System.Void MissionPlanner.MAVLinkInterface::set_giveComport(System.Boolean)
+0551 ldc.i4.0
+0552 stloc.2
+0553 leave IL_0615
+0558 ldsfld log4net.ILog MissionPlanner.MAVLinkInterface::log
+055d ldc.i4.7
+055e newarr System.String
+0563 dup
+0564 ldc.i4.0
+0565 ldstr set wp fail doing
+056a stelem.ref
+056b dup
+056c ldc.i4.1
+056d ldarg.0
+056e ldflda System.UInt16 MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<index>5__2
+0573 call System.String System.UInt16::ToString()
+0578 stelem.ref
+0579 dup
+057a ldc.i4.2
+057b ldstr  req
+0580 stelem.ref
+0581 dup
+0582 ldc.i4.3
+0583 ldloca.s V_9
+0585 ldflda System.UInt16 MAVLink/mavlink_mission_request_t::seq
+058a call System.String System.UInt16::ToString()
+058f stelem.ref
+0590 dup
+0591 ldc.i4.4
+0592 ldstr  ACK 47 or REQ 40 :
+0597 stelem.ref
+0598 dup
+0599 ldc.i4.5
+059a ldloc.3
+059b callvirt System.UInt32 MAVLink/MAVLinkMessage::get_msgid()
+05a0 stloc.s V_10
+05a2 ldloca.s V_10
+05a4 call System.String System.UInt32::ToString()
+05a9 stelem.ref
+05aa dup
+05ab ldc.i4.6
+05ac ldstr  seq {0} ts {1} tc {2}
+05b1 stelem.ref
+05b2 call System.String System.String::Concat(System.String[])
+05b7 ldarg.0
+05b8 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+05bd ldfld System.UInt16 MAVLink/mavlink_mission_item_int_t::seq
+05c2 box System.UInt16
+05c7 ldarg.0
+05c8 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+05cd ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_system
+05d2 box System.Byte
+05d7 ldarg.0
+05d8 ldflda MAVLink/mavlink_mission_item_int_t MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::req
+05dd ldfld System.Byte MAVLink/mavlink_mission_item_int_t::target_component
+05e2 box System.Byte
+05e7 callvirt System.Void log4net.ILog::InfoFormat(System.String,System.Object,System.Object,System.Object)
+05ec ldarg.0
+05ed ldsfld System.DateTime System.DateTime::MinValue
+05f2 stfld System.DateTime MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<start>5__3
+05f7 br IL_0077
+05fc stloc.s V_11
+05fe ldarg.0
+05ff ldc.i4.s -2
+0601 stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<>1__state
+0606 ldarg.0
+0607 ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<>t__builder
+060c ldloc.s V_11
+060e call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT>::SetException(System.Exception)
+0613 leave.s IL_0629
+0615 ldarg.0
+0616 ldc.i4.s -2
+0618 stfld System.Int32 MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<>1__state
+061d ldarg.0
+061e ldflda System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT> MissionPlanner.MAVLinkInterface/<setWPAsync>d__243::<>t__builder
+0623 ldloc.2
+0624 call System.Void System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<MAVLink/MAV_MISSION_RESULT>::SetResult(!0)
+0629 ret
+END integer-item.body

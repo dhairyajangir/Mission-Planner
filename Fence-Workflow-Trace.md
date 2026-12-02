@@ -63,3 +63,7 @@ Mission Planner 1.3.83 under Mono showed three inclusion-polygon rows and one 25
 ## Stock PLAN write denial and next-item timeout
 
 The stock PLAN window under Mono attempted to replace a 25 m exclusion circle with a 35 m circle. The relay withheld the upload and simulated a final denied ACK. The stock error window named the failed exclusion-circle item and reported MAV_MISSION_DENIED. An independent read from the disarmed simulator still returned the 25 m radius and the original four items' 13 fields. A separate INT next-item reply left the client retrying item 0 until the stock timeout. Legacy next-item replies allowed the otherwise blocked transfer to reach the synthetic denial. [Packet captures and error window trees](copter-stock-fence-refusal/README.md)
+
+## Shipped upload state machines
+
+The portable release's count state machine compares both legacy and integer request IDs. Its integer-item sender then compares only ACK and legacy request IDs in the response loop. This explains the stock timeout with an INT next-item response and completion of the four-frame comparison with legacy next-item responses. In the addressed fence-item ACK branch, the compiled code stores the proposed item in the local dictionary before returning the ACK result. That dictionary was not inspected in the stock run. [Release IL and REA verification](copter-fence-upload-release-il/README.md)
