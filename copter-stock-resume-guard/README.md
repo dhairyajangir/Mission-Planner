@@ -1,0 +1,9 @@
+# Stock Resume Mission cancellation and rewrite refusal
+
+On the original Mission Planner 1.3.83 Actions tab, **Resume Mission** warned that the operation could rewrite the mission, arm, and issue a Copter takeoff command. The next prompt defaulted to waypoint 1. Clicking **Cancel** returned to Flight Data without sending a mission transaction. [Initial warning](resume-warning.png) · [Waypoint prompt](resume-at.png) · [After Cancel](cancelled.png)
+
+In the repeated path, the operator submitted waypoint 1. The stock application fetched item 1, asked for the mission count, and fetched items 0 and 1. It then proposed a two-item rewrite. The private relay blocked the count and first item, requested item 0 and supplied a synthetic denied final ACK for that item. The proposed item was a legacy `MISSION_ITEM` carrying `WAYPOINT`. The stock UI displayed **Upload wps failed WAYPOINT MAV_MISSION_DENIED**. [Stock error](rewrite-denied.png) · [Error window tree](windows-rewrite-denied.txt) · [Relay events](relay-events.jsonl)
+
+The stock session sent no command 193 pause/resume, mission-current change, mode switch, arm or takeoff. All 140 vehicle heartbeats reported disarmed Stabilize. The relay forwarded every read and withheld both mission write frames. The run used Mono, a temporary copy of archived storage and the pinned portable release. All 1,317 release files matched. This tests the legacy **Resume Mission** button's cancellation and early failure. Successful mission rewrite, in-flight resume, and hardware behavior remain outside this capture. [After rejection](after-denial.png) · [TLOG](vehicle-1.tlog.gz) · [Application archive check](archive-comparison.json)
+
+Run `python -B copter-stock-resume-guard/verify.py` to replay the stock sequence, compare the two byte streams in each direction, and verify the screen hashes.

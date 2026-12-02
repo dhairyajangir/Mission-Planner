@@ -1,0 +1,7 @@
+{"us": 1796226718735011, "event": "listening", "interfaces": ["lo"]}
+{"us": 1796226728922373, "event": "connected", "peer": "127.0.0.1"}
+{"us": 1796226835985695, "event": "withheld-count", "count": 2}
+{"us": 1796226835985895, "event": "requested-first"}
+{"us": 1796226835992088, "event": "withheld-first-item", "message": "MISSION_ITEM", "command": 16}
+{"us": 1796226835992494, "event": "denied"}
+{"us": 1796226869370246, "event": "disconnected", "stage": 2}
