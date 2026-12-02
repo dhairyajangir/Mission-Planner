@@ -1,0 +1,4 @@
+{"us": 1796190971514898, "event": "listening", "interfaces": ["lo"], "client_port": 5770, "simulator_port": 5760}
+{"us": 1796190977268420, "event": "accepted", "peer": "127.0.0.1"}
+{"us": 1796190981937203, "event": "withheld-one-burst-reply", "sequence": 23, "session": 0, "offset": 2200, "length": 110, "sha256": "04adcd82dcd302fdcdc9ad43e6f4f834fac8b5d7283674ca137a9c22f976ec77"}
+{"us": 1796191077034650, "event": "disconnected", "altered_replies": 1}
