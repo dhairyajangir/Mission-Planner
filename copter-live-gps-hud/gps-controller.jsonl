@@ -1,0 +1,8 @@
+{"us": 1796189841398112, "event": "network", "interfaces": ["lo"]}
+{"us": 1796189856017100, "event": "original-value", "value": 1.0, "type": 2}
+{"us": 1796189864937233, "event": "baseline", "fix_type": 6, "time_usec": 9973000, "satellites": 10}
+{"us": 1796189867926589, "event": "gps-disabled", "value": 0.0}
+{"us": 1796189868435003, "event": "loss", "fix_type": 1, "time_usec": 13173000, "satellites": 3}
+{"us": 1796189871928673, "event": "gps-enabled", "value": 1.0}
+{"us": 1796189872436418, "event": "recovery", "fix_type": 6, "time_usec": 17373000, "satellites": 10}
+{"us": 1796189872920447, "event": "finished-disarmed"}
