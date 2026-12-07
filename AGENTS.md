@@ -6,6 +6,7 @@ Continue reverse engineering Mission Planner using REA, including the main execu
 
 ## Start here
 
+- The [Copter handoff and acceptance gates](feature-plan.md#t14-audit-the-copter-handoff) give the verified checkpoint, open workflows and scope decisions.
 - `Reverse-Engineering-Coverage.md` is the evidence ledger and lists outstanding work.
 - `Mission-Planner-Investigation.md` records the investigated Mission Planner version and source/binary provenance.
 - `ArduPilot-Source-Map.md` records the supplied firmware archive and source index.

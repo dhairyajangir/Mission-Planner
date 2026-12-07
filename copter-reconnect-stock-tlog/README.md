@@ -1,0 +1,15 @@
+# Cache-derived records in stock Mission Planner telemetry
+
+The stock PLAN session provides a comparison for the two missing reconnect telemetry logs. Its own recording contains a 15,968-byte packed parameter file returned by Copter in 146 FTP data replies. After the final FTP response, the application recorded 1,431 MAVLink 1 `PARAM_VALUE` entries. They carry the vehicle's 1/1 identity, count 1,431, index zero and packet sequence numbers starting at zero. Their names, order and types match the packed file. Another 26 parameter records in the same log have index 65535. [Stock PLAN telemetry](../gui-original-copter-plan-download/vehicle.tlog.gz) · [Offline comparison](verify.py)
+
+On the FTP path the released source clears the parameter list, sets its reported count and adds the decoded entries. It then iterates over the decoded list, generates one index-zero MAVLink message per entry and writes it to the telemetry log. These generated messages establish what the application logged when populating the list. The original FTP responses supply the separate vehicle-side values. [Parameter loading and telemetry export](../mission-planner-1.3.83-source/ExtLibs/ArduPilot/Mavlink/MAVLinkInterface.cs#L1896)
+
+Of the 1,431 exported numbers, 1,420 equal the original packed values. Eleven floating-point values changed: nine by one binary32 step and two by two steps. The getter rounds REAL32 to seven significant decimal digits before the logging path converts the result back to binary32. Applying those two operations reproduces all 1,431 exported values. This comparison does not address persistence or the numbers rendered in any parameter grid. [Value getter](../mission-planner-1.3.83-source/ExtLibs/Mavlink/MAVLinkParam.cs#L125) · [Verifier](verify.py)
+
+## The manual reconnect session
+
+The stock application log names `2026-11-22 18-57-01.tlog` and `2026-11-22 18-57-48.tlog` under `/home/test/.local/share/Mission Planner/logs`. The original Ubuntu-E scratch directory `results/sensors-2mAYAZKL` matched the retained application, action, observation and link logs byte for byte. Its telemetry filenames were absent from an exact-name search, including compressed variants, under `/tmp/mission-planner-original-gui-nov21`. The launcher mounted the guest home in temporary memory. The retained session script ended without copying those two files into the evidence directory. [Full release log](../gui-original-copter-link-recovery/visible-hud/full-release.log.gz) · [Launcher mounts](../research-tools/observe-original-copter-sensors.sh#L29) · [Session script](../gui-original-copter-link-recovery/visible-hud/capture.sh)
+
+The reconnect relay recorded both vehicle files, each containing 1,431 named parameters. Neither the two app-generated series nor an on-screen enumeration of either cache is available from that session. The PLAN result above came from a different run. [Reconnect FTP evidence](../copter-stock-reconnect-parameter-files/README.md) · [Stock DATA screen timeline](../gui-original-copter-link-recovery/README.md)
+
+Run `python -B copter-reconnect-stock-tlog/verify.py` from the repository root to repeat the comparison.

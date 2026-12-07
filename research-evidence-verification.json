@@ -2269,6 +2269,56 @@
       "name": "Released PLAN vector import on x86 and x64 with matching native libraries",
       "passed": true,
       "detail": "Retained evidence verified for x64 and x86, 14 release DLLs, five PLAN call sites, portable ZIP digest verified."
+    },
+    {
+      "name": "DroneCAN disconnected capture integrity and retained attempts",
+      "passed": true,
+      "detail": "Two failed harness attempts retained; PNGs are off-screen modified-copy renders."
+    },
+    {
+      "name": "DroneCAN REA and portable executable provenance",
+      "passed": true,
+      "detail": "Original executable; redirected Utilities dependency, not unmodified GUI."
+    },
+    {
+      "name": "DroneCAN disconnected selection cancellation and teardown",
+      "passed": true,
+      "detail": "Harness-observed Cancel state mismatch; no CAN forwarding, vehicle, network-monitor or hardware claim."
+    },
+    {
+      "name": "Terminal page capture integrity and binary provenance",
+      "passed": true,
+      "detail": "Retained off-screen captures; RichTextBox bitmap contents are not claimed as rendered text."
+    },
+    {
+      "name": "Terminal REA handlers and null-shell Load observation",
+      "passed": true,
+      "detail": "Missing application shell warning intercepted; no connect or reboot handler invoked."
+    },
+    {
+      "name": "Terminal in-memory text command bytes and history boundaries",
+      "passed": true,
+      "detail": "Explicit backing-text and in-memory fixtures; Enter includes preinserted newline, not native keyboard proof."
+    },
+    {
+      "name": "Firmware manifest Copter label dispatch and shared controls",
+      "passed": true,
+      "detail": "Original label handler in an off-screen fixture; no catalogue or firmware operation."
+    },
+    {
+      "name": "Copter accelerometer page feedback replay",
+      "passed": true,
+      "detail": "Verified release callback readbacks in the full, partial and refused calibration captures."
+    },
+    {
+      "name": "stock PLAN parameter telemetry export comparison",
+      "passed": true,
+      "detail": "PLAN run: 1,431 generated records match the packed names, order, types and exported values.\nEleven REAL32 values differ from their packed values: nine by one float step, two by two."
+    },
+    {
+      "name": "Copter mission restart onboard item identity",
+      "passed": true,
+      "detail": "Four pre-pause mission items matched across four archives. All ten item starts after the three returns matched their stored item in eleven fields. Each successful session logged item 1 again after disarm. The refused case never returned to AUTO."
     }
   ],
   "passed": true

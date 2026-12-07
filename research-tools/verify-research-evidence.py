@@ -3827,6 +3827,14 @@ check('Firmware manifest Copter label dispatch and shared controls',
           'PASS first label enables shared controls but leaves sibling disabled', 'RESULT PASS')) and
       (manifest_dir / 'labels.png').read_bytes().startswith(b'\x89PNG\r\n\x1a\n'),
       'Original label handler in an off-screen fixture; no catalogue or firmware operation.')
+for label, folder in (
+        ('Copter accelerometer page feedback replay', 'copter-accel-page-feedback-replay'),
+        ('stock PLAN parameter telemetry export comparison', 'copter-reconnect-stock-tlog'),
+        ('Copter mission restart onboard item identity', 'copter-mission-restart-log-review')):
+    result = subprocess.run([sys.executable, '-B', str(root / folder / 'verify.py')],
+                            capture_output=True, text=True)
+    check(label, result.returncode == 0, (result.stdout + result.stderr).strip())
+
 out = root / 'research-evidence-verification.json'
 out.write_text(json.dumps({'checks': checks, 'passed': all(c['passed'] for c in checks)}, indent=2) + '\n')
 for c in checks:

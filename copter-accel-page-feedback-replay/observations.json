@@ -1,0 +1,421 @@
+{
+  "full": [
+    {
+      "frame": "initial",
+      "label": "",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "96",
+      "label": "Please place vehicle LEVEL",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "97",
+      "label": "Place vehicle level and press any key.",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "102",
+      "label": "Please place vehicle LEVEL",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "105",
+      "label": "Please place vehicle LEVEL",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "106",
+      "label": "Please place vehicle LEVEL",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "108",
+      "label": "Please place vehicle LEVEL",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "110",
+      "label": "Please place vehicle LEVEL",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "112",
+      "label": "Please place vehicle LEVEL",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "115",
+      "label": "Please place vehicle LEFT",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "120",
+      "label": "Please place vehicle LEFT",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "122",
+      "label": "Please place vehicle LEFT",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "124",
+      "label": "Please place vehicle LEFT",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "126",
+      "label": "Please place vehicle LEFT",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "129",
+      "label": "Please place vehicle RIGHT",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "137",
+      "label": "Please place vehicle RIGHT",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "139",
+      "label": "Please place vehicle RIGHT",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "142",
+      "label": "Please place vehicle RIGHT",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "143",
+      "label": "Please place vehicle RIGHT",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "144",
+      "label": "Please place vehicle RIGHT",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "145",
+      "label": "Please place vehicle RIGHT",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "147",
+      "label": "Please place vehicle RIGHT",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "149",
+      "label": "Please place vehicle RIGHT",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "151",
+      "label": "Please place vehicle RIGHT",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "154",
+      "label": "Please place vehicle NOSEDOWN",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "159",
+      "label": "Please place vehicle NOSEDOWN",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "161",
+      "label": "Please place vehicle NOSEDOWN",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "163",
+      "label": "Please place vehicle NOSEDOWN",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "165",
+      "label": "Please place vehicle NOSEDOWN",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "168",
+      "label": "Please place vehicle NOSEUP",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "175",
+      "label": "Please place vehicle NOSEUP",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "177",
+      "label": "Please place vehicle NOSEUP",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "179",
+      "label": "Please place vehicle NOSEUP",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "181",
+      "label": "Please place vehicle NOSEUP",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "183",
+      "label": "Please place vehicle NOSEUP",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "186",
+      "label": "Please place vehicle BACK",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "191",
+      "label": "Please place vehicle BACK",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "193",
+      "label": "Please place vehicle BACK",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "195",
+      "label": "Please place vehicle BACK",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "197",
+      "label": "Please place vehicle BACK",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "227",
+      "label": "Please place vehicle BACK",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "228",
+      "label": "Calibration successful",
+      "button": "Done",
+      "enabled": false,
+      "active": false
+    }
+  ],
+  "step": [
+    {
+      "frame": "initial",
+      "label": "",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "77",
+      "label": "",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "78",
+      "label": "",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "79",
+      "label": "",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "80",
+      "label": "Please place vehicle LEVEL",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "81",
+      "label": "Place vehicle level and press any key.",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "84",
+      "label": "Please place vehicle LEVEL",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "86",
+      "label": "Please place vehicle LEVEL",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "87",
+      "label": "Please place vehicle LEVEL",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "88",
+      "label": "Please place vehicle LEVEL",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "89",
+      "label": "Please place vehicle LEVEL",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "90",
+      "label": "Please place vehicle LEVEL",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "96",
+      "label": "Please place vehicle LEVEL",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    },
+    {
+      "frame": "99",
+      "label": "Please place vehicle LEFT",
+      "button": "Click when Done",
+      "enabled": true,
+      "active": true
+    }
+  ],
+  "armed_observed": [
+    {
+      "frame": "initial",
+      "label": "",
+      "button": "Calibrate Accel",
+      "enabled": true,
+      "active": false
+    },
+    {
+      "frame": "84",
+      "label": "Disarm to allow calibration",
+      "button": "Calibrate Accel",
+      "enabled": true,
+      "active": false
+    },
+    {
+      "frame": "86",
+      "label": "Disarm to allow calibration",
+      "button": "Calibrate Accel",
+      "enabled": true,
+      "active": false
+    }
+  ]
+}
