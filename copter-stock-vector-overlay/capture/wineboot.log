@@ -1,0 +1,38 @@
+0024:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+002c:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+002c:err:winediag:getaddrinfo Failed to resolve your host name IP
+0034:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+003c:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+0048:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+006c:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+007c:fixme:hid:handle_IRP_MN_QUERY_ID Unhandled type 00000005
+0098:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+007c:fixme:hid:handle_IRP_MN_QUERY_ID Unhandled type 00000005
+007c:fixme:hid:handle_IRP_MN_QUERY_ID Unhandled type 00000005
+007c:fixme:hid:handle_IRP_MN_QUERY_ID Unhandled type 00000005
+00bc:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+00c4:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+00f0:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+00f0:err:winediag:getaddrinfo Failed to resolve your host name IP
+0100:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+0108:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+0110:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+0140:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+0110:fixme:service:scmdatabase_autostart_services Auto-start service L"MountMgr" failed to start: 1053
+0190:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+01a4:fixme:hid:handle_IRP_MN_QUERY_ID Unhandled type 00000005
+01bc:err:rpc:RpcServerAssoc_FindContextHandle no context handle found for uuid {a7b3b290-36c4-4ab7-bee3-e2a91e61e605}, guard 0000000000000000
+019c:err:rpc:I_RpcReceive we got fault packet with status 0x1c00001a
+01c4:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+01bc:err:rpc:RpcServerAssoc_FindContextHandle no context handle found for uuid {f5be4901-4d6f-476e-b0d3-54c8ca55893e}, guard 0000000000000000
+01a4:err:rpc:I_RpcReceive we got fault packet with status 0x1c00001a
+01a4:fixme:hid:handle_IRP_MN_QUERY_ID Unhandled type 00000005
+01a4:err:hid:create_child Failed to create child PDO, status 0.
+01a4:fixme:hid:handle_IRP_MN_QUERY_ID Unhandled type 00000005
+01a4:fixme:hid:handle_IRP_MN_QUERY_ID Unhandled type 00000005
+01a4:err:hid:create_child Failed to create child PDO, status 0.
+01dc:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+0110:fixme:service:scmdatabase_autostart_services Auto-start service L"Eventlog" failed to start: 1053
+01f0:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+01fc:fixme:nsi:add_device failed to create device error c0000035
+01fc:fixme:ndis:add_device failed to create device error c0000035

@@ -1,0 +1,5 @@
+X=77
+Y=271
+SCREEN=0
+WINDOW=2097987
+expected tools window 2097732

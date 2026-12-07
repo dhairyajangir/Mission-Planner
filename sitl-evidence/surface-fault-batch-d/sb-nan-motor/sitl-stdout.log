@@ -1,0 +1,43 @@
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+Setting SIM_SPEEDUP=1.000000
+Home: -35.363261 149.165230 alt=-0.500000m hdg=0.000000
+Starting sketch 'ArduSub'
+Starting SITL input
+Using Irlock at port : 9145
+Using \clock topic for DDS timing: disabled
+bind port 5900 for SERIAL0
+SERIAL0 on TCP port 5900
+Waiting for connection ....
+Connection on serial port 5900
+Loaded defaults from @ROMFS/default_params/sub.parm,/home/think/ap-snapshot/Tools/autotest/default_params/sub.parm
+bind port 5902 for SERIAL1
+SERIAL1 on TCP port 5902
+bind port 5903 for SERIAL2
+SERIAL2 on TCP port 5903
+validate_structures:546: Validating structures
+[New Thread 0x7ffff77ff6c0 (LWP 1344)]
+Waiting for internal clock bits to be set (current=0x00)
+[New Thread 0x7ffff6ffe6c0 (LWP 1345)]
+
+Thread 1 "ardusub" received signal SIGFPE, Arithmetic exception.
+0x00005555555d913a in Sub::handle_do_motor_test (this=0x555555ae3020 <sub>, command=...) at ../../ArduSub/motors.cpp:131
+131	        return motors.output_test_num(motor_number, throttle); // true if motor output is set
+#0  0x00005555555d913a in Sub::handle_do_motor_test (this=0x555555ae3020 <sub>, command=...) at ../../ArduSub/motors.cpp:131
+#1  0x00005555555bfa2b in GCS_MAVLINK_Sub::handle_MAV_CMD_DO_MOTOR_TEST (this=0x555555b89480, packet=...) at ../../ArduSub/GCS_MAVLink_Sub.cpp:538
+#2  0x00005555555bf6d7 in GCS_MAVLINK_Sub::handle_command_int_packet (this=0x555555b89480, packet=..., msg=...) at ../../ArduSub/GCS_MAVLink_Sub.cpp:448
+#3  0x00005555556e8410 in GCS_MAVLINK::try_command_long_as_command_int (this=0x555555b89480, packet=..., msg=...) at ../../libraries/GCS_MAVLink/GCS_Common.cpp:5330
+#4  0x00005555556e864f in GCS_MAVLINK::handle_command_long (this=0x555555b89480, msg=...) at ../../libraries/GCS_MAVLink/GCS_Common.cpp:5383
+#5  0x00005555556e6c96 in GCS_MAVLINK::handle_message (this=0x555555b89480, msg=...) at ../../libraries/GCS_MAVLink/GCS_Common.cpp:4400
+#6  0x00005555555c09f1 in GCS_MAVLINK_Sub::handle_message (this=0x555555b89480, msg=...) at ../../ArduSub/GCS_MAVLink_Sub.cpp:806
+#7  0x00005555556e0daa in GCS_MAVLINK::raw_packetReceived (this=0x555555b89480, framing_status=1 '\001', status=..., msg=...) at ../../libraries/GCS_MAVLink/GCS_Common.cpp:1924
+#8  0x00005555556e100b in GCS_MAVLINK::update_receive (this=0x555555b89480, max_time_us=1000) at ../../libraries/GCS_MAVLink/GCS_Common.cpp:1976
+#9  0x00005555556e2efc in GCS::update_receive (this=0x555555aee6b8 <sub+46744>) at ../../libraries/GCS_MAVLink/GCS_Common.cpp:2798
+#10 0x00005555555c849e in Functor<void>::method_wrapper<GCS, &GCS::update_receive> (obj=0x555555aee6b8 <sub+46744>) at ../../libraries/AP_HAL/utility/functor.h:88
+#11 0x000055555565c3aa in Functor<void>::operator() (this=0x555555ab4f00 <Sub::scheduler_tasks+672>) at ../../libraries/AP_HAL/utility/functor.h:54
+#12 0x00005555556bb2bd in AP_Scheduler::run (this=0x555555ae3170 <sub+336>, time_available=2500) at ../../libraries/AP_Scheduler/AP_Scheduler.cpp:270
+#13 0x00005555556bb76e in AP_Scheduler::loop (this=0x555555ae3170 <sub+336>) at ../../libraries/AP_Scheduler/AP_Scheduler.cpp:399
+#14 0x00005555556bf24d in AP_Vehicle::loop (this=0x555555ae3020 <sub>) at ../../libraries/AP_Vehicle/AP_Vehicle.cpp:580
+#15 0x00005555557ed1ea in HAL_SITL::run (this=0x555555b04a00 <hal_sitl_inst>, argc=12, argv=0x7fffffffe0f8, callbacks=0x555555ae3020 <sub>) at ../../libraries/AP_HAL_SITL/HAL_SITL_Class.cpp:303
+#16 0x00005555555c7db9 in main (argc=12, argv=0x7fffffffe0f8) at ../../ArduSub/Sub.cpp:490
+rip            0x5555555d913a      0x5555555d913a <Sub::handle_do_motor_test(__mavlink_command_int_t)+466>

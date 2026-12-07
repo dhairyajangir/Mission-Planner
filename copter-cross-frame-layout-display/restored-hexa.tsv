@@ -1,0 +1,33 @@
+type	name	text	enabled	visible	x	y	width	height
+GroupBox	groupBox1	Motor Test	True	True	0	0	923	637
+Label	FrameType	Type: Plus	True	True	129	45	58	17
+Label	FrameClass	Class: Hexa	True	True	6	45	65	17
+Label	label5	Set the min % that will be output when flying	True	True	363	58	159	41
+MyButton	but_mot_spin_min	Set Motor Spin Min	True	True	282	58	75	41
+Label	label4	Set the min % that will be output when armed, but still on the ground	True	True	363	11	159	41
+MyButton	but_mot_spin_arm	Set Motor Spin Arm	True	True	282	11	75	41
+Label	label1	Throttle %	True	True	6	16	56	17
+Label	label3	Duration (s)	True	True	129	16	63	17
+NumericUpDown	NUM_thr_percent	5	True	True	66	14	54	20
+UpDownButtons			True	True	103	15	16	18
+UpDownEdit		5	True	True	68	16	34	16
+NumericUpDown	NUM_duration	2	True	True	201	14	54	20
+UpDownButtons			True	True	238	15	16	18
+UpDownEdit		2	True	True	203	16	34	16
+Label	label2	NOTE: PLEASE HOLD DOWN YOUR UAV This will test your motors are working. Motors are tested in a clockwise rotation  starting at the front right.	True	True	279	102	227	55
+LinkLabel	linkLabel1	Please click here to see your motor numbers, scroll to the bottom of the page	True	True	279	157	237	30
+MyButton		Test motor A	True	True	6	75	75	23
+Label		Motor Number: 1, CW	True	True	91	80	150	23
+MyButton		Test motor B	True	True	6	100	75	23
+Label		Motor Number: 4, CCW	True	True	91	105	150	23
+MyButton		Test motor C	True	True	6	125	75	23
+Label		Motor Number: 6, CW	True	True	91	130	150	23
+MyButton		Test motor D	True	True	6	150	75	23
+Label		Motor Number: 2, CCW	True	True	91	155	150	23
+MyButton		Test motor E	True	True	6	175	75	23
+Label		Motor Number: 3, CW	True	True	91	180	150	23
+MyButton		Test motor F	True	True	6	200	75	23
+Label		Motor Number: 5, CCW	True	True	91	205	150	23
+MyButton		Test all motors	True	True	6	225	75	37
+MyButton		Stop all motors	True	True	6	264	75	37
+MyButton		Test all in Sequence	True	True	6	303	75	37

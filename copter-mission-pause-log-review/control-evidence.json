@@ -1,0 +1,119 @@
+{
+  "distinct_pre_pause_parameter_names": 1431,
+  "identical_pre_pause_parameters_sha256": "9716e6ac1541b70fa759eb9160ad55d8c55b3f8a18b06b9b446e75f1b0c70c0a",
+  "cases": {
+    "rejected": {
+      "rc3_histogram": {
+        "1000": 53
+      },
+      "first_sample": {
+        "time_us": 50649732,
+        "target_m": 4.989988803863525,
+        "estimate_m": 5.05424165725708,
+        "target_climb_mps": -0.06565836817026138,
+        "climb_mps": 0.10040794312953949
+      },
+      "nearest_two_seconds": {
+        "time_us": 52649765,
+        "target_m": 2.0419766902923584,
+        "estimate_m": 2.006899833679199,
+        "target_climb_mps": -2.367703914642334,
+        "climb_mps": -2.473259687423706
+      },
+      "last_sample": {
+        "time_us": 55849318,
+        "target_m": -0.0429614894092083,
+        "estimate_m": -0.0429614894092083,
+        "target_climb_mps": -0.011037414893507957,
+        "climb_mps": -0.011037414893507957
+      },
+      "target_altitude_range_m": [
+        -0.12314968556165695,
+        4.989988803863525
+      ],
+      "mode_status_and_events": [
+        [
+          50624742,
+          "MODE",
+          5,
+          2
+        ],
+        [
+          53446946,
+          "MSG",
+          "SIM Hit ground at 2.435611 m/s"
+        ],
+        [
+          54049205,
+          "EV",
+          17
+        ],
+        [
+          54852217,
+          "EV",
+          18
+        ],
+        [
+          55871809,
+          "MSG",
+          "Auto: Missing Takeoff Cmd"
+        ],
+        [
+          55871809,
+          "MSG",
+          "Mode change to Auto failed: init failed"
+        ],
+        [
+          55871809,
+          "ERR",
+          10,
+          3
+        ]
+      ]
+    },
+    "resumed": {
+      "rc3_histogram": {
+        "1500": 52
+      },
+      "first_sample": {
+        "time_us": 50749692,
+        "target_m": 4.989997386932373,
+        "estimate_m": 5.059106349945068,
+        "target_climb_mps": -0.06913591921329498,
+        "climb_mps": 0.01056639477610588
+      },
+      "nearest_two_seconds": {
+        "time_us": 52649765,
+        "target_m": 4.989984512329102,
+        "estimate_m": 4.95761251449585,
+        "target_climb_mps": 0.032371148467063904,
+        "climb_mps": 0.03752188757061958
+      },
+      "last_sample": {
+        "time_us": 55849318,
+        "target_m": 4.989984035491943,
+        "estimate_m": 4.980876922607422,
+        "target_climb_mps": 0.009107384830713272,
+        "climb_mps": 0.006201750598847866
+      },
+      "target_altitude_range_m": [
+        4.989984035491943,
+        4.989997386932373
+      ],
+      "mode_status_and_events": [
+        [
+          50667225,
+          "MODE",
+          5,
+          2
+        ],
+        [
+          55919290,
+          "MODE",
+          3,
+          2
+        ]
+      ]
+    }
+  }
+}

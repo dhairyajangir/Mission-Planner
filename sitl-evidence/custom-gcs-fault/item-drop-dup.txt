@@ -1,0 +1,11 @@
+simulator: /home/think/ap-snapshot/build/sitl/bin/arducopter -w --model + -I 11 -s 1 --home -35.363261,149.16523,584.0,0 (cwd /home/think/cg-fault-I11)
+simulator pid 175
+== jump-loop upload: first send of item 2 dropped, items 3 and 4 sent twice
+     mission.upload (6 items) -> returned 13
+     upload took 1.2 s
+     MISSION_REQUEST(_INT) for item 2 received 2 times
+FAIL upload accepted (ack 0)   [13]
+FAIL item-drop-dup finished without an exception   [TimeoutError('mission download incomplete (0 of None items)')]
+simulator still running at the end: True (exit code None)
+
+RESULT 2 checks failed: upload accepted (ack 0); item-drop-dup finished without an exception

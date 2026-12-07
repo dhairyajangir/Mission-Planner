@@ -20,6 +20,16 @@ In `ardupilot-source/ardupilot-master/libraries/GCS_MAVLink/GCS_Common.cpp`, `ha
 
 Raw captures, binary hashes, simulator log and parsed records are in `sitl-evidence/command-ack-calibration_start/`; the decoder is `research-tools/summarize-accel-calibration-start.py`. Calibration was not completed. No UI button, physical motion, sensor quality, saved calibration values, armed rejection or calibration failure handling was tested.
 
+## Which response established completion?
+
+Six accepted position responses preceded the explicit success text. Between the last position acknowledgment and that text, the recorded downlink carried 29 frames. The client logged success after reading the text. In the partial session an accepted position acknowledgment was followed by another prompt, and in the refused session the client received no position prompt. The success text carried CRITICAL severity and the refusal NOTICE. The wording and message order identify the outcome. [Three captured downlinks and client transcripts](copter-calibration-completion-feedback/README.md)
+
+## Stock page and separate restart readback
+
+The captured stock page displayed the three calibration choices. Its 19-second navigation interval contains only heartbeats and time-sync messages from the GUI. Completion feedback was recorded in a different run using the released library. [Stock page and traffic](Copter-Original-Sensor-Pages-Trace.md#calibration-and-fence-screens-in-the-recorded-traffic)
+
+After a copy of the completed run's storage was restarted, the client reported 14 distinct accelerometer fields: two IDs, six offsets and six scale factors. Two calibration temperatures and seven fields for the third slot matched in storage but were absent from the restart downlink. The two calibration-complete messages during restart identified the barometers. [Packet order and saved values](copter-calibration-storage-audit/README.md)
+
 ## First position response
 
 A second disposable run used the original library and the same `sendPacket` construction as the control. After the level prompt (position 1), the probe sent position 2; SITL returned a failed ACK and repeated position 1 three times. The probe then sent position 1; SITL returned an accepted ACK and requested position 2. The probe log records that order, and independently decoded uplink and downlink captures contain the corresponding commands and ACKs. The position-response packets had target-system and target-component fields of **0, 0**: those fields were not assigned in the constructed payload, even though the `sendPacket` call was given vehicle identifiers 1, 1. SITL accepted this test's correctly matching response. Multi-vehicle routing and the full control were not tested.
@@ -33,6 +43,8 @@ The source-built Copter binary also has a `calibration` simulator model. Its att
 Evidence, including the relay and probe source snapshots, is in `sitl-evidence/command-ack-calibration_full/summary.json`; `research-tools/summarize-accel-calibration-full.py` decodes the raw captures. This establishes one complete **simulator-reported** calibration through library calls. The test did not independently measure simulated attitude, use the full Mission Planner UI, or calibrate physical hardware. The servo commands are specific to this SITL model.
 
 The first run's downlink contained offsets, scales and IDs emitted after the sixth position and before the success message. A separate simulator process restarted from a byte-identical **copy** of that run's `eeprom.bin`; a standalone MAVLink client read back 14 accelerometer ID, offset and scale values. All 14 exactly matched the values decoded from the first run's downlink. `sitl-evidence/accel-calibration-reboot/summary.json` records hashes and the values, and `research-tools/summarize-accel-calibration-reboot.py` independently decodes both captures. This is one simulated reboot and does not establish persistence on a physical controller. The copied storage changed during simulator startup and shutdown; the pre-restart copy is preserved separately.
+
+An offline comparison decoded 23 calibration values from eleven stored records. All eleven records kept the same payload and position on restart. The two early-termination comparisons contained the first two IDs, with no stored calibration vectors or temperatures. [Storage table, wire values and early controls](copter-calibration-storage-audit/README.md)
 
 ## Armed rejection and early return
 

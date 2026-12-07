@@ -1,0 +1,182 @@
+{
+ "case": "fence-backup-gps-loss",
+ "instance": 13,
+ "tcp": 5890,
+ "rc_udp": 5631,
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/arducopter",
+  "-w",
+  "--model",
+  "+",
+  "-I",
+  "13",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.16523,584.0,0",
+  "--defaults",
+  "/mnt/e/DroneProject/The Drone Project/mission-planner-rea-upload/sitl-evidence/copter-fault-batch-a/fence-backup-gps-loss-defaults.parm"
+ ],
+ "pid": 762,
+ "defaults": {
+  "FLTMODE_CH": 0,
+  "AVOID_ENABLE": 0,
+  "FENCE_TYPE": 2,
+  "FENCE_RADIUS": 50,
+  "FENCE_ACTION": 4,
+  "FENCE_MARGIN": 2,
+  "FENCE_OPTIONS": 0,
+  "FENCE_ENABLE": 1,
+  "FS_EKF_ACTION": 2
+ },
+ "readback": {
+  "FLTMODE_CH": 0.0,
+  "FS_THR_ENABLE": 1.0,
+  "FS_THR_VALUE": 975.0,
+  "RC_FS_TIMEOUT": 1.0,
+  "FS_EKF_ACTION": 2.0,
+  "FS_EKF_THRESH": 0.800000011920929,
+  "FS_GCS_ENABLE": 0.0,
+  "FS_GCS_TIMEOUT": 5.0,
+  "FS_OPTIONS": 16.0,
+  "AVOID_ENABLE": 0.0,
+  "FENCE_ENABLE": 1.0,
+  "FENCE_TYPE": 2.0,
+  "FENCE_RADIUS": 50.0,
+  "FENCE_ACTION": 4.0,
+  "FENCE_MARGIN": 2.0,
+  "ZIGZ_AUTO_ENABLE": 0.0,
+  "ZIGZ_SIDE_DIST": null,
+  "RC8_OPTION": 0.0,
+  "RC9_OPTION": 0.0,
+  "SIM_GPS1_ENABLE": 1.0,
+  "SIM_RC_FAIL": 0.0,
+  "MIS_RESTART": 0.0,
+  "AUTOTUNE_AXES": 7.0,
+  "FLIP_RATE": 400.0,
+  "EK3_ENABLE": 1.0,
+  "AHRS_EKF_TYPE": 3.0
+ },
+ "first_breach": {
+  "mode": "BRAKE",
+  "dist": 50.0,
+  "count": 1
+ },
+ "dist_at_pilot_loiter": 57.9,
+ "t_fault": 83.88,
+ "mode_after_gps_loss": "ALT_HOLD",
+ "s_fault_to_mode_change": 8.15,
+ "outward_leg": {
+  "est_dist": 71.9,
+  "true_dist": 112.1,
+  "count_before": 1,
+  "count_after": 1,
+  "mode": "ALT_HOLD",
+  "texts": [
+   [
+    99.08,
+    "EKF3 IMU1 stopped aiding"
+   ],
+   [
+    99.1,
+    "EKF3 IMU0 stopped aiding"
+   ],
+   [
+    106.14,
+    "SmartRTL deactivated: bad position"
+   ]
+  ]
+ },
+ "t_gps_restore": 114.06,
+ "after_gps_restore": {
+  "est_dist": 110.1,
+  "true_dist": 109.9,
+  "count": 2,
+  "mode": "LAND",
+  "texts": [
+   [
+    114.31,
+    "EKF3 IMU0 is using GPS"
+   ],
+   [
+    114.32,
+    "EKF3 IMU1 is using GPS"
+   ],
+   [
+    114.41,
+    "Circle fence breached"
+   ],
+   [
+    114.44,
+    "Mode change to Brake failed: requires position"
+   ],
+   [
+    114.45,
+    "Manual recovery started"
+   ],
+   [
+    115.24,
+    "EKF Failsafe Cleared"
+   ]
+  ],
+  "ekf_flags": 831
+ },
+ "sitl_exit_code": 0,
+ "acks": [
+  [
+   15.801042079925537,
+   511,
+   0
+  ],
+  [
+   15.818523406982422,
+   511,
+   0
+  ],
+  [
+   15.826780080795288,
+   511,
+   0
+  ],
+  [
+   15.834270238876343,
+   511,
+   0
+  ],
+  [
+   15.835570335388184,
+   511,
+   0
+  ],
+  [
+   15.837079286575317,
+   511,
+   0
+  ],
+  [
+   15.842279434204102,
+   511,
+   0
+  ],
+  [
+   15.849433660507202,
+   511,
+   0
+  ],
+  [
+   43.82816004753113,
+   22,
+   0
+  ],
+  [
+   60.06309676170349,
+   176,
+   0
+  ],
+  [
+   81.9029700756073,
+   176,
+   0
+  ]
+ ]
+}

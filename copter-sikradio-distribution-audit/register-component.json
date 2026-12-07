@@ -1,0 +1,37 @@
+{
+  "release_exe_sha256": "a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a",
+  "observed": {
+    "assembly": "MissionPlanner",
+    "moduleId": "b0e70e19-ad56-4dc7-bb0b-8e33a4ca21c0",
+    "register": "RFDLib.GUI.Settings.TLabelEditorPairRegister",
+    "before": {
+      "label": "Net ID",
+      "editor": "NETID",
+      "labelVisible": true,
+      "editorVisible": false,
+      "tooltip": "Original help"
+    },
+    "presentReserved": true,
+    "incompatibleReturnedNull": true,
+    "sameEditor": true,
+    "reused": {
+      "label": "Alternate label",
+      "editor": "ALT",
+      "labelVisible": true,
+      "editorVisible": true,
+      "tooltip": "Alternate label"
+    },
+    "depleted": true,
+    "repopulated": true,
+    "restored": {
+      "label": "Net ID",
+      "editor": "NETID",
+      "labelVisible": false,
+      "editorVisible": false,
+      "tooltip": "Original help"
+    },
+    "resetClearedPool": true,
+    "availableAgain": true,
+    "openForms": 0
+  }
+}

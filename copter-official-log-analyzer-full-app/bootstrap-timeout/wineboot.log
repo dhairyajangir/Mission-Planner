@@ -1,0 +1,33 @@
+0024:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+002c:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+002c:fixme:actctx:parse_depend_manifests Could not find dependent assembly L"Microsoft.Windows.Common-Controls" (6.0.0.0)
+0034:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+0044:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+004c:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+0054:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+004c:fixme:actctx:parse_depend_manifests Could not find dependent assembly L"Microsoft.Windows.Common-Controls" (6.0.0.0)
+0054:fixme:actctx:parse_depend_manifests Could not find dependent assembly L"Microsoft.Windows.Common-Controls" (6.0.0.0)
+004c:err:ole:StdMarshalImpl_MarshalInterface Failed to create ifstub, hr 0x80004002
+004c:err:ole:CoMarshalInterface Failed to marshal the interface {6d5140c1-7436-11ce-8034-00aa006009fa}, hr 0x80004002
+004c:err:ole:apartment_get_local_server_stream Failed: 0x80004002
+004c:err:ole:start_rpcss Failed to open RpcSs service
+0054:err:ole:StdMarshalImpl_MarshalInterface Failed to create ifstub, hr 0x80004002
+0054:err:ole:CoMarshalInterface Failed to marshal the interface {6d5140c1-7436-11ce-8034-00aa006009fa}, hr 0x80004002
+0054:err:ole:apartment_get_local_server_stream Failed: 0x80004002
+006c:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+0090:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+0090:fixme:file:NtLockFile I/O completion on lock not implemented yet
+0090:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_PERFORMANCE_INFORMATION
+0098:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+00a0:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+00a8:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+0090:fixme:msi:internal_ui_handler internal UI not implemented for message 0x0b000000 (UI level = 1)
+0090:fixme:msi:internal_ui_handler internal UI not implemented for message 0x0b000000 (UI level = 1)
+00b0:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+00c0:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+00d8:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+00f8:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+00f8:fixme:msg:pack_message msg 14 (WM_ERASEBKGND) not supported yet
+X connection to :54 broken (explicit kill or server shutdown).
+X connection to :54 broken (explicit kill or server shutdown).
+X connection to :54 broken (explicit kill or server shutdown).

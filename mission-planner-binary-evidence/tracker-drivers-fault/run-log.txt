@@ -1,0 +1,4 @@
+exit=0
+MissionPlanner.Antenna.dll sha256=56ef179ca0cfc55dcbaef975f38e683b2409fb4c5c2cedd3aff4d1169f415d0e
+MissionPlanner.Comms.dll sha256=90f727cfe0404c81ba332b7ddc23d43c3f025969cc9cac797986559eb947d814
+MissionPlanner.Utilities.dll sha256=bb783601bc4c1e04de2ef9860d831d1eb3480036258eddfad0845be56ca86022

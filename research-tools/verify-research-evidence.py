@@ -1,12 +1,17 @@
 """Check the integrity and scope of currently captured research evidence."""
 import hashlib
 import base64
+import csv
+from datetime import timedelta, timezone
 import binascii
 import json
 import math
 import re
+import runpy
 from pathlib import Path
 import sqlite3
+import subprocess
+import sys
 import zlib
 from env_paths import INTEGRATION_DIR
 
@@ -369,6 +374,14 @@ check('nonempty SITL log download', 'LOG_DOWNLOAD_BYTES=5660672' in download_log
       log_result['byte_identical'] and log_result['message_count'] == 140847 and
       hashlib.sha256(download.read_bytes()).hexdigest() == hashlib.sha256(original.read_bytes()).hexdigest() == log_result['download_sha256'],
       'One log downloaded through the original library and parsed independently; no GUI playback.')
+field_result = runpy.run_path(str(root / 'research-tools/compare-copter-log-fields.py'))['compare']()
+field_counts = field_result['message_counts'].values()
+check('Copter DataFlash text export numeric fields',
+      field_result == json.loads((logdir / 'copter-field-comparison.json').read_text()) and
+      sum(row['records'] for row in field_counts) == 9779 and
+      sum(row['midpoint_away_from_zero'] for row in field_counts) == 95 and
+      all(row['differences'] == 0 for row in field_counts),
+      'Seven selected message types in one saved binary and its release-converter export.')
 repro = json.loads((logdir / 'empty-unit-reproduction.json').read_text())
 check('empty UNIT conversion reproduction', repro['fixture_bytes_differ'] == 1 and
       repro['results']['empty']['exit_code'] == repro['results']['nonempty']['exit_code'] == 0 and
@@ -2813,6 +2826,907 @@ for form in ('int', 'float'):
             not nan_summary['post_upload_readback_completed'] and nan_summary['probe_exit'] == 1 and
             'ERROR: Floating point exception - aborting' in (nan_dir/'sitl.log').read_text(errors='replace'))),
           'Saved simulator observations; failure cause and physical behavior unproven.')
+try:
+    runpy.run_path(str(root / 'research-tools/verify-copter-geofence-captures.py'))['verify_captures'](
+        root / 'sitl-evidence')
+except (ValueError, OSError, KeyError, IndexError) as error:
+    check('nine Copter geofence observations', False, str(error))
+else:
+    check('nine Copter geofence observations', True,
+          '17,102 saved positions across seven lateral breaches and two avoidance cases.')
+mode_dir = root / 'sitl-evidence/copter-log-mode-labels'
+mode_provenance = json.loads((mode_dir / 'provenance.json').read_text())
+mode_exports = runpy.run_path(str(root / 'research-tools/verify-copter-log-mode-labels.py'))['read_modes']
+named_modes = mode_exports(mode_dir / 'with-handler.log')
+numeric_modes = mode_exports(mode_dir / 'without-handler.log')
+check('Copter mode labels in release DataFlash exports',
+      all(hashlib.sha256((mode_dir / name).read_bytes()).hexdigest() == digest
+          for name, digest in mode_provenance['capture_sha256'].items()) and
+      all(hashlib.sha256((root / 'mission-planner-portable' / name).read_bytes()).hexdigest() == digest
+          for name, digest in mode_provenance['release_sha256'].items()) and
+      len(named_modes) == len(numeric_modes) == 32 and
+      [row for row in named_modes if row[2] == 5] == [(1, '5', 5, 0), (8, 'Loiter', 5, 0)] and
+      (31, '28', 28, 0) in named_modes and all(label == str(num) for _, label, num, _ in numeric_modes),
+      'Offline bundled metadata and the desktop log conversion callback, with a numeric control.')
+display_dir = root / 'mission-planner-gui-faces/flight-mode-display'
+display_capture = display_dir / 'run3.csv'
+with display_capture.open(newline='', encoding='utf-8') as stream:
+    display_rows = list(csv.DictReader(stream))
+stale_label = [row for row in display_rows if row['case'] == 'absent-after-valid']
+check('Copter flight-mode channel display',
+      display_capture.read_bytes() == (display_dir / 'repeat.csv').read_bytes() and
+      len(display_rows) == 34 and all(row['actual_label'] == row['expected_label'] and
+      row['actual_slot'] == row['expected_slot'] for row in display_rows) and
+      len(stale_label) == 1 and (stale_label[0]['actual_slot'], stale_label[0]['actual_label']) == ('1', '9: 1580'),
+      'Two disconnected release-component captures, including parameter removal after a valid sample.')
+warnings_dir = root / 'warnings-persistence-evidence'
+warning_hashes = json.loads((warnings_dir / 'sha256.json').read_text())
+warning_files = [warnings_dir / 'warnings.xml', root / 'research-tools/WarningsPersistenceProbe.cs',
+                 root / 'mission-planner-portable/MissionPlanner.Utilities.dll']
+check('warning rule persistence in release DLL',
+      all(hashlib.sha256(path.read_bytes()).hexdigest() == warning_hashes[path.name] for path in warning_files) and
+      (warnings_dir / 'save.txt').read_text().splitlines()[-1] == 'PASS SaveConfig wrote warnings.xml' and
+      (warnings_dir / 'load.txt').read_text().splitlines()[-2:] ==
+      ['PASS restored child follows field changes', 'PASS restored parent follows field changes'],
+      'Two separate processes saved and restored a compound rule against synthetic telemetry.')
+gps_graph_dir = root / 'sitl-evidence/copter-log-gps-graph'
+graph_capture = json.loads((gps_graph_dir / 'verification.json').read_text())
+verify_graph = runpy.run_path(str(root / 'research-tools/verify-copter-log-gps-graph.py'))['verify']
+graph_zone = timezone(timedelta(minutes=graph_capture['recorded_local_offset_minutes']))
+graph_points = gps_graph_dir / 'points.csv'
+graph_stats = verify_graph(graph_points, graph_zone)
+check('Copter GPS altitude in both Log Browser axis modes',
+      graph_stats == graph_capture['retained'] == graph_capture['replay'] and
+      graph_stats['samples_per_axis'] == 391 and
+      hashlib.sha256(graph_points.read_bytes()).hexdigest() == graph_capture['points_sha256'],
+      'Release component graph data compared with GPS records from the same DataFlash binary.')
+battery_dir = root / 'mission-planner-gui-faces/battery-remaining'
+with (battery_dir / 'states.csv').open(encoding='utf-8', newline='') as stream:
+    battery_rows = {r['step']: (int(r['primary_percent']), int(r['secondary_percent']))
+                    for r in csv.DictReader(stream)}
+battery_hashes = json.loads((battery_dir / 'sha256.json').read_text())
+battery_files = [battery_dir / 'states.csv', root / 'research-tools/CopterBatteryRemainingProbe.cs']
+battery_files.extend(root / 'mission-planner-portable' / name for name in battery_hashes if name.endswith('.dll'))
+check('Copter battery percentage state after unknown readings',
+      all(hashlib.sha256(f.read_bytes()).hexdigest() == battery_hashes[f.name] for f in battery_files) and
+      len(battery_rows) == 13 and battery_rows['primary-unknown'] == battery_rows['system-unknown'] == (0, -1) and
+      battery_rows['other-telemetry'] == (78, 61) and battery_rows['secondary-recovery'] == (22, 35) and
+      battery_rows['secondary-empty'] == (0, 0),
+      'Synthetic messages through the release CurrentState component.')
+hud_dir = root / 'mission-planner-gui-faces/battery-hud'
+hud_hashes = json.loads((hud_dir / 'results.json').read_text())['sha256']
+pngs = {p.stem: hashlib.sha256(p.read_bytes()).hexdigest() for p in hud_dir.glob('*.png')}
+check('Copter HUD battery readings in dual-battery text and icon layouts',
+      len(pngs) == 9 and all(digest == hud_hashes[name + '.png'] for name, digest in pngs.items()) and
+      pngs['primary-unknown'] == pngs['primary-empty'] != pngs['dual-valid'] and
+      pngs['secondary-unknown'] != pngs['secondary-empty'] and
+      pngs['secondary-no-volts-unknown'] == pngs['secondary-no-volts-empty'] and
+      pngs['icons-secondary-unknown'] == pngs['icons-secondary-empty'],
+      'Nine crops of the release HUD software renderer, with synthetic battery states.')
+gps_fix_dir = root / 'sitl-evidence/copter-gps-fix-hud'
+with (gps_fix_dir / 'observed.csv').open(encoding='utf-8', newline='') as stream:
+    fix_states = {row['step']: row for row in csv.DictReader(stream)}
+fix_hashes = json.loads((gps_fix_dir / 'verification.json').read_text())['sha256']
+fix_files = [root / 'research-tools/CopterGpsFixHudProbe.cs', gps_fix_dir / 'observed.csv',
+             *gps_fix_dir.glob('*.png')]
+fix_files.extend(root / 'mission-planner-portable' / name for name in fix_hashes if name.endswith('.dll'))
+check('Copter GPS state and HUD after fix loss and recovery',
+      len(fix_states) == 8 and all(hashlib.sha256(f.read_bytes()).hexdigest() == fix_hashes[f.name]
+                                  for f in fix_files) and
+      fix_hashes['raw-3d.png'] == fix_hashes['raw-recovered.png'] != fix_hashes['raw-lost-last-position.png'] and
+      fix_states['global-update-while-lost']['fix'] == '1' and
+      fix_states['global-update-while-lost']['alt_relative_m'] == '13.00' and
+      fix_states['global-lost']['alt_relative_m'] == '12.00',
+      'Synthetic valid messages and software-rendered GPS fix indicator in release components.')
+heli_suite = root / 'sitl-evidence/autotest-helicopter/Helicopter-rerun2.log.gz'
+with gzip.open(heli_suite, 'rt', errors='replace') as stream:
+    heli_mode_lines = [line.strip() for i, line in enumerate(stream, 1) if 7429 <= i <= 7432]
+check('helicopter autotest confirms mode 26 entry',
+      len(heli_mode_lines) == 4 and 'Changing mode to AUTOROTATE' in heli_mode_lines[0] and
+      'p2=26.000000' in heli_mode_lines[1] and 'AROT: Entry Phase' in heli_mode_lines[2] and
+      'Got mode AUTOROTATE' in heli_mode_lines[3],
+      'Direct confirmation in the retained helicopter test transcript, distinct from a disarmed quad refusal.')
+page_slots = {int(row['seed_pwm']): int(row['actual_slot']) for row in display_rows
+              if row['case'] == 'threshold' and row['seed_pwm'].isdigit()}
+switch_ok = True
+for iteration in (1, 2):
+    switch_dir = root / f'sitl-evidence/copter-switch-boundaries-run{iteration}'
+    run = json.loads((switch_dir / 'result.json').read_text())
+    with (switch_dir / 'switch.csv').open(encoding='utf-8', newline='') as stream:
+        switch_rows = list(csv.DictReader(stream))
+    expected_order = [('up', pwm) for pwm in sorted(page_slots)] + [('down', pwm) for pwm in sorted(page_slots, reverse=True)]
+    switch_ok &= [(r['direction'], int(r['pwm'])) for r in switch_rows] == expected_order
+    switch_ok &= (run['page_capture_sha256'] == hashlib.sha256(display_capture.read_bytes()).hexdigest() and
+                  run['passed'] == run['total'] == len(switch_rows) == 20 and run['parameters_read_back']['FLTMODE_CH'] == 5)
+    for row in switch_rows:
+        slot = page_slots[int(row['pwm'])]
+        mode = run['parameters_read_back'][f'FLTMODE{slot}']
+        switch_ok &= (int(row['page_slot']) == slot and row['received_pwm'] == 'True' and
+                      int(row['configured_mode']) == mode and row['heartbeat_modes'].split()[-2:] == [str(mode)] * 2)
+check('Copter switch PWM versus observed release-page slot', switch_ok,
+      'Two fresh disarmed SITL runs, ten integer threshold samples swept in both directions per run.')
+mono_gui = root / 'gui-original-mono-evidence-20261122/disconnected'
+mono_archive = json.loads((mono_gui / 'archive-comparison.json').read_text())
+mono_observation = (mono_gui / 'observation.log').read_text(errors='replace')
+check('disconnected original Mission Planner release on Linux/Mono',
+      mono_archive['archive_sha256'] == hashlib.sha256((root / 'mission-planner-portable.zip').read_bytes()).hexdigest()
+      and mono_archive['release_files'] == mono_archive['matching'] == 1317
+      and mono_archive['changed'] == mono_archive['missing'] == []
+      and 'Mono JIT compiler version 6.8.0.105' in mono_observation
+      and 'INFO MissionPlanner.MainV2 - appload time' in (mono_gui / 'release.log').read_text(errors='replace'),
+      'Full release started with optional plugins disabled in a temporary profile, all ZIP files matched after exit.')
+mono_displays = {
+    'startup': ('3dd5375f09111f6b0356558785f40e534217737f1e63ea6148b934c410d57f09', ['"Quick"']),
+    'setup': ('74a2c4e50cc370007fcf5b57ea9bd32648881c73dc343839d08818efa61040d3',
+              ['"Install Firmware"', '"Install Firmware Legacy"']),
+    'config': ('de6be772a2de6698c97c582e480cad85da592a01cf537c3e077cdca304be30d5',
+               ['"Joystick Setup"', '"Track Length"', '"Telemetry Rates"']),
+    'data-return': ('0138362b1e3f625587294e0c53639017eeb0244137a9d4ce1df45e2cdc13bbc9', ['"Quick"']),
+}
+for face, (digest, cues) in mono_displays.items():
+    tree_text = (mono_gui / f'windows-{face}.txt').read_text(errors='replace')
+    check(f'original Mono GUI disconnected {face}',
+          hashlib.sha256((mono_gui / f'{face}.png').read_bytes()).hexdigest() == digest and
+          'Mission Planner 1.3.83 build 1.3.9384.38258' in tree_text and all(cue in tree_text for cue in cues),
+          'Visually reviewed release-window capture and X11 control tree; no connected vehicle in this run.')
+verify_original = runpy.run_path(str(root / 'research-tools/verify-copter-original-gui.py'))['verify']
+verify_original(root, check)
+mode_edit = root / 'gui-original-mono-flight-modes-save-restore-20261122/verify.py'
+try:
+    runpy.run_path(str(mode_edit))['verify']()
+except (OSError, ValueError) as error:
+    check('original Copter flight-mode save and restore', False, str(error))
+else:
+    check('original Copter flight-mode save and restore', True,
+          'Independent simulator readbacks, reopened GUI labels and intact release files matched.')
+parameter_views = runpy.run_path(str(root / 'research-tools/verify-copter-parameter-views.py'))['verify']()
+check('original Copter parameter views and packed file', parameter_views['parameters'] == 1431,
+      'Original CONFIG window, tree filtering and current/default values checked against contiguous MAVFTP data.')
+runpy.run_path(str(root / 'copter-battery-page-write-study/verify.py'))['check']()
+check('Copter battery page activation and storage timing', True,
+      'Release IL, original numeric conversion and the recorded write, echo and storage request matched.')
+peripheral = root / 'gui-original-copter-peripheral-views'
+observations = runpy.run_path(str(peripheral / 'verify.py'))['inspect'](peripheral)
+reference = json.loads((peripheral / 'verification.json').read_text())['connected']
+check('connected original Copter peripheral pages under the Mono interpreter',
+      observations == reference and set(observations['pages']) == {'serial', 'can-gps-order', 'rtk'}
+      and observations['matching_release_files'] == 1317 and observations['heartbeats'] == 339
+      and observations['armed_heartbeats'] == 0,
+      'Three screened page types, recorded navigation, original release and simulator heartbeats matched.')
+serial_requests = observations['pages']['serial']['ftp_first_6s']
+check('original Serial Ports page reads the simulator UART report',
+      [entry['opcode'] for entry in serial_requests] == [2, 4] + [5] * 10
+      and serial_requests[1]['open_read_only_path'] == '@SYS/uarts.txt',
+      'During the first six seconds, the link reset the FTP session, opened the report and requested ten reads.')
+log_browser = runpy.run_path(str(root / 'gui-original-copter-log-browser/verify.py'))['verify']()
+check('original Log Browser time graph and first-point legend discrepancy',
+      log_browser['gps_samples'] == 391 and log_browser['observed_legend_min_m'] == '584.09'
+      and log_browser['all_sample_min_m'] == '578.12' and log_browser['all_sample_mean_m'] == '584.07'
+      and (log_browser['declared_bytes'], log_browser['available_bytes']) == (35, 31),
+      'The stock graph included the first altitude. The legend differed from the complete series. The original and downloaded files ended with the same 31-byte MAG record fragment.')
+legend_folder = root / 'gui-original-copter-log-legend'
+legend = runpy.run_path(str(legend_folder / 'verify_drawcurve_il.py'))['verify'](root)
+check('original ZedGraph DrawCurve method for Copter log legend',
+      legend['token'] == '0x0600033d' and legend['code_bytes'] == 1443
+      and hashlib.sha256((legend_folder / 'ZedGraph-DrawCurve-legend-IL.txt').read_bytes()).hexdigest()
+      == '902769962fbf22594a47afaf9089608f97bb2be40ffdf7fb3f369f5e1e7ed6b9',
+      'Archive method body matched the indexed method digest and the retained disassembly excerpt was pinned.')
+compass_fit = runpy.run_path(str(root / 'copter-compass-orientation-study/verify.py'))['verify']()
+check('legacy compass fit with missing vertical orientations',
+      compass_fit['max_training_residual'] < 0.0001 and compass_fit['vertical_offset_error'] > 140,
+      'A planar fixture fit the observed ring but missed both held-out poles. Full-sphere and two-pole controls recovered the bias.')
+joystick = runpy.run_path(str(root / 'copter-joystick-loss-study/replay.py'))['verify']()
+check('original joystick worker observes device loss on a closed link', joystick['mapped_rows'] == 1092,
+      'The invalid device left channel values cached until an explicit clear. All archived mapping vectors matched.')
+runpy.run_path(str(root / 'copter-photo-geotagging-study/verify.py'))['check_retained']()
+check('time-matched JPEG geotag and missing capture time', True,
+      'Independent decoding matched the expected GPS fix. A second photo without capture time produced no tagged copy.')
+sensor_folder = root / 'gui-original-copter-sensor-options'
+collect_sensor = runpy.run_path(str(sensor_folder / 'verify.py'))['collect']
+sensor_runs = {'initial_adsb_attempt': collect_sensor(sensor_folder / 'sensors-HXgw6hfd', ['adsb']),
+               'sensor_pages': collect_sensor(sensor_folder, ['optional', 'rangefinder', 'optical-flow', 'adsb'])}
+check('connected original Copter optical flow and range finder pages',
+      sensor_runs == json.loads((sensor_folder / 'verification.json').read_text()) and
+      all(run['matching_release_files'] == 1317 and run['armed_heartbeats'] == 0
+          for run in sensor_runs.values()) and sum(run['heartbeats'] for run in sensor_runs.values()) == 1158,
+      'Both sessions reproduced the release identity and telemetry record. ADS-B activation yielded a blank pane.')
+help_view = runpy.run_path(str(root / 'gui-original-warnings-help/verify.py'))['verify']()
+check('original Help page and Warning Manager control tree', help_view['named_dialog_controls'] == 9,
+      'Help rendered in the main window. The separate warning dialog had nine named controls and a black interior.')
+georef = runpy.run_path(str(root / 'gui-original-photo-geotag/verify.py'))['verify']()
+check('original Geo Ref Images mode selection', georef['initial'] == 'CAM Message' and georef['selected'] == 'Time offset',
+      'Named controls and dialog pixels show the two selections and the corresponding editable fields.')
+auto_analysis = runpy.run_path(str(root / 'gui-original-log-analyzer/verify.py'))['verify']()
+check('offline Auto Analysis missing external runner',
+      auto_analysis['local_input_bytes'] == 8267692 and not auto_analysis['analysis_report_observed'],
+      'The file picker accepted the converted log. Two error dialogs followed the failed runner download.')
+alignment_dir = root / 'copter-sim-log-alignment-study'
+alignment = runpy.run_path(str(alignment_dir / 'replay.py'))
+alignment_record = json.loads((alignment_dir / 'results.json').read_text())
+archive = alignment['SOURCE'].read_bytes()
+_, positions_and_truth = alignment['read_records'](gzip.decompress(archive))
+computed = {case: alignment['expected'](list(alignment['modified'](positions_and_truth, case)))
+            for case in ('archived_control', 'pos_delayed_1s', 'missing_truth_tail')}
+check('time alignment and missing simulator truth in altitude comparison',
+      computed == alignment_record['cases'] and
+      hashlib.sha256(archive).hexdigest() == alignment_record['archive_sha256'] and
+      hashlib.sha256(alignment['COMPARATOR'].read_bytes().replace(b'\r\n', b'\n')).hexdigest()
+      == alignment_record['comparator_sha256_lf'] and
+      computed['missing_truth_tail']['position_samples_after_last_truth'] == 686,
+      'The archived flight and both modified offline log sequences reproduce the altitude statistics and stale matches.')
+joystick_form = runpy.run_path(str(root / 'gui-original-joystick-setup/verify.py'))['verify']()
+check('disconnected original Joystick Setup with no input device',
+      joystick_form['device_nodes'] == 0 and joystick_form['rc_rows'] == 16 and joystick_form['fallback_button_rows'] == 10,
+      'The joystick page opened with an empty selector and an ArduPlane label in the disconnected profile.')
+fft_folder = root / 'gui-original-copter-fft-initial'
+fft_pages = runpy.run_path(str(fft_folder / 'verify.py'))['collect']()
+check('original Copter FFT Setup and Initial Tune Parameters pages',
+      fft_pages == json.loads((fft_folder / 'verification.json').read_text()) and
+      fft_pages['heartbeats'] == 510 and fft_pages['armed_heartbeats'] == 0 and not fft_pages['gcs_parameter_set_requests'],
+      'The two setup pages rendered with the simulator connected. The FFT panel painted after the first blank capture.')
+prototype_folder = root / 'copter-gcs-telemetry-display'
+prototype = runpy.run_path(str(prototype_folder / 'replay.py'))['verify']()
+screen_hashes = {'nominal.png': 'dd89110babd37f15f05d8cdddac0eb58fe769b84b111ef1ace52adbf7bfafbb3',
+                 'unknown_measurements.png': 'da28846301bdff000eb382bfa5da20325ce9cfd3c9acd2d10218ae3bed69e5f7'}
+check('prototype telemetry display during loss and recovery',
+      len(prototype['stages']) == 5 and all(hashlib.sha256((prototype_folder / name).read_bytes()).hexdigest() == digest
+                                             for name, digest in screen_hashes.items()),
+      'The ordinary browser screen kept the previous position, reset general message age and displayed the satellite sentinel as 255.')
+plugin_view = runpy.run_path(str(root / 'gui-original-plugin-manager/verify.py'))['verify']()
+check('disconnected original plugin manager and saved settings',
+      plugin_view['disabled_profile_entries'] == 55 and plugin_view['source_module'] == 'Plugin',
+      'The built-in Grid and disabled external examples were visible. The operator retained the same plugin settings.')
+satellites = runpy.run_path(str(root / 'copter-gps-receiver-sentinels/replay.py'))['verify']()['stages']
+check('original primary and secondary GPS unknown fields', satellites['unknown']['combined_satellites'] == 265,
+      'The primary kept the last count, the secondary stored 255, and both accepted zero and recovered values.')
+osd = runpy.run_path(str(root / 'gui-original-copter-osd/verify.py'))['verify']()
+check('hardware OSD page and Mono gate for the onboard editor',
+      osd['release_files'] == 1317 and osd['disarmed_heartbeats'] == 46 and not osd['outbound_param_set'],
+      'The connected SETUP page rendered its hardware controls. The distinct onboard editor was absent on Mono.')
+config_menu_folder = root / 'gui-original-copter-friendly-params'
+inspect_menu = runpy.run_path(str(config_menu_folder / 'verify.py'))['inspect']
+config_runs = {'first_menu': inspect_menu(config_menu_folder / 'sensors-5eLzDluK', []),
+               'completed_retry': inspect_menu(config_menu_folder, ['mavftp', 'extended', 'extended-settled'])}
+directory_requests = config_runs['completed_retry']['selections']['mavftp']['ftp_requests_first_6s']
+check('default Copter CONFIG menu, directory listing and partial Extended Tuning render',
+      config_runs == json.loads((config_menu_folder / 'verification.json').read_text()) and
+      directory_requests == [{'opcode': 3, 'path': '/'}] * 2 + [{'opcode': 3, 'path': '@SYS'}] * 4,
+      'MAVFtp displayed the directory listing and Extended Tuning painted numeric controls. The friendly parameter pages were absent.')
+calibration_folder = root / 'gui-original-copter-frame-calibration'
+calibration = runpy.run_path(str(calibration_folder / 'verify.py'))['verify']()
+check('connected ESC and compass/motor calibration page displays',
+      calibration == json.loads((calibration_folder / 'verification.json').read_text()) and
+      calibration['heartbeats'] == 657 and calibration['armed_heartbeats'] == 0,
+      'The settled views show both calibration pages. Frame Type opened the modern selector.')
+tracking_drop = runpy.run_path(str(root / 'copter-tracking-log-dropout/replay.py'))['verify']()
+check('sparse altitude samples in Copter tracking reports',
+      tracking_drop['two_airborne_heights']['input_summary']['roll'] == [32121, 0.0523, 0.1203, 0.2602, 1.0225] and
+      len(tracking_drop['no_heights']['reported_rows']) == 1,
+      'Two heights kept the entire roll interval. Removing all heights left only the battery row.')
+backup = runpy.run_path(str(root / 'copter-parameter-backup-interop/replay.py'))['retained']()
+check('released parameter file exchange with a full prototype backup',
+      backup['runs']['en-US/base']['exported_count'] == 1425 and
+      backup['prototype_duplicate'] == 'line 1433: NTF_LED_BRIGHT appears twice',
+      'Six entries were filtered, retained values round-tripped, and the duplicate produced different parser outcomes.')
+firmware_folder = root / 'gui-original-copter-firmware-menu'
+firmware_menu = runpy.run_path(str(firmware_folder / 'verify.py'))['verify']()
+check('original connected firmware notice and disconnected menu entries',
+      firmware_menu == json.loads((firmware_folder / 'verification.json').read_text()) and
+      firmware_menu['heartbeats'] == 196 and firmware_menu['armed_heartbeats'] == 0,
+      'The connected menu opened the disconnect notice. Two distinct firmware entries were visible when disconnected.')
+sim_picker = runpy.run_path(str(root / 'gui-original-simulator-selection/verify.py'))['verify']()
+check('original simulator selection page and launch defaults',
+      sim_picker['firmware_choices'] == ['Plane', 'Rover', 'Multirotor', 'Helicopter'] and
+      not sim_picker['simulator_launched'] and sim_picker['downloaded_simulator_files'] == 0,
+      'The Simulation page rendered its defaults, and process and cache evidence confirmed no simulator launch or download.')
+air_flow = runpy.run_path(str(root / 'gui-original-copter-air-flow/verify.py'))['verify']()
+check('original Airspeed and PX4 Flow pages on the connected Copter',
+      air_flow['target_heartbeats'] == 52 and air_flow['armed_heartbeats'] == 0 and not air_flow['outbound_param_set'] and
+      air_flow['airspeed_bindings']['ARSPD_PIN'] is None,
+      'The pin control displayed a choice without a corresponding vehicle parameter. The PX4 Flow viewer had no image stream.')
+compare_rows = runpy.run_path(str(root / 'copter-parameter-compare/replay.py'))['retained']()
+check('released parameter comparison grid against the Copter backup',
+      compare_rows == 102,
+      'All 102 checked release rows matched at float32 precision. The prototype reported zero changes.')
+can_ident = runpy.run_path(str(root / 'gui-original-copter-can-identification/verify.py'))['inspect']()
+check('original connected CubeID and DroneCAN setup pages',
+      can_ident == json.loads((root / 'gui-original-copter-can-identification/verification.json').read_text()) and
+      can_ident['heartbeats'] == 333 and can_ident['matching_release_files'] == 1317,
+      'Both original pages rendered. The six seconds after each selection contained no device command.')
+adsb_display = runpy.run_path(str(root / 'gui-original-copter-adsb-display/verify.py'))['verify']()
+check('original ADS-B blank pane across a window resize',
+      adsb_display['pane_colors'] == {'mandatory': 198, 'adsb': 1, 'resized': 1} and
+      adsb_display['pane_pixels'] == 476560 and adsb_display['disarmed_heartbeats'] == 77 and
+      adsb_display['decoded_tlog_records'] == 6461 and adsb_display['positive_control_ADSB_VEHICLE_reports'] == 1 and
+      adsb_display['ADSB_VEHICLE_reports'] == 0,
+      'The control tree contained labels while the private framebuffer contained a single color across the pane.')
+link_devices = runpy.run_path(str(root / 'gui-original-copter-link-peripherals/verify.py'))['verify']()
+check('original Bluetooth and ESP8266 setup without attached peripherals',
+      link_devices['target_heartbeats'] == 85 and link_devices['armed_heartbeats'] == 0 and
+      len(link_devices['bridge_list_requests_utc']) == 1 and not link_devices['bridge_parameter_replies'] and
+      not link_devices['outbound_param_set'] and link_devices['release_files'] == 1317,
+      'Bluetooth rendered setup controls. ESP8266 rendered disabled controls and requested the absent bridge once.')
+wire_grid = runpy.run_path(str(root / 'copter-parameter-compare-wire/replay.py'))['verify']()
+check('original comparison grid against captured Copter parameter values',
+      wire_grid['counts'] == [1431, 1425, 103] and wire_grid['representation_only'] == 102 and
+      wire_grid['prototype_differences'] == [{'name': 'STAT_RUNTIME', 'old': 0.0, 'new': 154.0}],
+      'The release selected 103 rows. Only STAT_RUNTIME differed at wire precision.')
+sik_view = runpy.run_path(str(root / 'gui-original-copter-sik-radio/verify.py'))['inspect']()
+check('original embedded SiK radio setup without a modem',
+      sik_view == json.loads((root / 'gui-original-copter-sik-radio/verification.json').read_text()) and
+      sik_view['heartbeats'] == 259 and sik_view['outgoing_first_6s'] == {'0': 6, '111': 1},
+      'The embedded Radio page rendered both panels. The standalone executable remains unobserved.')
+actuator_views = runpy.run_path(str(root / 'gui-original-copter-actuator-displays/verify.py'))['inspect']()
+check('original Copter motor and parachute setup displays',
+      actuator_views == json.loads((root / 'gui-original-copter-actuator-displays/verification.json').read_text()) and
+      actuator_views['heartbeats'] == 277 and actuator_views['armed_heartbeats'] == 0,
+      'Both pages rendered for the idle simulator. The retained session contains no actuation or parameter writes.')
+mount_views = runpy.run_path(str(root / 'gui-original-copter-mount-tracker-displays/verify.py'))['verify']()
+check('original Copter camera mount and embedded antenna tracker displays',
+      mount_views['vehicle_heartbeats'] == 122 and mount_views['armed_heartbeats'] == 0 and
+      not mount_views['CAM_TRIGG_TYPE_present'] and mount_views['outbound_param_set'] == 0 and
+      mount_views['release_members'] == 1317,
+      'The disabled mount form and embedded tracker form rendered. No external hardware was connected.')
+status_history = runpy.run_path(str(root / 'copter-status-message-sources/replay.py'))['verify']()
+check('two-Copter status histories in the release and the prototype',
+      status_history['mixed']['by_source'] == {'1:1': 19, '2:1': 16} and
+      status_history['mixed']['visible_sources'] == {'1:1': 6, '2:1': 9} and
+      status_history['system_one']['visible_sources'] == {'1:1': 15} and
+      status_history['component_control']['messages'] == 8,
+      'The release retained a history for each system. The prototype combined the sources in the display state.')
+warning_form = runpy.run_path(str(root / 'copter-warning-window-ownership/verify.py'))['verify']()
+check('release Warning Manager form ownership and blank captures',
+      warning_form['type'] == 'MissionPlanner.Warnings.WarningsManager' and
+      warning_form['named_controls'] == 9 and not warning_form['rule_edited_or_saved'],
+      'The tools button opened a separate window. All pixels within its two captured rectangles were black.')
+combo_path = root / 'copter-setup-combo-availability'
+combo_record = json.loads((combo_path / 'results.json').read_text())
+combo_rows = combo_record['runtime']['rows']
+check('release Airspeed pin selector availability and rebinding',
+      [(r['case'], r['enabled'], r['key'], r['write_events']) for r in combo_rows] ==
+      [('fresh_present', 'True', '15', '0'), ('fresh_absent', 'False', '0', '0'), ('rebound_absent', 'True', '0', '0')] and
+      all(hashlib.sha256((combo_path / name).read_bytes()).hexdigest() == digest
+          for name, digest in combo_record['image_sha256'].items()),
+      'Fresh and rebound controls had the same fallback label and different enabled states after a missing binding.')
+field_units = runpy.run_path(str(root / 'copter-log-field-units/replay.py'))['verify']()
+check('released Log Browser GPS field units with and without the Copter mapping',
+      field_units['original']['GMS']['count'] == 391 and field_units['original']['GMS']['multiplier'] == 0 and
+      field_units['without_gps_fmtu']['GMS']['multiplier'] == 1 and
+      all(field_units['original'][name]['y_f64le_sha256'] == field_units['without_gps_fmtu'][name]['y_f64le_sha256']
+          for name in ('GMS', 'Alt')),
+      'Removing only the GPS mapping changed the lookup results while both plotted series remained identical.')
+gps_log_meta = runpy.run_path(str(root / 'copter-firmware-gps-log-metadata/verify.py'))['verify']()
+check('Copter GPS log schema and writer metadata in two independent runs',
+      sorted(entry['GPS_count'] for entry in gps_log_meta['runs'].values()) == [182, 391] and
+      sorted(entry['GPS_FMTU_offset'] for entry in gps_log_meta['runs'].values()) == [70479, 70665],
+      'The two recordings identify 72b23820 and contain the declared GPS unit and scaling mapping before the first GPS sample.')
+advanced_warnings = runpy.run_path(str(root / 'gui-original-advanced-warnings-route/verify.py'))['verify']()
+check('original Advanced setup and visible Warning Manager form',
+      advanced_warnings['release_files'] == 1317 and advanced_warnings['advanced_pane_colors'] == 1483 and
+      all(item['color_counts'] == {'screen': 345, 'framebuffer': 345, 'client': 345}
+          for item in advanced_warnings['manager'].values()),
+      'Both routes are documented. The Advanced route painted the empty rules grid in the original release.')
+led_readback = runpy.run_path(str(root / 'gui-original-copter-led-readback/verify.py'))['verify']()
+check('original raw parameter grid edit with independent Copter readback',
+      led_readback['initial_reads'] == [3.0, 3.0] and led_readback['param_set_values'] == [2.0, 3.0] and
+      led_readback['echo_values'] == [2.0, 3.0] and led_readback['reopened_reads'] == [2.0, 2.0] and
+      led_readback['armed_heartbeats'] == 0 and led_readback['release_files'] == 1317,
+      'The raw grid saved a benign LED setting, then reopened at the value independently read from the simulator. Both writes were echoed.')
+setup_presence = runpy.run_path(str(root / 'copter-setup-parameter-presence/verify.py'))['verify']()
+check('Copter setup source names against independent runtime parameter lists',
+      setup_presence['present'] == 142 and setup_presence['unique_literal_names'] == 575 and
+      (setup_presence['matched_setup_locations'], setup_presence['page_control_pairs']) == (323, 312) and
+      (setup_presence['declared_absent_copter'], setup_presence['declared_absent_only_other_vehicles']) == (50, 110) and
+      setup_presence['setup_outcomes'] == {'all': 56, 'some': 53, 'none': 192, 'dynamic': 22},
+      'Both lists contained 1,431 names. A controlled missing Airspeed pin binding links the map to observed widget behavior.')
+survey_area = runpy.run_path(str(root / 'copter-survey-area-validation/replay.py'))['verify']()
+check('release survey area and output count for a zero-area input',
+      survey_area['line_open']['area_m2'] == 0 and survey_area['line_open']['grid_count_after'] == 20 and
+      survey_area['rectangle_open']['grid_count_after'] == 40,
+      'All four offline area and count cases matched. No vehicle or upload was involved.')
+plan_read = runpy.run_path(str(root / 'gui-original-copter-plan-download/verify.py'))['verify']()
+check('original connected PLAN download against a second read-only client',
+      plan_read['gui_count'] == plan_read['independent_count'] == 2 and plan_read['armed_heartbeats'] == 0 and
+      plan_read['upload_messages'] == plan_read['mission_start_commands'] == 0,
+      'The selected GUI download and a second client agreed on home and one stored waypoint.')
+adsb_drawables = runpy.run_path(str(root / 'gui-original-copter-adsb-drawables/verify.py'))['verify']()
+check('original pop-out ADSB form and stale pixels after exposure',
+      adsb_drawables['reference_sample_pixels'] == 282480 and adsb_drawables['decoded_packets'] == 7261 and
+      adsb_drawables['disarmed_heartbeats'] == 89 and adsb_drawables['gcs_param_sets'] == 0,
+      'A separately owned page window retained the covered image after exposure. Operator-visible page contents remain unverified.')
+adsb_runtime = runpy.run_path(str(root / 'gui-original-copter-adsb-runtime-trace/verify.py'))['verify']()
+check('ADSB page-switch return and subsequent paint observations',
+      adsb_runtime['mandatory_menu_paint_count'] == 21 and adsb_runtime['menu_paint_count_after_adsb_open'] == 0 and
+      adsb_runtime['pane_colors'] == {'mandatory': 198, 'adsb': 1, 'after': 1} and
+      adsb_runtime['release_files'] == 1317 and adsb_runtime['param_writes'] == 0,
+      'The normal page switch returned. Its traced menu-button paints stopped and the page contents remained unverified.')
+copter_health = runpy.run_path(str(root / 'copter-vehicle-health-reporting/verify.py'))['verify']()
+check('Copter estimator quality under recorded GPS loss and recovery',
+      copter_health['bad_fix_samples_per_core'] == {'nominal': 0, 'brief': 30, 'extended': 252} and
+      copter_health['nonzero_internal_fault_samples'] == 0,
+      'Both cores recorded bad-fix status during each controlled outage. In the extended run the status cleared after disarm.')
+mode_feedback = runpy.run_path(str(root / 'copter-flightmode-save-lost-link/replay.py'))['verify']()
+check('Copter Save Modes feedback after a closed-link save',
+      mode_feedback['changed']['button_after'] == mode_feedback['unchanged']['button_after'] == 'Complete' and
+      mode_feedback['changed']['writes'] == 0 and mode_feedback['changed']['timeout'] and
+      not mode_feedback['unchanged']['timeout'],
+      'Only the changed-slot case requested an error dialog. The completed caption alone did not establish a write.')
+serial_activation = runpy.run_path(str(root / 'copter-serial-page-activation/verify.py'))['verify']()
+check('Copter Serial Ports visible rows and complete UART read against the component exception',
+      serial_activation == {'uart_bytes': 712, 'read_replies': 9, 'visible_rows': 7, 'bitmask_controls': 7},
+      'The release showed seven rows. The separate Windows component record identified only Activate.')
+battery_binding = root / 'copter-battery-selector-binding'
+battery_states = json.loads((battery_binding / 'observations.json').read_text())
+runpy.run_path(str(battery_binding / 'replay.py'))['verify'](battery_states)
+battery_rows = battery_states['rows']
+check('Copter battery monitor selector with lost and restored bindings',
+      battery_rows['absent']['label'] == '' and battery_rows['present_then_absent']['key'] == '4' and
+      not battery_rows['absent_then_present']['page_enabled'] and all(r['writes'] == 0 for r in battery_rows.values()),
+      'The reused page retained a label on loss and remained disabled after the missing parameter returned.')
+report_rows = runpy.run_path(str(root / 'copter-log-report-results/replay.py'))['verify']()['cases']
+check('Copter log report reader and form omit the final XML result',
+      [len(report_rows[n]['formRows']) for n in ('original.xml', 'last-moved-first.xml', 'single.xml')] == [16, 16, 0]
+      and report_rows['last-moved-first.xml']['formRows'][0]['name'] == 'VCC',
+      'Moving VCC to the front made it appear. A one-result report produced no test lines in the stock form.')
+plan_roundtrip = runpy.run_path(str(root / 'gui-original-copter-plan-upload-readback/verify.py'))['verify']()
+check('Original PLAN Write accepted and independently read back in disarmed Copter',
+      plan_roundtrip['stored_pre_post_field_match'] and plan_roundtrip['mission_item_count'] == 2
+      and plan_roundtrip['upload_vehicle_ack'] == 'ACCEPTED' and plan_roundtrip['release_matching'] == 1317,
+      'The pre-write and post-write downloads matched for both items. Outgoing home altitude alone changed by one float32 step.')
+native_adsb = runpy.run_path(str(root / 'copter-adsb-native-page-paint/replay.py'))
+native_dir = root / 'copter-adsb-native-page-paint'
+native_record = native_adsb['check'](native_adsb['summarize'](native_dir))
+check('Native Windows ADS-B component paint and UI dispatch on a private desktop',
+      native_record == json.loads((native_dir / 'observations.json').read_text()) and
+      native_record['stages']['adsb']['paint_callbacks'] == 17 and native_record['stages']['adsb']['wm_paint'] == 20,
+      'All four labels received paint before an image was requested. This was a stock component in a separate host.')
+loading_page = runpy.run_path(str(root / 'gui-original-copter-param-loading/verify.py'))['verify']()
+check('Original Copter Loading page while parameter download is incomplete',
+      loading_page['stock_page_open_logged'] and loading_page['retry_control_visible'] and not loading_page['retry_clicked']
+      and (loading_page['visible_parameters_received'], loading_page['reported_parameters']) == (12, 1431)
+      and loading_page['armed_heartbeats'] == 0,
+      'The release showed Loading and Retry Now while only twelve of 1,431 distinct parameters had reached the application.')
+mono_component_dir = root / 'copter-adsb-mono-page-paint'
+mono_component = runpy.run_path(str(mono_component_dir / 'verify.py'))['observe']()
+mono_page = mono_component['stages']['adsb']
+check('Mono ADS-B component dispatch, framebuffer and heading rectangles',
+      mono_component == json.loads((mono_component_dir / 'observations.json').read_text()) and
+      mono_page['posted'] == 1 and mono_page['ticks'] == 5 and mono_page['screen_colors'] == 1091 and mono_page['requested_colors'] == 1,
+      'Two headings remained blank while the directly captured pane showed descriptions, dropdowns and identification fields.')
+retry_page = runpy.run_path(str(root / 'gui-original-copter-param-retry/verify.py'))['verify']()
+check('Stock Retry Now sends a new request and reopens SETUP after Copter parameters recover',
+      (retry_page['before_retry'], retry_page['after_retry']) == (12, 1431) and retry_page['set_up_reloaded']
+      and retry_page['background_list_requests_before_click'] == 3 and retry_page['foreground_list_requests_before_release'] == 1
+      and retry_page['armed_heartbeats'] == 0,
+      'The foreground request followed the click while data was still withheld. SETUP reopened after the full download.')
+battery_warning = runpy.run_path(str(root / 'copter-battery-warning-evidence/verify.py'))['verify']()
+check('Copter battery alert values and monitor health at the exact logged event',
+      battery_warning['threshold_test']['alerts'][0]['time_us'] == 50549772 and
+      battery_warning['threshold_test']['healthy_samples'] == 415 and battery_warning['nominal']['alerts'] == [],
+      'Reported voltage and consumed charge matched the rounded log values. The monitor remained healthy during the alert.')
+plugin_status_dir = root / 'copter-plugin-load-status'
+plugin_status = json.loads((plugin_status_dir / 'observations.json').read_text())
+runpy.run_path(str(plugin_status_dir / 'verify.py'))['verify'](plugin_status)
+check('Stock plugin loader skips a disabled assembly and reports a missing dependency in the log',
+      'STATE loaded=False' in plugin_status['cases']['disabled_missing'] and
+      'STATE active=' in plugin_status['cases']['enabled_missing'] and
+      'STATE active=Status fixture' in plugin_status['cases']['enabled_complete'],
+      'Only the complete enabled case reached Init and Loaded. ErrorInfo stayed empty in each case.')
+tuning_dir = root / 'copter-tuning-binding-state'
+tuning_states = json.loads((tuning_dir / 'observations.json').read_text())
+runpy.run_path(str(tuning_dir / 'replay.py'))['verify'](tuning_states)
+discarded = tuning_states['cases']['closed']['phases']['reactivated']
+check('Copter tuning control color and staged edit after a disconnected write',
+      discarded['writes'] == discarded['pending_edits'] == 0 and discarded['color'] == 'FF008000' and
+      discarded['value'] == discarded['cached'] == 20 and
+      tuning_states['cases']['ack']['phases']['write']['cached'] == 21,
+      'Reactivation discarded the pending edit and restored the cached value while its green color remained.')
+catalogue_actions = runpy.run_path(str(root / 'copter-screen-catalogue-loading/verify.py'))['verify']()
+check('Two Copter catalogue actions against stock windows and recorded transfers',
+      catalogue_actions['catalogue_pages'] == 67 and catalogue_actions['complete_count'] == 1431 and
+      catalogue_actions['raw_params_confirmed_set_values'] == [2, 3],
+      'The Loading retry and raw-grid parameter write matched their source handlers. The timer column excludes designer code.')
+legacy_frame_gate = runpy.run_path(str(root / 'copter-setup-state-gate/verify.py'))['verify']()
+check('Legacy Copter frame page gate on fresh and reused release components',
+      legacy_frame_gate['fresh_missing_enabled_radios'] == legacy_frame_gate['reused_enabled_radios'] == 0 and
+      legacy_frame_gate['fresh_present_enabled_radios'] == 6 and legacy_frame_gate['packets_sent'] == 0,
+      'Restoring the legacy FRAME key selected X on the reused page while all six frame selectors remained disabled.')
+pause_altitude = runpy.run_path(str(root / 'copter-mission-pause-log-review/verify.py'))['verify']()
+check('Onboard Copter altitudes and event ordering during two archived mission pauses',
+      pause_altitude['rejected']['samples'] == 53 and pause_altitude['resumed']['samples'] == 52 and
+      pause_altitude['rejected']['ground_contact_us'] < pause_altitude['rejected']['end_us'] and
+      pause_altitude['resumed']['ground_contact_us'] > pause_altitude['resumed']['end_us'],
+      'The rejected run reached ground before the resume request was rejected. The comparison remained near five metres and resumed.')
+firmware_faces = runpy.run_path(str(root / 'gui-original-firmware-page-faces/verify.py'))['verify']()
+check('Original disconnected firmware catalogue and legacy page windows',
+      firmware_faces['disconnected_pages'] == ['ConfigFirmwareManifest', 'ConfigFirmware'] and
+      firmware_faces['menu_clicks'] == 3 and firmware_faces['matching_release_files'] == 1317,
+      'Both pages showed their own controls offline. The Legacy catalogue lookup error was visible.')
+advanced_reg_dir = root / 'copter-advanced-menu-registration'
+advanced_probe = runpy.run_path(str(advanced_reg_dir / 'verify.py'))
+advanced_conditions = advanced_probe['check']((advanced_reg_dir / 'release-il.txt').read_text())
+check('Advanced menu Terminal and Script REPL registration in the released assembly',
+      advanced_conditions == {'terminal_disconnected_menu': True, 'repl_disconnected_menu': False},
+      'Both registrations are present. The disconnected stock Advanced menu contained Terminal only of the two.')
+terminal_face = runpy.run_path(str(root / 'gui-original-offline-terminal-page/verify.py'))['verify']()
+check('Original disconnected Terminal setup page before opening a port',
+      terminal_face['page'] == 'ConfigurationView.ConfigTerminal' and terminal_face['matching_terminal_screens'] == 2
+      and terminal_face['navigation_clicks'] == 3 and terminal_face['release_members'] == 1317,
+      'The initial page face stayed unchanged for six seconds. The preset text was present before any command or port input.')
+secure_face = runpy.run_path(str(root / 'gui-original-offline-secure-page/verify.py'))['verify']()
+check('Disconnected original Secure setup display',
+      secure_face == {'page': 'ConfigSecureAP', 'navigation_clicks': 2, 'reviewed_screens': 2, 'release_files': 1317},
+      'The stock release displayed three empty file fields and Generate Key. Only navigation was exercised.')
+mode_depth = runpy.run_path(str(root / 'copter-mode-evidence-audit/verify.py'))['verify']()
+check('Strength of recorded simulator evidence for each pinned Copter mode file',
+      mode_depth['source_files'] == 28 and mode_depth['public_modes_reported'] == 26
+      and mode_depth['evidence_groups'] == {'scenario outcome': 11, 'measured window': 8, 'entry or execution': 9},
+      'The audit distinguishes ground requests from measured windows and retained scenario outcomes.')
+workflow_audit = runpy.run_path(str(root / 'copter-operator-workflow-audit/verify.py'))
+workflow_audit['check_results']()
+check('Eleven Copter operator workflows and controls traced to retained evidence',
+      workflow_audit['check_mapping']() == 11,
+      'Each workflow identifies an operator action, fault or limitation, independent evidence and outstanding work.')
+grid_preview = runpy.run_path(str(root / 'gui-original-offline-grid-settings/verify.py'))['verify']()
+check('Original disconnected Survey Grid settings and three visible preview strips',
+      grid_preview['vertices'] == 4 and grid_preview['observed_strips'] == 3 and grid_preview['release_members'] == 1317,
+      'The stock application rendered the locally loaded polygon in its built-in settings dialog.')
+friendly_profile = runpy.run_path(str(root / 'copter-friendly-custom-profile/verify.py'))['verify']()
+check('Friendly-page switches in release display presets and local custom profiles',
+      friendly_profile == {'fixtures': 6, 'custom_standard': 'True', 'custom_advanced': 'True'},
+      'Valid Custom XML enabled both flags. Missing and incomplete files left both off.')
+offline_warning = runpy.run_path(str(root / 'gui-original-offline-warning-rule/verify.py'))['verify']()
+check('Warning saved and reopened through the original application in a fresh process',
+      offline_warning['rule_count'] == 1 and offline_warning['condition'] == 'NONE' and offline_warning['saved_and_reopened_xml_equal'],
+      'The original release displayed the saved message after a process restart using the same disposable profile.')
+report_component_dir = root / 'copter-offline-log-report-audit'
+report_colors = runpy.run_path(str(report_component_dir / 'verify.py'))['verify'](report_component_dir, False)
+check('Rendered log report text with and without the release theme on standalone Mono',
+      report_colors == {'top': 0, 'bottom': 0, 'selected': 0, 'plain': 28186},
+      'The form contained 16 test lines. Its themed text and background were both white.')
+frame_audit = runpy.run_path(str(root / 'copter-frame-evidence-audit/verify.py'))['verify']()
+check('Individual Copter frame suites and dedicated DataFlash hashes and build identities',
+      frame_audit['catalog_names'] == 44 and frame_audit['distinct_names_flown'] == 38 and
+      frame_audit['raw_hashes_and_versions'] == 38 and frame_audit['helicopter_flights'] == 7,
+      'The six unmatched catalog names remain open. The archived recordings identify firmware revision 15a10bb4.')
+adsb_samples = runpy.run_path(str(root / 'gui-original-copter-adsb-thread-samples/verify.py'))['verify']()
+check('Stock ADS-B window during sampled UI thread execution on a disarmed loopback link',
+      adsb_samples['phase_samples']['adsb']['states'] == {'R': 32} and
+      adsb_samples['content_panes']['late']['distinct_colors'] == 1 and adsb_samples['disarmed_heartbeats'] == 82,
+      'Base Thread ran for 5.385 of 5.63 seconds on the blank pane. Mandatory Hardware painted in the same process.')
+secondary_archive = runpy.run_path(str(root / 'secondary-vehicle-evidence-index/verify.py'))
+secondary_count = secondary_archive['builds_and_smokes']()
+secondary_archive['family_records']()
+secondary_archive['software_records']()
+check('Archived vehicle builds, family differences and shared client behavior',
+      secondary_count == 6,
+      'Six executable hashes and smoke results were matched. Family-specific comparisons and software results were checked separately.')
+adsb_long = runpy.run_path(str(root / 'gui-original-copter-adsb-thread-samples/long-window/verify.py'))['verify']()
+check('Original ADS-B setup displayed in the timed 90-second framebuffer and X capture',
+      [adsb_long['panes']['adsb-' + str(t)]['colors'] for t in (15, 45, 90)] == [1, 1, 980] and
+      adsb_long['disarmed_heartbeats'] == 145 and adsb_long['archive_matches'] == 1317,
+      'Both dropdowns and identification fields appeared by the final observation. The 45-second pane was still blank.')
+adsb_stack_attempt = runpy.run_path(str(root / 'gui-original-copter-adsb-managed-stacks/verify.py'))['verify']()
+check('Startup boundary of the ADS-B managed-stack diagnostic',
+      adsb_stack_attempt['release_files'] == 1317 and not adsb_stack_attempt['startup_marker']
+      and adsb_stack_attempt['requested_page_openings'] == adsb_stack_attempt['samples'] == 0,
+      'This opt-in debugger run stopped at the splash screen before connecting and provided no stack attribution.')
+restriction_dir = root / 'copter-offline-restriction-display'
+restriction_pixels = runpy.run_path(str(restriction_dir / 'verify.py'))['inspect'](restriction_dir, False)
+check('Original Flight Data map rendered a local fictional restriction after zoom',
+      restriction_pixels == {'initial': 0, 'zoomed': 76992},
+      'The initial map crops matched. A zoom increment produced the polygon only in the fixture session.')
+motor_display = runpy.run_path(str(root / 'copter-motor-layout-display-audit/verify.py'))['verify']()
+check('Stock Quad/Plus motor label display against the recorded frame and packaged layout',
+      motor_display['stock_gui_frames'] == 1 and motor_display['stock_rendered_rows'] == 4 and
+      motor_display['component_source_only_fallbacks'] == 3,
+      'Four stock rows were visible. The three fallback cases have separate component evidence.')
+page_audit = runpy.run_path(str(root / 'copter-page-applicability-audit/verify.py'))['verify']()
+check('Release predicates for twelve page types outside the original Copter display sweep',
+      page_audit['audited_types'] == 12 and page_audit['registration_sites'] == 13
+      and page_audit['named_roster'] == 33 and page_audit['page_rows'] == 61,
+      'The release contains thirteen registration sites. The audit distinguishes profile, runtime, firmware, parameter and vehicle gates.')
+script_repl_view = runpy.run_path(str(root / 'gui-original-copter-script-repl-display/verify.py'))['verify']()
+check('Original connected Script REPL page before starting a scripting session',
+      script_repl_view['release_matched'] == 1317 and script_repl_view['disarmed_heartbeats'] == 98
+      and script_repl_view['wire_records'] == 7912 and script_repl_view['disarmed_from_repl_selection'] == 63,
+      'The rendered initial prompt and both buttons remained visible with the page selected through termination.')
+mag_log_screen = runpy.run_path(str(root / 'copter-offline-magcalib-display/verify.py'))['verify']()
+check('Original log-based compass calibration utility reports missing magnetometer data',
+      mag_log_screen['release_files'] == 1317 and mag_log_screen['extracted_points'] == 0 and
+      mag_log_screen['framebuffer_label_bright_pixels'] == 250 and mag_log_screen['result'] == 'Log does not contain enough data',
+      'The framebuffer showed the error message; the separately read X root had a black modal region.')
+friendly_gui_dir = root / 'gui-original-copter-custom-friendly-pages'
+friendly_gui = runpy.run_path(str(friendly_gui_dir / 'verify.py'))['inspect']()
+friendly_saved = json.loads((friendly_gui_dir / 'verification.json').read_text(encoding='utf8'))
+check('Original connected Standard Params and Advanced Params screens under an in-session Custom layout',
+      json.loads(json.dumps(friendly_gui)) == friendly_saved and friendly_gui['wire']['disarmed_heartbeats'] == 381
+      and all(name in friendly_gui['menu_after'] for name in ['Standard Params', 'Advanced Params'])
+      and all(page['final_body_light_pixels'] > 5000 for page in friendly_gui['pages'].values()),
+      'The two original pages showed distinct readable parameter rows; Advanced still showed a blank pane at the 45-second capture.')
+plugin_dir = root / 'copter-offline-bundled-plugin-display'
+plugin_views = runpy.run_path(str(plugin_dir / 'verify.py'))['inspect'](plugin_dir, False)
+check('Bundled HUD Items plugin in enabled and disabled stock GUI profiles',
+      plugin_views == json.loads((plugin_dir / 'observations.json').read_text()) and
+      len(plugin_views['enabled']['row_checkmark_pixels']) == 13,
+      'The enabled plugin added thirteen checked display items in the disconnected release.')
+updater_view = runpy.run_path(str(root / 'copter-offline-updater-display/verify.py'))['verify']()
+check('Window observations during a release updater run with an empty update directory',
+      updater_view['helper_exit'] == 0 and updater_view['sampled_trees'] == 33 and
+      updater_view['updater_windows_seen'] == 0 and updater_view['visible_positive_control'],
+      'The X display showed the positive control. The updater console helper exited after its relaunch attempt.')
+layout_fault = runpy.run_path(str(root / 'copter-motor-layout-file-fault/verify.py'))['verify']()
+check('Quad/Plus motor layout component before, during and after layout file removal',
+      len(layout_fault['checked_rectangles']) == layout_fault['button_count_each'] == 4 and
+      layout_fault['restored_framebuffer_matches_baseline'] and layout_fault['release_files_restored'] == 1317,
+      'Four number and rotation labels disappeared in the missing-file case. Restoring the file recovered the original pixels.')
+script_result = runpy.run_path(str(root / 'copter-offline-scripts-display/verify.py'))['verify']()
+check('Stock DATA Scripts selection, reported error and completing control',
+      script_result['runs'] == 3 and script_result['release_files_matching_each'] == 1317 and
+      script_result['stock_exception'] == 'line 8: print st -- SyntaxError: invalid syntax',
+      'The trace names the failing statement. The control completed in a separate disconnected run.')
+driver_dir = root / 'copter-offline-driver-package-audit'
+driver_audit = runpy.run_path(str(driver_dir / 'audit.py'))
+driver_capture = json.loads((driver_dir / 'observations.json').read_bytes())
+driver_audit['verify'](driver_capture)
+check('Shipped INF inventory and read-only MSI and SetupAPI results',
+      driver_audit['inventory']() == driver_capture['package'] and
+      len(driver_capture['native']['inf']) == 3,
+      'The Windows parser read twelve AMD64 entries. Installer execution and device binding remain open.')
+rtc_cases = runpy.run_path(str(root / 'copter-firmware-unit-fault-evidence/verify.py'))['verify']()
+check('ArduPilot RTC pre-epoch inputs, boundary and valid conversions',
+      rtc_cases['pre_epoch_inputs'] == 3 and rtc_cases['valid_roundtrips'] == 7 and
+      rtc_cases['filtered_replay_cases'] == 2 and rtc_cases['epoch_boundary_inputs'] == 2,
+      'Two named tests passed in the Linux suite and in a separate hashed SITL-board unit executable.')
+frame_keys = runpy.run_path(str(root / 'copter-frame-class-display-fault/verify.py'))['verify']()
+check('Modern Copter frame-class component when either display key is absent',
+      frame_keys['cases'] == 5 and frame_keys['restored_fresh_enabled_radios'] == 14 and
+      frame_keys['restored_same_instance_enabled_radios'] == frame_keys['packets_sent'] == 0,
+      'The reused page updated its selection but stayed disabled. A fresh page recovered the baseline.')
+log_analyzer_branch = subprocess.run(
+    [sys.executable, '-B', str(root / 'copter-offline-full-log-analyzer/verify.py')],
+    capture_output=True, text=True)
+check('Original Auto Analysis release path when its external runner is unavailable',
+      log_analyzer_branch.returncode == 0, log_analyzer_branch.stderr.strip() or
+      'The compiled handler accounts for the observed download failure and subsequent input error.')
+radio_package = subprocess.run(
+    [sys.executable, '-B', str(root / 'copter-sikradio-distribution-audit/verify.py')],
+    capture_output=True, text=True)
+check('SiK standalone entry point against the portable ZIP and MSI payloads',
+      radio_package.returncode == 0, radio_package.stderr.strip() or
+      'The released main assembly contained the embedded page. Neither package supplied the standalone program.')
+compass_checkbox = subprocess.run(
+    [sys.executable, '-B', str(root / 'copter-compass-checkbox-binding-fault/verify.py')],
+    capture_output=True, text=True)
+check('Compass checkbox display with a missing cached parameter',
+      compass_checkbox.returncode == 0, compass_checkbox.stderr.strip() or
+      'The component comparison checks the bound checkbox while its target parameter is present, absent and restored.')
+battery_case = runpy.run_path(str(root / 'copter-autotest-library-case-audit/verify.py'))['verify']()
+with (root / 'coverage/ap-lib-autotest-map.csv').open(encoding='utf8', newline='') as mapped_file:
+    detector_case = next(r for r in csv.DictReader(mapped_file) if r['library'] == 'AP_LeakDetector')
+check('Mapped battery readiness warning and recovery against the original case transcript',
+      battery_case['transcript_lines_verified'] == 8 and battery_case['case_result'] == 'PASSED' and
+      battery_case['ready_after_restoration'] and 'EK3_NoGPSLeakWhenNotSource' not in detector_case['passed_tests'],
+      'The battery case has a source-matched result. The estimator position test was removed from the physical detector map.')
+surface_cases = subprocess.run(
+    [sys.executable, '-B', str(root / 'copter-surface-distance-attribution/verify.py')],
+    capture_output=True, text=True)
+check('Copter surface-distance library attribution for the six archived scenario names',
+      surface_cases.returncode == 0, surface_cases.stderr.strip() or
+      'Three Copter tests match the library path. The three Sub tests exercised separate implementations.')
+for package, check_name, finding in (
+    ('copter-heli-suite-outcomes', 'Helicopter suite startup calibration error and recovery in two archived runs',
+     'Both cases recovered after restoring the simulated inputs. The complete unmodified suite passed 36 of 37 cases.'),
+    ('copter-cross-frame-layout-display', 'Missing layouts on the disconnected Hexa and Octa motor pages',
+     'Each single-entry omission removed only its own frame labels. The other frame and both restored displays matched their originals.'),
+    ('copter-autotest-suite-outcomes', 'Copter suite terminal results, feature skip and sensor error restoration',
+     'The final count covers 424 named cases. The transcript distinguishes the OSD skip from the sensor fault comparison.'),
+    ('leak-detector-component-evidence', 'Pinned leak detector logic with simulated wet, dry and unavailable input',
+     'The host component exercised the analog and digital implementations with controlled inputs and elapsed time.'),
+):
+    replay = subprocess.run([sys.executable, '-B', str(root / package / 'verify.py')], capture_output=True, text=True)
+    check(check_name, replay.returncode == 0, replay.stderr.strip() or finding)
+with (root / 'sitl-evidence/mavlink-census/mavlink-census.csv').open(newline='') as census_file:
+    census_rows = list(csv.DictReader(census_file))
+copter_census = [row for row in census_rows if row['vehicle'] == 'copter']
+census_heart = next(row for row in copter_census if row['message'] == 'HEARTBEAT')
+census_collector = (root / 'research-tools/sitl-mavlink-census.py').read_text()
+check('Copter no-request receive windows and pre-count sleeps',
+      len({row['message'] for row in copter_census}) == 7 and
+      (int(census_heart['ground_count_60s']), int(census_heart['flight_count_30s'])) == (108, 70) and
+      'time.sleep(45)\n        ground = count(conn, 60.0)' in census_collector and
+      'time.sleep(40)\n            air = count(conn, 30.0)' in census_collector,
+      'The collector saved aggregate receive counts. Neither packet-level source rates nor a matched fault interval can be reconstructed.')
+early_stacks_dir = root / 'gui-original-copter-adsb-early-stacks'
+early_stacks = runpy.run_path(str(early_stacks_dir / 'verify.py'))['verify']()
+check('Two debugger handshakes during original stock startup',
+      early_stacks['debugger_handshakes'] == 2 and early_stacks['matching_splash_frames'] == 4 and
+      early_stacks['managed_frames'] == 0 and early_stacks['observed_page_openings'] == 0,
+      'Both app instances stopped before the TCP-open marker. No UI-thread sample completed in either run.')
+stack_control = subprocess.run([sys.executable, '-B', str(early_stacks_dir / 'positive-control/verify.py')],
+                               capture_output=True, text=True)
+check('Named WinForms UI thread stack in the guest debugger positive control',
+      stack_control.returncode == 0 and '21 frames' in stack_control.stdout,
+      stack_control.stderr.strip() or 'The ordered callback chain was recovered from the control process.')
+adsb_stack_run = runpy.run_path(str(root / 'gui-original-copter-adsb-poststartup-connection/verify.py'))['verify']()
+adsb_stack_target = adsb_stack_run['target-confirmed']
+check('Four original UI stacks and parameter sorting intervals on the approved multicopter build',
+      adsb_stack_target['wire']['disarmed_heartbeats'] == 132 and
+      adsb_stack_run['sort_timings']['ordinary']['sort_interval_s'] == '11.932' and
+      adsb_stack_run['sort_timings']['with_debugger']['sort_interval_s'] == '15.129',
+      'The first ADS-B sample was in metadata lookup. The later samples were in Flight Data bindings.')
+for folder, title, detail in (
+    ('copter-legacy-profile-applicability', 'Legacy Copter parameter data and original offline registration gates',
+     'The archived parameter set has 491 entries. Normal log playback leaves the transport closed.'),
+    ('copter-aerial-library-fault-attribution', 'AP_DAL replay origin accounting in an archived Copter run',
+     'The original scanner reported three origin records and zero inside an open replay frame.'),
+):
+    comparison = subprocess.run([sys.executable, '-B', str(root / folder / 'verify.py')], capture_output=True, text=True)
+    check(title, comparison.returncode == 0, comparison.stderr.strip() or detail)
+adsb_expose = subprocess.run(
+    [sys.executable, '-B', str(root / 'gui-original-copter-adsb-expose-comparison/verify.py')],
+    capture_output=True, text=True)
+check('Ordinary ADS-B pane before and after a measured foreground cover',
+      adsb_expose.returncode == 0, adsb_expose.stderr.strip() or
+      'The pane first painted during an untouched interval. It was already populated before the cover.')
+for folder, title in (
+    ('copter-mavproxy-parameter-help', 'Copter metadata generator and MAVProxy cached, missing and restored help lookup'),
+    ('copter-passive-census-replay', 'Passive Copter message count with original and deliberately withheld file input'),
+    ('copter-library-execution-availability', 'Pinned ROMFS reads an independent file when the Copter defaults member is absent'),
+    ('copter-simulator-image-unavailable', 'Released offline Multirotor selector reports a firmware options error and returns on OK'),
+    ('copter-offline-swarm-form-display', 'Disconnected original Swarm form opens from Tools and closes'),
+    ('copter-json-file-availability', 'Pinned JSON loader reads, reports missing file, and recovers after restoration'),
+    ('copter-library-sweep-availability', 'Pinned temperature getter expires its cached result at 5000 ms and recovers on the next sample'),
+):
+    result = subprocess.run([sys.executable, '-B', str(root / folder / 'verify.py')],
+                            capture_output=True, text=True)
+    check(title, result.returncode == 0, result.stderr.strip() or result.stdout.strip())
+for script, title, detail in (
+    ('copter-calibration-storage-audit/verify.py', 'Copter accelerometer calibration survives a simulated storage restart',
+     'Twenty-three fields in eleven stored records match the calibration downlink and fourteen have separate restart readbacks.'),
+    ('copter-adsb-heading-height/verify.py', 'Released ADS-B labels on Mono draw both known captions at 17 pixels',
+     'Both headings were blank at 16 pixels and disappeared again after restoring the original height.'),
+    ('copter-offline-link-quality-hud/verify.py', 'Offline Copter heartbeat reads drive the released link-quality display',
+     'A stale sample rendered zero and the next packet restored the populated HUD indicator.'),
+    ('copter-mission-restart-log-review/verify.py', 'Copter onboard mission restart comparison',
+     'Compare four pre-pause snapshots, all ten item starts on return and their timing relative to disarm.'),
+    ('copter-log-error-annotation/stock_context.py', 'Copter stock compass annotation and Errors checkbox',
+     'Check archived pixels, healthy magnetometer records and firmware error semantics.'),
+    ('copter-adsb-pane-binding-timing/verify.py', 'Copter stock ADS-B UI thread and whole-pane timing',
+     'Check captured framebuffer samples against stock binding callbacks and ordinary controls.'),
+    ('copter-stock-gps-outage-review/verify.py', 'Stock GPS outage and same-build control graphs',
+     'Compare two archived DataFlash inputs with their captured disconnected stock Log Browser results.'),
+    ('copter-archived-protective-responses/verify.py', 'Archived protective responses in three Copter workflows',
+     'Check fault, protective mode and terminal disarm against the original notes and sampled status.'),
+    ('copter-driver-helper-help/verify.py', 'Shipped Drivers helper help invocation under Wine',
+     'Verify original payload identity, help resource, launcher result and absence of an attributable window.'),
+    ('archived-frame-and-vehicle-fault-review/verify.py', 'Thirteen archived frame and vehicle fault comparisons',
+     'Check the 35 archived inputs, airborne observations, ground-only cases and telemetry against the retained manifest.'),
+    ('gui-original-copter-link-recovery/verify.py', 'Stock Copter connection diagnostic and its observed boundary',
+     'Compare the 100%, crossed-out and restored HUD, one interrupted GUI socket, two sessions and disarmed vehicle heartbeats.'),
+    ('copter-driver-helper-help-x86/verify.py', 'Shipped x86 driver helper help invocation in the existing 32-bit Wine runtime',
+     'Check the x86 resource, private guest capture and absence of a helper-owned window.'),
+    ('archived-surface-output-fault-review/verify.py', 'Archived output workflow faults for Rover, Sub and Blimp',
+     'Compare ordinary output behavior and a deliberate fault within each sampled workflow.'),
+    ('copter-stock-reconnect-parameter-files/verify.py', 'Stock client completed two packed parameter downloads across manual reconnect',
+     'Checks both byte counts, contiguous reads, parameter names, defaults and current-value differences against the saved stock application log.'),
+    ('copter-stock-gps-status-playback/verify.py', 'Stock Copter GPS playback displayed loss and recovery against source packet time',
+     'Checks the retained before, loss and recovery HUD frames against timestamped archived telemetry.'),
+    ('coverage/verify-frame-row-reconciliation.py', 'Archived frame records qualify the named Copter suite and seven helicopter runs',
+     'Compares the instrumented suite and recorded airborne variant events against the two original row criteria.'),
+    ('coverage/verify-profile-page-displays.py', 'Scripted profile displays in stock Mission Planner',
+     'Checks retained stock display images, page identities and the source of the connected profile.'),
+    ('coverage/verify-plane-basic-tuning-display.py', 'Archived Plane Basic Tuning display in stock Mission Planner',
+     'Checks release provenance, cache completion, the ConfigArduplane page and disarmed aircraft identity in archived telemetry.'),
+    ('gui-original-copter-link-recovery/verify-recovery-attribution.py', 'Stock Copter TCP recovery paths and timing of the manual reconnection',
+     'Checks release metadata against the retained application log and observer times.'),
+    ('gui-original-mono-evidence-20261122/connected/verify_hud_battery.py', 'Original Copter HUD battery and later independent sample',
+     'The HUD showed 12.60 V and 0.0 A. The second-port observation began over five minutes later and returned matching values.'),
+    ('copter-mode-return-heartbeat-audit/verify.py', 'Copter library return and later vehicle mode reports',
+     'Compare five captured downlinks with 25 heartbeat reads after the library calls returned.'),
+    ('copter-mission-post-disarm-status/verify.py', 'Copter mission item text after recorded disarm',
+     'Compare the onboard item start, disarm, position samples and client observations from the archived session.'),
+    ('copter-calibration-completion-feedback/verify.py', 'Copter accelerometer completion feedback in three archived client sessions',
+     'Compare the sequence of prompts, position acknowledgments, status text and client verdict in the successful, partial and refused runs.'),
+    ('copter-fence-readback-fields/verify.py', 'Copter fence item fields across archived transfers and reboot',
+     'Compare each returned fence item with its proper baseline and distinguish a failed replacement from a reboot that never reached the fence download.'),
+    ('copter-switch-input-capture-review/verify.py', 'Stock switch assignment draft, button caption and vehicle readbacks',
+     'Compare the pending restore with captured writes, echoes, active slot and vehicle-reported mode.'),
+    ('copter-partial-parameter-identities/verify.py', 'Names and values in two stock Copter partial parameter downloads',
+     'Compare the relayed and stock records for the staged names, numbered indices and completion values.'),
+    ('copter-stock-offline-map-display/verify.py', 'Stock Copter map fallback during disconnected playback',
+     'Compare the retained tile region and vehicle overlay across three frames, the renderer identity and the guest interface list.'),
+    ('copter-terrain-cache-readback/verify.py', 'Copter simulator terrain cache compared with archived elevation blocks',
+     'Check the local elevation result, message counts and final saved cache contents of three ordinary synthetic-tile sessions.'),
+    ('gui-original-copter-log-browser-loading/verify.py', 'Stock Log Browser loading window and recorded scan totals',
+     'Compare the matched opening frame, scan transcript and all 61 message-type counts with the archived input.'),
+    ('copter-radio-input-capture-review/verify.py', 'Stock Copter Radio Calibration display against incoming RC samples',
+     'Check each readable channel across the page visit and identify the number of inputs the simulator advertised.'),
+    ('gui-original-copter-sensors/servo_readbacks.py', 'Stock Servo Output positions and settings in captured telemetry',
+     'Compare all 16 displayed rows with the servo reports and earlier configuration values.'),
+    ('copter-rally-overlay-replay/verify.py', 'Stock map overlay for two archived Copter rally items',
+     'Compare the original item frames with two retained release marker positions, tags and altitude fields.'),
+    ('gui-original-copter-log-browser-loading/verify-outage-scan.py', 'Stock scan windows for identical Copter log input in two sessions',
+     'Check the captured window identities, time bounds, input hash, release and later completed scan.'),
+    ('copter-rally-readback-fields/verify.py', 'Copter rally item fields across six archived downloads',
+     'Compare recorded sent items and vehicle replies, and check the separate rejection report and restart coverage.'),
+    ('copter-compass-calibration-captures/verify.py', 'Stock Compass display and its parameter records',
+     'Compare displayed device configuration and idle progress bars against the archived telemetry.'),
+    ('copter-compass-report-replay/verify.py', 'Released Compass result text and indicators for 18 archived reports',
+     'Check the retained control readbacks against reconstructed report payloads from four simulator suite cases.'),
+    ('copter-compass-calibration-captures/reorder_profiles.py', 'Three assigned compass profiles across four priority orders',
+     'Compare 45 assigned fields with each reboot readback and verify the priority IDs.'),
+    ('copter-compass-calibration-captures/stock_log_inventory.py', 'Onboard compass calibration activity in retained stock GUI telemetry',
+     'Decode the compressed recordings and check for start, accept, cancel, progress and result records.'),
+    ('sitl-evidence/integrated-ui-params-write/verify-dataflash-readbacks.py', 'Onboard log of the modified-app parameter edit',
+     'Compare the recorded logging parameter and its default to the two independent client reads.'),
+    ('copter-compass-calibration-captures/suite_readbacks.py', 'Copter compass fit reports and accepted parameter values',
+     'Compare nine fit reports with the calibration components read before and after acceptance in four suite cases.'),
+    ('copter-downlink-prefix-attribution/verify.py', 'Archived Copter downlink separates 106 frames from four startup text spans',
+     'Four non-frame spans account for all 53 bytes logged as bad prefixes when fed individually.'),
+    ('copter-official-log-analyzer/matched-input/verify.py', 'Two analyzers read the same Copter log and return five different statuses',
+     'Both reported zero skipped lines and identical values for 1,431 parameters.'),
+    ('copter-frame-output-selector-audit/verify.py', 'Independent output samples for supported and invalid selections on two Copter frames',
+     'Eight observation windows matched across the two archived simulator sessions.'),
+    ('copter-playback-hud-speed/verify.py', 'Recorded HUD tape and decimal speeds agree with the archived Copter telemetry',
+     'The retained frames distinguish airspeed from groundspeed on the stock playback display.'),
+    ('copter-playback-hud-speed/component/verify.py', 'Released HUD selects groundspeed at zero airspeed',
+     'At 0.01 m/s airspeed the primary tape displayed zero with a distinct nonzero groundspeed.'),
+    ('copter-stock-warning-display/verify.py', 'Stock DATA altitude warning colors the bound Quick tile',
+     'The equality and greater-than rules produced different tile colors in matched disconnected sessions.'),
+    ('copter-stock-warning-display/playback/verify.py', 'Stock DATA warning appears and clears during archived Copter log playback',
+     'A greater-than-10-metre rule colored the Quick tile across eight sampled frames between two dark controls.'),
+    ('copter-stock-warning-audio/verify.py', 'Stock warning speech produces matching Festival audio in three writes',
+     'The false control produced no speech request or waveform. The positive output matched independent synthesis.'),
+    ('copter-stock-vector-overlay/verify.py', 'Stock PLAN displays the GeoPackage marker with reversed latitude and longitude',
+     'Across empty, point and restored empty layers, the complete first and last map frames matched.'),
+    ('copter-offline-vector-import/point_callback.py', 'Original PLAN point callback assigns the same GeoPackage marker to two overlays',
+     'The array constructor used X as latitude and Y as longitude. The implicit array operator gave the opposite order.'),
+    ('copter-official-log-analyzer-full-app/verify.py', 'Original Wine-hosted Auto Analysis creates a fresh Copter report and displays 16 results',
+     'All 1,317 release files matched. The official runner generated 17 tests and the visible stock window ended with VCC.'),
+    ('copter-official-log-analyzer/verify.py', 'Official Windows analyzer XML and release parser on the stock picker input',
+     'The official runner reported 17 tests and 1,431 final parameter values. The released reader exposed the first 16 results.'),
+    ('copter-adsb-rendered-headings/verify.py', 'Stock ADS-B heading rectangles and adjacent rendered descriptions',
+     'Four rendered observations pair blank parameter headings with visible descriptions.'),
+    ('copter-log-error-annotation/verify.py', 'Released Log Browser error annotation with original and renamed column',
+     'The original graph gained one red annotation. The same error record with renamed schema produced none.'),
+    ('plane-archived-workflow-fault-audit/verify.py', 'Archived protected write in the Plane suite and paired QuadPlane transition outcomes',
+     'The protected value was retained. The QuadPlane onboard records identify ordinary completion and a protective timeout.'),
+    ('copter-mode-abort-notifications/verify.py', 'Copter interrupted and ordinary mode exits in archived observations',
+     'Two ordinary entries, an earlier return in the interrupted trial and an explicit vehicle refusal in the negative control.'),
+    ('copter-autotune-refusal-attribution/verify.py', 'Copter AutoTune matched ordinary and adverse requests',
+     'The two unsuitable inputs were refused and both corresponding ordinary requests were accepted.'),
+    ('copter-prototype-info-partial/verify.py', 'Prototype identity output with an incomplete Copter parameter list',
+     'The CLI returned success for 1431, 12 and 1430 names. Missing frame fields printed as None.'),
+    ('copter-prototype-rally-list-read/verify.py', 'Rally list receiver preserves the previous file after incomplete reads',
+     'Two error returns preserved existing file bytes and the successful two-item comparison wrote a new list.'),
+    ('copter-adsb-first-paint/verify.py', 'Selected ADS-B navigation button paint and sampled pane images',
+     'Three ordinary runs recorded a subsequent paint. The managed debugger trace ended without one.'),
+    ('copter-mission-notification-attribution/verify.py', 'Archived Copter completion notifications and operator text',
+     'Two identical loiter patterns and six paired loop events distinguish the recorded channels.'),
+    ('copter-frame-refusal-attribution/verify.py', 'Original startup defaults and matched follow-ups for three refused frames',
+     'All three early recordings logged a zero value and default. Both were one in all three later recordings.'),
+    ('copter-auto-pause-acknowledgments/verify.py', 'Archived AUTO pause and resume with duplicate requests',
+     'All eight requests received accepted acknowledgments, followed by later mission items and disarm.'),
+    ('copter-pause-handler-feedback/verify.py', 'Pinned pause handler feedback on accepted, declined and unsupported input',
+     'Two matched decline cases supplied an informational message. The unsupported selector called neither mode callback.'),
+    ('copter-mode-refusal-witness/verify.py', 'Dedicated Copter mode initialization refusal after withdrawn input',
+     'Three archived result sets record refusal and a later accepted comparison. The mode field came from a cached heartbeat.'),
+    ('copter-prototype-mission-status-audit/verify.py', 'Normal and battery-interrupted prototype mission status',
+     'The five-item definitions match. The interrupted flight reached item 1 and disarmed in LAND.'),
+    ('gui-original-copter-param-retry/verify_sidebar.py', 'Visible stock SETUP menu switches on scripted download recovery',
+     'Install Firmware moved up one row. The old Loading control remained under a one-pixel host.'),
+    ('copter-mission-pause-log-review/control_evidence.py', 'Recorded Copter control targets and mode rejection during mission pause',
+     'All 1431 parameters matched. The 105 paired throttle and controller samples show different altitude targets.'),
+    ('copter-driver-entry-attribution/verify.py', 'Released driver-cleanup entry and MSI display boundary',
+     'The Tools handler invokes cleanup. Driver actions are scheduled in the installer execute sequence.'),
+):
+    result = subprocess.run([sys.executable, '-B', str(root / script)], capture_output=True, text=True)
+    check(title, result.returncode == 0, result.stderr.strip() or detail)
+vector = subprocess.run([sys.executable, '-B', str(root / 'copter-offline-vector-import/verify.py'), '--retained'],
+                        capture_output=True, text=True)
+check('Released PLAN vector import on x86 and x64 with matching native libraries',
+      vector.returncode == 0, vector.stderr.strip() or vector.stdout.strip())
 drone_dir = root / 'gui-dronecan-evidence-run3-initial-can'
 drone_manifest = json.loads((drone_dir / 'manifest.json').read_text())
 drone_provenance = json.loads((drone_dir / 'binary-provenance.json').read_text())

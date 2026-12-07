@@ -1,7 +1,7 @@
 """QuadPlane failsafes, not covered by run_plane.py's failsafe scenarios (which fly a plain Plane). Disposable ArduPlane SITL, model `quadplane`. Simulator only.
 
     python3 run_quadplane_failsafes.py <ardupilot tree> <out dir> [scenario ...]
-    scenarios: battery-low-vtol, battery-low-cruise, gps-loss-vtol, gps-loss-cruise, gcs-link-loss-transition, rc-loss-landing   (default: all)
+    scenarios: battery-low-vtol, battery-low-cruise, gps-loss-vtol, gps-loss-cruise, gcs-link-loss-transition, rc-loss-landing, motor-failure-vtol, motor-failure-cruise   (default: all)
 
 Mission: VTOL takeoff to 30 m, a waypoint 250 m north at 60 m (the forward-flight transition happens on the way there), a second waypoint 250 m east, a VTOL landing at home
 (the same mission sitl-plane-gaps.py's quadplane() flies, which is known to complete: transition, two waypoints, VTOL approach and landing).
@@ -38,10 +38,24 @@ SCENARIOS = {
     # quadplane.parm never sets BATT_MONITOR (plane.parm sets it to 4); the compiled default is Type::NONE (AP_BattMonitor_Params.cpp), so nothing reads SIM_BATT_VOLTAGE at all.
     # This repeats battery-low-vtol with BATT_MONITOR set, to confirm that is the actual cause.
     'battery-low-vtol-monitor-set': ('vtol', {'BATT_MONITOR': 4, 'BATT_FS_LOW_ACT': 1, 'BATT_LOW_VOLT': 11.0, 'BATT_LOW_TIMER': 1}, {'SIM_BATT_VOLTAGE': 10.5}, 'QLAND'),
-    'gps-loss-vtol': ('vtol', {'FS_EKF_ACTION': 1}, {'SIM_GPS1_ENABLE': 0}, 'observe'),
-    'gps-loss-cruise': ('cruise', {'FS_EKF_ACTION': 1}, {'SIM_GPS1_ENABLE': 0}, 'observe'),
+    # the original version of these two set FS_EKF_ACTION, which does not exist on Plane (rejected every time, see quadplane-failsafes-run1-gps-loss-wrong-param/) -
+    # Plane's own EKF failsafe (ArduPlane/ekf_check.cpp) is gated by FS_EKF_THRESH (default 0.8, already on, no param needed) and is architecturally disabled unless
+    # quadplane.in_vtol_posvel_mode() - so gps-loss-cruise genuinely has no action by design, but gps-loss-vtol should switch to QLAND (in_vtol_auto) and was never
+    # actually armed for that outcome by the original run.
+    'gps-loss-vtol': ('vtol', {}, {'SIM_GPS1_ENABLE': 0}, 'QLAND'),
+    'gps-loss-cruise': ('cruise', {}, {'SIM_GPS1_ENABLE': 0}, 'observe'),
     'gcs-link-loss-transition': ('transition', {'FS_GCS_ENABL': 1, 'FS_LONG_ACTN': 1, 'FS_LONG_TIMEOUT': 5}, None, 'RTL'),
     'rc-loss-landing': ('landing', {'FS_LONG_ACTN': 1, 'FS_LONG_TIMEOUT': 5}, {'SIM_RC_FAIL': 1}, 'RTL'),
+    # fault injection, not tried anywhere else: a VTOL lift motor killed outright (SIM_ENGINE_MUL defaults to 0, full loss) while still a multicopter, the same
+    # fault sitl-copter-motor-failure.py used on a plain Copter. 'observe' because there is no single documented correct outcome to check against here.
+    # SIM_ENGINE_FAIL is a bitmask of SERVO *output channel* numbers (AP_HAL_SITL/SITL_State.cpp), not a frame-relative motor index. A first run used bit 0 (value 1,
+    # SERVO1) without checking what SERVO1_FUNCTION actually is on this frame: it is k_aileron (4), not a VTOL motor at all - confirmed by reading SERVO1..8_FUNCTION
+    # from a live quadplane boot (SERVO5..8 = k_motor1..4 = 33..36, the real VTOL lift motors). That run is kept (quadplane-failsafes-run1-motor-failure-vtol-wrong-channel-aileron).
+    # 16 = bit 4 = SERVO5 = k_motor1, an actual VTOL lift motor.
+    'motor-failure-vtol': ('vtol', {}, {'SIM_ENGINE_FAIL': 16}, 'observe'),
+    # the main forward/cruise motor instead (SERVO3 = k_throttle = 70, bit 2 = value 4), failed during level forward flight rather than VTOL: QuadPlane still
+    # has wings and control surfaces with an engine out, unlike a VTOL lift motor loss, so this is a genuinely different failure mode.
+    'motor-failure-cruise': ('cruise', {}, {'SIM_ENGINE_FAIL': 4}, 'observe'),
 }
 
 
@@ -134,7 +148,7 @@ def scenario(name, phase, pre, fault, expect):
         run.check('AUTO', auto.ok, auto.detail)
         begin, last_mode, injected, crashed_before = time.time(), None, False, False
         saw_vtol_approach = False
-        while time.time() - begin < 90.0:
+        while time.time() - begin < 150.0:  # long enough for motor-failure-cruise's VTOL landing attempt to actually settle, not just start
             msg = run.conn.recv_match(type=['HEARTBEAT', 'STATUSTEXT'], blocking=True, timeout=1)
             t = time.time() - begin
             if msg is not None and msg.get_type() == 'STATUSTEXT':

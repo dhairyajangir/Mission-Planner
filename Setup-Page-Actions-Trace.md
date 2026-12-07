@@ -56,3 +56,19 @@ The first controls run's results are in `sitl-evidence/page-controls/` (kept sep
 `PageControlsProbe` was extended to move each `MavlinkComboBox` to its next item on pages without a staged write button, compare the vehicle's value with what the control writes (the selected key for key/value sources, or the enum value parsed from the text for enum sources) and put it back. Run on 11 pages (`sitl-evidence/page-controls-3/`): 168 controls changed (84 numeric, 37 check box, 47 combo box), 168 applied, 168 restored. Examples: `BATT_MONITOR` moved from "Analog Voltage and Current" (4) to "Bebop" (6), `FENCE_ACTION` from "RTL or Land" (1) to "Always Land" (2), `COMPASS_ORIENT` from "None" (0) to "Yaw45" (1); each read back as expected and was restored.
 
 A first run of this version labelled the combo "target" text after the control had been put back, so it named the original item; the compared values were right but the label was wrong. I fixed the probe, discarded that output and reran; only the corrected run is in the repository. The combo boxes on the tuning page (staged write) and on pages not in this list were not changed. As before, `ConfigAC_Fence` raised "Set FENCE_ENABLE Failed" with a correct read-back, cause not examined.
+
+## Save Modes feedback with the connection closed
+
+The released Save Modes button ended at **Complete** in both closed-link cases. Changing slot 1 caused a timeout and an error-dialog request. Leaving all six selections unchanged produced no error. Neither case wrote to the transport. [Component evidence](copter-flightmode-save-lost-link/README.md) | [Connected original save, readback and restore](gui-original-mono-flight-modes-save-restore-20261122/README.md)
+
+## Battery monitor selector after parameter loss
+
+The connected component run changed the first battery monitor from 4 to 6 and read back the restored value of 4. With the parameter withheld, a fresh stock page showed an empty selection. A page that had already bound value 4 kept its old label but disabled the selector. In a separate reuse sequence, adding the missing parameter populated the label without re-enabling the page. The four in-memory cases recorded zero transport writes. [Component observations and replay](copter-battery-selector-binding/README.md)
+
+## Tuning control after a disconnected write
+
+A change to the INS_ACCEL_FILTER field remained pending after Write Params encountered a closed link. Reactivating the page then restored the cached value of 20, discarded the pending value of 21 and kept the field green. With a synthetic acknowledgement in a separate case, the cache reached 21. [Stock component and connected readback evidence](copter-tuning-binding-state/README.md)
+
+## Compass checkbox after loss of its cached parameter
+
+The second controls run exercised the Use Compass 3 checkbox on ConfigHWCompass2. In a separate disconnected component test, removing COMPASS_USE3 left an existing checkbox enabled and checked. A fresh page using the same incomplete cache showed a disabled, unchecked box. Restoring the cached value restored its check. The empty transport recorded zero writes and zero packets in all four observations. [Control states and images](copter-compass-checkbox-binding-fault/README.md)

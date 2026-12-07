@@ -1,0 +1,16 @@
+{
+  "capture/conventional-readout.png": "fb3d0b85c3fd6b166b50cda3d2e1e06cde2fff2ddb6cd9c1e5aeed8e62356b13",
+  "capture/empty-name.png": "29203ddf3087d7ba1db73db64f4b6a020e0426fcf1e54f5dd2d09ddef4b22a5b",
+  "capture/empty-observed.png": "d573c7cc8714d76740e054f8b40c12e69aab190e0bd98b1094de80560a2ca340",
+  "capture/empty-picker.png": "805508db216d287b1ed5b649d6891538dbba63a9fcdef6a748270af0048ec91d",
+  "capture/focused-empty.png": "96c3c3cdbe92af8119ffc49c258ded231a2c9c143995cd253c8d7c70140fd2b6",
+  "capture/focused-point.png": "ab2384416e36dcec1cd028c941c2f23d0bafa2e93721ea7ee8e866d02c917838",
+  "capture/marker-tip.png": "417b9be2455d96687d2d193edc157bd05f738fe6429f9983f4049b901680945c",
+  "capture/point-map-tool.png": "2b8552841dc1511b937fd201a5f605ecc2b996c4fa4bb0ae2c168d111c7a6f2a",
+  "capture/point-observed.png": "1c92b776b58cb10b003b5da8f54d25680d10a81c49615914be034b56ee7839ae",
+  "capture/restore-name.png": "c2539ad8d85c955ce4d4a0618d509aaf6ff2dd8a1635f1ad03f9687cf9cc9ca1",
+  "capture/restored.png": "d573c7cc8714d76740e054f8b40c12e69aab190e0bd98b1094de80560a2ca340",
+  "capture/startup.png": "5a32515c54004e692a1dbdea85101f7743755c1a1e394c5f452d0a7e1cf6ce9f",
+  "control/empty.gpkg": "1dd1c3e5055054ceec1bf68aa212ef057ef70fbc126150079edeb16f26f3e72f",
+  "control/point.gpkg": "c1512d9eabfe46649160cf375f12b86a9512392bae6fba418864e984d8015361"
+}

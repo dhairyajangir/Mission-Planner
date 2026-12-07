@@ -1,0 +1,79 @@
+{
+  "backup_sha256_lf": "d21572f44b22b77646c067954e8f62d58dd8690915fccbc245a2e9ef5848395e",
+  "prototype_duplicate": "line 1433: NTF_LED_BRIGHT appears twice",
+  "runs": {
+    "en-US/base": {
+      "input_count": 1431,
+      "exported_count": 1425,
+      "omitted": [
+        "BARO1_GND_PRESS",
+        "BARO2_GND_PRESS",
+        "BARO3_GND_PRESS",
+        "BARO_GND_TEMP",
+        "FENCE_TOTAL",
+        "FORMAT_VERSION"
+      ],
+      "extra": [],
+      "changed_float32": [],
+      "led": 3.0,
+      "output_sha256_lf": "05b648853737914f4f508608942cdb0ea8003cd9cd0cc57dee12afc8e1e1f77b",
+      "library_result": "roundtrip=1425,led=3"
+    },
+    "en-US/duplicate": {
+      "input_count": 1431,
+      "exported_count": 1425,
+      "omitted": [
+        "BARO1_GND_PRESS",
+        "BARO2_GND_PRESS",
+        "BARO3_GND_PRESS",
+        "BARO_GND_TEMP",
+        "FENCE_TOTAL",
+        "FORMAT_VERSION"
+      ],
+      "extra": [],
+      "changed_float32": [
+        "NTF_LED_BRIGHT"
+      ],
+      "led": 1.0,
+      "output_sha256_lf": "6c28265d0884511cda7a8802c7db451590a93860d7f2cee49cd5e7df8ae62e24",
+      "library_result": "roundtrip=1425,led=1"
+    },
+    "de-DE/base": {
+      "input_count": 1431,
+      "exported_count": 1425,
+      "omitted": [
+        "BARO1_GND_PRESS",
+        "BARO2_GND_PRESS",
+        "BARO3_GND_PRESS",
+        "BARO_GND_TEMP",
+        "FENCE_TOTAL",
+        "FORMAT_VERSION"
+      ],
+      "extra": [],
+      "changed_float32": [],
+      "led": 3.0,
+      "output_sha256_lf": "05b648853737914f4f508608942cdb0ea8003cd9cd0cc57dee12afc8e1e1f77b",
+      "library_result": "roundtrip=1425,led=3"
+    },
+    "de-DE/duplicate": {
+      "input_count": 1431,
+      "exported_count": 1425,
+      "omitted": [
+        "BARO1_GND_PRESS",
+        "BARO2_GND_PRESS",
+        "BARO3_GND_PRESS",
+        "BARO_GND_TEMP",
+        "FENCE_TOTAL",
+        "FORMAT_VERSION"
+      ],
+      "extra": [],
+      "changed_float32": [
+        "NTF_LED_BRIGHT"
+      ],
+      "led": 1.0,
+      "output_sha256_lf": "6c28265d0884511cda7a8802c7db451590a93860d7f2cee49cd5e7df8ae62e24",
+      "library_result": "roundtrip=1425,led=1"
+    }
+  },
+  "utility_sha256": "0ca12a6f602ec54f7ed087cd16f125db33b6f64b57a7108fbb151851c3168a71"
+}

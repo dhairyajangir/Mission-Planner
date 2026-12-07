@@ -1,0 +1,401 @@
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     81 children:
+     0x200d8b (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x200d8c (has no name): ()  100x20+0+0  +0+0
+     0x200d89 (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x200d8a (has no name): ()  100x20+0+0  +0+0
+     0x200d83 (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x200d84 (has no name): ()  100x20+0+0  +0+0
+     0x200d81 (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x200d82 (has no name): ()  100x20+0+0  +0+0
+     0x200d7f (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x200d80 (has no name): ()  100x20+0+0  +0+0
+     0x200c92 "Hardware Config": ()  105x17+207+136  +207+136
+        1 child:
+        0x200c93 (has no name): ()  105x17+0+0  +207+136
+     0x20010e "Mission Planner 1.3.83 build 1.3.9384.38258 ArduCopter V4.8.0-dev (15a10bb4) on ": ()  1101x577+86+98  +86+98
+        1 child:
+        0x20010f (has no name): ()  1109x604+0+0  +86+98
+           3 children:
+           0x200112 "Menu": ()  1101x30+0+0  +86+98
+              1 child:
+              0x200113 (has no name): ()  1101x30+0+0  +86+98
+           0x200110 (has no name): ()  1101x526+0+51  +86+149
+              1 child:
+              0x200111 (has no name): ()  1101x526+0+0  +86+149
+                 1 child:
+                 0x200c3d (has no name): ()  1101x526+0+0  +86+149
+                    1 child:
+                    0x200c3e (has no name): ()  1101x526+0+0  +86+149
+                       1 child:
+                       0x200c3f (has no name): ()  1101x526+0+0  +86+149
+                          1 child:
+                          0x200c40 (has no name): ()  1101x526+0+0  +86+149
+                             2 children:
+                             0x200c41 (has no name): ()  929x526+172+0  +258+149
+                                1 child:
+                                0x200c42 (has no name): ()  929x526+0+0  +258+149
+                                   1 child:
+                                   0x200d06 (has no name): ()  929x526+0+0  +258+149
+                                      1 child:
+                                      0x200d07 (has no name): ()  929x526+0+0  +258+149
+                                         1 child:
+                                         0x200d08 "The following pages are OPTIONAL configure them if you have aditional hardware, or other requirements.": ()  246x78+25+25  +283+174
+                                            1 child:
+                                            0x200d09 (has no name): ()  246x78+0+0  +283+174
+                             0x200c43 (has no name): ()  172x526+0+0  +86+149
+                                1 child:
+                                0x200c44 (has no name): ()  172x526+0+0  +86+149
+                                   28 children:
+                                   0x200ced (has no name): ()  16x510+156+0  +242+149
+                                      1 child:
+                                      0x200cee (has no name): ()  16x510+0+0  +242+149
+                                   0x200cef (has no name): ()  16x16+156+510  +242+659
+                                      1 child:
+                                      0x200cf0 (has no name): ()  16x16+0+0  +242+659
+                                   0x200ceb (has no name): ()  156x16+0+510  +86+659
+                                      1 child:
+                                      0x200cec (has no name): ()  156x16+0+0  +86+659
+                                   0x200cc7 "Install Firmware": ()  172x30+0+0  +86+149
+                                      1 child:
+                                      0x200cc8 (has no name): ()  172x30+0+0  +86+149
+                                   0x200cc9 ">> Mandatory Hardware": ()  172x30+0+30  +86+179
+                                      1 child:
+                                      0x200cca (has no name): ()  172x30+0+0  +86+179
+                                   0x200ccb ">> Optional Hardware": ()  172x30+0+60  +86+209
+                                      1 child:
+                                      0x200ccc (has no name): ()  172x30+0+0  +86+209
+                                   0x200ccd "      RTK/GPS Inject": ()  172x30+0+90  +86+239
+                                      1 child:
+                                      0x200cce (has no name): ()  172x30+0+0  +86+239
+                                   0x200ccf "      CubeID Update": ()  172x30+0+120  +86+269
+                                      1 child:
+                                      0x200cd0 (has no name): ()  172x30+0+0  +86+269
+                                   0x200cd1 "      Sik Radio": ()  172x30+0+150  +86+299
+                                      1 child:
+                                      0x200cd2 (has no name): ()  172x30+0+0  +86+299
+                                   0x200cd3 "      CAN GPS Order": ()  172x30+0+180  +86+329
+                                      1 child:
+                                      0x200cd4 (has no name): ()  172x30+0+0  +86+329
+                                   0x200cd5 "      Battery Monitor": ()  172x30+0+210  +86+359
+                                      1 child:
+                                      0x200cd6 (has no name): ()  172x30+0+0  +86+359
+                                   0x200cd7 "      Battery Monitor 2": ()  172x30+0+240  +86+389
+                                      1 child:
+                                      0x200cd8 (has no name): ()  172x30+0+0  +86+389
+                                   0x200cd9 "      DroneCAN/UAVCAN": ()  172x30+0+270  +86+419
+                                      1 child:
+                                      0x200cda (has no name): ()  172x30+0+0  +86+419
+                                   0x200cdb "      Joystick": ()  172x30+0+300  +86+449
+                                      1 child:
+                                      0x200cdc (has no name): ()  172x30+0+0  +86+449
+                                   0x200cdd "      Compass/Motor Calib": ()  172x30+0+330  +86+479
+                                      1 child:
+                                      0x200cde (has no name): ()  172x30+0+0  +86+479
+                                   0x200cdf "      Range Finder": ()  172x30+0+360  +86+509
+                                      1 child:
+                                      0x200ce0 (has no name): ()  172x30+0+0  +86+509
+                                   0x200ce1 "      Airspeed": ()  172x30+0+390  +86+539
+                                      1 child:
+                                      0x200ce2 (has no name): ()  172x30+0+0  +86+539
+                                   0x200ce3 "      PX4Flow": ()  172x30+0+420  +86+569
+                                      1 child:
+                                      0x200ce4 (has no name): ()  172x30+0+0  +86+569
+                                   0x200ce5 "      Optical Flow": ()  172x30+0+450  +86+599
+                                      1 child:
+                                      0x200ce6 (has no name): ()  172x30+0+0  +86+599
+                                   0x200ce7 "      OSD": ()  172x30+0+480  +86+629
+                                      1 child:
+                                      0x200ce8 (has no name): ()  172x30+0+0  +86+629
+                                   0x200ce9 "      Camera Gimbal": ()  172x30+0+510  +86+659
+                                      1 child:
+                                      0x200cea (has no name): ()  172x30+0+0  +86+659
+                                   0x200cf1 "      Motor Test": ()  172x30+0+540  +86+689
+                                      1 child:
+                                      0x200cf2 (has no name): ()  172x30+0+0  +86+689
+                                   0x200cf4 "      Bluetooth Setup": ()  172x30+0+570  +86+719
+                                      1 child:
+                                      0x200cf5 (has no name): ()  172x30+0+0  +86+719
+                                   0x200cf7 "      Parachute": ()  172x30+0+600  +86+749
+                                      1 child:
+                                      0x200cf8 (has no name): ()  172x30+0+0  +86+749
+                                   0x200cfa "      ESP8266 Setup": ()  172x30+0+630  +86+779
+                                      1 child:
+                                      0x200cfb (has no name): ()  172x30+0+0  +86+779
+                                   0x200cfd "      Antenna Tracker": ()  172x30+0+660  +86+809
+                                      1 child:
+                                      0x200cfe (has no name): ()  172x30+0+0  +86+809
+                                   0x200d00 "      FFT Setup": ()  172x30+0+690  +86+839
+                                      1 child:
+                                      0x200d01 (has no name): ()  172x30+0+0  +86+839
+                                   0x200d03 ">> Advanced": ()  172x30+0+720  +86+869
+                                      1 child:
+                                      0x200d04 (has no name): ()  172x30+0+0  +86+869
+           0x200114 (has no name): ()  1101x51+0+0  +86+98
+              1 child:
+              0x200115 (has no name): ()  1101x51+0+0  +86+98
+                 2 children:
+                 0x200031 (has no name): ()  947x4+0+45  +86+143
+                    1 child:
+                    0x200032 (has no name): ()  947x4+0+0  +86+143
+                 0x200116 "menuStrip1": ()  1101x51+0+0  +86+98
+                    1 child:
+                    0x200117 (has no name): ()  1101x51+0+0  +86+98
+                       1 child:
+                       0x200118 (has no name): ()  280x51+735+0  +821+98
+                          1 child:
+                          0x200119 (has no name): ()  280x51+0+0  +821+98
+                             4 children:
+                             0x20011a "TCP5760-1-QUADROTOR": ()  158x21+119+29  +940+127
+                                1 child:
+                                0x20011b (has no name): ()  158x21+0+0  +940+127
+                                   1 child:
+                                   0x20011c (has no name): ()  136x13+3+3  +943+130
+                                      1 child:
+                                      0x20011d (has no name): ()  136x13+0+0  +943+130
+                             0x2001fe "Stats...": ()  40x17+4+34  +825+132
+                                1 child:
+                                0x2001ff (has no name): ()  40x17+0+0  +825+132
+                             0x20011e "TCP": ()  140x21+0+0  +821+98
+                                1 child:
+                                0x20011f (has no name): ()  140x21+0+0  +821+98
+                                   1 child:
+                                   0x200120 "AUTO": ()  118x13+3+3  +824+101
+                                      1 child:
+                                      0x200121 (has no name): ()  118x13+0+0  +824+101
+                             0x200122 "115200": ()  129x21+148+0  +969+98
+                                1 child:
+                                0x200123 (has no name): ()  129x21+0+0  +969+98
+                                   1 child:
+                                   0x200124 "115200": ()  107x13+3+3  +972+101
+                                      1 child:
+                                      0x200125 (has no name): ()  107x13+0+0  +972+101
+     0x200109 (has no name): ()  137x70+0+0  +0+0
+        1 child:
+        0x20010a (has no name): ()  100x25+0+0  +0+0
+     0x200107 (has no name): ()  216x114+0+0  +0+0
+        1 child:
+        0x200108 (has no name): ()  100x25+0+0  +0+0
+     0x200105 (has no name): ()  221x202+0+0  +0+0
+        1 child:
+        0x200106 (has no name): ()  100x25+0+0  +0+0
+     0x200103 (has no name): ()  240x136+0+0  +0+0
+        1 child:
+        0x200104 (has no name): ()  100x25+0+0  +0+0
+     0x200101 (has no name): ()  233x136+0+0  +0+0
+        1 child:
+        0x200102 (has no name): ()  100x25+0+0  +0+0
+     0x2000ff (has no name): ()  234x136+0+0  +0+0
+        1 child:
+        0x200100 (has no name): ()  100x25+0+0  +0+0
+     0x2000fd (has no name): ()  267x180+0+0  +0+0
+        1 child:
+        0x2000fe (has no name): ()  100x25+0+0  +0+0
+     0x2000fb (has no name): ()  130x48+0+0  +0+0
+        1 child:
+        0x2000fc (has no name): ()  100x25+0+0  +0+0
+     0x2000f9 (has no name): ()  145x70+0+0  +0+0
+        1 child:
+        0x2000fa (has no name): ()  100x25+0+0  +0+0
+     0x2000f7 (has no name): ()  227x26+0+0  +0+0
+        1 child:
+        0x2000f8 (has no name): ()  100x25+0+0  +0+0
+     0x2000f3 (has no name): ()  165x70+0+0  +0+0
+        1 child:
+        0x2000f4 (has no name): ()  100x25+0+0  +0+0
+     0x2000f1 (has no name): ()  180x224+0+0  +0+0
+        1 child:
+        0x2000f2 (has no name): ()  100x25+0+0  +0+0
+     0x2000ef (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x2000f0 (has no name): ()  100x20+0+0  +0+0
+     0x2000ed (has no name): ()  156x516+0+0  +0+0
+        1 child:
+        0x2000ee (has no name): ()  100x25+0+0  +0+0
+     0x2000e1 (has no name): ()  158x70+0+0  +0+0
+        1 child:
+        0x2000e2 (has no name): ()  100x25+0+0  +0+0
+     0x2000df (has no name): ()  234x48+0+0  +0+0
+        1 child:
+        0x2000e0 (has no name): ()  100x25+0+0  +0+0
+     0x2000dd (has no name): ()  154x92+0+0  +0+0
+        1 child:
+        0x2000de (has no name): ()  100x25+0+0  +0+0
+     0x2000c1 (has no name): ()  252x158+0+0  +0+0
+        1 child:
+        0x2000c2 (has no name): ()  100x25+0+0  +0+0
+     0x2000bb (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x2000bc (has no name): ()  100x20+0+0  +0+0
+     0x2000b9 (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x2000ba (has no name): ()  100x20+0+0  +0+0
+     0x2000b7 (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x2000b8 (has no name): ()  100x20+0+0  +0+0
+     0x2000b5 (has no name): ()  188x290+0+0  +0+0
+        1 child:
+        0x2000b6 (has no name): ()  100x25+0+0  +0+0
+     0x2000ad (has no name): ()  68x4+0+0  +0+0
+        1 child:
+        0x2000ae (has no name): ()  100x25+0+0  +0+0
+     0x2000ab (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x2000ac (has no name): ()  100x20+0+0  +0+0
+     0x2000a5 (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x2000a6 (has no name): ()  100x20+0+0  +0+0
+     0x2000a3 (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x2000a4 (has no name): ()  100x20+0+0  +0+0
+     0x20009f (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x2000a0 (has no name): ()  100x25+0+0  +0+0
+     0x20009b (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x20009c (has no name): ()  100x25+0+0  +0+0
+     0x200097 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200098 (has no name): ()  100x25+0+0  +0+0
+     0x200093 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200094 (has no name): ()  100x25+0+0  +0+0
+     0x20008f (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200090 (has no name): ()  100x25+0+0  +0+0
+     0x20008b (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x20008c (has no name): ()  100x25+0+0  +0+0
+     0x200087 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200088 (has no name): ()  100x25+0+0  +0+0
+     0x200085 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200086 (has no name): ()  100x25+0+0  +0+0
+     0x200083 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200084 (has no name): ()  100x25+0+0  +0+0
+     0x200081 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200082 (has no name): ()  100x25+0+0  +0+0
+     0x20007f (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200080 (has no name): ()  100x25+0+0  +0+0
+     0x20007d (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x20007e (has no name): ()  100x25+0+0  +0+0
+     0x20007b (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x20007c (has no name): ()  100x25+0+0  +0+0
+     0x200079 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x20007a (has no name): ()  100x25+0+0  +0+0
+     0x200077 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200078 (has no name): ()  100x25+0+0  +0+0
+     0x200075 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200076 (has no name): ()  100x25+0+0  +0+0
+     0x200073 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200074 (has no name): ()  100x25+0+0  +0+0
+     0x200071 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200072 (has no name): ()  100x25+0+0  +0+0
+     0x20006f (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200070 (has no name): ()  100x25+0+0  +0+0
+     0x20006d (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x20006e (has no name): ()  100x25+0+0  +0+0
+     0x20006b (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x20006c (has no name): ()  100x25+0+0  +0+0
+     0x200069 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x20006a (has no name): ()  100x25+0+0  +0+0
+     0x200067 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200068 (has no name): ()  100x25+0+0  +0+0
+     0x200065 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200066 (has no name): ()  100x25+0+0  +0+0
+     0x200063 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200064 (has no name): ()  100x25+0+0  +0+0
+     0x200061 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200062 (has no name): ()  100x25+0+0  +0+0
+     0x20005f (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200060 (has no name): ()  100x25+0+0  +0+0
+     0x20005d (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x20005e (has no name): ()  100x25+0+0  +0+0
+     0x20005b (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x20005c (has no name): ()  100x25+0+0  +0+0
+     0x200059 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x20005a (has no name): ()  100x25+0+0  +0+0
+     0x200057 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200058 (has no name): ()  100x25+0+0  +0+0
+     0x200055 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200056 (has no name): ()  100x25+0+0  +0+0
+     0x200053 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200054 (has no name): ()  100x25+0+0  +0+0
+     0x200051 (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200052 (has no name): ()  100x25+0+0  +0+0
+     0x20004f (has no name): ()  118x26+0+0  +0+0
+        1 child:
+        0x200050 (has no name): ()  100x25+0+0  +0+0
+     0x20004d (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x20004e (has no name): ()  100x20+0+0  +0+0
+     0x20004b (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x20004c (has no name): ()  100x20+0+0  +0+0
+     0x200049 (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x20004a (has no name): ()  100x20+0+0  +0+0
+     0x200047 (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x200048 (has no name): ()  100x20+0+0  +0+0
+     0x200045 (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x200046 (has no name): ()  100x20+0+0  +0+0
+     0x200043 (has no name): ()  155x48+0+0  +0+0
+        1 child:
+        0x200044 (has no name): ()  100x25+0+0  +0+0
+     0x200041 (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x200042 (has no name): ()  100x20+0+0  +0+0
+     0x20003f (has no name): ()  131x48+0+0  +0+0
+        1 child:
+        0x200040 (has no name): ()  100x25+0+0  +0+0
+     0x20003d (has no name): ()  177x180+0+0  +0+0
+        1 child:
+        0x20003e (has no name): ()  100x25+0+0  +0+0
+     0x20002e (has no name): ()  182x114+0+0  +0+0
+        1 child:
+        0x20002f (has no name): ()  100x25+0+0  +0+0
+     0x20002c (has no name): ()  2x4+0+0  +0+0
+        1 child:
+        0x20002d (has no name): ()  100x25+0+0  +0+0
+     0x20000c (has no name): ()  1x1+-1+-1  +-1+-1
+     0x200001 (has no name): ()  1x1+0+0  +0+0
+        7 children:
+        0x200ddf (has no name): () 

@@ -1,0 +1,65 @@
+{
+  "release_matched": 1317,
+  "clicks": [
+    [
+      "2026-11-22T09:22:40Z",
+      "SETUP"
+    ],
+    [
+      "2026-11-22T09:22:41Z",
+      "Advanced menu 2099961"
+    ],
+    [
+      "2026-11-22T09:22:51Z",
+      "Script REPL menu 2099988"
+    ]
+  ],
+  "retained_before_termination": "2026-11-22T09:23:53Z",
+  "trace_lines": {
+    "advanced": 2185,
+    "repl": 2383,
+    "activate_enter": 2399,
+    "activate_leave": 2400
+  },
+  "content_panes": {
+    "advanced": {
+      "colors": 1478,
+      "sha256": "3681ee78a99b61f892ce419f8cc06bfcf1c6e933e7773260a8dd42cf6c4bca9c"
+    },
+    "repl": {
+      "colors": 559,
+      "sha256": "a528f18e4ecf47850bd06590f6ae34ea255144cb1d344533c416a7fb0fd9ff70"
+    },
+    "settled": {
+      "colors": 559,
+      "sha256": "a528f18e4ecf47850bd06590f6ae34ea255144cb1d344533c416a7fb0fd9ff70"
+    }
+  },
+  "wire_records": 7912,
+  "disarmed_heartbeats": 98,
+  "disarmed_from_repl_selection": 63,
+  "outgoing_message_types": {
+    "REQUEST_DATA_STREAM": 48,
+    "COMMAND_LONG": 18,
+    "HEARTBEAT": 99,
+    "STATUSTEXT": 3,
+    "AUTOPILOT_VERSION_REQUEST": 2,
+    "FILE_TRANSFER_PROTOCOL": 3,
+    "TIMESYNC": 9
+  },
+  "command_requests_and_acks": {
+    "255/190 COMMAND_LONG 512 MAV_CMD_REQUEST_MESSAGE": 12,
+    "1/1 COMMAND_ACK 512 MAV_CMD_REQUEST_MESSAGE": 12,
+    "255/190 COMMAND_LONG 520 MAV_CMD_REQUEST_AUTOPILOT_CAPABILITIES": 2,
+    "1/1 COMMAND_ACK 520 MAV_CMD_REQUEST_AUTOPILOT_CAPABILITIES": 2,
+    "255/190 COMMAND_LONG 42428 MAV_CMD_DO_SEND_BANNER": 2,
+    "1/1 COMMAND_ACK 42428 MAV_CMD_DO_SEND_BANNER": 2,
+    "255/190 COMMAND_LONG 511 MAV_CMD_SET_MESSAGE_INTERVAL": 2,
+    "1/1 COMMAND_ACK 511 MAV_CMD_SET_MESSAGE_INTERVAL": 2
+  },
+  "ftp_opcodes": {
+    "2": 1,
+    "4": 1,
+    "15": 1
+  }
+}

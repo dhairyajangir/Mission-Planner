@@ -1,0 +1,18 @@
+{
+ "keys_tdb_sha256": "3cf8c881e70083f5a1db64d461d590b23986cf2bcc20d10fac0954486c6cb42e",
+ "stop": {
+  "exit_before_stop": null,
+  "session_pids_at_stop": [
+   769,
+   772
+  ],
+  "session_pids_after_stop": [],
+  "returncode": -15
+ },
+ "log": [
+  "Opening sockets",
+  "Added 0 ports",
+  "log cleanup child 772 started"
+ ],
+ "elapsed_s": 10.72
+}

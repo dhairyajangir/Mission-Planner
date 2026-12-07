@@ -1,0 +1,9 @@
+trial,ms,pin_available,volts,set_pin_calls,voltage_reads,last_ms,stored_C,healthy,read_ok,returned_C
+always_present,100,1,2,1,1,100,21,1,1,21
+always_present,5099,1,3,2,2,5099,31,1,1,31
+always_present,5100,1,3,3,3,5100,31,1,1,31
+always_present,5101,1,4,4,4,5101,41,1,1,41
+interrupted,100,1,2,1,1,100,21,1,1,21
+interrupted,5099,0,3,2,1,100,21,1,1,21
+interrupted,5100,0,3,3,1,100,21,0,0,-999
+interrupted,5101,1,4,4,2,5101,41,1,1,41

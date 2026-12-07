@@ -1,0 +1,16 @@
+     0x200354 "remote host": ()  396x110+439+333  +439+333
+        1 child:
+        0x200355 (has no name): ()  402x135+0+0  +439+333
+           4 children:
+           0x200356 "Enter host name/ip (ensure remote end is already started)": ()  325x17+9+20  +448+353
+              1 child:
+              0x200357 (has no name): ()  325x17+0+0  +448+353
+           0x200358 "127.0.0.1": ()  372x13+12+47  +451+380
+              1 child:
+              0x200359 (has no name): ()  372x13+0+0  +451+380
+           0x20035a "OK": ()  75x23+228+77  +667+410
+              1 child:
+              0x20035b (has no name): ()  75x23+0+0  +667+410
+           0x20035c "Cancel": ()  75x23+309+77  +748+410
+              1 child:
+              0x20035d (has no name): ()  75x23+0+0  +748+410

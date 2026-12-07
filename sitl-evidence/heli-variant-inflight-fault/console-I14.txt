@@ -1,0 +1,431 @@
+heli {'t': 0.01, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter-heli', '-w', '--model', 'heli', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli.parm,/home/think/cg-heli-inflight-fault-I14/heli/extra.parm', '-I', '14', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 106}
+[Errno 111] Connection refused sleeping
+heli {'t': 2.74, 'phase': 'boot', 'event': 'connected'}
+heli {'t': 2.74, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0, 'name': 'STABILIZE'}
+heli {'t': 2.74, 'phase': 'boot', 'event': 'disarmed'}
+heli {'t': 2.75, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli {'t': 2.75, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli {'t': 2.75, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli {'t': 2.75, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli {'t': 2.75, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli {'t': 3.23, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+heli {'t': 3.23, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+heli {'t': 3.77, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+heli {'t': 3.77, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+heli {'t': 4.05, 'phase': 'boot', 'event': 'text', 'text': 'RC8: MotorInterlock LOW'}
+heli {'t': 5.75, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+heli {'t': 5.77, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+heli {'t': 5.77, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+heli {'t': 7.1, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+heli {'t': 7.1, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+heli {'t': 7.2, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+heli {'t': 7.2, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+heli {'t': 11.11, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+heli {'t': 11.13, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+heli {'t': 21.33, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+heli {'t': 21.36, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+heli {'t': 21.52, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+heli {'t': 33.21, 'phase': 'boot', 'event': 'heli_rsc_output', 'channel': 8}
+heli {'t': 33.22, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+heli {'t': 34.26, 'phase': 'boot', 'event': 'set_mode', 'name': 'STABILIZE', 'ack': 0, 'now': 0}
+heli {'t': 34.27, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+heli {'t': 34.29, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+heli {'t': 34.51, 'phase': 'boot', 'event': 'armed'}
+heli {'t': 37.36, 'phase': 'interlock high, runup', 'event': 'phase'}
+heli {'t': 37.67, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'RC8: MotorInterlock HIGH'}
+heli {'t': 42.92, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+heli {'t': 42.92, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+heli {'t': 47.67, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'Runup Complete'}
+heli {'t': 67.38, 'phase': 'interlock high, runup', 'event': 'ack', 'command': 176, 'result': 0}
+heli {'t': 67.38, 'phase': 'interlock high, runup', 'event': 'mode', 'custom_mode': 4, 'name': 'GUIDED'}
+heli {'t': 68.38, 'phase': 'interlock high, runup', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+heli {'t': 68.38, 'phase': 'takeoff 30 m', 'event': 'phase'}
+heli {'t': 68.38, 'phase': 'takeoff 30 m', 'event': 'ack', 'command': 22, 'result': 0}
+heli {'t': 68.38, 'phase': 'takeoff 30 m', 'event': 'takeoff', 'ack': 0}
+heli {'t': 71.93, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 in-flight yaw alignment complete'}
+heli {'t': 71.93, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 in-flight yaw alignment complete'}
+heli {'t': 87.2, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'phase'}
+heli {'t': 87.2, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 0, 'readback': 0.0}
+heli {'t': 87.2, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 128, 'readback': 128.0}
+heli {'t': 89.78, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'text', 'text': 'Potential Thrust Loss (1)'}
+heli {'t': 108.52, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'text', 'text': 'SIM Hit ground at 1.577828 m/s'}
+heli {'t': 112.1, 'phase': 'fault cleared, LAND', 'event': 'phase'}
+heli {'t': 112.1, 'phase': 'fault cleared, LAND', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 0, 'readback': 0.0}
+heli {'t': 112.11, 'phase': 'fault cleared, LAND', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 1, 'readback': 1.0}
+heli {'t': 112.11, 'phase': 'fault cleared, LAND', 'event': 'ack', 'command': 176, 'result': 0}
+heli {'t': 112.11, 'phase': 'fault cleared, LAND', 'event': 'mode', 'custom_mode': 9, 'name': 'LAND'}
+heli {'t': 113.2, 'phase': 'fault cleared, LAND', 'event': 'set_mode', 'name': 'LAND', 'ack': 0, 'now': 9}
+heli {'t': 128.5, 'phase': 'fault cleared, LAND', 'event': 'text', 'text': 'Disarming motors'}
+heli {'t': 128.56, 'phase': 'fault cleared, LAND', 'event': 'disarmed'}
+heli {'t': 128.93, 'phase': 'fault cleared, LAND', 'event': 'result', 'variant': 'heli', 'model': 'heli', 'defaults': 'copter-heli.parm', 'params': {'FRAME_CLASS': 6.0, 'H_RSC_MODE': 2.0, 'H_TAIL_TYPE': 0.0}, 'rsc_output': 8, 'alt_at_injection_m': 29.96, 'mode_at_injection': 'GUIDED', 'rpm_before': 1500.0, 'thrust_loss_text_after_s': 2.6, 'ground_contact_after_s': 21.6, 'during_fault': {'min_alt_m': -0.12, 'max_descent_mps': 1.6, 'max_abs_roll_deg': 2.9, 'max_abs_pitch_deg': 0.3, 'rpm_first_last': [1431.0, 200.0], 'modes': ['GUIDED'], 'texts': ['Potential Thrust Loss (1)', 'SIM Hit ground at 1.577828 m/s']}, 'armed_end_of_fault_window': True, 'after_clear': {'min_alt_m': -0.07, 'max_descent_mps': -0.0, 'max_abs_roll_deg': 0.0, 'max_abs_pitch_deg': 0.1, 'rpm_first_last': [181.0, 250.0], 'modes': ['LAND'], 'texts': ['Disarming motors'], 'outcome_45s': 'disarmed'}, 'result': 'completed'}
+heli {'t': 128.94, 'phase': 'fault cleared, LAND', 'event': 'stopped', 'code': 0}
+heli-dual {'t': 0.02, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter-heli', '-w', '--model', 'heli-dual', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli-dual.parm,/home/think/cg-heli-inflight-fault-I14/heli-dual/extra.parm', '-I', '14', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 382}
+[Errno 111] Connection refused sleeping
+heli-dual {'t': 2.0, 'phase': 'boot', 'event': 'connected'}
+heli-dual {'t': 2.02, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-dual {'t': 2.02, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-dual {'t': 2.02, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-dual {'t': 2.02, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-dual {'t': 2.02, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-dual {'t': 2.04, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0, 'name': 'STABILIZE'}
+heli-dual {'t': 2.04, 'phase': 'boot', 'event': 'disarmed'}
+heli-dual {'t': 2.76, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+heli-dual {'t': 2.76, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+heli-dual {'t': 3.31, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+heli-dual {'t': 3.31, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+heli-dual {'t': 3.58, 'phase': 'boot', 'event': 'text', 'text': 'RC8: MotorInterlock LOW'}
+heli-dual {'t': 5.29, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+heli-dual {'t': 5.29, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+heli-dual {'t': 5.29, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+heli-dual {'t': 6.64, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+heli-dual {'t': 6.64, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+heli-dual {'t': 6.73, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+heli-dual {'t': 6.74, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+heli-dual {'t': 10.65, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+heli-dual {'t': 10.67, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+heli-dual {'t': 20.87, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+heli-dual {'t': 20.92, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+heli-dual {'t': 21.06, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+heli-dual {'t': 35.35, 'phase': 'boot', 'event': 'heli_rsc_output', 'channel': 8}
+heli-dual {'t': 35.36, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+heli-dual {'t': 36.44, 'phase': 'boot', 'event': 'set_mode', 'name': 'STABILIZE', 'ack': 0, 'now': 0}
+heli-dual {'t': 36.45, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+heli-dual {'t': 36.48, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+heli-dual {'t': 37.05, 'phase': 'boot', 'event': 'armed'}
+heli-dual {'t': 39.53, 'phase': 'interlock high, runup', 'event': 'phase'}
+heli-dual {'t': 40.01, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'RC8: MotorInterlock HIGH'}
+heli-dual {'t': 42.46, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+heli-dual {'t': 42.46, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+heli-dual {'t': 50.01, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'Runup Complete'}
+heli-dual {'t': 69.55, 'phase': 'interlock high, runup', 'event': 'ack', 'command': 176, 'result': 0}
+heli-dual {'t': 69.56, 'phase': 'interlock high, runup', 'event': 'mode', 'custom_mode': 4, 'name': 'GUIDED'}
+heli-dual {'t': 70.65, 'phase': 'interlock high, runup', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+heli-dual {'t': 70.65, 'phase': 'takeoff 30 m', 'event': 'phase'}
+heli-dual {'t': 70.66, 'phase': 'takeoff 30 m', 'event': 'ack', 'command': 22, 'result': 0}
+heli-dual {'t': 70.66, 'phase': 'takeoff 30 m', 'event': 'takeoff', 'ack': 0}
+heli-dual {'t': 74.16, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 in-flight yaw alignment complete'}
+heli-dual {'t': 74.17, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 in-flight yaw alignment complete'}
+heli-dual {'t': 90.26, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'phase'}
+heli-dual {'t': 90.26, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 0, 'readback': 0.0}
+heli-dual {'t': 90.27, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 128, 'readback': 128.0}
+heli-dual {'t': 91.97, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'text', 'text': 'Potential Thrust Loss (1)'}
+heli-dual {'t': 99.71, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'text', 'text': 'SIM Hit ground at 3.601144 m/s'}
+heli-dual {'t': 103.48, 'phase': 'fault cleared, LAND', 'event': 'phase'}
+heli-dual {'t': 103.49, 'phase': 'fault cleared, LAND', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 0, 'readback': 0.0}
+heli-dual {'t': 103.49, 'phase': 'fault cleared, LAND', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 1, 'readback': 1.0}
+heli-dual {'t': 103.5, 'phase': 'fault cleared, LAND', 'event': 'ack', 'command': 176, 'result': 0}
+heli-dual {'t': 103.5, 'phase': 'fault cleared, LAND', 'event': 'mode', 'custom_mode': 9, 'name': 'LAND'}
+heli-dual {'t': 104.57, 'phase': 'fault cleared, LAND', 'event': 'set_mode', 'name': 'LAND', 'ack': 0, 'now': 9}
+heli-dual {'t': 119.91, 'phase': 'fault cleared, LAND', 'event': 'text', 'text': 'Disarming motors'}
+heli-dual {'t': 120.09, 'phase': 'fault cleared, LAND', 'event': 'disarmed'}
+heli-dual {'t': 121.08, 'phase': 'fault cleared, LAND', 'event': 'result', 'variant': 'heli-dual', 'model': 'heli-dual', 'defaults': 'copter-heli.parm;copter-heli-dual.parm', 'params': {'FRAME_CLASS': 11.0, 'H_RSC_MODE': 2.0, 'H_TAIL_TYPE': None}, 'rsc_output': 8, 'alt_at_injection_m': 29.99, 'mode_at_injection': 'GUIDED', 'rpm_before': 1300.0, 'thrust_loss_text_after_s': 1.7, 'ground_contact_after_s': 10.0, 'during_fault': {'min_alt_m': -0.29, 'max_descent_mps': 3.62, 'max_abs_roll_deg': 0.1, 'max_abs_pitch_deg': 0.1, 'rpm_first_last': [1056.0, 164.0], 'modes': ['GUIDED'], 'texts': ['Potential Thrust Loss (1)', 'SIM Hit ground at 3.601144 m/s']}, 'armed_end_of_fault_window': True, 'after_clear': {'min_alt_m': -0.17, 'max_descent_mps': -0.0, 'max_abs_roll_deg': 0.0, 'max_abs_pitch_deg': 0.0, 'rpm_first_last': [129.0, 82.0], 'modes': ['LAND'], 'texts': ['Disarming motors'], 'outcome_45s': 'disarmed'}, 'result': 'completed'}
+heli-dual {'t': 121.09, 'phase': 'fault cleared, LAND', 'event': 'stopped', 'code': 0}
+heli-quad {'t': 0.02, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter-heli', '-w', '--model', 'heli-quad:@ROMFS/models/heliquad.json', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-heliquad.parm,/home/think/cg-heli-inflight-fault-I14/heli-quad/extra.parm', '-I', '14', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 677}
+[Errno 111] Connection refused sleeping
+heli-quad {'t': 2.0, 'phase': 'boot', 'event': 'connected'}
+heli-quad {'t': 2.02, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-quad {'t': 2.02, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-quad {'t': 2.02, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-quad {'t': 2.02, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-quad {'t': 2.02, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-quad {'t': 2.04, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0, 'name': 'STABILIZE'}
+heli-quad {'t': 2.04, 'phase': 'boot', 'event': 'disarmed'}
+heli-quad {'t': 2.76, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+heli-quad {'t': 2.76, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+heli-quad {'t': 3.3, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+heli-quad {'t': 3.31, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+heli-quad {'t': 3.58, 'phase': 'boot', 'event': 'text', 'text': 'RC8: MotorInterlock LOW'}
+heli-quad {'t': 5.29, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+heli-quad {'t': 5.29, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+heli-quad {'t': 5.29, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+heli-quad {'t': 6.69, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+heli-quad {'t': 6.69, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+heli-quad {'t': 6.73, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+heli-quad {'t': 6.92, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+heli-quad {'t': 10.65, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+heli-quad {'t': 10.67, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+heli-quad {'t': 20.87, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+heli-quad {'t': 20.89, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+heli-quad {'t': 21.06, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+heli-quad {'t': 36.06, 'phase': 'boot', 'event': 'heli_rsc_output', 'channel': 8}
+heli-quad {'t': 36.08, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+heli-quad {'t': 37.18, 'phase': 'boot', 'event': 'set_mode', 'name': 'STABILIZE', 'ack': 0, 'now': 0}
+heli-quad {'t': 37.2, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+heli-quad {'t': 37.29, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+heli-quad {'t': 38.06, 'phase': 'boot', 'event': 'armed'}
+heli-quad {'t': 40.24, 'phase': 'interlock high, runup', 'event': 'phase'}
+heli-quad {'t': 40.68, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'RC8: MotorInterlock HIGH'}
+heli-quad {'t': 42.27, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+heli-quad {'t': 42.47, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+heli-quad {'t': 50.61, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'Runup Complete'}
+heli-quad {'t': 70.27, 'phase': 'interlock high, runup', 'event': 'ack', 'command': 176, 'result': 0}
+heli-quad {'t': 70.27, 'phase': 'interlock high, runup', 'event': 'mode', 'custom_mode': 4, 'name': 'GUIDED'}
+heli-quad {'t': 71.27, 'phase': 'interlock high, runup', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+heli-quad {'t': 71.27, 'phase': 'takeoff 30 m', 'event': 'phase'}
+heli-quad {'t': 71.28, 'phase': 'takeoff 30 m', 'event': 'ack', 'command': 22, 'result': 0}
+heli-quad {'t': 71.29, 'phase': 'takeoff 30 m', 'event': 'takeoff', 'ack': 0}
+heli-quad {'t': 74.99, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 in-flight yaw alignment complete'}
+heli-quad {'t': 75.0, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 in-flight yaw alignment complete'}
+heli-quad {'t': 90.98, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'phase'}
+heli-quad {'t': 90.99, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 0, 'readback': 0.0}
+heli-quad {'t': 90.99, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 128, 'readback': 128.0}
+heli-quad {'t': 92.02, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'text', 'text': 'Potential Thrust Loss (1)'}
+heli-quad {'t': 93.91, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'text', 'text': 'SIM Hit ground at 15.90868 m/s'}
+heli-quad {'t': 97.94, 'phase': 'fault cleared, LAND', 'event': 'phase'}
+heli-quad {'t': 97.97, 'phase': 'fault cleared, LAND', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 0, 'readback': 0.0}
+heli-quad {'t': 97.98, 'phase': 'fault cleared, LAND', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 1, 'readback': 1.0}
+heli-quad {'t': 97.99, 'phase': 'fault cleared, LAND', 'event': 'ack', 'command': 176, 'result': 0}
+heli-quad {'t': 97.99, 'phase': 'fault cleared, LAND', 'event': 'mode', 'custom_mode': 9, 'name': 'LAND'}
+heli-quad {'t': 99.03, 'phase': 'fault cleared, LAND', 'event': 'set_mode', 'name': 'LAND', 'ack': 0, 'now': 9}
+heli-quad {'t': 101.37, 'phase': 'fault cleared, LAND', 'event': 'text', 'text': 'SIM Hit ground at 0.513172 m/s'}
+heli-quad {'t': 112.95, 'phase': 'fault cleared, LAND', 'event': 'text', 'text': 'Disarming motors'}
+heli-quad {'t': 113.14, 'phase': 'fault cleared, LAND', 'event': 'disarmed'}
+heli-quad {'t': 113.72, 'phase': 'fault cleared, LAND', 'event': 'result', 'variant': 'heli-quad', 'model': 'heli-quad:@ROMFS/models/heliquad.json', 'defaults': 'copter-heli.parm;copter-heliquad.parm', 'params': {'FRAME_CLASS': 13.0, 'H_RSC_MODE': 2.0, 'H_TAIL_TYPE': None}, 'rsc_output': 8, 'alt_at_injection_m': 29.98, 'mode_at_injection': 'GUIDED', 'rpm_before': 0.0, 'thrust_loss_text_after_s': 1.0, 'ground_contact_after_s': 3.3, 'during_fault': {'min_alt_m': -1.14, 'max_descent_mps': 15.24, 'max_abs_roll_deg': 0.8, 'max_abs_pitch_deg': 0.1, 'rpm_first_last': [0.0, 0.0], 'modes': ['GUIDED'], 'texts': ['Potential Thrust Loss (1)', 'SIM Hit ground at 15.90868 m/s']}, 'armed_end_of_fault_window': True, 'after_clear': {'min_alt_m': -0.25, 'max_descent_mps': 0.55, 'max_abs_roll_deg': 2.0, 'max_abs_pitch_deg': 0.5, 'rpm_first_last': [0.0, 0.0], 'modes': ['LAND'], 'texts': ['SIM Hit ground at 0.513172 m/s', 'Disarming motors'], 'outcome_45s': 'disarmed'}, 'result': 'completed'}
+heli-quad {'t': 113.84, 'phase': 'fault cleared, LAND', 'event': 'stopped', 'code': 0}
+heli-gas {'t': 0.08, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter-heli', '-w', '--model', 'heli-gas', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli-gas.parm,/home/think/cg-heli-inflight-fault-I14/heli-gas/extra.parm', '-I', '14', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 778}
+[Errno 111] Connection refused sleeping
+heli-gas {'t': 3.02, 'phase': 'boot', 'event': 'connected'}
+heli-gas {'t': 3.04, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-gas {'t': 3.04, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-gas {'t': 3.04, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-gas {'t': 3.04, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-gas {'t': 3.04, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-gas {'t': 3.04, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0, 'name': 'STABILIZE'}
+heli-gas {'t': 3.04, 'phase': 'boot', 'event': 'disarmed'}
+heli-gas {'t': 3.76, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+heli-gas {'t': 3.76, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+heli-gas {'t': 4.33, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+heli-gas {'t': 4.33, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+heli-gas {'t': 4.59, 'phase': 'boot', 'event': 'text', 'text': 'RC8: MotorInterlock LOW'}
+heli-gas {'t': 6.29, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+heli-gas {'t': 6.3, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+heli-gas {'t': 6.3, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+heli-gas {'t': 7.64, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+heli-gas {'t': 7.64, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+heli-gas {'t': 7.74, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+heli-gas {'t': 7.74, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+heli-gas {'t': 11.65, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+heli-gas {'t': 11.67, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+heli-gas {'t': 21.94, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+heli-gas {'t': 21.94, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+heli-gas {'t': 22.11, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+heli-gas {'t': 33.45, 'phase': 'boot', 'event': 'heli_rsc_output', 'channel': 8}
+heli-gas {'t': 33.45, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+heli-gas {'t': 34.46, 'phase': 'boot', 'event': 'set_mode', 'name': 'STABILIZE', 'ack': 0, 'now': 0}
+heli-gas {'t': 34.48, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+heli-gas {'t': 34.58, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+heli-gas {'t': 35.05, 'phase': 'boot', 'event': 'armed'}
+heli-gas {'t': 37.57, 'phase': 'interlock high, runup', 'event': 'phase'}
+heli-gas {'t': 37.97, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'RC8: MotorInterlock HIGH'}
+heli-gas {'t': 43.26, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+heli-gas {'t': 43.46, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+heli-gas {'t': 52.93, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'Runup Complete'}
+heli-gas {'t': 67.6, 'phase': 'interlock high, runup', 'event': 'ack', 'command': 176, 'result': 0}
+heli-gas {'t': 67.6, 'phase': 'interlock high, runup', 'event': 'mode', 'custom_mode': 4, 'name': 'GUIDED'}
+heli-gas {'t': 68.68, 'phase': 'interlock high, runup', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+heli-gas {'t': 68.68, 'phase': 'takeoff 30 m', 'event': 'phase'}
+heli-gas {'t': 68.69, 'phase': 'takeoff 30 m', 'event': 'ack', 'command': 22, 'result': 0}
+heli-gas {'t': 68.69, 'phase': 'takeoff 30 m', 'event': 'takeoff', 'ack': 0}
+heli-gas {'t': 72.28, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 in-flight yaw alignment complete'}
+heli-gas {'t': 72.28, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 in-flight yaw alignment complete'}
+heli-gas {'t': 88.09, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'phase'}
+heli-gas {'t': 88.1, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 0, 'readback': 0.0}
+heli-gas {'t': 88.13, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 128, 'readback': 128.0}
+heli-gas {'t': 90.43, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'text', 'text': 'Potential Thrust Loss (1)'}
+heli-gas {'t': 109.18, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'text', 'text': 'SIM Hit ground at 1.577794 m/s'}
+heli-gas {'t': 112.6, 'phase': 'fault cleared, LAND', 'event': 'phase'}
+heli-gas {'t': 112.61, 'phase': 'fault cleared, LAND', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 0, 'readback': 0.0}
+heli-gas {'t': 112.62, 'phase': 'fault cleared, LAND', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 1, 'readback': 1.0}
+heli-gas {'t': 112.62, 'phase': 'fault cleared, LAND', 'event': 'ack', 'command': 176, 'result': 0}
+heli-gas {'t': 112.62, 'phase': 'fault cleared, LAND', 'event': 'mode', 'custom_mode': 9, 'name': 'LAND'}
+heli-gas {'t': 113.71, 'phase': 'fault cleared, LAND', 'event': 'set_mode', 'name': 'LAND', 'ack': 0, 'now': 9}
+heli-gas {'t': 116.29, 'phase': 'fault cleared, LAND', 'event': 'text', 'text': 'SIM Hit ground at 0.562912 m/s'}
+heli-gas {'t': 133.23, 'phase': 'fault cleared, LAND', 'event': 'text', 'text': 'Disarming motors'}
+heli-gas {'t': 134.12, 'phase': 'fault cleared, LAND', 'event': 'disarmed'}
+heli-gas {'t': 134.43, 'phase': 'fault cleared, LAND', 'event': 'result', 'variant': 'heli-gas', 'model': 'heli-gas', 'defaults': 'copter-heli.parm;copter-heli-gas.parm', 'params': {'FRAME_CLASS': 6.0, 'H_RSC_MODE': 3.0, 'H_TAIL_TYPE': 0.0}, 'rsc_output': 8, 'alt_at_injection_m': 29.97, 'mode_at_injection': 'GUIDED', 'rpm_before': 1519.0, 'thrust_loss_text_after_s': 2.3, 'ground_contact_after_s': 21.1, 'during_fault': {'min_alt_m': -0.13, 'max_descent_mps': 1.6, 'max_abs_roll_deg': 3.3, 'max_abs_pitch_deg': 0.5, 'rpm_first_last': [1519.0, 198.0], 'modes': ['GUIDED'], 'texts': ['Potential Thrust Loss (1)', 'SIM Hit ground at 1.577794 m/s']}, 'armed_end_of_fault_window': True, 'after_clear': {'min_alt_m': -0.07, 'max_descent_mps': 0.72, 'max_abs_roll_deg': 4.7, 'max_abs_pitch_deg': 1.0, 'rpm_first_last': [775.0, 9.0], 'modes': ['LAND'], 'texts': ['SIM Hit ground at 0.562912 m/s', 'Disarming motors'], 'outcome_45s': 'disarmed'}, 'result': 'completed'}
+heli-gas {'t': 134.56, 'phase': 'fault cleared, LAND', 'event': 'stopped', 'code': 0}
+heli-ddvptail {'t': 0.07, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter-heli', '-w', '--model', 'heli-ddvptail', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli-ddvptail.parm,/home/think/cg-heli-inflight-fault-I14/heli-ddvptail/extra.parm', '-I', '14', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 1044}
+[Errno 111] Connection refused sleeping
+heli-ddvptail {'t': 2.01, 'phase': 'boot', 'event': 'connected'}
+heli-ddvptail {'t': 2.03, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-ddvptail {'t': 2.03, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-ddvptail {'t': 2.03, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-ddvptail {'t': 2.03, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-ddvptail {'t': 2.03, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-ddvptail {'t': 2.06, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0, 'name': 'STABILIZE'}
+heli-ddvptail {'t': 2.06, 'phase': 'boot', 'event': 'disarmed'}
+heli-ddvptail {'t': 2.78, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+heli-ddvptail {'t': 2.78, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+heli-ddvptail {'t': 3.34, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+heli-ddvptail {'t': 3.34, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+heli-ddvptail {'t': 3.6, 'phase': 'boot', 'event': 'text', 'text': 'RC8: MotorInterlock LOW'}
+heli-ddvptail {'t': 5.3, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+heli-ddvptail {'t': 5.3, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+heli-ddvptail {'t': 5.31, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+heli-ddvptail {'t': 6.65, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+heli-ddvptail {'t': 6.65, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+heli-ddvptail {'t': 6.75, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+heli-ddvptail {'t': 6.75, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+heli-ddvptail {'t': 10.7, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+heli-ddvptail {'t': 10.7, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+heli-ddvptail {'t': 20.88, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+heli-ddvptail {'t': 20.92, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+heli-ddvptail {'t': 21.07, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+heli-ddvptail {'t': 33.16, 'phase': 'boot', 'event': 'heli_rsc_output', 'channel': 8}
+heli-ddvptail {'t': 33.16, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+heli-ddvptail {'t': 34.24, 'phase': 'boot', 'event': 'set_mode', 'name': 'STABILIZE', 'ack': 0, 'now': 0}
+heli-ddvptail {'t': 34.29, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+heli-ddvptail {'t': 34.33, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+heli-ddvptail {'t': 35.06, 'phase': 'boot', 'event': 'armed'}
+heli-ddvptail {'t': 37.3, 'phase': 'interlock high, runup', 'event': 'phase'}
+heli-ddvptail {'t': 37.66, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'RC8: MotorInterlock HIGH'}
+heli-ddvptail {'t': 42.47, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+heli-ddvptail {'t': 42.47, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+heli-ddvptail {'t': 47.64, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'Runup Complete'}
+heli-ddvptail {'t': 47.64, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'Runup Complete'}
+heli-ddvptail {'t': 67.31, 'phase': 'interlock high, runup', 'event': 'ack', 'command': 176, 'result': 0}
+heli-ddvptail {'t': 67.31, 'phase': 'interlock high, runup', 'event': 'mode', 'custom_mode': 4, 'name': 'GUIDED'}
+heli-ddvptail {'t': 68.38, 'phase': 'interlock high, runup', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+heli-ddvptail {'t': 68.38, 'phase': 'takeoff 30 m', 'event': 'phase'}
+heli-ddvptail {'t': 68.38, 'phase': 'takeoff 30 m', 'event': 'ack', 'command': 22, 'result': 0}
+heli-ddvptail {'t': 68.39, 'phase': 'takeoff 30 m', 'event': 'takeoff', 'ack': 0}
+heli-ddvptail {'t': 71.89, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 in-flight yaw alignment complete'}
+heli-ddvptail {'t': 71.9, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 in-flight yaw alignment complete'}
+heli-ddvptail {'t': 86.99, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'phase'}
+heli-ddvptail {'t': 87.0, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 0, 'readback': 0.0}
+heli-ddvptail {'t': 87.01, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 128, 'readback': 128.0}
+heli-ddvptail {'t': 89.57, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'text', 'text': 'Potential Thrust Loss (1)'}
+heli-ddvptail {'t': 108.31, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'text', 'text': 'SIM Hit ground at 1.577425 m/s'}
+heli-ddvptail {'t': 111.74, 'phase': 'fault cleared, LAND', 'event': 'phase'}
+heli-ddvptail {'t': 111.77, 'phase': 'fault cleared, LAND', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 0, 'readback': 0.0}
+heli-ddvptail {'t': 111.78, 'phase': 'fault cleared, LAND', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 1, 'readback': 1.0}
+heli-ddvptail {'t': 111.79, 'phase': 'fault cleared, LAND', 'event': 'ack', 'command': 176, 'result': 0}
+heli-ddvptail {'t': 111.79, 'phase': 'fault cleared, LAND', 'event': 'mode', 'custom_mode': 9, 'name': 'LAND'}
+heli-ddvptail {'t': 112.81, 'phase': 'fault cleared, LAND', 'event': 'set_mode', 'name': 'LAND', 'ack': 0, 'now': 9}
+heli-ddvptail {'t': 128.16, 'phase': 'fault cleared, LAND', 'event': 'text', 'text': 'Disarming motors'}
+heli-ddvptail {'t': 129.12, 'phase': 'fault cleared, LAND', 'event': 'disarmed'}
+heli-ddvptail {'t': 129.31, 'phase': 'fault cleared, LAND', 'event': 'result', 'variant': 'heli-ddvptail', 'model': 'heli-ddvptail', 'defaults': 'copter-heli.parm;copter-heli-ddvptail.parm', 'params': {'FRAME_CLASS': 6.0, 'H_RSC_MODE': 2.0, 'H_TAIL_TYPE': 2.0}, 'rsc_output': 8, 'alt_at_injection_m': 29.96, 'mode_at_injection': 'GUIDED', 'rpm_before': 1500.0, 'thrust_loss_text_after_s': 2.6, 'ground_contact_after_s': 21.5, 'during_fault': {'min_alt_m': -0.14, 'max_descent_mps': 1.6, 'max_abs_roll_deg': 2.7, 'max_abs_pitch_deg': 0.4, 'rpm_first_last': [1383.0, 204.0], 'modes': ['GUIDED'], 'texts': ['Potential Thrust Loss (1)', 'SIM Hit ground at 1.577425 m/s']}, 'armed_end_of_fault_window': True, 'after_clear': {'min_alt_m': -0.09, 'max_descent_mps': -0.0, 'max_abs_roll_deg': 0.0, 'max_abs_pitch_deg': 0.1, 'rpm_first_last': [175.0, 225.0], 'modes': ['LAND'], 'texts': ['Disarming motors'], 'outcome_45s': 'disarmed'}, 'result': 'completed'}
+heli-ddvptail {'t': 129.32, 'phase': 'fault cleared, LAND', 'event': 'stopped', 'code': 0}
+heli-ddfptail {'t': 0.04, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter-heli', '-w', '--model', 'heli-ddfptail', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli-ddfptail.parm,/home/think/cg-heli-inflight-fault-I14/heli-ddfptail/extra.parm', '-I', '14', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 1131}
+[Errno 111] Connection refused sleeping
+heli-ddfptail {'t': 2.08, 'phase': 'boot', 'event': 'connected'}
+heli-ddfptail {'t': 2.1, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-ddfptail {'t': 2.1, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-ddfptail {'t': 2.1, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-ddfptail {'t': 2.1, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-ddfptail {'t': 2.1, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-ddfptail {'t': 2.1, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0, 'name': 'STABILIZE'}
+heli-ddfptail {'t': 2.1, 'phase': 'boot', 'event': 'disarmed'}
+heli-ddfptail {'t': 2.83, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+heli-ddfptail {'t': 2.83, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+heli-ddfptail {'t': 3.37, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+heli-ddfptail {'t': 3.37, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+heli-ddfptail {'t': 3.66, 'phase': 'boot', 'event': 'text', 'text': 'RC8: MotorInterlock LOW'}
+heli-ddfptail {'t': 5.36, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+heli-ddfptail {'t': 5.36, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+heli-ddfptail {'t': 5.36, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+heli-ddfptail {'t': 6.71, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+heli-ddfptail {'t': 6.71, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+heli-ddfptail {'t': 6.81, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+heli-ddfptail {'t': 6.81, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+heli-ddfptail {'t': 10.72, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+heli-ddfptail {'t': 10.74, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+heli-ddfptail {'t': 20.94, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+heli-ddfptail {'t': 20.96, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+heli-ddfptail {'t': 21.13, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+heli-ddfptail {'t': 32.7, 'phase': 'boot', 'event': 'heli_rsc_output', 'channel': 8}
+heli-ddfptail {'t': 32.8, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+heli-ddfptail {'t': 33.81, 'phase': 'boot', 'event': 'set_mode', 'name': 'STABILIZE', 'ack': 0, 'now': 0}
+heli-ddfptail {'t': 33.82, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+heli-ddfptail {'t': 33.84, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+heli-ddfptail {'t': 34.1, 'phase': 'boot', 'event': 'armed'}
+heli-ddfptail {'t': 36.91, 'phase': 'interlock high, runup', 'event': 'phase'}
+heli-ddfptail {'t': 37.17, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'RC8: MotorInterlock HIGH'}
+heli-ddfptail {'t': 42.52, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+heli-ddfptail {'t': 42.52, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+heli-ddfptail {'t': 47.17, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'Runup Complete'}
+heli-ddfptail {'t': 47.17, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'Runup Complete'}
+heli-ddfptail {'t': 66.92, 'phase': 'interlock high, runup', 'event': 'ack', 'command': 176, 'result': 0}
+heli-ddfptail {'t': 66.93, 'phase': 'interlock high, runup', 'event': 'mode', 'custom_mode': 4, 'name': 'GUIDED'}
+heli-ddfptail {'t': 68.03, 'phase': 'interlock high, runup', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+heli-ddfptail {'t': 68.03, 'phase': 'takeoff 30 m', 'event': 'phase'}
+heli-ddfptail {'t': 68.03, 'phase': 'takeoff 30 m', 'event': 'ack', 'command': 22, 'result': 0}
+heli-ddfptail {'t': 68.03, 'phase': 'takeoff 30 m', 'event': 'takeoff', 'ack': 0}
+heli-ddfptail {'t': 71.52, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 in-flight yaw alignment complete'}
+heli-ddfptail {'t': 71.53, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 in-flight yaw alignment complete'}
+heli-ddfptail {'t': 87.53, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'phase'}
+heli-ddfptail {'t': 87.53, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 0, 'readback': 0.0}
+heli-ddfptail {'t': 87.54, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 128, 'readback': 128.0}
+heli-ddfptail {'t': 90.11, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'text', 'text': 'Potential Thrust Loss (1)'}
+heli-ddfptail {'t': 108.84, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'text', 'text': 'SIM Hit ground at 1.577479 m/s'}
+heli-ddfptail {'t': 112.03, 'phase': 'fault cleared, LAND', 'event': 'phase'}
+heli-ddfptail {'t': 112.04, 'phase': 'fault cleared, LAND', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 0, 'readback': 0.0}
+heli-ddfptail {'t': 112.04, 'phase': 'fault cleared, LAND', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 1, 'readback': 1.0}
+heli-ddfptail {'t': 112.05, 'phase': 'fault cleared, LAND', 'event': 'ack', 'command': 176, 'result': 0}
+heli-ddfptail {'t': 112.05, 'phase': 'fault cleared, LAND', 'event': 'mode', 'custom_mode': 9, 'name': 'LAND'}
+heli-ddfptail {'t': 113.12, 'phase': 'fault cleared, LAND', 'event': 'set_mode', 'name': 'LAND', 'ack': 0, 'now': 9}
+heli-ddfptail {'t': 128.37, 'phase': 'fault cleared, LAND', 'event': 'text', 'text': 'Disarming motors'}
+heli-ddfptail {'t': 129.13, 'phase': 'fault cleared, LAND', 'event': 'disarmed'}
+heli-ddfptail {'t': 129.64, 'phase': 'fault cleared, LAND', 'event': 'result', 'variant': 'heli-ddfptail', 'model': 'heli-ddfptail', 'defaults': 'copter-heli.parm;copter-heli-ddfptail.parm', 'params': {'FRAME_CLASS': 6.0, 'H_RSC_MODE': 2.0, 'H_TAIL_TYPE': 3.0}, 'rsc_output': 8, 'alt_at_injection_m': 29.99, 'mode_at_injection': 'GUIDED', 'rpm_before': 1500.0, 'thrust_loss_text_after_s': 2.6, 'ground_contact_after_s': 21.3, 'during_fault': {'min_alt_m': -0.13, 'max_descent_mps': 1.6, 'max_abs_roll_deg': 2.8, 'max_abs_pitch_deg': 0.5, 'rpm_first_last': [1327.0, 207.0], 'modes': ['GUIDED'], 'texts': ['Potential Thrust Loss (1)', 'SIM Hit ground at 1.577479 m/s']}, 'armed_end_of_fault_window': True, 'after_clear': {'min_alt_m': -0.05, 'max_descent_mps': -0.0, 'max_abs_roll_deg': 0.0, 'max_abs_pitch_deg': 0.0, 'rpm_first_last': [181.0, 224.0], 'modes': ['LAND'], 'texts': ['Disarming motors'], 'outcome_45s': 'disarmed'}, 'result': 'completed'}
+heli-ddfptail {'t': 129.65, 'phase': 'fault cleared, LAND', 'event': 'stopped', 'code': 0}
+heli-blade360 {'t': 0.01, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter-heli', '-w', '--model', 'heli-blade360', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli.parm,/home/think/cg-heli-inflight-fault-I14/heli-blade360/extra.parm', '-I', '14', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 1210}
+[Errno 111] Connection refused sleeping
+heli-blade360 {'t': 2.15, 'phase': 'boot', 'event': 'connected'}
+heli-blade360 {'t': 2.17, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-blade360 {'t': 2.17, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-blade360 {'t': 2.17, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-blade360 {'t': 2.17, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-blade360 {'t': 2.17, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+heli-blade360 {'t': 2.2, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0, 'name': 'STABILIZE'}
+heli-blade360 {'t': 2.2, 'phase': 'boot', 'event': 'disarmed'}
+heli-blade360 {'t': 2.91, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+heli-blade360 {'t': 2.91, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+heli-blade360 {'t': 3.44, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+heli-blade360 {'t': 3.44, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+heli-blade360 {'t': 3.73, 'phase': 'boot', 'event': 'text', 'text': 'RC8: MotorInterlock LOW'}
+heli-blade360 {'t': 5.44, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+heli-blade360 {'t': 5.44, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+heli-blade360 {'t': 5.44, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+heli-blade360 {'t': 6.79, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+heli-blade360 {'t': 6.79, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+heli-blade360 {'t': 6.89, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+heli-blade360 {'t': 6.89, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+heli-blade360 {'t': 10.8, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+heli-blade360 {'t': 10.82, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+heli-blade360 {'t': 21.01, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+heli-blade360 {'t': 21.07, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+heli-blade360 {'t': 21.2, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+heli-blade360 {'t': 32.29, 'phase': 'boot', 'event': 'heli_rsc_output', 'channel': 8}
+heli-blade360 {'t': 32.3, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+heli-blade360 {'t': 33.38, 'phase': 'boot', 'event': 'set_mode', 'name': 'STABILIZE', 'ack': 0, 'now': 0}
+heli-blade360 {'t': 33.4, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+heli-blade360 {'t': 33.43, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+heli-blade360 {'t': 34.19, 'phase': 'boot', 'event': 'armed'}
+heli-blade360 {'t': 36.48, 'phase': 'interlock high, runup', 'event': 'phase'}
+heli-blade360 {'t': 36.75, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'RC8: MotorInterlock HIGH'}
+heli-blade360 {'t': 42.41, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+heli-blade360 {'t': 42.61, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+heli-blade360 {'t': 46.76, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'Runup Complete'}
+heli-blade360 {'t': 66.49, 'phase': 'interlock high, runup', 'event': 'ack', 'command': 176, 'result': 0}
+heli-blade360 {'t': 66.49, 'phase': 'interlock high, runup', 'event': 'mode', 'custom_mode': 4, 'name': 'GUIDED'}
+heli-blade360 {'t': 67.59, 'phase': 'interlock high, runup', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+heli-blade360 {'t': 67.59, 'phase': 'takeoff 30 m', 'event': 'phase'}
+heli-blade360 {'t': 67.59, 'phase': 'takeoff 30 m', 'event': 'ack', 'command': 22, 'result': 0}
+heli-blade360 {'t': 67.59, 'phase': 'takeoff 30 m', 'event': 'takeoff', 'ack': 0}
+heli-blade360 {'t': 71.31, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 in-flight yaw alignment complete'}
+heli-blade360 {'t': 71.31, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 in-flight yaw alignment complete'}
+heli-blade360 {'t': 87.2, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'phase'}
+heli-blade360 {'t': 87.2, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 0, 'readback': 0.0}
+heli-blade360 {'t': 87.21, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 128, 'readback': 128.0}
+heli-blade360 {'t': 89.78, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'text', 'text': 'Potential Thrust Loss (1)'}
+heli-blade360 {'t': 102.52, 'phase': 'FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)', 'event': 'text', 'text': 'SIM Hit ground at 2.337785 m/s'}
+heli-blade360 {'t': 105.9, 'phase': 'fault cleared, LAND', 'event': 'phase'}
+heli-blade360 {'t': 105.91, 'phase': 'fault cleared, LAND', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 0, 'readback': 0.0}
+heli-blade360 {'t': 105.91, 'phase': 'fault cleared, LAND', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 1, 'readback': 1.0}
+heli-blade360 {'t': 105.91, 'phase': 'fault cleared, LAND', 'event': 'ack', 'command': 176, 'result': 0}
+heli-blade360 {'t': 105.91, 'phase': 'fault cleared, LAND', 'event': 'mode', 'custom_mode': 9, 'name': 'LAND'}
+heli-blade360 {'t': 107.0, 'phase': 'fault cleared, LAND', 'event': 'set_mode', 'name': 'LAND', 'ack': 0, 'now': 9}
+heli-blade360 {'t': 122.19, 'phase': 'fault cleared, LAND', 'event': 'text', 'text': 'Disarming motors'}
+heli-blade360 {'t': 122.22, 'phase': 'fault cleared, LAND', 'event': 'disarmed'}
+heli-blade360 {'t': 123.21, 'phase': 'fault cleared, LAND', 'event': 'result', 'variant': 'heli-blade360', 'model': 'heli-blade360', 'defaults': 'copter-heli.parm', 'params': {'FRAME_CLASS': 6.0, 'H_RSC_MODE': 2.0, 'H_TAIL_TYPE': 0.0}, 'rsc_output': 8, 'alt_at_injection_m': 29.98, 'mode_at_injection': 'GUIDED', 'rpm_before': 2100.0, 'thrust_loss_text_after_s': 2.6, 'ground_contact_after_s': 15.3, 'during_fault': {'min_alt_m': -0.14, 'max_descent_mps': 2.88, 'max_abs_roll_deg': 3.9, 'max_abs_pitch_deg': 1.2, 'rpm_first_last': [2083.0, 879.0], 'modes': ['GUIDED'], 'texts': ['Potential Thrust Loss (1)', 'SIM Hit ground at 2.337785 m/s']}, 'armed_end_of_fault_window': True, 'after_clear': {'min_alt_m': -0.06, 'max_descent_mps': -0.0, 'max_abs_roll_deg': 0.1, 'max_abs_pitch_deg': 0.1, 'rpm_first_last': [810.0, 560.0], 'modes': ['LAND'], 'texts': ['Disarming motors'], 'outcome_45s': 'disarmed'}, 'result': 'completed'}
+heli-blade360 {'t': 123.23, 'phase': 'fault cleared, LAND', 'event': 'stopped', 'code': 0}

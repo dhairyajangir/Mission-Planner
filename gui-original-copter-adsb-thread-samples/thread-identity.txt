@@ -1,0 +1,9 @@
+app_pid=30
+clk_tck=
+Name:	Base Thread
+Tgid:	30
+Pid:	30
+Threads:	47
+voluntary_ctxt_switches:	5330
+nonvoluntary_ctxt_switches:	156
+mono --interp --debug --trace=M:MissionPlanner.Controls.BackstageView.BackstageView:ActivatePage,M:MissionPlanner.Controls.BackstageView.BackstageViewButton:set_IsSelected,M:MissionPlanner.Controls.BackstageView.BackstageViewButton:OnPaint,M:MissionPlanner.GCSViews.ConfigurationView.ConfigMandatory:Activate,M:MissionPlanner.GCSViews.ConfigurationView.ConfigADSB:Activate,M:MissionPlanner.GCSViews.ConfigurationView.ConfigADSB:BindParamList,M:MissionPlanner.Controls.BackstageView.BackstageView:lnkButton_DoubleClick MissionPlanner.exe 

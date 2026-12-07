@@ -1,0 +1,17 @@
+{
+  "toolchain": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "target": "x86_64-linux-gnu",
+  "pinned_commit": "72b238201f5ea3b556e3809b2ec704fcf701474a",
+  "library_git_blobs": {
+    "AP_LeakDetector.cpp": "9b7a847a246fb9f8cf3eaf64d00e031a060df708",
+    "AP_LeakDetector.h": "8e53d0d72d195983a6cf1517d96c976fce82aee8",
+    "AP_LeakDetector_Analog.cpp": "4ee0ced29417b2383034bf6b01acd4ed6aeb05d6",
+    "AP_LeakDetector_Analog.h": "6af4679fdf78fd5ced4b30c5235f5390ec4ec909",
+    "AP_LeakDetector_Backend.cpp": "c720406cee44f8a2750d7bda7a5b62c8f77229e9",
+    "AP_LeakDetector_Backend.h": "0a9bb88921a581dd1d316ddc3721139e73db9ecf",
+    "AP_LeakDetector_Digital.cpp": "5a1674747f657047bf05ae5addc71e36325d3db4",
+    "AP_LeakDetector_Digital.h": "299b7543d1c97f657c0578f275363c45590d85d0"
+  },
+  "exe_sha256": "72df7f7d57e0a4e96ec636fdd002bd8ecd55929febb0887c1f607991fb717bff",
+  "exit_code": 0
+}

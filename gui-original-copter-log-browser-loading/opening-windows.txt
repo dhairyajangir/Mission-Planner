@@ -1,0 +1,20 @@
+
+xwininfo: Window id: 0x21f (the root window) (has no name)
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     85 children:
+     0x2007c3 (has no name): ()  265x157+495+225  +495+225
+        1 child:
+        0x2007c4 (has no name): ()  259x135+3+19  +498+244
+           1 child:
+           0x2007c5 "Scanning File": ()  235x117+12+9  +510+253
+              1 child:
+              0x2007c6 (has no name): ()  235x117+0+0  +510+253
+     0x20051b (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x20051c (has no name): ()  100x20+0+0  +0+0
+     0x200519 (has no name): ()  100x20+0+0  +0+0
+        1 child:
+        0x20051a (has no name): ()  100x20+0+0  +0+0
+     0x2004d3 "Log Browse": ()  1202x536+22+22  +22+22

@@ -1,0 +1,97 @@
+
+xwininfo: Window id: 0x200477 "Warning Manager"
+
+  Root window id: 0x21f (the root window) (has no name)
+  Parent window id: 0x21f (the root window) (has no name)
+     1 child:
+     0x200478 (has no name): ()  880x265+0+0  +22+22
+        10 children:
+        0x200479 "Color": ()  33x17+398+39  +420+61
+           1 child:
+           0x20047a (has no name): ()  33x17+0+0  +420+61
+        0x20047b "Item type": ()  56x17+3+39  +25+61
+           1 child:
+           0x20047c (has no name): ()  56x17+0+0  +25+61
+        0x20047d "Message": ()  52x17+507+39  +529+61
+           1 child:
+           0x20047e (has no name): ()  52x17+0+0  +529+61
+        0x20047f "Repeat Interval": ()  88x17+748+39  +770+61
+           1 child:
+           0x200480 (has no name): ()  88x17+0+0  +770+61
+        0x200481 "Trigger": ()  43x17+314+39  +336+61
+           1 child:
+           0x200482 (has no name): ()  43x17+0+0  +336+61
+        0x200483 "Comparison": ()  71x17+258+39  +280+61
+           1 child:
+           0x200484 (has no name): ()  71x17+0+0  +280+61
+        0x200485 "Field": ()  29x17+129+39  +151+61
+           1 child:
+           0x200486 (has no name): ()  29x17+0+0  +151+61
+        0x200487 "Save": ()  75x23+94+13  +116+35
+           1 child:
+           0x200488 (has no name): ()  75x23+0+0  +116+35
+        0x200489 "+": ()  75x23+13+13  +35+35
+           1 child:
+           0x20048a (has no name): ()  75x23+0+0  +35+35
+        0x20048b (has no name): ()  866x175+4+53  +26+75
+           1 child:
+           0x20048c (has no name): ()  866x175+0+0  +26+75
+              1 child:
+              0x2004b2 (has no name): ()  850x27+5+0  +31+75
+                 1 child:
+                 0x2004b3 (has no name): ()  850x27+0+0  +31+75
+                    9 children:
+                    0x2004d8 "WARNING: {name} is {value}": ()  236x13+494+3  +525+78
+                       1 child:
+                       0x2004d9 (has no name): ()  236x13+0+0  +525+78
+                    0x2004b4 "NoColor": ()  104x21+384+3  +415+78
+                       1 child:
+                       0x2004b5 (has no name): ()  104x21+0+0  +415+78
+                          1 child:
+                          0x2004b6 "NoColor": ()  82x13+3+3  +418+81
+                             1 child:
+                             0x2004b7 (has no name): ()  82x13+0+0  +418+81
+                    0x2004b8 "QuickPanel Coloring": ()  139x18+3+5  +34+80
+                       1 child:
+                       0x2004b9 (has no name): ()  139x18+0+0  +34+80
+                    0x2004ba "-": ()  25x20+822+4  +853+79
+                       1 child:
+                       0x2004bb (has no name): ()  25x20+0+0  +853+79
+                    0x2004bc "+": ()  25x20+791+4  +822+79
+                       1 child:
+                       0x2004bd (has no name): ()  25x20+0+0  +822+79
+                    0x2004c0 "10": ()  39x20+745+4  +776+79
+                       1 child:
+                       0x2004c1 (has no name): ()  35x16+2+2  +778+81
+                          2 children:
+                          0x2004c2 (has no name): ()  16x16+19+0  +797+81
+                             1 child:
+                             0x2004c3 (has no name): ()  16x16+0+0  +797+81
+                          0x2004c4 "10": ()  35x13+0+0  +778+81
+                             1 child:
+                             0x2004c5 (has no name): ()  35x13+0+0  +778+81
+                    0x2004c6 "0.00": ()  65x20+313+4  +344+79
+                       1 child:
+                       0x2004c7 (has no name): ()  61x16+2+2  +346+81
+                          2 children:
+                          0x2004c8 (has no name): ()  16x16+45+0  +391+81
+                             1 child:
+                             0x2004c9 (has no name): ()  16x16+0+0  +391+81
+                          0x2004ca "0.00": ()  61x13+0+0  +346+81
+                             1 child:
+                             0x2004cb (has no name): ()  61x13+0+0  +346+81
+                    0x2004cc "NONE": ()  54x21+253+3  +284+78
+                       1 child:
+                       0x2004cd (has no name): ()  54x21+0+0  +284+78
+                          1 child:
+                          0x2004ce "NONE": ()  32x13+3+3  +287+81
+                             1 child:
+                             0x2004cf (has no name): ()  32x13+0+0  +287+81
+                    0x2004d1 "parent": ()  116x21+131+3  +162+78
+                       1 child:
+                       0x2004d2 (has no name): ()  116x21+0+0  +162+78
+                          1 child:
+                          0x2004d3 "parent": ()  94x13+3+3  +165+81
+                             1 child:
+                             0x2004d4 (has no name): ()  94x13+0+0  +165+81
+

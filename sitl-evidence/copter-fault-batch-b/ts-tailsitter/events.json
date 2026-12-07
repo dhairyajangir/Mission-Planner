@@ -1,0 +1,3275 @@
+{
+ "session": "ts-tailsitter",
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/arduplane",
+  "-w",
+  "--model",
+  "quadplane-copter_tailsitter",
+  "--defaults",
+  "/home/think/ap-snapshot/Tools/autotest/default_params/quadplane.parm,/home/think/ap-snapshot/Tools/autotest/default_params/quadplane-copter_tailsitter.parm",
+  "-I",
+  "15",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.165230,584.000000,0"
+ ],
+ "instance": 15,
+ "dataflash": [],
+ "events": [
+  {
+   "t": 0.11,
+   "phase": "boot",
+   "event": "started",
+   "cmd": [
+    "/home/think/ap-snapshot/build/sitl/bin/arduplane",
+    "-w",
+    "--model",
+    "quadplane-copter_tailsitter",
+    "--defaults",
+    "/home/think/ap-snapshot/Tools/autotest/default_params/quadplane.parm,/home/think/ap-snapshot/Tools/autotest/default_params/quadplane-copter_tailsitter.parm",
+    "-I",
+    "15",
+    "-s",
+    "1",
+    "--home",
+    "-35.363261,149.165230,584.000000,0"
+   ],
+   "pid": 1329
+  },
+  {
+   "t": 2.37,
+   "phase": "boot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 2.39,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.4,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.4,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.4,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.41,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.41,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.41,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.43,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 16
+  },
+  {
+   "t": 2.43,
+   "phase": "boot",
+   "event": "disarmed"
+  },
+  {
+   "t": 3.15,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 3.16,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 3.17,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 3.17,
+   "phase": "boot",
+   "event": "text",
+   "text": "Airspeed 1 calibration started"
+  },
+  {
+   "t": 3.18,
+   "phase": "boot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 3.19,
+   "phase": "boot",
+   "event": "text",
+   "text": "Throttle failsafe off"
+  },
+  {
+   "t": 3.42,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 5
+  },
+  {
+   "t": 4.83,
+   "phase": "boot",
+   "event": "text",
+   "text": "Airspeed 1 calibrated"
+  },
+  {
+   "t": 10.46,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 10.48,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 11.65,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 11.67,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 13.79,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 13.8,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 13.89,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 13.9,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 21.67,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 21.67,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 21.74,
+   "phase": "boot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 21.86,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 21.86,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 21.87,
+   "phase": "boot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 32.85,
+   "phase": "boot",
+   "event": "params",
+   "values": {
+    "Q_ENABLE": 1.0,
+    "Q_FRAME_CLASS": 1.0,
+    "Q_FRAME_TYPE": 0.0,
+    "Q_TAILSIT_ENABLE": 1.0,
+    "Q_TILT_ENABLE": 0.0
+   }
+  },
+  {
+   "t": 32.86,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "phase"
+  },
+  {
+   "t": 32.87,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 32.87,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 37.2,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 37.22,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 37.23,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 37.23,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 37.23,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 37.23,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 37.24,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 37.24,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 37.24,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "mode",
+   "custom_mode": 16
+  },
+  {
+   "t": 37.24,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "disarmed"
+  },
+  {
+   "t": 37.93,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 37.95,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 37.96,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 37.98,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "Airspeed 1 calibration started"
+  },
+  {
+   "t": 38.0,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 38.18,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "mode",
+   "custom_mode": 5
+  },
+  {
+   "t": 39.6,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "Airspeed 1 calibrated"
+  },
+  {
+   "t": 45.25,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 45.25,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 46.43,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 46.43,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 48.57,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 48.67,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 48.68,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 48.72,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 56.65,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 56.65,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 56.65,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 56.65,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 56.66,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 56.71,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 66.24,
+   "phase": "extra reboot (as FlyEachFrame does for tailsitters)",
+   "event": "attitude_after_boot",
+   "roll": 121.2,
+   "pitch": 90.0
+  },
+  {
+   "t": 66.24,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "phase"
+  },
+  {
+   "t": 66.25,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "param_set",
+   "name": "Q_FRAME_CLASS",
+   "sent": 99,
+   "readback": 99.0
+  },
+  {
+   "t": 66.25,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 66.25,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 70.5,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 70.51,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 70.52,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 70.52,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 70.52,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 70.53,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 70.53,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 70.54,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 70.54,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "mode",
+   "custom_mode": 16
+  },
+  {
+   "t": 70.54,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 74.49,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 99"
+  },
+  {
+   "t": 74.5,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 79.51,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 99"
+  },
+  {
+   "t": 79.52,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 84.51,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 99"
+  },
+  {
+   "t": 84.52,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 89.71,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 99"
+  },
+  {
+   "t": 89.73,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 94.72,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 99"
+  },
+  {
+   "t": 94.72,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 99.73,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 99"
+  },
+  {
+   "t": 99.74,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 100.93,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "params",
+   "values": {
+    "Q_ENABLE": 1.0,
+    "Q_FRAME_CLASS": 99.0,
+    "Q_FRAME_TYPE": 0.0,
+    "Q_TAILSIT_ENABLE": 1.0,
+    "Q_TILT_ENABLE": 0.0
+   }
+  },
+  {
+   "t": 100.94,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "ack",
+   "command": 176,
+   "result": 4
+  },
+  {
+   "t": 100.94,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Q_ENABLE 0"
+  },
+  {
+   "t": 101.96,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "set_mode",
+   "name": "QHOVER",
+   "ack": 4,
+   "now": 16
+  },
+  {
+   "t": 101.97,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 101.97,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Arm: System not initialised"
+  },
+  {
+   "t": 104.73,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 99"
+  },
+  {
+   "t": 104.74,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 105.98,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 106.01,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Arm: System not initialised"
+  },
+  {
+   "t": 109.84,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 99"
+  },
+  {
+   "t": 110.15,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 110.44,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 110.53,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Arm: System not initialised"
+  },
+  {
+   "t": 114.55,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 114.55,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Arm: System not initialised"
+  },
+  {
+   "t": 114.75,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 99"
+  },
+  {
+   "t": 114.76,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 118.6,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 118.62,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Arm: System not initialised"
+  },
+  {
+   "t": 119.75,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 99"
+  },
+  {
+   "t": 119.76,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 122.66,
+   "phase": "Q_FRAME_CLASS 99 + reboot",
+   "event": "arm",
+   "ok": false
+  },
+  {
+   "t": 122.67,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "phase"
+  },
+  {
+   "t": 122.68,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "param_set",
+   "name": "Q_FRAME_CLASS",
+   "sent": 1,
+   "readback": 1.0
+  },
+  {
+   "t": 122.69,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 122.7,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 127.03,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 127.06,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 127.09,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 127.1,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 127.1,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 127.12,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 127.12,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 127.13,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 127.13,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "mode",
+   "custom_mode": 16
+  },
+  {
+   "t": 127.14,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 127.8,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 127.82,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 127.82,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 127.83,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "Airspeed 1 calibration started"
+  },
+  {
+   "t": 127.83,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 128.02,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "mode",
+   "custom_mode": 5
+  },
+  {
+   "t": 129.44,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "Airspeed 1 calibrated"
+  },
+  {
+   "t": 135.07,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 135.09,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 136.26,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 136.27,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 138.4,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 138.44,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 138.49,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 138.5,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 146.47,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 146.47,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 146.48,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 146.48,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 146.49,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 146.55,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 156.96,
+   "phase": "Q_FRAME_CLASS 99: restore + reboot",
+   "event": "params",
+   "values": {
+    "Q_ENABLE": 1.0,
+    "Q_FRAME_CLASS": 1.0,
+    "Q_FRAME_TYPE": 0.0,
+    "Q_TAILSIT_ENABLE": 1.0,
+    "Q_TILT_ENABLE": 0.0
+   }
+  },
+  {
+   "t": 156.96,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "phase"
+  },
+  {
+   "t": 156.99,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "param_set",
+   "name": "Q_TILT_ENABLE",
+   "sent": 1,
+   "readback": 1.0
+  },
+  {
+   "t": 157.03,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 157.03,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 161.83,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 161.85,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 161.86,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 161.89,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 161.89,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 161.89,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 161.9,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 161.9,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 161.91,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "mode",
+   "custom_mode": 16
+  },
+  {
+   "t": 161.91,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 165.83,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: set TAILSIT_ENABLE 0 or TILT_ENABLE "
+  },
+  {
+   "t": 165.84,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "0"
+  },
+  {
+   "t": 165.85,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 170.83,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: set TAILSIT_ENABLE 0 or TILT_ENABLE "
+  },
+  {
+   "t": 170.84,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "0"
+  },
+  {
+   "t": 170.84,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 175.85,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: set TAILSIT_ENABLE 0 or TILT_ENABLE "
+  },
+  {
+   "t": 175.87,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "0"
+  },
+  {
+   "t": 175.88,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 180.99,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: set TAILSIT_ENABLE 0 or TILT_ENABLE "
+  },
+  {
+   "t": 181.02,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "0"
+  },
+  {
+   "t": 181.03,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 185.94,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: set TAILSIT_ENABLE 0 or TILT_ENABLE "
+  },
+  {
+   "t": 185.95,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "0"
+  },
+  {
+   "t": 185.96,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 191.05,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: set TAILSIT_ENABLE 0 or TILT_ENABLE "
+  },
+  {
+   "t": 191.18,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "0"
+  },
+  {
+   "t": 191.2,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 192.36,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "params",
+   "values": {
+    "Q_ENABLE": 1.0,
+    "Q_FRAME_CLASS": 1.0,
+    "Q_FRAME_TYPE": 0.0,
+    "Q_TAILSIT_ENABLE": 1.0,
+    "Q_TILT_ENABLE": 1.0
+   }
+  },
+  {
+   "t": 192.37,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "ack",
+   "command": 176,
+   "result": 4
+  },
+  {
+   "t": 192.46,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Q_ENABLE 0"
+  },
+  {
+   "t": 193.47,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "set_mode",
+   "name": "QHOVER",
+   "ack": 4,
+   "now": 16
+  },
+  {
+   "t": 193.47,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 193.48,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Arm: System not initialised"
+  },
+  {
+   "t": 195.95,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: set TAILSIT_ENABLE 0 or TILT_ENABLE "
+  },
+  {
+   "t": 195.97,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "0"
+  },
+  {
+   "t": 195.97,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 197.5,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 197.51,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Arm: System not initialised"
+  },
+  {
+   "t": 200.96,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: set TAILSIT_ENABLE 0 or TILT_ENABLE "
+  },
+  {
+   "t": 200.96,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "0"
+  },
+  {
+   "t": 200.97,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 201.54,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 201.54,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Arm: System not initialised"
+  },
+  {
+   "t": 205.57,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 205.58,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Arm: System not initialised"
+  },
+  {
+   "t": 206.26,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: set TAILSIT_ENABLE 0 or TILT_ENABLE "
+  },
+  {
+   "t": 206.26,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "0"
+  },
+  {
+   "t": 206.26,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 209.64,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 210.97,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Arm: System not initialised"
+  },
+  {
+   "t": 211.06,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: set TAILSIT_ENABLE 0 or TILT_ENABLE "
+  },
+  {
+   "t": 211.07,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "0"
+  },
+  {
+   "t": 211.07,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 215.01,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1 + reboot",
+   "event": "arm",
+   "ok": false
+  },
+  {
+   "t": 215.02,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "phase"
+  },
+  {
+   "t": 215.04,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "param_set",
+   "name": "Q_TILT_ENABLE",
+   "sent": 0,
+   "readback": 0.0
+  },
+  {
+   "t": 215.05,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 215.05,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 219.65,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 219.67,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 219.68,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 219.68,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 219.68,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 219.7,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 219.7,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 219.71,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 219.71,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "mode",
+   "custom_mode": 16
+  },
+  {
+   "t": 219.73,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 220.38,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 220.42,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 220.46,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 220.48,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "Airspeed 1 calibration started"
+  },
+  {
+   "t": 220.49,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 220.64,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "mode",
+   "custom_mode": 5
+  },
+  {
+   "t": 222.06,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "Airspeed 1 calibrated"
+  },
+  {
+   "t": 227.77,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 227.79,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 228.88,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 228.89,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 231.02,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 231.07,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 231.11,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 231.12,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 239.13,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 239.16,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 239.18,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 239.19,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 239.19,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 239.2,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 249.97,
+   "phase": "Q_TAILSIT_ENABLE 1 + Q_TILT_ENABLE 1: restore + reboot",
+   "event": "params",
+   "values": {
+    "Q_ENABLE": 1.0,
+    "Q_FRAME_CLASS": 1.0,
+    "Q_FRAME_TYPE": 0.0,
+    "Q_TAILSIT_ENABLE": 1.0,
+    "Q_TILT_ENABLE": 0.0
+   }
+  },
+  {
+   "t": 249.98,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "phase"
+  },
+  {
+   "t": 249.99,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "param_set",
+   "name": "Q_FRAME_TYPE",
+   "sent": 99,
+   "readback": 99.0
+  },
+  {
+   "t": 250.01,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 250.02,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 255.13,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 255.15,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 255.16,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 255.16,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 255.16,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 255.16,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 255.16,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 255.17,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 255.17,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "mode",
+   "custom_mode": 16
+  },
+  {
+   "t": 255.18,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 255.88,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 255.89,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 255.89,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 255.9,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Airspeed 1 calibration started"
+  },
+  {
+   "t": 255.91,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 256.11,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "mode",
+   "custom_mode": 5
+  },
+  {
+   "t": 257.53,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Airspeed 1 calibrated"
+  },
+  {
+   "t": 263.26,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 263.27,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 264.36,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 264.37,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 266.5,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 266.5,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 266.58,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 266.59,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 274.56,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 274.57,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 274.58,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 274.59,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 274.59,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 274.65,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 284.85,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "PreArm: Motors: Check frame class and type"
+  },
+  {
+   "t": 285.66,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "params",
+   "values": {
+    "Q_ENABLE": 1.0,
+    "Q_FRAME_CLASS": 1.0,
+    "Q_FRAME_TYPE": 99.0,
+    "Q_TAILSIT_ENABLE": 1.0,
+    "Q_TILT_ENABLE": 0.0
+   }
+  },
+  {
+   "t": 285.68,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 285.68,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "mode",
+   "custom_mode": 18
+  },
+  {
+   "t": 286.68,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "set_mode",
+   "name": "QHOVER",
+   "ack": 0,
+   "now": 18
+  },
+  {
+   "t": 286.71,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 286.73,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 291.16,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 291.46,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 295.5,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 295.62,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 299.71,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 299.71,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 303.78,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 303.89,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "text",
+   "text": "Arm: Motors: Check frame class and type"
+  },
+  {
+   "t": 308.02,
+   "phase": "Q_FRAME_TYPE 99 + reboot",
+   "event": "arm",
+   "ok": false
+  },
+  {
+   "t": 308.02,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "phase"
+  },
+  {
+   "t": 308.03,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "param_set",
+   "name": "Q_FRAME_TYPE",
+   "sent": 0,
+   "readback": 0.0
+  },
+  {
+   "t": 308.05,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 308.05,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 312.97,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 313.01,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 313.02,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 313.05,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 313.06,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 313.06,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 313.07,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 313.07,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 313.08,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "mode",
+   "custom_mode": 16
+  },
+  {
+   "t": 313.09,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 313.71,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 313.84,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 313.92,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 313.93,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "Airspeed 1 calibration started"
+  },
+  {
+   "t": 313.93,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 313.98,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "mode",
+   "custom_mode": 5
+  },
+  {
+   "t": 315.48,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "Airspeed 1 calibrated"
+  },
+  {
+   "t": 321.54,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 321.63,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 323.28,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 323.28,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 324.37,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 324.38,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 324.45,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 324.46,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 332.53,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 332.59,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 332.63,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 332.69,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 332.91,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 332.95,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 342.98,
+   "phase": "Q_FRAME_TYPE 99: restore + reboot",
+   "event": "params",
+   "values": {
+    "Q_ENABLE": 1.0,
+    "Q_FRAME_CLASS": 1.0,
+    "Q_FRAME_TYPE": 0.0,
+    "Q_TAILSIT_ENABLE": 1.0,
+    "Q_TILT_ENABLE": 0.0
+   }
+  },
+  {
+   "t": 342.98,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "phase"
+  },
+  {
+   "t": 343.01,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "param_set",
+   "name": "Q_FRAME_CLASS",
+   "sent": 6,
+   "readback": 6.0
+  },
+  {
+   "t": 343.02,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 343.06,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 347.37,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 347.46,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 347.47,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 347.48,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 347.5,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 347.5,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 347.52,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 347.55,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 347.55,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "mode",
+   "custom_mode": 16
+  },
+  {
+   "t": 347.56,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 351.57,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 6"
+  },
+  {
+   "t": 351.6,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 356.69,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 6"
+  },
+  {
+   "t": 356.72,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 361.67,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 6"
+  },
+  {
+   "t": 361.68,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 366.57,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 6"
+  },
+  {
+   "t": 366.58,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 371.58,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 6"
+  },
+  {
+   "t": 371.58,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 376.6,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 6"
+  },
+  {
+   "t": 376.6,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 378.4,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "params",
+   "values": {
+    "Q_ENABLE": 1.0,
+    "Q_FRAME_CLASS": 6.0,
+    "Q_FRAME_TYPE": 0.0,
+    "Q_TAILSIT_ENABLE": 1.0,
+    "Q_TILT_ENABLE": 0.0
+   }
+  },
+  {
+   "t": 378.4,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "ack",
+   "command": 176,
+   "result": 4
+  },
+  {
+   "t": 378.41,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Q_ENABLE 0"
+  },
+  {
+   "t": 379.41,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "set_mode",
+   "name": "QHOVER",
+   "ack": 4,
+   "now": 16
+  },
+  {
+   "t": 379.46,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 379.47,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Arm: System not initialised"
+  },
+  {
+   "t": 381.69,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 6"
+  },
+  {
+   "t": 381.69,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 383.5,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 383.51,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Arm: System not initialised"
+  },
+  {
+   "t": 386.7,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 6"
+  },
+  {
+   "t": 386.72,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 387.55,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 387.55,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Arm: System not initialised"
+  },
+  {
+   "t": 391.57,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 391.58,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Arm: System not initialised"
+  },
+  {
+   "t": 391.73,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 6"
+  },
+  {
+   "t": 391.74,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 395.68,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 395.7,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Arm: System not initialised"
+  },
+  {
+   "t": 396.72,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: Unsupported Q_FRAME_CLASS 6"
+  },
+  {
+   "t": 396.73,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "text",
+   "text": "Config Error: fix problem then reboot"
+  },
+  {
+   "t": 399.71,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class) + reboot",
+   "event": "arm",
+   "ok": false
+  },
+  {
+   "t": 399.73,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "phase"
+  },
+  {
+   "t": 399.77,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "param_set",
+   "name": "Q_FRAME_CLASS",
+   "sent": 1,
+   "readback": 1.0
+  },
+  {
+   "t": 399.79,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 399.8,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 405.19,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 405.22,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 405.24,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 405.25,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 405.25,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 405.26,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 405.26,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 405.27,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 405.27,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "mode",
+   "custom_mode": 16
+  },
+  {
+   "t": 405.28,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "disarmed"
+  },
+  {
+   "t": 405.93,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 405.96,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 405.97,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 406.0,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "Airspeed 1 calibration started"
+  },
+  {
+   "t": 406.02,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 406.17,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "mode",
+   "custom_mode": 5
+  },
+  {
+   "t": 407.59,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "Airspeed 1 calibrated"
+  },
+  {
+   "t": 413.26,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 413.26,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 414.43,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 414.47,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 416.55,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 416.56,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 416.63,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 416.68,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 424.62,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 424.66,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 424.69,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 424.7,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 424.71,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 424.71,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 435.2,
+   "phase": "Q_FRAME_CLASS 6 (heli, not a quadplane class): restore + reboot",
+   "event": "params",
+   "values": {
+    "Q_ENABLE": 1.0,
+    "Q_FRAME_CLASS": 1.0,
+    "Q_FRAME_TYPE": 0.0,
+    "Q_TAILSIT_ENABLE": 1.0,
+    "Q_TILT_ENABLE": 0.0
+   }
+  },
+  {
+   "t": 435.21,
+   "phase": "runtime Q_TAILSIT_ENABLE 0 without reboot",
+   "event": "phase"
+  },
+  {
+   "t": 435.22,
+   "phase": "runtime Q_TAILSIT_ENABLE 0 without reboot",
+   "event": "attitude",
+   "roll": 122.8,
+   "pitch": 90.0
+  },
+  {
+   "t": 435.46,
+   "phase": "runtime Q_TAILSIT_ENABLE 0 without reboot",
+   "event": "param_set",
+   "name": "Q_TAILSIT_ENABLE",
+   "sent": 0,
+   "readback": 0.0
+  },
+  {
+   "t": 445.52,
+   "phase": "runtime Q_TAILSIT_ENABLE 0 without reboot",
+   "event": "attitude",
+   "roll": 126.5,
+   "pitch": 89.9
+  },
+  {
+   "t": 445.54,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "phase"
+  },
+  {
+   "t": 445.62,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 445.8,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 451.24,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 451.38,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 451.55,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 451.56,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 451.6,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 451.6,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 451.6,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 451.64,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 451.65,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "mode",
+   "custom_mode": 16
+  },
+  {
+   "t": 451.65,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "disarmed"
+  },
+  {
+   "t": 451.97,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 452.05,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 452.08,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 452.18,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "Airspeed 1 calibration started"
+  },
+  {
+   "t": 452.23,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 452.3,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "mode",
+   "custom_mode": 5
+  },
+  {
+   "t": 453.64,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "Airspeed 1 calibrated"
+  },
+  {
+   "t": 459.27,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 459.28,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 460.47,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 460.48,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 462.61,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 462.62,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 462.69,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 462.73,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 470.68,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 470.69,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 470.69,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 470.74,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 470.75,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 470.77,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 480.78,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "attitude",
+   "roll": 121.4,
+   "pitch": 90.0
+  },
+  {
+   "t": 481.26,
+   "phase": "reboot with Q_TAILSIT_ENABLE 0",
+   "event": "params",
+   "values": {
+    "Q_ENABLE": 1.0,
+    "Q_FRAME_CLASS": 1.0,
+    "Q_FRAME_TYPE": 0.0,
+    "Q_TAILSIT_ENABLE": 0.0,
+    "Q_TILT_ENABLE": 0.0
+   }
+  },
+  {
+   "t": 481.32,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "phase"
+  },
+  {
+   "t": 481.49,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "param_set",
+   "name": "Q_TAILSIT_ENABLE",
+   "sent": 1,
+   "readback": 1.0
+  },
+  {
+   "t": 481.55,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "ack",
+   "command": 246,
+   "result": 0
+  },
+  {
+   "t": 481.55,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "reboot_sent",
+   "ack": 0
+  },
+  {
+   "t": 486.09,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 486.12,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 486.14,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 486.16,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 486.16,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 486.16,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 486.17,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 486.17,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 486.19,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "mode",
+   "custom_mode": 16
+  },
+  {
+   "t": 486.22,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "disarmed"
+  },
+  {
+   "t": 486.83,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 486.87,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 486.87,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 486.91,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "Airspeed 1 calibration started"
+  },
+  {
+   "t": 486.92,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 487.08,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "mode",
+   "custom_mode": 5
+  },
+  {
+   "t": 488.5,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "Airspeed 1 calibrated"
+  },
+  {
+   "t": 494.12,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 494.14,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 495.35,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 495.35,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 497.48,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 497.48,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 497.56,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 497.58,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 505.56,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 505.56,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 505.56,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 505.57,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 505.57,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 505.61,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 515.64,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "attitude",
+   "roll": 121.4,
+   "pitch": 90.0
+  },
+  {
+   "t": 515.72,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 515.79,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "mode",
+   "custom_mode": 18
+  },
+  {
+   "t": 516.85,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "set_mode",
+   "name": "QHOVER",
+   "ack": 0,
+   "now": 18
+  },
+  {
+   "t": 517.21,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 517.43,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "Throttle armed"
+  },
+  {
+   "t": 517.45,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "armed"
+  },
+  {
+   "t": 518.55,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "arm",
+   "ack": 0,
+   "ok": true
+  },
+  {
+   "t": 518.67,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 518.7,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "text",
+   "text": "Throttle disarmed"
+  },
+  {
+   "t": 519.14,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "disarmed"
+  },
+  {
+   "t": 519.83,
+   "phase": "Q_TAILSIT_ENABLE 1 restored + reboot, arm QHOVER",
+   "event": "stopped",
+   "code": 0
+  }
+ ]
+}

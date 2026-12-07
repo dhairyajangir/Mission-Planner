@@ -1,0 +1,769 @@
+mf-X-half {'t': 0.05, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter', '-w', '--model', 'X', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 540}
+[Errno 111] Connection refused sleeping
+mf-X-half {'t': 2.75, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+mf-X-half {'t': 2.77, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0}
+mf-X-half {'t': 2.78, 'phase': 'boot', 'event': 'disarmed'}
+mf-X-half {'t': 2.81, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-X-half {'t': 2.83, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-X-half {'t': 2.84, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-X-half {'t': 2.84, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-X-half {'t': 2.85, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-X-half {'t': 2.86, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-X-half {'t': 2.86, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-X-half {'t': 2.99, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+mf-X-half {'t': 3.0, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+mf-X-half {'t': 3.53, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+mf-X-half {'t': 3.81, 'phase': 'boot', 'event': 'text', 'text': 'RC7: SaveWaypoint LOW'}
+mf-X-half {'t': 5.52, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+mf-X-half {'t': 5.56, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+mf-X-half {'t': 5.67, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+mf-X-half {'t': 6.86, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+mf-X-half {'t': 6.92, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+mf-X-half {'t': 7.1, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+mf-X-half {'t': 7.2, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+mf-X-half {'t': 10.87, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+mf-X-half {'t': 10.91, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+mf-X-half {'t': 21.08, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+mf-X-half {'t': 21.11, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+mf-X-half {'t': 21.28, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+mf-X-half {'t': 32.11, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+mf-X-half {'t': 32.12, 'phase': 'boot', 'event': 'mode', 'custom_mode': 4}
+mf-X-half {'t': 33.12, 'phase': 'boot', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+mf-X-half {'t': 33.15, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+mf-X-half {'t': 33.16, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+mf-X-half {'t': 36.54, 'phase': 'boot', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+mf-X-half {'t': 37.2, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+mf-X-half {'t': 37.21, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+mf-X-half {'t': 41.31, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+mf-X-half {'t': 41.32, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+mf-X-half {'t': 42.72, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+mf-X-half {'t': 42.74, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+mf-X-half {'t': 45.41, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+mf-X-half {'t': 45.41, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+mf-X-half {'t': 46.13, 'phase': 'boot', 'event': 'armed'}
+mf-X-half {'t': 46.41, 'phase': 'boot', 'event': 'arm', 'ack': 0, 'ok': True}
+mf-X-half {'t': 46.44, 'phase': 'takeoff 30 m', 'event': 'phase'}
+mf-X-half {'t': 46.45, 'phase': 'takeoff 30 m', 'event': 'ack', 'command': 22, 'result': 0}
+mf-X-half {'t': 46.46, 'phase': 'takeoff 30 m', 'event': 'takeoff', 'alt': 30, 'ack': 0}
+mf-X-half {'t': 51.09, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 in-flight yaw alignment complete'}
+mf-X-half {'t': 51.1, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 in-flight yaw alignment complete'}
+mf-X-half {'t': 66.43, 'phase': 'fault SIM_ENGINE_MUL 0.5 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'phase'}
+mf-X-half {'t': 66.48, 'phase': 'fault SIM_ENGINE_MUL 0.5 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 0.5, 'readback': 0.5}
+mf-X-half {'t': 66.54, 'phase': 'fault SIM_ENGINE_MUL 0.5 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 1, 'readback': 1.0}
+mf-X-half {'t': 69.46, 'phase': 'fault SIM_ENGINE_MUL 0.5 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'text', 'text': 'Potential Thrust Loss (1)'}
+mf-X-half {'t': 73.69, 'phase': 'fault SIM_ENGINE_MUL 0.5 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'text', 'text': 'SIM Hit ground at 5.571482 m/s'}
+mf-X-half {'t': 75.17, 'phase': 'fault SIM_ENGINE_MUL 0.5 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'text', 'text': 'Potential Thrust Loss (1)'}
+mf-X-half {'t': 91.65, 'phase': 'fault cleared', 'event': 'phase'}
+mf-X-half {'t': 91.66, 'phase': 'fault cleared', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 0, 'readback': 0.0}
+mf-X-half {'t': 96.74, 'phase': 'LAND', 'event': 'phase'}
+mf-X-half {'t': 96.74, 'phase': 'LAND', 'event': 'ack', 'command': 176, 'result': 0}
+mf-X-half {'t': 96.75, 'phase': 'LAND', 'event': 'mode', 'custom_mode': 9}
+mf-X-half {'t': 97.75, 'phase': 'LAND', 'event': 'set_mode', 'name': 'LAND', 'ack': 0, 'now': 9}
+mf-X-half {'t': 122.99, 'phase': 'LAND', 'event': 'text', 'text': 'SIM Hit ground at 0.502032 m/s'}
+mf-X-half {'t': 125.09, 'phase': 'LAND', 'event': 'text', 'text': 'Disarming motors'}
+mf-X-half {'t': 125.18, 'phase': 'LAND', 'event': 'disarmed'}
+mf-X-half {'t': 126.05, 'phase': 'LAND', 'event': 'end', 'result': 'disarmed'}
+mf-X-half {'t': 126.14, 'phase': 'LAND', 'event': 'stopped', 'code': 0}
+mf-hexa {'t': 0.37, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter', '-w', '--model', 'hexa', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-hexa.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 764}
+[Errno 111] Connection refused sleeping
+mf-hexa {'t': 2.5, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+mf-hexa {'t': 2.53, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-hexa {'t': 2.53, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-hexa {'t': 2.53, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-hexa {'t': 2.53, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-hexa {'t': 2.54, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-hexa {'t': 2.55, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-hexa {'t': 2.55, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-hexa {'t': 2.55, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0}
+mf-hexa {'t': 2.56, 'phase': 'boot', 'event': 'disarmed'}
+mf-hexa {'t': 3.43, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+mf-hexa {'t': 3.45, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+mf-hexa {'t': 3.95, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+mf-hexa {'t': 4.24, 'phase': 'boot', 'event': 'text', 'text': 'RC7: SaveWaypoint LOW'}
+mf-hexa {'t': 5.95, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+mf-hexa {'t': 5.98, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+mf-hexa {'t': 5.99, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+mf-hexa {'t': 7.3, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+mf-hexa {'t': 7.3, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+mf-hexa {'t': 7.41, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+mf-hexa {'t': 7.41, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+mf-hexa {'t': 11.4, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+mf-hexa {'t': 11.41, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+mf-hexa {'t': 21.53, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+mf-hexa {'t': 21.56, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+mf-hexa {'t': 21.72, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+mf-hexa {'t': 32.49, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+mf-hexa {'t': 32.57, 'phase': 'boot', 'event': 'mode', 'custom_mode': 4}
+mf-hexa {'t': 33.64, 'phase': 'boot', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+mf-hexa {'t': 33.65, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+mf-hexa {'t': 33.65, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+mf-hexa {'t': 37.07, 'phase': 'boot', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+mf-hexa {'t': 37.76, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+mf-hexa {'t': 37.9, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+mf-hexa {'t': 41.96, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+mf-hexa {'t': 41.97, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+mf-hexa {'t': 43.23, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+mf-hexa {'t': 43.24, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+mf-hexa {'t': 46.05, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+mf-hexa {'t': 46.05, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+mf-hexa {'t': 46.65, 'phase': 'boot', 'event': 'armed'}
+mf-hexa {'t': 47.15, 'phase': 'boot', 'event': 'arm', 'ack': 0, 'ok': True}
+mf-hexa {'t': 47.15, 'phase': 'takeoff 30 m', 'event': 'phase'}
+mf-hexa {'t': 47.16, 'phase': 'takeoff 30 m', 'event': 'ack', 'command': 22, 'result': 0}
+mf-hexa {'t': 47.17, 'phase': 'takeoff 30 m', 'event': 'takeoff', 'alt': 30, 'ack': 0}
+mf-hexa {'t': 51.78, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 in-flight yaw alignment complete'}
+mf-hexa {'t': 51.83, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 in-flight yaw alignment complete'}
+mf-hexa {'t': 67.95, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'phase'}
+mf-hexa {'t': 67.96, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 0.0, 'readback': 0.0}
+mf-hexa {'t': 67.98, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 1, 'readback': 1.0}
+mf-hexa {'t': 71.01, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'text', 'text': 'Potential Thrust Loss (1)'}
+mf-hexa {'t': 93.06, 'phase': 'fault cleared', 'event': 'phase'}
+mf-hexa {'t': 93.08, 'phase': 'fault cleared', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 0, 'readback': 0.0}
+mf-hexa {'t': 98.17, 'phase': 'LAND', 'event': 'phase'}
+mf-hexa {'t': 98.41, 'phase': 'LAND', 'event': 'ack', 'command': 176, 'result': 0}
+mf-hexa {'t': 98.48, 'phase': 'LAND', 'event': 'mode', 'custom_mode': 9}
+mf-hexa {'t': 99.61, 'phase': 'LAND', 'event': 'set_mode', 'name': 'LAND', 'ack': 0, 'now': 9}
+mf-hexa {'t': 131.88, 'phase': 'LAND', 'event': 'text', 'text': 'SIM Hit ground at 0.499132 m/s'}
+mf-hexa {'t': 133.97, 'phase': 'LAND', 'event': 'text', 'text': 'Disarming motors'}
+mf-hexa {'t': 134.69, 'phase': 'LAND', 'event': 'disarmed'}
+mf-hexa {'t': 134.88, 'phase': 'LAND', 'event': 'end', 'result': 'disarmed'}
+mf-hexa {'t': 135.03, 'phase': 'LAND', 'event': 'stopped', 'code': 0}
+mf-octa {'t': 0.04, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter', '-w', '--model', 'octa', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-octa.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 812}
+[Errno 111] Connection refused sleeping
+mf-octa {'t': 1.99, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+mf-octa {'t': 2.01, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-octa {'t': 2.01, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-octa {'t': 2.01, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-octa {'t': 2.02, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-octa {'t': 2.02, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-octa {'t': 2.02, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-octa {'t': 2.02, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-octa {'t': 2.03, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0}
+mf-octa {'t': 2.04, 'phase': 'boot', 'event': 'disarmed'}
+mf-octa {'t': 2.91, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+mf-octa {'t': 2.91, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+mf-octa {'t': 3.44, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+mf-octa {'t': 3.73, 'phase': 'boot', 'event': 'text', 'text': 'RC7: SaveWaypoint LOW'}
+mf-octa {'t': 5.44, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+mf-octa {'t': 5.47, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+mf-octa {'t': 5.48, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+mf-octa {'t': 6.79, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+mf-octa {'t': 6.79, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+mf-octa {'t': 6.89, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+mf-octa {'t': 6.89, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+mf-octa {'t': 10.79, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+mf-octa {'t': 10.83, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+mf-octa {'t': 21.01, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+mf-octa {'t': 21.13, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+mf-octa {'t': 21.2, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+mf-octa {'t': 31.44, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+mf-octa {'t': 31.55, 'phase': 'boot', 'event': 'mode', 'custom_mode': 4}
+mf-octa {'t': 31.83, 'phase': 'boot', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+mf-octa {'t': 32.62, 'phase': 'boot', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+mf-octa {'t': 32.75, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+mf-octa {'t': 32.76, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+mf-octa {'t': 36.44, 'phase': 'boot', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+mf-octa {'t': 36.93, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+mf-octa {'t': 36.94, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+mf-octa {'t': 41.03, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+mf-octa {'t': 41.03, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+mf-octa {'t': 42.61, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+mf-octa {'t': 42.61, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+mf-octa {'t': 45.14, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+mf-octa {'t': 45.14, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+mf-octa {'t': 46.03, 'phase': 'boot', 'event': 'armed'}
+mf-octa {'t': 46.29, 'phase': 'boot', 'event': 'arm', 'ack': 0, 'ok': True}
+mf-octa {'t': 46.39, 'phase': 'takeoff 30 m', 'event': 'phase'}
+mf-octa {'t': 46.39, 'phase': 'takeoff 30 m', 'event': 'ack', 'command': 22, 'result': 0}
+mf-octa {'t': 46.53, 'phase': 'takeoff 30 m', 'event': 'takeoff', 'alt': 30, 'ack': 0}
+mf-octa {'t': 50.8, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 in-flight yaw alignment complete'}
+mf-octa {'t': 50.93, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 in-flight yaw alignment complete'}
+mf-octa {'t': 66.03, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'phase'}
+mf-octa {'t': 66.05, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 0.0, 'readback': 0.0}
+mf-octa {'t': 66.05, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 1, 'readback': 1.0}
+mf-octa {'t': 91.07, 'phase': 'fault cleared', 'event': 'phase'}
+mf-octa {'t': 91.08, 'phase': 'fault cleared', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 0, 'readback': 0.0}
+mf-octa {'t': 96.13, 'phase': 'LAND', 'event': 'phase'}
+mf-octa {'t': 96.14, 'phase': 'LAND', 'event': 'ack', 'command': 176, 'result': 0}
+mf-octa {'t': 96.14, 'phase': 'LAND', 'event': 'mode', 'custom_mode': 9}
+mf-octa {'t': 97.23, 'phase': 'LAND', 'event': 'set_mode', 'name': 'LAND', 'ack': 0, 'now': 9}
+mf-octa {'t': 131.2, 'phase': 'LAND', 'event': 'text', 'text': 'SIM Hit ground at 0.499071 m/s'}
+mf-octa {'t': 133.31, 'phase': 'LAND', 'event': 'text', 'text': 'Disarming motors'}
+mf-octa {'t': 134.17, 'phase': 'LAND', 'event': 'disarmed'}
+mf-octa {'t': 135.15, 'phase': 'LAND', 'event': 'end', 'result': 'disarmed'}
+mf-octa {'t': 135.25, 'phase': 'LAND', 'event': 'stopped', 'code': 0}
+mf-y6 {'t': 0.01, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter', '-w', '--model', 'y6', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-y6.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 960}
+[Errno 111] Connection refused sleeping
+mf-y6 {'t': 2.14, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+mf-y6 {'t': 2.16, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-y6 {'t': 2.16, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-y6 {'t': 2.19, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-y6 {'t': 2.19, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-y6 {'t': 2.2, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-y6 {'t': 2.21, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-y6 {'t': 2.22, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-y6 {'t': 2.25, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0}
+mf-y6 {'t': 2.25, 'phase': 'boot', 'event': 'disarmed'}
+mf-y6 {'t': 3.06, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+mf-y6 {'t': 3.06, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+mf-y6 {'t': 3.6, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+mf-y6 {'t': 3.88, 'phase': 'boot', 'event': 'text', 'text': 'RC7: SaveWaypoint LOW'}
+mf-y6 {'t': 5.59, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+mf-y6 {'t': 5.59, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+mf-y6 {'t': 5.59, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+mf-y6 {'t': 6.93, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+mf-y6 {'t': 6.93, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+mf-y6 {'t': 7.03, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+mf-y6 {'t': 7.03, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+mf-y6 {'t': 10.94, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+mf-y6 {'t': 10.96, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+mf-y6 {'t': 21.17, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+mf-y6 {'t': 21.2, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+mf-y6 {'t': 21.35, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+mf-y6 {'t': 31.97, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+mf-y6 {'t': 32.15, 'phase': 'boot', 'event': 'mode', 'custom_mode': 4}
+mf-y6 {'t': 33.17, 'phase': 'boot', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+mf-y6 {'t': 33.19, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+mf-y6 {'t': 33.32, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+mf-y6 {'t': 36.59, 'phase': 'boot', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+mf-y6 {'t': 37.39, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+mf-y6 {'t': 37.39, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+mf-y6 {'t': 41.48, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+mf-y6 {'t': 41.49, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+mf-y6 {'t': 42.76, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+mf-y6 {'t': 42.78, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+mf-y6 {'t': 45.64, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+mf-y6 {'t': 45.86, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+mf-y6 {'t': 46.19, 'phase': 'boot', 'event': 'armed'}
+mf-y6 {'t': 46.9, 'phase': 'boot', 'event': 'arm', 'ack': 0, 'ok': True}
+mf-y6 {'t': 46.91, 'phase': 'takeoff 30 m', 'event': 'phase'}
+mf-y6 {'t': 46.96, 'phase': 'takeoff 30 m', 'event': 'ack', 'command': 22, 'result': 0}
+mf-y6 {'t': 47.06, 'phase': 'takeoff 30 m', 'event': 'takeoff', 'alt': 30, 'ack': 0}
+mf-y6 {'t': 51.64, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 in-flight yaw alignment complete'}
+mf-y6 {'t': 51.9, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 in-flight yaw alignment complete'}
+mf-y6 {'t': 67.31, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'phase'}
+mf-y6 {'t': 67.39, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 0.0, 'readback': 0.0}
+mf-y6 {'t': 67.41, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 1, 'readback': 1.0}
+mf-y6 {'t': 70.45, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'text', 'text': 'Potential Thrust Loss (1)'}
+mf-y6 {'t': 92.43, 'phase': 'fault cleared', 'event': 'phase'}
+mf-y6 {'t': 92.46, 'phase': 'fault cleared', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 0, 'readback': 0.0}
+mf-y6 {'t': 97.64, 'phase': 'LAND', 'event': 'phase'}
+mf-y6 {'t': 97.64, 'phase': 'LAND', 'event': 'ack', 'command': 176, 'result': 0}
+mf-y6 {'t': 97.64, 'phase': 'LAND', 'event': 'mode', 'custom_mode': 9}
+mf-y6 {'t': 98.78, 'phase': 'LAND', 'event': 'set_mode', 'name': 'LAND', 'ack': 0, 'now': 9}
+mf-y6 {'t': 132.75, 'phase': 'LAND', 'event': 'text', 'text': 'SIM Hit ground at 0.499326 m/s'}
+mf-y6 {'t': 134.81, 'phase': 'LAND', 'event': 'text', 'text': 'Disarming motors'}
+mf-y6 {'t': 135.66, 'phase': 'LAND', 'event': 'disarmed'}
+mf-y6 {'t': 135.85, 'phase': 'LAND', 'event': 'end', 'result': 'disarmed'}
+mf-y6 {'t': 135.91, 'phase': 'LAND', 'event': 'stopped', 'code': 0}
+mf-tri {'t': 0.04, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter', '-w', '--model', 'tri', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-tri.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 1137}
+[Errno 111] Connection refused sleeping
+mf-tri {'t': 2.18, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+mf-tri {'t': 2.19, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-tri {'t': 2.2, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-tri {'t': 2.2, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-tri {'t': 2.21, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-tri {'t': 2.21, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-tri {'t': 2.21, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-tri {'t': 2.22, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+mf-tri {'t': 2.23, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0}
+mf-tri {'t': 2.24, 'phase': 'boot', 'event': 'disarmed'}
+mf-tri {'t': 3.12, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+mf-tri {'t': 3.12, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+mf-tri {'t': 3.63, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+mf-tri {'t': 3.91, 'phase': 'boot', 'event': 'text', 'text': 'RC7: SaveWaypoint LOW'}
+mf-tri {'t': 5.77, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+mf-tri {'t': 5.8, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+mf-tri {'t': 5.82, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+mf-tri {'t': 6.97, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+mf-tri {'t': 7.05, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+mf-tri {'t': 7.07, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+mf-tri {'t': 7.12, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+mf-tri {'t': 10.98, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+mf-tri {'t': 10.99, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+mf-tri {'t': 21.2, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+mf-tri {'t': 21.59, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+mf-tri {'t': 21.84, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+mf-tri {'t': 32.05, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+mf-tri {'t': 32.1, 'phase': 'boot', 'event': 'mode', 'custom_mode': 4}
+mf-tri {'t': 33.11, 'phase': 'boot', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+mf-tri {'t': 33.14, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+mf-tri {'t': 33.14, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+mf-tri {'t': 36.63, 'phase': 'boot', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+mf-tri {'t': 37.23, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+mf-tri {'t': 37.25, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+mf-tri {'t': 41.43, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+mf-tri {'t': 41.45, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+mf-tri {'t': 42.81, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+mf-tri {'t': 42.81, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+mf-tri {'t': 45.66, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+mf-tri {'t': 45.68, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+mf-tri {'t': 46.22, 'phase': 'boot', 'event': 'armed'}
+mf-tri {'t': 46.72, 'phase': 'boot', 'event': 'arm', 'ack': 0, 'ok': True}
+mf-tri {'t': 46.94, 'phase': 'takeoff 30 m', 'event': 'phase'}
+mf-tri {'t': 47.55, 'phase': 'takeoff 30 m', 'event': 'ack', 'command': 22, 'result': 0}
+mf-tri {'t': 47.65, 'phase': 'takeoff 30 m', 'event': 'takeoff', 'alt': 30, 'ack': 0}
+mf-tri {'t': 51.38, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 in-flight yaw alignment complete'}
+mf-tri {'t': 51.39, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 in-flight yaw alignment complete'}
+mf-tri {'t': 67.47, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'phase'}
+mf-tri {'t': 67.47, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 0.0, 'readback': 0.0}
+mf-tri {'t': 67.49, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 1, 'readback': 1.0}
+mf-tri {'t': 70.34, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'text', 'text': 'SIM Hit ground at 16.75116 m/s'}
+mf-tri {'t': 71.82, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'text', 'text': 'Potential Thrust Loss (1)'}
+mf-tri {'t': 92.53, 'phase': 'fault cleared', 'event': 'phase'}
+mf-tri {'t': 92.55, 'phase': 'fault cleared', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 0, 'readback': 0.0}
+mf-tri {'t': 97.64, 'phase': 'LAND', 'event': 'phase'}
+mf-tri {'t': 97.64, 'phase': 'LAND', 'event': 'ack', 'command': 176, 'result': 0}
+mf-tri {'t': 97.66, 'phase': 'LAND', 'event': 'mode', 'custom_mode': 9}
+mf-tri {'t': 98.73, 'phase': 'LAND', 'event': 'set_mode', 'name': 'LAND', 'ack': 0, 'now': 9}
+mf-tri {'t': 125.32, 'phase': 'LAND', 'event': 'text', 'text': 'SIM Hit ground at 0.501299 m/s'}
+mf-tri {'t': 127.46, 'phase': 'LAND', 'event': 'text', 'text': 'Disarming motors'}
+mf-tri {'t': 128.28, 'phase': 'LAND', 'event': 'disarmed'}
+mf-tri {'t': 129.27, 'phase': 'LAND', 'event': 'end', 'result': 'disarmed'}
+mf-tri {'t': 129.64, 'phase': 'LAND', 'event': 'stopped', 'code': 0}
+um-drift-gps {'t': 0.2, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter', '-w', '--model', 'X', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm,/home/think/cg-fault-batch-b-I16/um-drift-gps/extra.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 1296}
+[Errno 111] Connection refused sleeping
+um-drift-gps {'t': 3.43, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+um-drift-gps {'t': 3.49, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-drift-gps {'t': 3.56, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-drift-gps {'t': 3.56, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-drift-gps {'t': 3.56, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-drift-gps {'t': 3.66, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-drift-gps {'t': 3.82, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-drift-gps {'t': 3.85, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-drift-gps {'t': 3.91, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0}
+um-drift-gps {'t': 3.93, 'phase': 'boot', 'event': 'disarmed'}
+um-drift-gps {'t': 4.35, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+um-drift-gps {'t': 4.41, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+um-drift-gps {'t': 4.88, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+um-drift-gps {'t': 5.17, 'phase': 'boot', 'event': 'text', 'text': 'RC7: SaveWaypoint LOW'}
+um-drift-gps {'t': 6.88, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+um-drift-gps {'t': 7.25, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+um-drift-gps {'t': 7.26, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+um-drift-gps {'t': 8.23, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+um-drift-gps {'t': 8.56, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+um-drift-gps {'t': 8.76, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+um-drift-gps {'t': 8.77, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+um-drift-gps {'t': 12.24, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+um-drift-gps {'t': 12.33, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+um-drift-gps {'t': 22.45, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+um-drift-gps {'t': 22.48, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+um-drift-gps {'t': 22.65, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+um-drift-gps {'t': 32.88, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+um-drift-gps {'t': 32.89, 'phase': 'boot', 'event': 'mode', 'custom_mode': 4}
+um-drift-gps {'t': 33.09, 'phase': 'boot', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+um-drift-gps {'t': 33.97, 'phase': 'boot', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+um-drift-gps {'t': 33.97, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 33.98, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+um-drift-gps {'t': 38.09, 'phase': 'boot', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+um-drift-gps {'t': 38.09, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 38.1, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+um-drift-gps {'t': 42.18, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 42.19, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+um-drift-gps {'t': 44.26, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+um-drift-gps {'t': 44.29, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+um-drift-gps {'t': 46.37, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 46.38, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 50.48, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 50.5, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 54.69, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 54.7, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 58.88, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 58.89, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 62.98, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 62.98, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 67.09, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 67.09, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 71.19, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 71.19, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 75.29, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 75.3, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 79.49, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 79.5, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 83.6, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 83.6, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 87.69, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 87.72, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 91.8, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 91.8, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 96.0, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 96.0, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 100.1, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 100.1, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 104.2, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 104.21, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 108.41, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 108.48, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 112.5, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 112.51, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 116.7, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 116.71, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 120.87, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-drift-gps {'t': 120.94, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-drift-gps {'t': 125.0, 'phase': 'boot', 'event': 'arm', 'ok': False}
+um-drift-gps {'t': 125.02, 'phase': 'boot', 'event': 'stopped', 'code': 0}
+um-sport-gps {'t': 0.02, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter', '-w', '--model', 'X', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm,/home/think/cg-fault-batch-b-I16/um-sport-gps/extra.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 1354}
+[Errno 111] Connection refused sleeping
+um-sport-gps {'t': 1.97, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+um-sport-gps {'t': 1.99, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-sport-gps {'t': 1.99, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-sport-gps {'t': 1.99, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-sport-gps {'t': 2.0, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-sport-gps {'t': 2.0, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-sport-gps {'t': 2.0, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-sport-gps {'t': 2.0, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-sport-gps {'t': 2.01, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0}
+um-sport-gps {'t': 2.01, 'phase': 'boot', 'event': 'disarmed'}
+um-sport-gps {'t': 2.89, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+um-sport-gps {'t': 2.89, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+um-sport-gps {'t': 3.42, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+um-sport-gps {'t': 3.71, 'phase': 'boot', 'event': 'text', 'text': 'RC7: SaveWaypoint LOW'}
+um-sport-gps {'t': 5.41, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+um-sport-gps {'t': 5.42, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+um-sport-gps {'t': 5.43, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+um-sport-gps {'t': 6.76, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+um-sport-gps {'t': 6.78, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+um-sport-gps {'t': 6.86, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+um-sport-gps {'t': 6.87, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+um-sport-gps {'t': 10.8, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+um-sport-gps {'t': 11.06, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+um-sport-gps {'t': 20.99, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+um-sport-gps {'t': 21.02, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+um-sport-gps {'t': 21.18, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+um-sport-gps {'t': 31.51, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+um-sport-gps {'t': 31.51, 'phase': 'boot', 'event': 'mode', 'custom_mode': 4}
+um-sport-gps {'t': 32.52, 'phase': 'boot', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+um-sport-gps {'t': 32.54, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 32.55, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+um-sport-gps {'t': 36.42, 'phase': 'boot', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+um-sport-gps {'t': 36.63, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 36.68, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+um-sport-gps {'t': 40.71, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 40.72, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+um-sport-gps {'t': 42.59, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+um-sport-gps {'t': 42.59, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+um-sport-gps {'t': 44.91, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 44.92, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 49.02, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 49.03, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 53.12, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 53.12, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 57.22, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 57.22, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 61.32, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 61.34, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 65.52, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 65.53, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 69.62, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 69.62, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 73.83, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 73.83, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 77.94, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 78.0, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 82.03, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 82.03, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 86.13, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 86.14, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 90.23, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 90.32, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 94.46, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 94.47, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 98.73, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 98.73, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 102.84, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 102.84, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 107.03, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 107.08, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 111.24, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 111.24, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 115.34, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 115.36, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 119.44, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-sport-gps {'t': 119.44, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-sport-gps {'t': 123.53, 'phase': 'boot', 'event': 'arm', 'ok': False}
+um-sport-gps {'t': 123.61, 'phase': 'boot', 'event': 'stopped', 'code': 0}
+um-guidednogps-gps {'t': 0.03, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter', '-w', '--model', 'X', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm,/home/think/cg-fault-batch-b-I16/um-guidednogps-gps/extra.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 1402}
+[Errno 111] Connection refused sleeping
+um-guidednogps-gps {'t': 2.17, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+um-guidednogps-gps {'t': 2.22, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-guidednogps-gps {'t': 2.23, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-guidednogps-gps {'t': 2.24, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-guidednogps-gps {'t': 2.25, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-guidednogps-gps {'t': 2.25, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-guidednogps-gps {'t': 2.26, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-guidednogps-gps {'t': 2.26, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-guidednogps-gps {'t': 2.26, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0}
+um-guidednogps-gps {'t': 2.27, 'phase': 'boot', 'event': 'disarmed'}
+um-guidednogps-gps {'t': 3.09, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+um-guidednogps-gps {'t': 3.1, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+um-guidednogps-gps {'t': 3.62, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+um-guidednogps-gps {'t': 3.91, 'phase': 'boot', 'event': 'text', 'text': 'RC7: SaveWaypoint LOW'}
+um-guidednogps-gps {'t': 5.61, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+um-guidednogps-gps {'t': 5.62, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+um-guidednogps-gps {'t': 5.62, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+um-guidednogps-gps {'t': 6.96, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+um-guidednogps-gps {'t': 6.97, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+um-guidednogps-gps {'t': 7.06, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+um-guidednogps-gps {'t': 7.07, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+um-guidednogps-gps {'t': 10.97, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+um-guidednogps-gps {'t': 11.04, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+um-guidednogps-gps {'t': 21.19, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+um-guidednogps-gps {'t': 21.22, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+um-guidednogps-gps {'t': 21.38, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+um-guidednogps-gps {'t': 31.61, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+um-guidednogps-gps {'t': 31.69, 'phase': 'boot', 'event': 'mode', 'custom_mode': 4}
+um-guidednogps-gps {'t': 31.72, 'phase': 'boot', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+um-guidednogps-gps {'t': 32.7, 'phase': 'boot', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+um-guidednogps-gps {'t': 32.71, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 32.71, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+um-guidednogps-gps {'t': 36.63, 'phase': 'boot', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+um-guidednogps-gps {'t': 36.81, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 36.82, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+um-guidednogps-gps {'t': 41.21, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 41.23, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+um-guidednogps-gps {'t': 43.35, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+um-guidednogps-gps {'t': 43.35, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+um-guidednogps-gps {'t': 45.33, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 45.33, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 49.35, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 49.36, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 53.45, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 53.46, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 57.56, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 57.56, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 61.76, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 61.77, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 65.85, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 65.96, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 70.14, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 70.2, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 74.26, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 74.27, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 78.3, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 78.44, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 82.5, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 82.51, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 86.6, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 86.61, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 90.71, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 90.71, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 94.81, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 95.2, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 99.33, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 99.34, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 103.41, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 103.54, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 107.71, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 107.92, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 111.95, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 112.22, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 116.31, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 116.31, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 120.44, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-guidednogps-gps {'t': 120.49, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-guidednogps-gps {'t': 124.69, 'phase': 'boot', 'event': 'arm', 'ok': False}
+um-guidednogps-gps {'t': 124.75, 'phase': 'boot', 'event': 'stopped', 'code': 0}
+um-acro-mag {'t': 0.03, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter', '-w', '--model', 'X', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm,/home/think/cg-fault-batch-b-I16/um-acro-mag/extra.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 1668}
+[Errno 111] Connection refused sleeping
+um-acro-mag {'t': 2.04, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+um-acro-mag {'t': 2.05, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-acro-mag {'t': 2.05, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-acro-mag {'t': 2.06, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-acro-mag {'t': 2.06, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-acro-mag {'t': 2.06, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-acro-mag {'t': 2.06, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-acro-mag {'t': 2.06, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+um-acro-mag {'t': 2.08, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0}
+um-acro-mag {'t': 2.08, 'phase': 'boot', 'event': 'disarmed'}
+um-acro-mag {'t': 2.96, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+um-acro-mag {'t': 2.96, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+um-acro-mag {'t': 3.49, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+um-acro-mag {'t': 4.06, 'phase': 'boot', 'event': 'text', 'text': 'RC7: SaveWaypoint LOW'}
+um-acro-mag {'t': 5.68, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+um-acro-mag {'t': 5.91, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+um-acro-mag {'t': 6.11, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+um-acro-mag {'t': 7.02, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+um-acro-mag {'t': 7.03, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+um-acro-mag {'t': 7.2, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+um-acro-mag {'t': 7.2, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+um-acro-mag {'t': 11.03, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+um-acro-mag {'t': 11.12, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+um-acro-mag {'t': 21.25, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+um-acro-mag {'t': 21.28, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+um-acro-mag {'t': 21.44, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+um-acro-mag {'t': 31.37, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+um-acro-mag {'t': 31.38, 'phase': 'boot', 'event': 'mode', 'custom_mode': 4}
+um-acro-mag {'t': 31.68, 'phase': 'boot', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+um-acro-mag {'t': 32.47, 'phase': 'boot', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+um-acro-mag {'t': 32.48, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 32.52, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+um-acro-mag {'t': 36.58, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 36.61, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+um-acro-mag {'t': 36.69, 'phase': 'boot', 'event': 'text', 'text': 'PreArm: Need Position Estimate'}
+um-acro-mag {'t': 40.67, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 40.75, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Need Position Estimate'}
+um-acro-mag {'t': 42.86, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+um-acro-mag {'t': 42.94, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+um-acro-mag {'t': 44.78, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 44.78, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 48.95, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 49.0, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 53.08, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 53.09, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 57.19, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 57.27, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 61.32, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 61.34, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 65.39, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 65.39, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 69.5, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 69.5, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 73.6, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 73.6, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 77.7, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 77.7, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 81.8, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 81.81, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 85.91, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 85.91, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 90.0, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 90.01, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 94.11, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 94.11, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 98.22, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 98.28, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 102.31, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 102.5, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 106.54, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 106.59, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 110.61, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 110.61, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 114.81, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 114.83, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 118.96, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 4}
+um-acro-mag {'t': 119.02, 'phase': 'boot', 'event': 'text', 'text': 'Arm: Throttle (RC3) is not neutral'}
+um-acro-mag {'t': 123.11, 'phase': 'boot', 'event': 'arm', 'ok': False}
+um-acro-mag {'t': 123.12, 'phase': 'boot', 'event': 'stopped', 'code': 0}
+hl-rotor {'t': 0.11, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter-heli', '-w', '--model', 'heli', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli.parm,/home/think/cg-fault-batch-b-I16/hl-rotor/extra.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 1852}
+[Errno 111] Connection refused sleeping
+hl-rotor {'t': 2.37, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+hl-rotor {'t': 2.38, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+hl-rotor {'t': 2.39, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+hl-rotor {'t': 2.41, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+hl-rotor {'t': 2.42, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+hl-rotor {'t': 2.44, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+hl-rotor {'t': 2.44, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+hl-rotor {'t': 2.47, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+hl-rotor {'t': 2.47, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0}
+hl-rotor {'t': 2.49, 'phase': 'boot', 'event': 'disarmed'}
+hl-rotor {'t': 3.13, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+hl-rotor {'t': 3.18, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+hl-rotor {'t': 3.68, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+hl-rotor {'t': 3.68, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+hl-rotor {'t': 3.96, 'phase': 'boot', 'event': 'text', 'text': 'RC8: MotorInterlock LOW'}
+hl-rotor {'t': 5.66, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+hl-rotor {'t': 5.66, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+hl-rotor {'t': 5.67, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+hl-rotor {'t': 7.01, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+hl-rotor {'t': 7.01, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+hl-rotor {'t': 7.1, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+hl-rotor {'t': 7.12, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+hl-rotor {'t': 11.02, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+hl-rotor {'t': 11.03, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+hl-rotor {'t': 21.25, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+hl-rotor {'t': 21.28, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+hl-rotor {'t': 21.45, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+hl-rotor {'t': 32.54, 'phase': 'boot', 'event': 'heli_rsc_channel', 'channel': 8}
+hl-rotor {'t': 32.55, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+hl-rotor {'t': 33.62, 'phase': 'boot', 'event': 'set_mode', 'name': 'STABILIZE', 'ack': 0, 'now': 0}
+hl-rotor {'t': 33.64, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+hl-rotor {'t': 33.71, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+hl-rotor {'t': 34.46, 'phase': 'boot', 'event': 'armed'}
+hl-rotor {'t': 34.73, 'phase': 'boot', 'event': 'arm', 'ack': 0, 'ok': True}
+hl-rotor {'t': 34.74, 'phase': 'interlock high, runup', 'event': 'phase'}
+hl-rotor {'t': 35.16, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'RC8: MotorInterlock HIGH'}
+hl-rotor {'t': 42.66, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+hl-rotor {'t': 42.9, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+hl-rotor {'t': 45.65, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'Runup Complete'}
+hl-rotor {'t': 64.85, 'phase': 'interlock high, runup', 'event': 'ack', 'command': 176, 'result': 0}
+hl-rotor {'t': 64.85, 'phase': 'interlock high, runup', 'event': 'mode', 'custom_mode': 4}
+hl-rotor {'t': 65.85, 'phase': 'interlock high, runup', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+hl-rotor {'t': 65.86, 'phase': 'takeoff 30 m', 'event': 'phase'}
+hl-rotor {'t': 65.87, 'phase': 'takeoff 30 m', 'event': 'ack', 'command': 22, 'result': 0}
+hl-rotor {'t': 65.88, 'phase': 'takeoff 30 m', 'event': 'takeoff', 'alt': 30, 'ack': 0}
+hl-rotor {'t': 69.46, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 in-flight yaw alignment complete'}
+hl-rotor {'t': 69.47, 'phase': 'takeoff 30 m', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 in-flight yaw alignment complete'}
+hl-rotor {'t': 85.36, 'phase': 'partial rotor-speed loss SIM_ENGINE_MUL 0.5 on HeliRSC output', 'event': 'phase'}
+hl-rotor {'t': 85.4, 'phase': 'partial rotor-speed loss SIM_ENGINE_MUL 0.5 on HeliRSC output', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 0.5, 'readback': 0.5}
+hl-rotor {'t': 85.42, 'phase': 'partial rotor-speed loss SIM_ENGINE_MUL 0.5 on HeliRSC output', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 128, 'readback': 128.0}
+hl-rotor {'t': 105.47, 'phase': 'partial loss cleared', 'event': 'phase'}
+hl-rotor {'t': 105.47, 'phase': 'partial loss cleared', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 0, 'readback': 0.0}
+hl-rotor {'t': 120.49, 'phase': 'total rotor-speed loss SIM_ENGINE_MUL 0 in GUIDED', 'event': 'phase'}
+hl-rotor {'t': 120.51, 'phase': 'total rotor-speed loss SIM_ENGINE_MUL 0 in GUIDED', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 0, 'readback': 0.0}
+hl-rotor {'t': 120.52, 'phase': 'total rotor-speed loss SIM_ENGINE_MUL 0 in GUIDED', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 128, 'readback': 128.0}
+hl-rotor {'t': 123.1, 'phase': 'total rotor-speed loss SIM_ENGINE_MUL 0 in GUIDED', 'event': 'text', 'text': 'Potential Thrust Loss (1)'}
+hl-rotor {'t': 141.84, 'phase': 'total rotor-speed loss SIM_ENGINE_MUL 0 in GUIDED', 'event': 'text', 'text': 'SIM Hit ground at 1.577296 m/s'}
+hl-rotor {'t': 181.21, 'phase': 'total rotor-speed loss SIM_ENGINE_MUL 0 in GUIDED', 'event': 'end', 'result': 'still armed'}
+hl-rotor {'t': 181.24, 'phase': 'total rotor-speed loss SIM_ENGINE_MUL 0 in GUIDED', 'event': 'stopped', 'code': 0}
+hl-gov {'t': 0.03, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/arducopter-heli', '-w', '--model', 'heli', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli.parm,/home/think/cg-fault-batch-b-I16/hl-gov/extra.parm', '-I', '16', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 1904}
+[Errno 111] Connection refused sleeping
+hl-gov {'t': 2.28, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+hl-gov {'t': 2.3, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+hl-gov {'t': 2.31, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+hl-gov {'t': 2.34, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+hl-gov {'t': 2.36, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+hl-gov {'t': 2.37, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+hl-gov {'t': 2.38, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+hl-gov {'t': 2.39, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+hl-gov {'t': 2.39, 'phase': 'boot', 'event': 'mode', 'custom_mode': 0}
+hl-gov {'t': 2.4, 'phase': 'boot', 'event': 'disarmed'}
+hl-gov {'t': 2.72, 'phase': 'boot', 'event': 'params', 'values': {'H_RSC_MODE': 4.0, 'H_RSC_GOV_RPM': 1500.0, 'H_RSC_GOV_RANGE': 100.0, 'RPM1_TYPE': 10.0}}
+hl-gov {'t': 3.05, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+hl-gov {'t': 3.06, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+hl-gov {'t': 3.6, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+hl-gov {'t': 3.61, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+hl-gov {'t': 3.87, 'phase': 'boot', 'event': 'text', 'text': 'RC8: MotorInterlock LOW'}
+hl-gov {'t': 5.57, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+hl-gov {'t': 5.66, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+hl-gov {'t': 5.74, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+hl-gov {'t': 6.92, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+hl-gov {'t': 6.93, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+hl-gov {'t': 7.02, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+hl-gov {'t': 7.03, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+hl-gov {'t': 10.93, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+hl-gov {'t': 10.95, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+hl-gov {'t': 21.16, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+hl-gov {'t': 21.19, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m'}
+hl-gov {'t': 21.34, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+hl-gov {'t': 33.03, 'phase': 'boot', 'event': 'heli_rsc_channel', 'channel': 8}
+hl-gov {'t': 33.03, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+hl-gov {'t': 34.11, 'phase': 'boot', 'event': 'set_mode', 'name': 'STABILIZE', 'ack': 0, 'now': 0}
+hl-gov {'t': 34.13, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+hl-gov {'t': 34.2, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+hl-gov {'t': 34.35, 'phase': 'boot', 'event': 'armed'}
+hl-gov {'t': 35.22, 'phase': 'boot', 'event': 'arm', 'ack': 0, 'ok': True}
+hl-gov {'t': 35.31, 'phase': 'interlock high, runup', 'event': 'phase'}
+hl-gov {'t': 35.79, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'RC8: MotorInterlock HIGH'}
+hl-gov {'t': 42.8, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+hl-gov {'t': 42.83, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+hl-gov {'t': 46.14, 'phase': 'interlock high, runup', 'event': 'text', 'text': 'Governor Failed to Engage when Runup Completed'}
+hl-gov {'t': 65.44, 'phase': 'interlock high, runup', 'event': 'ack', 'command': 176, 'result': 0}
+hl-gov {'t': 65.44, 'phase': 'interlock high, runup', 'event': 'mode', 'custom_mode': 4}
+hl-gov {'t': 66.53, 'phase': 'interlock high, runup', 'event': 'set_mode', 'name': 'GUIDED', 'ack': 0, 'now': 4}
+hl-gov {'t': 66.53, 'phase': 'takeoff 15 m (autothrottle)', 'event': 'phase'}
+hl-gov {'t': 66.54, 'phase': 'takeoff 15 m (autothrottle)', 'event': 'ack', 'command': 22, 'result': 0}
+hl-gov {'t': 66.54, 'phase': 'takeoff 15 m (autothrottle)', 'event': 'takeoff', 'alt': 15, 'ack': 0}
+hl-gov {'t': 78.76, 'phase': 'takeoff 15 m (autothrottle)', 'event': 'text', 'text': 'Potential Thrust Loss (1)'}
+hl-gov {'t': 167.34, 'phase': 'partial engine loss SIM_ENGINE_MUL 0.6 with governor', 'event': 'phase'}
+hl-gov {'t': 167.35, 'phase': 'partial engine loss SIM_ENGINE_MUL 0.6 with governor', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 0.6, 'readback': 0.6000000238418579}
+hl-gov {'t': 167.36, 'phase': 'partial engine loss SIM_ENGINE_MUL 0.6 with governor', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 128, 'readback': 128.0}
+hl-gov {'t': 187.43, 'phase': 'engine loss cleared', 'event': 'phase'}
+hl-gov {'t': 187.46, 'phase': 'engine loss cleared', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 0, 'readback': 0.0}
+hl-gov {'t': 197.54, 'phase': 'LAND', 'event': 'phase'}
+hl-gov {'t': 197.56, 'phase': 'LAND', 'event': 'ack', 'command': 176, 'result': 0}
+hl-gov {'t': 197.56, 'phase': 'LAND', 'event': 'mode', 'custom_mode': 9}
+hl-gov {'t': 198.64, 'phase': 'LAND', 'event': 'set_mode', 'name': 'LAND', 'ack': 0, 'now': 9}
+hl-gov {'t': 211.51, 'phase': 'LAND', 'event': 'text', 'text': 'Disarming motors'}
+hl-gov {'t': 211.52, 'phase': 'LAND', 'event': 'disarmed'}
+hl-gov {'t': 212.05, 'phase': 'LAND', 'event': 'end', 'result': 'disarmed'}
+hl-gov {'t': 212.16, 'phase': 'LAND', 'event': 'stopped', 'code': 0}

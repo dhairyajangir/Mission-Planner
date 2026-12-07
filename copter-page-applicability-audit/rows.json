@@ -1,0 +1,206 @@
+[
+  {
+    "row_id": "mp-page:ConfigTradHeli4",
+    "classification": "Different airframe",
+    "gate": "SETUP requires displayFrameType, a connected HELICOPTER heartbeat and all parameters. The captured vehicle identifies as QUADROTOR. Helicopters can still belong to the Copter family.",
+    "missing": "An original SETUP capture from a helicopter identity with all parameters and frame display enabled.",
+    "source": [
+      "mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L89",
+      "mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L184",
+      "mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L187"
+    ],
+    "evidence": [
+      "gui-original-copter-adsb-thread-samples/long-window/windows-adsb-90.txt",
+      "gui-original-copter-frame-calibration/release.log"
+    ]
+  },
+  {
+    "row_id": "mp-page:ConfigFrameType",
+    "classification": "Earlier Copter firmware",
+    "gate": "SETUP requires displayFrameType, connected ArduCopter2, all parameters and version below 3.5. The stored 4.8.0-dev run opened ConfigFrameClassType under the same Frame Type label.",
+    "missing": "An original Frame Type capture naming ConfigFrameType on a connected pre-3.5 Copter.",
+    "source": [
+      "mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L79",
+      "mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L84",
+      "mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L188",
+      "mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L189"
+    ],
+    "evidence": [
+      "gui-original-copter-adsb-thread-samples/long-window/release.log",
+      "gui-original-copter-frame-calibration/release.log"
+    ]
+  },
+  {
+    "row_id": "mp-page:ConfigHWCompass",
+    "classification": "Different parameter schema",
+    "gate": "With compass configuration enabled, an open link and all parameters, SETUP tests for the presence of COMPASS_PRIO1_ID. The captured cache contains it (97539), and the release opened ConfigHWCompass2. This branch has no firmware-version comparison.",
+    "missing": "An original Compass capture naming ConfigHWCompass with a complete cache that lacks COMPASS_PRIO1_ID.",
+    "source": [
+      "mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L200",
+      "mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L202",
+      "mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L206"
+    ],
+    "evidence": [
+      "sitl-evidence/setup-page-disabled-reasons/copter-all-parameters.csv",
+      "gui-original-copter-sensors/sensors-FjBlM50a/release.log"
+    ]
+  },
+  {
+    "row_id": "mp-page:ConfigAntennaTracker",
+    "classification": "Other firmware family",
+    "gate": "SETUP requires displayAntennaTracker and connected ArduTracker firmware. CONFIG also registers this type for an open ArduTracker with all parameters. The separately reviewed Antenna.TrackerUI page has a different registration.",
+    "missing": "An original tracker-firmware session rendering ConfigAntennaTracker through either branch.",
+    "source": [
+      "mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L74",
+      "mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L311",
+      "mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L331",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L148",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L191",
+      "mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L313",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L193"
+    ],
+    "evidence": [
+      "gui-original-copter-adsb-thread-samples/long-window/release.log",
+      "coverage/copter-menu-capture-review.csv",
+      "mission-planner-gui-faces/connected/faces-index.csv"
+    ]
+  },
+  {
+    "row_id": "mp-page:ConfigREPL",
+    "classification": "Reachable on modern Copter",
+    "gate": "SETUP requires isAdvancedMode, displayREPL and an open stream. The compiled Advanced preset enables both flags. The archived disconnected expanded menu showed Terminal only; the connected capture shows the collapsed Advanced group. The registration has no parameter-count or vehicle-family predicate. Activate constructs AP_REPL and subscribes to responses. Deactivate calls Stop, which attempts a scripting-stop command before cancellation even if Start was never called. This is source evidence only.",
+    "missing": "A connected original Advanced > Script REPL selection with the visible initial page and its identity.",
+    "source": [
+      "mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L340",
+      "mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L349",
+      "mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L351",
+      "mission-planner-1.3.83-source/ExtLibs/Utilities/DisplayView.cs#L420",
+      "mission-planner-1.3.83-source/GCSViews/ConfigurationView/ConfigREPL.cs#L28",
+      "mission-planner-1.3.83-source/GCSViews/ConfigurationView/ConfigREPL.cs#L44",
+      "mission-planner-1.3.83-source/ExtLibs/ArduPilot/AP_REPL.cs#L111"
+    ],
+    "evidence": [
+      "copter-advanced-menu-registration/release-il.txt",
+      "gui-original-advanced-warnings-route/recovered/windows-advanced.txt",
+      "gui-original-copter-adsb-thread-samples/long-window/windows-adsb-90.txt"
+    ]
+  },
+  {
+    "row_id": "mp-page:ConfigArduplane",
+    "classification": "Other firmware family",
+    "gate": "CONFIG requires all parameters, an open link, ArduPlane firmware and displayBasicTuning. The connected Copter Basic Tuning menu leads to its own ConfigSimplePids registration.",
+    "missing": "An original ArduPlane Basic Tuning page capture with ConfigArduplane identity.",
+    "source": [
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L148",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L160",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L173",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L175",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L177"
+    ],
+    "evidence": [
+      "gui-original-copter-adsb-thread-samples/long-window/release.log",
+      "gui-original-copter-friendly-params/sensors-5eLzDluK/windows-config.txt",
+      "mission-planner-gui-faces/connected-arduplane/faces-index.csv"
+    ]
+  },
+  {
+    "row_id": "mp-page:ConfigArdurover",
+    "classification": "Other firmware family",
+    "gate": "CONFIG requires all parameters, an open link and ArduRover firmware. This branch registers its Basic Tuning page directly, with no displayBasicTuning condition.",
+    "missing": "An original ArduRover Basic Tuning capture naming ConfigArdurover.",
+    "source": [
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L148",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L186",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L188"
+    ],
+    "evidence": [
+      "gui-original-copter-adsb-thread-samples/long-window/release.log",
+      "mission-planner-gui-faces/connected-ardurover/faces-index.csv"
+    ]
+  },
+  {
+    "row_id": "mp-page:ConfigFriendlyParams",
+    "classification": "Custom display profile",
+    "gate": "CONFIG requires all parameters, an open link and displayStandardParams. Basic and Advanced presets leave it off. Loading a saved display view at startup clears it. The released layout component enabled it after loading a valid Custom XML; the stock connected menu omitted it.",
+    "missing": "A stock connected CONFIG capture of Standard Params after selecting an enabling Custom layout in the session.",
+    "source": [
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L148",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L196",
+      "mission-planner-1.3.83-source/MainV2.cs#L900",
+      "mission-planner-1.3.83-source/GCSViews/ConfigurationView/ConfigPlanner.cs#L1028",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L198"
+    ],
+    "evidence": [
+      "copter-friendly-custom-profile/profiles.csv",
+      "gui-original-copter-friendly-params/sensors-5eLzDluK/windows-config.txt",
+      "mission-planner-gui-faces/connected/faces-index.csv"
+    ]
+  },
+  {
+    "row_id": "mp-page:ConfigFriendlyParamsAdv",
+    "classification": "Custom display profile",
+    "gate": "CONFIG requires all parameters, an open link and displayAdvancedParams. The page is flagged advanced; drawing the menu also requires BackstageView.Advanced, set from isAdvancedMode. The recorded Custom XML enabled both, while the startup path clears the friendly-page flag.",
+    "missing": "A stock connected CONFIG capture of Advanced Params with both flags enabled in-session.",
+    "source": [
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L148",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L201",
+      "mission-planner-1.3.83-source/MainV2.cs#L601",
+      "mission-planner-1.3.83-source/MainV2.cs#L906",
+      "mission-planner-1.3.83-source/ExtLibs/Controls/BackstageView/BackstageView.cs#L285",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L203"
+    ],
+    "evidence": [
+      "copter-friendly-custom-profile/profiles.csv",
+      "gui-original-copter-friendly-params/sensors-5eLzDluK/windows-config.txt",
+      "mission-planner-gui-faces/connected/faces-index.csv"
+    ]
+  },
+  {
+    "row_id": "mp-page:ConfigOSD",
+    "classification": "Platform restriction",
+    "gate": "CONFIG requires all parameters, an open link, non-Mono runtime, displayOSD and at least one parameter starting with OSD (case insensitive). The captured cache has OSD_TYPE=0; key presence satisfies that predicate. Mono skips registration. SETUP’s visible ConfigHWOSD is a separate type.",
+    "missing": "An original non-Mono CONFIG Onboard OSD capture with the display flag enabled and an OSD-prefixed cache entry.",
+    "source": [
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L148",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L206",
+      "mission-planner-1.3.83-source/GCSViews/ConfigurationView/ConfigOSD.cs#L210",
+      "mission-planner-1.3.83-source/GCSViews/ConfigurationView/ConfigOSD.cs#L214",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L208"
+    ],
+    "evidence": [
+      "sitl-evidence/setup-page-disabled-reasons/copter-all-parameters.csv",
+      "gui-original-copter-osd/registration.txt",
+      "gui-original-copter-osd/manual-verified/config.png"
+    ]
+  },
+  {
+    "row_id": "mp-page:ConfigAteryxSensors",
+    "classification": "Other firmware family",
+    "gate": "CONFIG registers Ateryx Zero Sensors under the open-stream and Firmwares.Ateryx branch, outside the all-parameters block. The pinned vehicle reports ArduCopter.",
+    "missing": "An original ConfigAteryxSensors page capture with an active Ateryx connection.",
+    "source": [
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L231",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L233",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L236"
+    ],
+    "evidence": [
+      "gui-original-copter-adsb-thread-samples/long-window/release.log",
+      "mission-planner-gui-faces/connected/faces-index.csv"
+    ]
+  },
+  {
+    "row_id": "mp-page:ConfigAteryx",
+    "classification": "Other firmware family",
+    "gate": "CONFIG registers Ateryx Pids under the same open-stream and Firmwares.Ateryx branch, outside the all-parameters block. This is a separate type from ConfigAteryxSensors.",
+    "missing": "An original ConfigAteryx page capture with an active Ateryx connection.",
+    "source": [
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L231",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L233",
+      "mission-planner-1.3.83-source/GCSViews/SoftwareConfig.cs#L237"
+    ],
+    "evidence": [
+      "gui-original-copter-adsb-thread-samples/long-window/release.log",
+      "mission-planner-gui-faces/connected/faces-index.csv"
+    ]
+  }
+]

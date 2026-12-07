@@ -1,0 +1,196 @@
+{
+ "session": "C",
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/antennatracker",
+  "-w",
+  "-M",
+  "tracker",
+  "-I",
+  "9",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.165230,584.000000,0",
+  "--defaults",
+  "/mnt/e/DroneProject/The Drone Project/mission-planner-rea-upload/sitl-evidence/tracker-fault/C/boot-defaults.parm"
+ ],
+ "pid": 731,
+ "initial": {
+  "mode": 10,
+  "armed": true,
+  "nav_pitch": 0.0,
+  "nav_bearing": 90,
+  "wp_dist": 0,
+  "alt_error": 0.0,
+  "servo1": 0,
+  "servo2": 0,
+  "trk_lat": -353632610,
+  "trk_lon": 1491652299,
+  "trk_alt": 584000,
+  "gps_fix": 6,
+  "sim_us": 17061506,
+  "trk_yaw": 2.8,
+  "trk_pitch": 0.0
+ },
+ "exit_code": 0,
+ "events": [
+  {
+   "t": 1795352852.69,
+   "phase": "start",
+   "event": "mode",
+   "custom_mode": 16,
+   "name": "INITIALISING"
+  },
+  {
+   "t": 1795352853.91,
+   "phase": "start",
+   "event": "statustext",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 1795352853.91,
+   "phase": "start",
+   "event": "statustext",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 1795352854.91,
+   "phase": "start",
+   "event": "mode",
+   "custom_mode": 10,
+   "name": "AUTO"
+  },
+  {
+   "t": 1795352854.91,
+   "phase": "start",
+   "event": "statustext",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 1795352854.91,
+   "phase": "start",
+   "event": "statustext",
+   "text": "RCInput: decoding UDP (Pulses)"
+  },
+  {
+   "t": 1795352856.92,
+   "phase": "start",
+   "event": "statustext",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 1795352856.92,
+   "phase": "start",
+   "event": "statustext",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 1795352857.93,
+   "phase": "start",
+   "event": "statustext",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 1795352858.53,
+   "phase": "start",
+   "event": "statustext",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 1795352858.53,
+   "phase": "start",
+   "event": "statustext",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 1795352858.6,
+   "phase": "start",
+   "event": "statustext",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 1795352858.61,
+   "phase": "start",
+   "event": "statustext",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 1795352862.89,
+   "phase": "start",
+   "event": "statustext",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 1795352862.99,
+   "phase": "start",
+   "event": "statustext",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 1795352868.99,
+   "phase": "start",
+   "event": "command_ack",
+   "msg": {
+    "mavpackettype": "COMMAND_ACK",
+    "command": 176,
+    "result": 0,
+    "progress": 0,
+    "result_param2": 0,
+    "target_system": 255,
+    "target_component": 0
+   }
+  },
+  {
+   "t": 1795352870.99,
+   "phase": "param YAW_RANGE",
+   "event": "param_set",
+   "name": "YAW_RANGE",
+   "sent": 0,
+   "readback": 0.0
+  },
+  {
+   "t": 1795352871.01,
+   "phase": "param ALT_SOURCE",
+   "event": "param_set",
+   "name": "ALT_SOURCE",
+   "sent": 1,
+   "readback": 1.0
+  },
+  {
+   "t": 1795352873.31,
+   "phase": "C01 brg90 500m +100m",
+   "event": "statustext",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 1795352873.31,
+   "phase": "C01 brg90 500m +100m",
+   "event": "statustext",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 1795352881.91,
+   "phase": "C01 brg90 500m +100m",
+   "event": "statustext",
+   "text": "PreArm: 3D Accel calibration needed"
+  },
+  {
+   "t": 1795352895.16,
+   "phase": "C02 brg270 500m -50m",
+   "event": "statustext",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 1795352895.33,
+   "phase": "C02 brg270 500m -50m",
+   "event": "statustext",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 1795352912.92,
+   "phase": "C03 brg0 500m +300m",
+   "event": "statustext",
+   "text": "PreArm: 3D Accel calibration needed"
+  }
+ ]
+}

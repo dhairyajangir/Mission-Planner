@@ -1,0 +1,7 @@
+set pagination off
+set confirm off
+handle SIGALRM SIGUSR1 SIGUSR2 SIGPIPE SIGURG nostop noprint pass
+run
+bt 15
+info registers rip
+x/3i $pc

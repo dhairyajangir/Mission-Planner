@@ -1,0 +1,3 @@
+Run 1 of case mission-pause-faults (archived, not repeated as-is). It sent MAV_CMD_DO_PAUSE_CONTINUE param1=2.0 (DENIED, no pause) and then param1=NaN.
+About 3.4 s after the NaN command the simulator printed "ERROR: Floating point exception - aborting" (exit code -6) and the TCP link reset, so the 256.0 case, the link-drop case and AUTO re-entry never ran.
+Follow-ups: the script was changed so mission-pause-faults sends 2.0 and 256.0 only, mission-pause-nan sends NaN alone (run under gdb for the backtrace), and mission-pause-nan-no-fpe-trap repeats it with SIM_FLOAT_EXCEPT=0.

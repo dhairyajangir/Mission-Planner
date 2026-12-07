@@ -1,0 +1,55 @@
+  0.897 RX STATUSTEXT {severity : 6, text : Barometer 1 calibration complete, id : 0, chunk_seq : 0}
+  0.897 RX STATUSTEXT {severity : 6, text : Barometer 2 calibration complete, id : 0, chunk_seq : 0}
+  1.429 RX STATUSTEXT {severity : 6, text : ArduPilot Ready, id : 0, chunk_seq : 0}
+  1.726 RX STATUSTEXT {severity : 6, text : RC7: SaveWaypoint LOW, id : 0, chunk_seq : 0}
+  3.429 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 initialised, id : 0, chunk_seq : 0}
+  3.429 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 initialised, id : 0, chunk_seq : 0}
+  3.429 RX STATUSTEXT {severity : 6, text : AHRS: EKF3 active, id : 0, chunk_seq : 0}
+  4.776 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 tilt alignment complete, id : 0, chunk_seq : 0}
+  4.776 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 tilt alignment complete, id : 0, chunk_seq : 0}
+  4.875 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+  4.875 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 MAG0 initial yaw alignment complete, id : 0, chunk_seq : 0}
+  8.787 RX STATUSTEXT {severity : 6, text : GPS 1: probing for u-blox at 230400 baud, id : 0, chunk_seq : 0}
+  8.805 RX STATUSTEXT {severity : 6, text : GPS 1: detected u-blox, id : 0, chunk_seq : 0}
+ 19.001 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 origin set, id : 0, chunk_seq : 0}
+ 19.025 RX STATUSTEXT {severity : 6, text : Field Elevation Set: 584m, id : 0, chunk_seq : 0}
+ 19.194 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 origin set, id : 0, chunk_seq : 0}
+ 40.598 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 is using GPS, id : 0, chunk_seq : 0}
+ 40.606 RX STATUSTEXT {severity : 6, text : EKF3 IMU1 is using GPS, id : 0, chunk_seq : 0}
+ 45.017 --- upload with two dropped items
+ 45.017 TX mission_count_send(1, 0, 6, 0)
+ 45.023 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 0, mission_type : 0}
+ 45.023 TX mission_item_int_send(1, 0, 0, 0, 16, 0, 1, 0.0, 0.0, 0.0, 0.0, -353632610, 1491652300, 584.0, 0)
+ 45.030 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 1, mission_type : 0}
+ 45.030 TX mission_item_int_send(1, 0, 1, 3, 22, 1, 1, 0.0, 0.0, 0.0, 0.0, 0, 0, 15, 0)
+ 45.036 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 0}
+ 45.037 TX DROPPED mission_item_int_send(1, 0, 2, 3, 16, 0, 1, 0.0, 0.0, 0.0, 0.0, -353628118, 1491652300, 15, 0)
+ 46.033 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 2, mission_type : 0}
+ 46.033 TX mission_item_int_send(1, 0, 2, 3, 16, 0, 1, 0.0, 0.0, 0.0, 0.0, -353628118, 1491652300, 15, 0)
+ 46.039 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 3, mission_type : 0}
+ 46.039 TX mission_item_int_send(1, 0, 3, 3, 16, 0, 1, 0.0, 0.0, 0.0, 0.0, -353628118, 1491657808, 15, 0)
+ 46.046 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 4, mission_type : 0}
+ 46.046 TX DROPPED mission_item_int_send(1, 0, 4, 3, 177, 0, 1, 2, 2, 0.0, 0.0, 0, 0, 0.0, 0)
+ 47.049 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 4, mission_type : 0}
+ 47.049 TX mission_item_int_send(1, 0, 4, 3, 177, 0, 1, 2, 2, 0.0, 0.0, 0, 0, 0.0, 0)
+ 47.055 RX MISSION_REQUEST {target_system : 255, target_component : 0, seq : 5, mission_type : 0}
+ 47.055 TX mission_item_int_send(1, 0, 5, 3, 20, 0, 1, 0.0, 0.0, 0.0, 0.0, 0, 0, 0.0, 0)
+ 47.101 RX MISSION_ACK {target_system : 255, target_component : 0, type : 0, mission_type : 0}
+ 47.101 TX mission_request_list_send(1, 0, 0)
+ 47.104 RX MISSION_COUNT {target_system : 255, target_component : 0, count : 6, mission_type : 0}
+ 47.104 TX mission_request_int_send(1, 0, 0, 0)
+ 47.111 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 0, frame : 0, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353632610, y : 1491652299, z : 584.0899658203125, mission_type : 0}
+ 47.111 TX mission_request_int_send(1, 0, 1, 0)
+ 47.118 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 1, frame : 3, command : 22, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : 0, y : 0, z : 15.0, mission_type : 0}
+ 47.118 TX mission_request_int_send(1, 0, 2, 0)
+ 47.124 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 2, frame : 3, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353628118, y : 1491652300, z : 15.0, mission_type : 0}
+ 47.124 TX mission_request_int_send(1, 0, 3, 0)
+ 47.131 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 3, frame : 3, command : 16, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : -353628118, y : 1491657808, z : 15.0, mission_type : 0}
+ 47.131 TX mission_request_int_send(1, 0, 4, 0)
+ 47.138 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 4, frame : 0, command : 177, current : 0, autocontinue : 1, param1 : 2.0, param2 : 2.0, param3 : 0.0, param4 : 0.0, x : 0, y : 0, z : 0.0, mission_type : 0}
+ 47.138 TX mission_request_int_send(1, 0, 5, 0)
+ 47.154 RX MISSION_ITEM_INT {target_system : 255, target_component : 0, seq : 5, frame : 0, command : 20, current : 0, autocontinue : 1, param1 : 0.0, param2 : 0.0, param3 : 0.0, param4 : 0.0, x : 0, y : 0, z : 0.0, mission_type : 0}
+ 47.154 TX mission_ack_send(1, 0, 0, 0)
+ 48.352 RX STATUSTEXT {severity : 6, text : Arming motors, id : 0, chunk_seq : 0}
+ 49.056 RX STATUSTEXT {severity : 6, text : Mission: 1 Takeoff, id : 0, chunk_seq : 0}
+ 54.085 RX STATUSTEXT {severity : 6, text : EKF3 IMU0 MAG0 in-flight yaw alignment complete, id : 0, chunk_seq : 0}

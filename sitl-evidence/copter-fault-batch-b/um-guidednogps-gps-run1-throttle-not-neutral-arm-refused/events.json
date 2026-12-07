@@ -1,0 +1,552 @@
+{
+ "session": "um-guidednogps-gps",
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/arducopter",
+  "-w",
+  "--model",
+  "X",
+  "--defaults",
+  "/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm,/home/think/cg-fault-batch-b-I16/um-guidednogps-gps/extra.parm",
+  "-I",
+  "16",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.165230,584.000000,0"
+ ],
+ "instance": 16,
+ "dataflash": [
+  {
+   "file": "dataflash-00000001.BIN.gz",
+   "raw_bytes": 6590464,
+   "raw_sha256": "a9331ef098d66d04cbdf35636a0b6d5fe5739fd56c8c76c47cb5e3b0c4675314"
+  }
+ ],
+ "events": [
+  {
+   "t": 0.03,
+   "phase": "boot",
+   "event": "started",
+   "cmd": [
+    "/home/think/ap-snapshot/build/sitl/bin/arducopter",
+    "-w",
+    "--model",
+    "X",
+    "--defaults",
+    "/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm,/home/think/cg-fault-batch-b-I16/um-guidednogps-gps/extra.parm",
+    "-I",
+    "16",
+    "-s",
+    "1",
+    "--home",
+    "-35.363261,149.165230,584.000000,0"
+   ],
+   "pid": 1402
+  },
+  {
+   "t": 2.17,
+   "phase": "boot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 2.22,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.23,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.24,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.25,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.25,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.26,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.26,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.26,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 2.27,
+   "phase": "boot",
+   "event": "disarmed"
+  },
+  {
+   "t": 3.09,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 3.1,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 3.62,
+   "phase": "boot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 3.91,
+   "phase": "boot",
+   "event": "text",
+   "text": "RC7: SaveWaypoint LOW"
+  },
+  {
+   "t": 5.61,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 5.62,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 5.62,
+   "phase": "boot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 6.96,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 6.97,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 7.06,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 7.07,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 10.97,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 11.04,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 21.19,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 21.22,
+   "phase": "boot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 21.38,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 31.61,
+   "phase": "boot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 31.69,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 4
+  },
+  {
+   "t": 31.72,
+   "phase": "boot",
+   "event": "text",
+   "text": "PreArm: Need Position Estimate"
+  },
+  {
+   "t": 32.7,
+   "phase": "boot",
+   "event": "set_mode",
+   "name": "GUIDED",
+   "ack": 0,
+   "now": 4
+  },
+  {
+   "t": 32.71,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 32.71,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 36.63,
+   "phase": "boot",
+   "event": "text",
+   "text": "PreArm: Need Position Estimate"
+  },
+  {
+   "t": 36.81,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 36.82,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 41.21,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 41.23,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 43.35,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 43.35,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 45.33,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 45.33,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 49.35,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 49.36,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 53.45,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 53.46,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 57.56,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 57.56,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 61.76,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 61.77,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 65.85,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 65.96,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 70.14,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 70.2,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 74.26,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 74.27,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 78.3,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 78.44,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 82.5,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 82.51,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 86.6,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 86.61,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 90.71,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 90.71,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 94.81,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 95.2,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 99.33,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 99.34,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 103.41,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 103.54,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 107.71,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 107.92,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 111.95,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 112.22,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 116.31,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 116.31,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 120.44,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 120.49,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Throttle (RC3) is not neutral"
+  },
+  {
+   "t": 124.69,
+   "phase": "boot",
+   "event": "arm",
+   "ok": false
+  },
+  {
+   "t": 124.75,
+   "phase": "boot",
+   "event": "stopped",
+   "code": 0
+  }
+ ]
+}

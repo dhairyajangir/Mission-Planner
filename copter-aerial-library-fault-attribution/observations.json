@@ -1,0 +1,90 @@
+{
+  "trace_libraries": [
+    "AP_Stats",
+    "AP_TECS",
+    "AP_L1_Control",
+    "AP_Landing",
+    "APM_Control",
+    "AP_InertialNav",
+    "AP_DAL",
+    "AP_RPM",
+    "AP_GroundEffect",
+    "AP_ICEngine",
+    "AP_Quicktune",
+    "AC_InputManager",
+    "AP_Navigation",
+    "AP_ROMFS"
+  ],
+  "trace_modes": [
+    "ModeAcro_Heli",
+    "ModeGuidedCustom"
+  ],
+  "source_pin": "72b238201f5ea3b556e3809b2ec704fcf701474a",
+  "transcript_banner": "ArduCopter V4.8.0-dev (15a10bb4)",
+  "case": "ReplayOriginFrame",
+  "library": "AP_DAL",
+  "origin_records": {
+    "RSO2": 2,
+    "RSO3": 1
+  },
+  "inside_open_frames": {},
+  "observations": [
+    {
+      "line": 189210,
+      "text": "AT-0001.3: ########## ReplayOriginFrame (check an EKF origin set from a GCS is logged after the current replay frame)  ##########"
+    },
+    {
+      "line": 189238,
+      "text": "AT-0003.1: AP: EKF3 IMU0 origin set"
+    },
+    {
+      "line": 189276,
+      "text": "AT-0006.0: Received wanted PARAM_VALUE GPS1_TYPE=1.000000"
+    },
+    {
+      "line": 189292,
+      "text": "AT-0006.0: GPS1_TYPE is now 0.000000"
+    },
+    {
+      "line": 189296,
+      "text": "AT-0006.0: LOG_REPLAY is now 1.000000"
+    },
+    {
+      "line": 189312,
+      "text": "arducopter: Starting sketch 'ArduCopter'"
+    },
+    {
+      "line": 189384,
+      "text": "AT-0007.2: AP: EKF2 IMU0 origin set"
+    },
+    {
+      "line": 189386,
+      "text": "AT-0007.2: AP: EKF3 IMU0 origin set"
+    },
+    {
+      "line": 189468,
+      "text": "AT-0008.6: Origin messages: {'RSO2': 2, 'RSO3': 1}, logged inside a frame: {}"
+    },
+    {
+      "line": 189518,
+      "text": "AT-0008.7: GPS1_TYPE is now 1.000000"
+    },
+    {
+      "line": 189522,
+      "text": "AT-0008.7: LOG_REPLAY is now 0.000000"
+    },
+    {
+      "line": 189601,
+      "text": "AT-0009.2: PASSED: \"ReplayOriginFrame (check an EKF origin set from a GCS is logged after the current replay frame)\""
+    }
+  ],
+  "sha256": {
+    "ardupilot-source/ardupilot-master/Tools/autotest/arducopter.py": "db6cd5b1fcc0aeb1614a6034ab0a998c9bba9e966f6cae8a20adff94ea19f614",
+    "ardupilot-source/ardupilot-master/libraries/AP_DAL/AP_DAL.cpp": "67f801e36bc66a0b39556bb9283036ea95a71d154fc14cac89f09c3a7d637e6e",
+    "ardupilot-source/ardupilot-master/libraries/AP_NavEKF2/AP_NavEKF2.cpp": "bc01f362381f7ea2f68248d9de94a78b08c7212d8fcca489f0edab15fc60ba2b",
+    "ardupilot-source/ardupilot-master/libraries/AP_NavEKF3/AP_NavEKF3.cpp": "367afed95bef4dfab5f16147c3daf9df8682e19f57f7f81f3646769e375dc44f",
+    "sitl-evidence/autotest/autotest-final.csv": "8f2b4f084f58b775b0bac90f06ae464a89d9cd72486920a0680d2e0085b06fda",
+    "sitl-evidence/autotest/autotest-results.csv": "d07df4f1f0b516dc791e7452194f9152dec77045c4266e998fcd9f0fce77c0c3",
+    "sitl-evidence/autotest/Copter-rerun1.log.gz": "2d83cea11a741ab1d10c91f9592cbd076ffd1960f21103e279bf6fd8e69fc461"
+  }
+}

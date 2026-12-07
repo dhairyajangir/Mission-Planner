@@ -1,0 +1,108 @@
+{
+  "release_sha256": "ff3694f7a9038caf756545049dd7aef74e3d0d8fe3586e87aa881045704dd6f9",
+  "suite_log_sha256": "2d83cea11a741ab1d10c91f9592cbd076ffd1960f21103e279bf6fd8e69fc461",
+  "controls": {
+    "case-1-status-10-id-1": {
+      "text": "\r\nid:1 x:200.0 y:300.0 z:100.0 fit:0.0 10\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    },
+    "case-1-status-10-id-0": {
+      "text": "\r\nid:0 x:100.0 y:200.0 z:300.0 fit:0.0 10\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    },
+    "case-1-status-10-id-2": {
+      "text": "\r\nid:2 x:300.0 y:100.0 z:200.0 fit:0.0 10\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    },
+    "case-1-status-4-id-2": {
+      "text": "\r\nid:2 x:300.0 y:100.0 z:200.0 fit:0.0 MAG_CAL_SUCCESS\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    },
+    "case-1-status-4-id-1": {
+      "text": "\r\nid:1 x:200.0 y:300.0 z:100.0 fit:0.0 MAG_CAL_SUCCESS\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    },
+    "case-1-status-4-id-0": {
+      "text": "\r\nid:0 x:100.0 y:200.0 z:300.0 fit:0.0 MAG_CAL_SUCCESS\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    },
+    "case-2-status-10-id-0": {
+      "text": "\r\nid:0 x:100.0 y:200.0 z:300.0 fit:0.0 10\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    },
+    "case-2-status-4-id-0": {
+      "text": "\r\nid:0 x:100.0 y:200.0 z:300.0 fit:0.0 MAG_CAL_SUCCESS\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    },
+    "case-3-status-10-id-1": {
+      "text": "\r\nid:1 x:200.0 y:300.0 z:100.0 fit:0.0 10\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    },
+    "case-3-status-10-id-0": {
+      "text": "\r\nid:0 x:100.0 y:200.0 z:300.0 fit:0.0 10\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    },
+    "case-3-status-4-id-1": {
+      "text": "\r\nid:1 x:200.0 y:300.0 z:100.0 fit:0.0 MAG_CAL_SUCCESS\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    },
+    "case-3-status-4-id-0": {
+      "text": "\r\nid:0 x:100.0 y:200.0 z:300.0 fit:0.0 MAG_CAL_SUCCESS\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    },
+    "case-4-status-10-id-1": {
+      "text": "\r\nid:1 x:200.0 y:300.0 z:100.0 fit:0.0 10\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    },
+    "case-4-status-10-id-0": {
+      "text": "\r\nid:0 x:100.0 y:200.0 z:300.0 fit:0.0 10\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    },
+    "case-4-status-10-id-2": {
+      "text": "\r\nid:2 x:300.0 y:100.0 z:200.0 fit:0.0 10\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    },
+    "case-4-status-4-id-2": {
+      "text": "\r\nid:2 x:300.0 y:100.0 z:200.0 fit:0.0 MAG_CAL_SUCCESS\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    },
+    "case-4-status-4-id-1": {
+      "text": "\r\nid:1 x:200.0 y:300.0 z:100.0 fit:0.0 MAG_CAL_SUCCESS\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    },
+    "case-4-status-4-id-0": {
+      "text": "\r\nid:0 x:100.0 y:200.0 z:300.0 fit:0.0 MAG_CAL_SUCCESS\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    }
+  },
+  "ordered_case_2": {
+    "progress": {
+      "text": "id:0 99% \r\n",
+      "bar": 99,
+      "indicator_argb": "FFF0F0F0"
+    },
+    "result": {
+      "text": "id:0 99% \r\nid:0 x:100.0 y:200.0 z:300.0 fit:0.0 10\n",
+      "bar": 100,
+      "indicator_argb": "FF008000"
+    }
+  }
+}

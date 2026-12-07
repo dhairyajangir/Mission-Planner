@@ -1,0 +1,80 @@
+[
+ {
+  "case": "baseline seq1 (throttle) pct 50 2 s",
+  "seq": 1,
+  "type": 0,
+  "throttle": 50,
+  "timeout": 2,
+  "ack": 0,
+  "max_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1750,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1500,
+   "s2": 0,
+   "s3": 1500,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "Throttle armed",
+   "Throttle disarmed",
+   "AHRS: DCM active",
+   "AHRS: EKF3 active"
+  ],
+  "armed_end": false,
+  "sim_alive": true
+ },
+ {
+  "case": "timeout NaN",
+  "seq": 1,
+  "type": 0,
+  "throttle": 30,
+  "timeout": NaN,
+  "ack": null,
+  "max_pwm": {
+   "s1": 0,
+   "s2": 0,
+   "s3": 0,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "min_pwm": {
+   "s1": 0,
+   "s2": 0,
+   "s3": 0,
+   "s4": 0,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": null,
+  "texts": [],
+  "armed_end": false,
+  "sim_alive": false
+ }
+]

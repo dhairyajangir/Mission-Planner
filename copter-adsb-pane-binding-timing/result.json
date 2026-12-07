@@ -1,0 +1,51 @@
+{
+  "same_thread": "0x7d63506b4bc0",
+  "sort_s": 14.8238,
+  "sort_end_to_switch_exit_s": 0.27903,
+  "wall_to_trace_origin_range_ms": 1.18,
+  "all_samples": 1232,
+  "before_blank": 21,
+  "blank_samples": 1211,
+  "last_pre_finish_blank_after_sort_at_least_s": 113.3493,
+  "post_switch_window_s": 60,
+  "blank_reads_wholly_inside_window": 565,
+  "largest_start_gap_inside_window_s": 0.2774,
+  "overlapping_paired_callbacks": 217,
+  "inside_callback_wall_s": 58.52613,
+  "outside_callback_wall_s": 1.47387,
+  "traced_paint_enters_in_window": {},
+  "prior_root_frame_brackets": {
+    "first": {
+      "blank_after_sort_at_least_s": 3.658,
+      "paint_after_sort_by_s": 18.658
+    },
+    "second": {
+      "blank_after_sort_at_least_s": 3.138,
+      "paint_after_sort_by_s": 17.212
+    }
+  },
+  "wire": {
+    "records": 12880,
+    "disarmed_heartbeats": 174,
+    "outbound": {
+      "HEARTBEAT": 174,
+      "REQUEST_DATA_STREAM": 76,
+      "STATUSTEXT": 3,
+      "COMMAND_LONG": 25,
+      "AUTOPILOT_VERSION_REQUEST": 2,
+      "FILE_TRANSFER_PROTOCOL": 3,
+      "TIMESYNC": 17
+    },
+    "command_long": {
+      "512": 18,
+      "520": 1,
+      "42428": 2,
+      "511": 4
+    },
+    "ftp_opcodes": {
+      "2": 1,
+      "4": 1,
+      "15": 1
+    }
+  }
+}

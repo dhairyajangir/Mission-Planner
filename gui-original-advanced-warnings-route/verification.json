@@ -1,0 +1,44 @@
+{
+  "release_files": 1317,
+  "advanced_pane_colors": 1483,
+  "manager": {
+    "opened": {
+      "handle": "0x2003ce",
+      "width": 872,
+      "height": 238,
+      "x": 22,
+      "y": 22,
+      "color_counts": {
+        "screen": 345,
+        "framebuffer": 345,
+        "client": 345
+      }
+    },
+    "settled": {
+      "handle": "0x2003ce",
+      "width": 930,
+      "height": 300,
+      "x": 140,
+      "y": 120,
+      "color_counts": {
+        "screen": 345,
+        "framebuffer": 345,
+        "client": 345
+      }
+    }
+  },
+  "artifacts_sha256": {
+    "screen-opened.png": "63e958164af38e35f5278c5bbf395a7e316362ad0520c4cface11a9a65fad913",
+    "framebuffer-opened.png": "501304ec17f0734941dc27a33cc40608de32dc138daea7d2900b01099c93cb26",
+    "client-opened.png": "5804cfc15fe44800ee912aa60fb7518bb137f5d64a058af4df19daf9df8812ae",
+    "screen-settled.png": "bcd9b3c7f6f0bf93714dd9df1aada0d871354121028409fc43e1be21a7f2f2ac",
+    "framebuffer-settled.png": "0ecede92c0ef5258526c87cddeffc3db854ca8b20b09f69cb2bdcf0f502cf6b7",
+    "client-settled.png": "9232862d806ba81209f5840a53f208bfb8ceee3d6d27411eb2120eeef425591c",
+    "screen-advanced.png": "a2c19c8cade246bf0adb728a53d999c646c7b35854ebbd71a599bde65728f4b7",
+    "windows-advanced.txt": "ead47fa770b306f585dc12ee69d6ee0506d676e6d8b947cae3ac2ea2b399114e",
+    "windows-opened.txt": "27362b0100a0a9eac10103e59613bc046dbdb743a0cd4fcb7f15cae96fefbd78",
+    "windows-settled.txt": "deedb2580138576b4542303df21de9768324a2a905d7917f06c6db08de5f61a4",
+    "release.log": "09f6be29318e80c643d3123610973fa26248b07c3dfbfc04db1d77070f939863",
+    "observation.log": "2676b438fea32a7baf0a6242080f286291af4f58bf71c195ff9680d91710c149"
+  }
+}

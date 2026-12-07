@@ -1,0 +1,399 @@
+{
+ "case": "qmotor",
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/arduplane",
+  "-w",
+  "--model",
+  "quadplane",
+  "--defaults",
+  "/home/think/ap-snapshot/Tools/autotest/default_params/quadplane.parm,/home/think/cg-fault-c-qmotor/batch-c.parm",
+  "-I",
+  "18",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.16523,584.0,0"
+ ],
+ "extra_defaults": "FLTMODE_CH 0\n",
+ "pid": 276,
+ "exit_code": 0,
+ "events": [
+  {
+   "t": 0.08,
+   "phase": "boot",
+   "event": "heartbeat",
+   "mode": "INITIALISING",
+   "armed": false
+  },
+  {
+   "t": 0.82,
+   "phase": "boot",
+   "event": "heartbeat",
+   "mode": "MANUAL",
+   "armed": false
+  },
+  {
+   "t": 0.82,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete",
+   "severity": 6
+  },
+  {
+   "t": 0.82,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete",
+   "severity": 6
+  },
+  {
+   "t": 0.82,
+   "phase": "boot",
+   "event": "text",
+   "text": "Airspeed 1 calibration started",
+   "severity": 6
+  },
+  {
+   "t": 0.82,
+   "phase": "boot",
+   "event": "text",
+   "text": "ArduPilot Ready",
+   "severity": 6
+  },
+  {
+   "t": 0.92,
+   "phase": "boot",
+   "event": "text",
+   "text": "Throttle failsafe off",
+   "severity": 4
+  },
+  {
+   "t": 2.46,
+   "phase": "boot",
+   "event": "text",
+   "text": "Airspeed 1 calibrated",
+   "severity": 6
+  },
+  {
+   "t": 8.16,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud",
+   "severity": 6
+  },
+  {
+   "t": 8.16,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox",
+   "severity": 6
+  },
+  {
+   "t": 9.34,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised",
+   "severity": 6
+  },
+  {
+   "t": 9.34,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised",
+   "severity": 6
+  },
+  {
+   "t": 11.12,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete",
+   "severity": 6
+  },
+  {
+   "t": 11.12,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete",
+   "severity": 6
+  },
+  {
+   "t": 11.21,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete",
+   "severity": 6
+  },
+  {
+   "t": 11.23,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete",
+   "severity": 6
+  },
+  {
+   "t": 19.33,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set",
+   "severity": 6
+  },
+  {
+   "t": 19.33,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS",
+   "severity": 6
+  },
+  {
+   "t": 19.38,
+   "phase": "boot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m",
+   "severity": 6
+  },
+  {
+   "t": 19.5,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set",
+   "severity": 6
+  },
+  {
+   "t": 19.5,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS",
+   "severity": 6
+  },
+  {
+   "t": 19.51,
+   "phase": "boot",
+   "event": "text",
+   "text": "AHRS: EKF3 active",
+   "severity": 6
+  },
+  {
+   "t": 40.1,
+   "phase": "boot",
+   "event": "param",
+   "name": "SERVO1_FUNCTION",
+   "sent": null,
+   "readback": 4.0
+  },
+  {
+   "t": 40.18,
+   "phase": "boot",
+   "event": "param",
+   "name": "SERVO2_FUNCTION",
+   "sent": null,
+   "readback": 19.0
+  },
+  {
+   "t": 40.29,
+   "phase": "boot",
+   "event": "param",
+   "name": "SERVO3_FUNCTION",
+   "sent": null,
+   "readback": 70.0
+  },
+  {
+   "t": 40.38,
+   "phase": "boot",
+   "event": "param",
+   "name": "SERVO4_FUNCTION",
+   "sent": null,
+   "readback": 21.0
+  },
+  {
+   "t": 40.48,
+   "phase": "boot",
+   "event": "param",
+   "name": "SERVO5_FUNCTION",
+   "sent": null,
+   "readback": 33.0
+  },
+  {
+   "t": 40.64,
+   "phase": "boot",
+   "event": "param",
+   "name": "SERVO6_FUNCTION",
+   "sent": null,
+   "readback": 34.0
+  },
+  {
+   "t": 40.69,
+   "phase": "boot",
+   "event": "param",
+   "name": "SERVO7_FUNCTION",
+   "sent": null,
+   "readback": 35.0
+  },
+  {
+   "t": 40.77,
+   "phase": "boot",
+   "event": "param",
+   "name": "SERVO8_FUNCTION",
+   "sent": null,
+   "readback": 36.0
+  },
+  {
+   "t": 40.88,
+   "phase": "boot",
+   "event": "param",
+   "name": "SERVO9_FUNCTION",
+   "sent": null,
+   "readback": 0.0
+  },
+  {
+   "t": 40.98,
+   "phase": "boot",
+   "event": "param",
+   "name": "SERVO10_FUNCTION",
+   "sent": null,
+   "readback": 0.0
+  },
+  {
+   "t": 41.15,
+   "phase": "boot",
+   "event": "param",
+   "name": "SERVO11_FUNCTION",
+   "sent": null,
+   "readback": 0.0
+  },
+  {
+   "t": 41.18,
+   "phase": "boot",
+   "event": "param",
+   "name": "SERVO12_FUNCTION",
+   "sent": null,
+   "readback": 0.0
+  },
+  {
+   "t": 41.18,
+   "phase": "boot",
+   "event": "motor1_output",
+   "output": 5
+  },
+  {
+   "t": 41.18,
+   "phase": "QLOITER before arming",
+   "event": "command_ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 41.19,
+   "phase": "QLOITER before arming",
+   "event": "heartbeat",
+   "mode": "QLOITER",
+   "armed": false
+  },
+  {
+   "t": 44.2,
+   "phase": "QLOITER before arming",
+   "event": "mode_request",
+   "requested": 19,
+   "base_mode": 1,
+   "mode_before": "MANUAL",
+   "acks": [
+    0
+   ],
+   "texts": [],
+   "mode_after": "QLOITER",
+   "armed_after": false,
+   "alt_after": -0.1
+  },
+  {
+   "t": 44.3,
+   "phase": "arm",
+   "event": "command_ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 44.32,
+   "phase": "arm",
+   "event": "text",
+   "text": "Throttle armed",
+   "severity": 6
+  },
+  {
+   "t": 45.13,
+   "phase": "arm",
+   "event": "heartbeat",
+   "mode": "QLOITER",
+   "armed": true
+  },
+  {
+   "t": 67.11,
+   "phase": "climb (throttle stick 1800)",
+   "event": "climb",
+   "reached_30m": true,
+   "alt": 30.3
+  },
+  {
+   "t": 87.17,
+   "phase": "hover baseline",
+   "event": "param",
+   "name": "SIM_ENGINE_FAIL",
+   "sent": "16",
+   "readback": 16.0
+  },
+  {
+   "t": 87.18,
+   "phase": "hover baseline",
+   "event": "param",
+   "name": "SIM_ENGINE_MUL",
+   "sent": "0.5",
+   "readback": 0.5
+  },
+  {
+   "t": 90.23,
+   "phase": "motor 5 thrust x0.5",
+   "event": "text",
+   "text": "Potential VTOL Thrust Loss (1)",
+   "severity": 0
+  },
+  {
+   "t": 109.46,
+   "phase": "motor 5 thrust x0.5",
+   "event": "text",
+   "text": "SIM Hit ground at 1.307580 m/s",
+   "severity": 6
+  },
+  {
+   "t": 112.27,
+   "phase": "motor 5 thrust x0.5",
+   "event": "param",
+   "name": "SIM_ENGINE_MUL",
+   "sent": "0.0",
+   "readback": 0.0
+  },
+  {
+   "t": 152.33,
+   "phase": "motor 5 thrust x0",
+   "event": "end_state",
+   "mode": "QLOITER",
+   "armed": true,
+   "alt_rel_m": 0.0,
+   "airspeed": 0.7,
+   "groundspeed": 0.0,
+   "throttle": 47,
+   "roll_deg": 0.1,
+   "pitch_deg": 0.1,
+   "gps_fix": 6,
+   "gps_sats": 10,
+   "arspd_healthy": true,
+   "est_lat": -35.3629003,
+   "est_lon": 149.1646038,
+   "sim_lat": -35.3629005,
+   "sim_lon": 149.1646041,
+   "sim_alt": null,
+   "servo3": 1000,
+   "servo5": 1950,
+   "servo6": 1150,
+   "servo7": 1639,
+   "servo8": 1696
+  }
+ ]
+}

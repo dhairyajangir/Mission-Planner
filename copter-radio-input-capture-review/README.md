@@ -1,0 +1,11 @@
+# Radio input on the stock Copter calibration page
+
+Mission Planner displayed Radio Calibration for 20 seconds before the operator selected Servo Output. The screenshot shows Roll (rc1) and Yaw (rc4) at 1500. Radio 5 and 8 show 1800, Radio 6 and 7 show 1000, and Radio 9 through 16 show zero. All 14 readable values match every one of the 40 incoming RC_CHANNELS messages in that interval. The first arrived 0.304 seconds after the page selection and the last at 19.810 seconds. A specific packet cannot be assigned to the screenshot because the readings stayed constant. [Screen](../gui-original-copter-sensors/sensors-FjBlM50a/radio-input.png) · [Page selections](../gui-original-copter-sensors/sensors-FjBlM50a/observation.log) · [Telemetry](../gui-original-copter-sensors/sensors-FjBlM50a/2026-11-21%2019-08-17.tlog.gz)
+
+At 19:08:22 UTC, before the page opened, Copter reported minimum, maximum, trim and reversal settings for channels 1 through 16. Channels 1–8 had a range of 1000–2000 and channels 9–16 had a range of 1100–1900. All 16 had trim 1500 and reversal disabled. Each input message advertised eight channels. Fields 9–18 were zero throughout the visit, so the settings for channels 9–16 establish configured limits only. [Parameter and input recording](../gui-original-copter-sensors/sensors-FjBlM50a/2026-11-21%2019-08-17.tlog.gz)
+
+In all 40 samples, roll, pitch and yaw (channels 1, 2 and 4) were at their configured trim of 1500. Throttle (channel 3) was at its configured minimum of 1000. The two vertical gauges lacked legible numbers. The pitch and throttle values come from the channel mapping and the received samples. [Screen](../gui-original-copter-sensors/sensors-FjBlM50a/radio-input.png) · [Telemetry comparison](verify.py)
+
+The **Calibrate Radio** button was visible. The 20 vehicle heartbeats reported disarmed. The GUI sent 20 heartbeats, two stream requests and two time-sync messages during the visit. Its only parameter write in the full recording was for `BATT_VOLT_MULT` at 19:13:04 UTC, after the page closed. Calibration start, endpoint collection, saving and persistence after restart remain unverified. [Window labels](../gui-original-copter-sensors/sensors-FjBlM50a/windows-radio-input.txt) · [Offline verifier](verify.py)
+
+Run `python -B copter-radio-input-capture-review/verify.py` from the repository root.

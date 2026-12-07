@@ -1,0 +1,20 @@
+{
+  "archive-comparison.json": "798bf57c5334584c1c653a9006c4b227bb179e8b06ccc9622cbefac984207b17",
+  "capture.sh": "189947026a38d9f958d3db415ccfeb151bafda333a970f03bd3dd11eb1195d31",
+  "copter.log": "f46e7eebe31511e7f3be1a821bcba58cfd3fb67f0be5f969c8dd36e4e2a59a11",
+  "independent.bin": "931ba9feb92944edfad1834e07b1166fd06e0390a824b2c90890ad4257e0621f",
+  "independent.png": "7513703737b674707cbf0b40d8841636396d24a1adf1d403fd7e6e0ff753393b",
+  "initial-user-config.xml": "bc8553c54d47a22d7466b0646ce9efa1317dd7b378ac88c2cf9aa3d669c6acea",
+  "observation.log": "9fafbcb9fee1fb2c98b47427961312ca308ca0522f5bf2c84396a052f84e1aaa",
+  "plan.png": "d87bee5a9510fd6a9d7844fcc2c97e7f91c09228e3eadb1f658b9157382fd693",
+  "read.png": "f2dd780ea460bce514a6a6a0528788b62ca1b2e0004f6a578c4253bf66c68253",
+  "release.log": "e183dcb9332d5c34e9594c4f4e88bc600b4e3bffb7c59a0c3e6414780ac5113a",
+  "startup.png": "9e7077ce09b774f85f785363075ce068d6a86c2c9e2a7da0975f6c03effa100e",
+  "vehicle.tlog.gz": "dcd14155b32e6010e5b550abc4b80f6fb6f46bccc0755cb841bb800215a68fb3",
+  "windows-independent.txt": "91c3c467fdd6db2f92c9edb8d1bd8defc806f91c7152194a442a443f63d032d3",
+  "windows-plan.txt": "377335e2cbb0ca99dd44e2f80ae97dec1b28daccde836b790a08712ec667550f",
+  "windows-read.txt": "91c3c467fdd6db2f92c9edb8d1bd8defc806f91c7152194a442a443f63d032d3",
+  "windows-startup.txt": "fc86bc23a98d9bb025b4e1d10fe224dc77ef44052fdad96020fb4c3898f998d9",
+  "windows-write.txt": "91c3c467fdd6db2f92c9edb8d1bd8defc806f91c7152194a442a443f63d032d3",
+  "write.png": "57e3ce378b1879fdac20ed16f5f5a36d8aff450fef36159f076ada2f825e28bf"
+}

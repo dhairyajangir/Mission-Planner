@@ -1,0 +1,6 @@
+case,selector,result,pause_calls,resume_calls,text_calls,severity,text
+pause_accepted,0,0,1,0,0,-1,
+pause_declined,0,4,1,0,1,6,Failed to pause
+resume_accepted,1,0,0,1,0,-1,
+resume_declined,1,4,0,1,1,6,Failed to resume
+unsupported_integer,2,2,0,0,0,-1,

@@ -1,0 +1,30 @@
+simulator: /home/think/ap-snapshot/build/sitl/bin/arducopter -w --model + -I 11 -s 1 --home -35.363261,149.16523,584.0,0 (cwd /home/think/cg-fault-I11)
+simulator pid 120
+== baseline: valid 4-vertex fence and 2 rally points
+OK   fence uploaded
+OK   rally uploaded
+== through the prototype's own checks (expected: refused before sending)
+     fence vertex latitude NaN -> raised ValueError('item 0: x is not a finite number')
+OK   fence vertex latitude NaN refused by the prototype, nothing sent   [raised, 0 messages sent]
+     fence vertex latitude 91 -> raised ValueError('item 0: latitude 91.0 is outside -90..90')
+OK   fence vertex latitude 91 refused by the prototype, nothing sent   [raised, 0 messages sent]
+     rally altitude infinity -> raised ValueError('item 0: z is not a finite number')
+OK   rally altitude infinity refused by the prototype, nothing sent   [raised, 0 messages sent]
+     rally longitude 181 -> raised ValueError('item 0: longitude 181.0 is outside -180..180')
+OK   rally longitude 181 refused by the prototype, nothing sent   [raised, 0 messages sent]
+     fence_polygon with 2 vertices -> raised ValueError('a fence polygon needs at least three vertices')
+OK   two-vertex polygon refused by the prototype
+     after the refused attempts: vehicle fence 4 items, rally 2 items, FENCE_TOTAL 6.0, RALLY_TOTAL 2.0, baseline kept: True
+OK   vehicle lists unchanged after the refused attempts
+== prototype check bypassed: what the vehicle does with invalid lists
+     fence vertex latitude 95 (4 items) -> returned 1
+     simulator process alive: True
+     after fence vertex latitude 95: vehicle fence 4 items, rally 2 items, FENCE_TOTAL 6.0, RALLY_TOTAL 2.0, baseline kept: True
+     fence vertex count param1 NaN (4 items) -> raised ConnectionResetError(104, 'Connection reset by peer')
+     simulator process alive: False
+FAIL simulator survived fence vertex count param1 NaN
+== summary of the bypassed attempts
+     fence vertex latitude 95                         ok 1                                     baseline kept: True (fence 4, rally 2)
+simulator still running at the end: False (exit code -6)
+
+RESULT 1 checks failed: simulator survived fence vertex count param1 NaN

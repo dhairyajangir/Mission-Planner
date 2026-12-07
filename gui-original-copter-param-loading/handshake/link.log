@@ -1,0 +1,58 @@
+forward PARAM_VALUE index=65535 count=1418
+forward PARAM_VALUE index=65535 count=1418
+forward PARAM_VALUE index=65535 count=1418
+forward PARAM_VALUE index=65535 count=1431
+forward PARAM_VALUE index=65535 count=1431
+forward PARAM_VALUE index=65535 count=1431
+forward PARAM_VALUE index=65535 count=1431
+forward PARAM_VALUE index=65535 count=1431
+forward PARAM_VALUE index=65535 count=1431
+forward PARAM_VALUE index=65535 count=1431
+forward PARAM_VALUE index=65535 count=1431
+forward PARAM_VALUE index=65535 count=1431
+forward PARAM_VALUE index=65535 count=1431
+forward PARAM_VALUE index=65535 count=1431
+vehicle heartbeat base_mode=89
+forward PARAM_VALUE index=65535 count=1431
+forward PARAM_REQUEST_LIST
+forward PARAM_VALUE index=24 count=1431
+forward PARAM_VALUE index=46 count=1431
+forward PARAM_VALUE index=47 count=1431
+forward PARAM_VALUE index=48 count=1431
+forward PARAM_VALUE index=71 count=1431
+forward PARAM_VALUE index=84 count=1431
+forward PARAM_VALUE index=85 count=1431
+forward PARAM_VALUE index=86 count=1431
+forward PARAM_VALUE index=779 count=1431
+forward PARAM_VALUE index=781 count=1431
+forward PARAM_VALUE index=843 count=1431
+forward PARAM_VALUE index=844 count=1431
+forward PARAM_REQUEST_LIST
+forward PARAM_VALUE index=24 count=1431
+forward PARAM_VALUE index=46 count=1431
+forward PARAM_VALUE index=47 count=1431
+forward PARAM_VALUE index=48 count=1431
+forward PARAM_VALUE index=71 count=1431
+forward PARAM_VALUE index=84 count=1431
+forward PARAM_VALUE index=85 count=1431
+forward PARAM_VALUE index=86 count=1431
+forward PARAM_VALUE index=779 count=1431
+forward PARAM_VALUE index=781 count=1431
+forward PARAM_VALUE index=843 count=1431
+forward PARAM_VALUE index=844 count=1431
+vehicle heartbeat base_mode=81
+forward PARAM_REQUEST_LIST
+forward PARAM_VALUE index=24 count=1431
+forward PARAM_VALUE index=46 count=1431
+forward PARAM_VALUE index=47 count=1431
+forward PARAM_VALUE index=48 count=1431
+forward PARAM_VALUE index=71 count=1431
+forward PARAM_VALUE index=84 count=1431
+forward PARAM_VALUE index=85 count=1431
+forward PARAM_VALUE index=86 count=1431
+forward PARAM_VALUE index=779 count=1431
+forward PARAM_VALUE index=781 count=1431
+forward PARAM_VALUE index=843 count=1431
+forward PARAM_VALUE index=844 count=1431
+vehicle heartbeat base_mode=81
+forward PARAM_VALUE index=65535 count=1431

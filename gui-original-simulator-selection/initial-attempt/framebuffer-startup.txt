@@ -1,0 +1,4 @@
+Supported DisabledPlugins profile, original 100-second readiness wait.
+appload time found: False
+SIMULATION click recorded: False
+captured frames: screen-startup.xwd

@@ -1,0 +1,28 @@
+# Legacy Copter profile in the archived Swift telemetry fixture
+
+The pinned pymavlink source tree includes a 5,865,472-byte telemetry recording from a quadrotor that identifies itself as **APM:Copter V3.4-dev (bdddfae5)**. It reports all 491 parameters, including `FRAME=1`, and has no `COMPASS_PRIO1_ID` entry. Those are genuine historical inputs to the two legacy setup pages. Opening this file in Mission Planner's normal, disconnected Telemetry Logs playback view leaves the transport closed, so SETUP cannot register either page. [Original telemetry file](../ardupilot-source/ardupilot-master/modules/mavlink/pymavlink/generator/swift/Tests/MAVLinkTests/Testdata/flight.tlog) · [Swift test fixture reference](../ardupilot-source/ardupilot-master/modules/mavlink/pymavlink/generator/swift/Tests/MAVLinkTests/Testdata.swift#L24) · [Decoded profiles](profiles.json)
+
+| Measurement | Archived Swift flight | Modern Mission Planner recording |
+| --- | --- | --- |
+| Firmware reported in status text | APM:Copter V3.4-dev (bdddfae5) | ArduCopter V4.8.0-dev (15a10bb4) |
+| Vehicle heartbeat | 2,273 from 1/1, quadrotor, ArduPilot. 1,624 disarmed and 649 armed | 657 from 1/1, quadrotor, ArduPilot, all disarmed |
+| Ground-station heartbeat | 2,437 from 255/0 | 658 from 255/190 |
+| Vehicle parameter records vs unique names | 491 records, 491 names | 1,470 records, 1,431 names |
+| Advertised parameter count | 491 | 1,431 |
+| FRAME / FRAME_CLASS / FRAME_TYPE | 1 / absent / absent | absent / 1 / 0 |
+| COMPASS_PRIO1_ID / OSD_TYPE | absent / absent | 97539 / 0 |
+| AUTOPILOT_VERSION packets | 0 | 2, both reporting 4.8.0.0 |
+
+The legacy parameter indexes cover 0 through 490 once each. The file SHA-256 is `16c79fedb900a61e9f67bca6133dd49a40a66f6b431e75138c8d9023c9a31523`. It has 163,851 complete timestamped packets, followed by 31 bytes of an incomplete message 241, 17 bytes short. The verifier excludes only that trailing record. It verifies MAVLink checksums for every heartbeat, parameter value, status text and autopilot version packet used here. All decoding read local files. [Verifier](verify.py)
+
+The modern recording's index field differs from the legacy one. Its initial 1,431 names all carry index 0, and 39 repeat records carry index 65535. The application's own setup log reports 1,431 received and 1,431 expected. A second archived parameter list independently confirms the modern key inventory. The modern recording therefore supplies a complete set of names without a contiguous run of wire index values. [Modern telemetry](../gui-original-copter-frame-calibration/vehicle.tlog.gz) · [Application count](../gui-original-copter-frame-calibration/release.log#L1959) · [Independent modern parameter list](../sitl-evidence/setup-page-disabled-reasons/copter-all-parameters.csv)
+
+## Stock registration and playback
+
+**Legacy Frame Type.** SETUP checks the displayFrameType setting, connected ArduCopter firmware, parameter receipt and whether CurrentState.version is below 3.5. The older recording establishes its 3.4-dev firmware through status text. The release initializes CurrentState.version to an empty Version and assigns the structured version from AUTOPILOT_VERSION. No such packet occurs in the older recording. The recording cannot establish that Mission Planner parsed 3.4 into CurrentState.version during playback. Both the recorded firmware and that fresh default fall below the cutoff. The stock legacy page also checks for the FRAME key during activation. [Registration](../mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L184) · [Version handling](../mission-planner-1.3.83-source/ExtLibs/ArduPilot/CurrentState.cs#L2344) · [Default version](../mission-planner-1.3.83-source/ExtLibs/ArduPilot/CurrentState.cs#L4254) · [Legacy control](../mission-planner-1.3.83-source/GCSViews/ConfigurationView/ConfigFrameType.cs#L25)
+
+**Legacy Compass.** With compass display enabled, SETUP chooses ConfigHWCompass when the key COMPASS_PRIO1_ID is absent. It still requires an open transport and a complete parameter set. The old cache meets the key test. The modern cache selects ConfigHWCompass2. This choice depends on key presence independently of the version comparison used for Frame Type. [Registration](../mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L200) · [Released registration instructions](../copter-page-applicability-audit/release-il.txt)
+
+**Disconnected playback.** The released telemetry-load button calls FlightData.LoadLogFile. That method sets logreadmode, opens a BinaryReader on the selected file, stores it in logplaybackfile, and reads a heartbeat. The playback setter clears MAVlist; its BaseStream belongs to the file reader. The separate SETUP isConnected getter reads ICommsSerial.IsOpen on the transport. Opening a recording does not set or open that transport. No normal offline route was established for these registrations. A navigation capture through the stock SETUP menu on an appropriate connected profile remains outstanding for each page. [Compiled release methods](playback-il.txt) · [Telemetry load source](../mission-planner-1.3.83-source/GCSViews/FlightData.cs#L661) · [Connection getter](../mission-planner-1.3.83-source/GCSViews/InitialSetup.cs#L64) · [Playback setters](../mission-planner-1.3.83-source/ExtLibs/ArduPilot/Mavlink/MAVLinkInterface.cs#L383)
+
+From the repository root run `python -B copter-legacy-profile-applicability/verify.py`. On Windows, `python -B copter-legacy-profile-applicability/inspect_release.py` separately reconstructs the eight recorded method bodies by reading metadata from the two original assemblies. Neither command starts Mission Planner, a simulator or telemetry playback.

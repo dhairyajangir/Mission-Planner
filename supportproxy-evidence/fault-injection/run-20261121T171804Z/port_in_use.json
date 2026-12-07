@@ -1,0 +1,91 @@
+{
+ "db": [
+  {
+   "args": [
+    "initialise"
+   ],
+   "rc": 0,
+   "out": "Database keys.tdb initialised\n"
+  },
+  {
+   "args": [
+    "add",
+    "<ports/name/passphrase>"
+   ],
+   "rc": 0,
+   "out": "Added 24552/24553 'fault_user' counts=0/0 connections=0 ts=0\n"
+  }
+ ],
+ "alive_with_blocker": true,
+ "listen_user_tcp": [
+  "tcp:0100007F"
+ ],
+ "listen_user_udp": [
+  "udp:0100007F"
+ ],
+ "listen_eng_tcp_with_blocker": [
+  "tcp:0100007F"
+ ],
+ "log_with_blocker": [
+  "Opening sockets",
+  "Added port 24552/24553",
+  "[24553] Failed to open UDP port 24553 - Address already in use",
+  "[24553] Failed to open TCP port 24553 - Address already in use",
+  "Added 1 ports",
+  "log cleanup child 795 started"
+ ],
+ "blocker_released_at": 156.487,
+ "listen_eng_tcp_after_release": [
+  "tcp:0100007F"
+ ],
+ "listen_eng_udp_after_release": [
+  "udp:0100007F"
+ ],
+ "log_after_release": [],
+ "auth_after_release": true,
+ "engineer_after_release": {
+  "label": "after_release",
+  "connect_at": 169.709,
+  "connect_error": null,
+  "eof": null,
+  "counts": {
+   "HEARTBEAT": 21,
+   "SYSTEM_TIME": 20
+  },
+  "markers": [
+   500,
+   501,
+   502,
+   503,
+   504,
+   505,
+   506,
+   507,
+   508,
+   509,
+   510,
+   511,
+   512,
+   513,
+   514,
+   515,
+   516,
+   517,
+   518,
+   519
+  ],
+  "statustext": [],
+  "signed_frames_rx": 0
+ },
+ "stop": {
+  "exit_before_stop": null,
+  "session_pids_at_stop": [
+   790,
+   795,
+   818
+  ],
+  "session_pids_after_stop": [],
+  "returncode": -15
+ },
+ "elapsed_s": 145.4
+}

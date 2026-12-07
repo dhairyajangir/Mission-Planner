@@ -1,0 +1,57 @@
+{
+  "runtime": {
+    "archive_sha256": "ff3694f7a9038caf756545049dd7aef74e3d0d8fe3586e87aa881045704dd6f9",
+    "mission_planner_exe_sha256": "a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a",
+    "mavlink_dll_sha256": "122552511cfca19931f64ccbc148499d7073c295ff3480637132ab664a8969d6",
+    "options": 14,
+    "rows": [
+      {
+        "case": "fresh_present",
+        "control": "MissionPlanner.Controls.MavlinkComboBox",
+        "enabled": "True",
+        "visible": "True",
+        "items": "14",
+        "index": "12",
+        "key": "15",
+        "text": "Pixhawk Analog AS Port",
+        "parameter": "ARSPD_PIN",
+        "write_events": "0"
+      },
+      {
+        "case": "fresh_absent",
+        "control": "MissionPlanner.Controls.MavlinkComboBox",
+        "enabled": "False",
+        "visible": "True",
+        "items": "14",
+        "index": "0",
+        "key": "0",
+        "text": "APM 2 analog pin 0",
+        "parameter": "ARSPD_PIN",
+        "write_events": "0"
+      },
+      {
+        "case": "rebound_absent",
+        "control": "MissionPlanner.Controls.MavlinkComboBox",
+        "enabled": "True",
+        "visible": "True",
+        "items": "14",
+        "index": "0",
+        "key": "0",
+        "text": "APM 2 analog pin 0",
+        "parameter": "ARSPD_PIN",
+        "write_events": "0"
+      }
+    ],
+    "offscreen_raster": {
+      "width": 161,
+      "height": 21,
+      "fresh_absent_pixels_different_from_present": 3378,
+      "rebound_absent_pixels_different_from_present": 0
+    }
+  },
+  "image_sha256": {
+    "fresh_present.png": "e32636db075d14ba7d879c8a36ba8fee8317d0cc6d1848bcfed34f9b661b9f80",
+    "fresh_absent.png": "15ef2047e10780d8c8e01e87ee8915b507bfae89fad2170b0ef004b6a4d8c87f",
+    "rebound_absent.png": "e32636db075d14ba7d879c8a36ba8fee8317d0cc6d1848bcfed34f9b661b9f80"
+  }
+}

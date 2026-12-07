@@ -1,0 +1,409 @@
+{
+ "session": "mf-X",
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/arducopter",
+  "-w",
+  "--model",
+  "X",
+  "--defaults",
+  "/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm",
+  "-I",
+  "16",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.165230,584.000000,0"
+ ],
+ "instance": 16,
+ "dataflash": [
+  {
+   "file": "dataflash-00000001.BIN.gz",
+   "raw_bytes": 11112448,
+   "raw_sha256": "56fca4ba010a0cff9688ca02d509e77b1098f566bb332b3dba3cb21bb92a1984"
+  }
+ ],
+ "events": [
+  {
+   "t": 0.27,
+   "phase": "boot",
+   "event": "started",
+   "cmd": [
+    "/home/think/ap-snapshot/build/sitl/bin/arducopter",
+    "-w",
+    "--model",
+    "X",
+    "--defaults",
+    "/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm",
+    "-I",
+    "16",
+    "-s",
+    "1",
+    "--home",
+    "-35.363261,149.165230,584.000000,0"
+   ],
+   "pid": 173
+  },
+  {
+   "t": 4.38,
+   "phase": "boot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 4.53,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 4.55,
+   "phase": "boot",
+   "event": "disarmed"
+  },
+  {
+   "t": 4.62,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 4.69,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 4.78,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 4.83,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 4.95,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 5.02,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 5.07,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 5.15,
+   "phase": "boot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 5.28,
+   "phase": "boot",
+   "event": "text",
+   "text": "RC7: SaveWaypoint LOW"
+  },
+  {
+   "t": 6.74,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 6.75,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 6.77,
+   "phase": "boot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 8.09,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 8.1,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 8.18,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 8.2,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 12.11,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 12.12,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 22.32,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 22.66,
+   "phase": "boot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 22.69,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 32.92,
+   "phase": "boot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 32.97,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 4
+  },
+  {
+   "t": 34.01,
+   "phase": "boot",
+   "event": "set_mode",
+   "name": "GUIDED",
+   "ack": 0,
+   "now": 4
+  },
+  {
+   "t": 34.06,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 34.07,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 37.75,
+   "phase": "boot",
+   "event": "text",
+   "text": "PreArm: Need Position Estimate"
+  },
+  {
+   "t": 38.22,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 38.23,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 42.31,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 42.43,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 43.92,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 44.25,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 46.62,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 46.62,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arming motors"
+  },
+  {
+   "t": 47.34,
+   "phase": "boot",
+   "event": "armed"
+  },
+  {
+   "t": 47.71,
+   "phase": "boot",
+   "event": "arm",
+   "ack": 0,
+   "ok": true
+  },
+  {
+   "t": 47.73,
+   "phase": "takeoff 30 m",
+   "event": "phase"
+  },
+  {
+   "t": 47.74,
+   "phase": "takeoff 30 m",
+   "event": "ack",
+   "command": 22,
+   "result": 0
+  },
+  {
+   "t": 47.74,
+   "phase": "takeoff 30 m",
+   "event": "takeoff",
+   "alt": 30,
+   "ack": 0
+  },
+  {
+   "t": 52.3,
+   "phase": "takeoff 30 m",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+  },
+  {
+   "t": 52.36,
+   "phase": "takeoff 30 m",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 in-flight yaw alignment complete"
+  },
+  {
+   "t": 68.39,
+   "phase": "fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)",
+   "event": "phase"
+  },
+  {
+   "t": 68.39,
+   "phase": "fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)",
+   "event": "param_set",
+   "name": "SIM_ENGINE_MUL",
+   "sent": 0.0,
+   "readback": 0.0
+  },
+  {
+   "t": 68.4,
+   "phase": "fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)",
+   "event": "param_set",
+   "name": "SIM_ENGINE_FAIL",
+   "sent": 1,
+   "readback": 1.0
+  },
+  {
+   "t": 71.79,
+   "phase": "fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)",
+   "event": "text",
+   "text": "SIM Hit ground at 13.49861 m/s"
+  },
+  {
+   "t": 93.51,
+   "phase": "fault cleared",
+   "event": "phase"
+  },
+  {
+   "t": 93.52,
+   "phase": "fault cleared",
+   "event": "param_set",
+   "name": "SIM_ENGINE_FAIL",
+   "sent": 0,
+   "readback": 0.0
+  },
+  {
+   "t": 98.56,
+   "phase": "LAND",
+   "event": "phase"
+  },
+  {
+   "t": 98.58,
+   "phase": "LAND",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 98.61,
+   "phase": "LAND",
+   "event": "mode",
+   "custom_mode": 9
+  },
+  {
+   "t": 99.63,
+   "phase": "LAND",
+   "event": "set_mode",
+   "name": "LAND",
+   "ack": 0,
+   "now": 9
+  },
+  {
+   "t": 190.02,
+   "phase": "LAND",
+   "event": "end",
+   "result": "still armed"
+  },
+  {
+   "t": 190.1,
+   "phase": "LAND",
+   "event": "stopped",
+   "code": 0
+  }
+ ]
+}

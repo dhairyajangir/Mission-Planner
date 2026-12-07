@@ -1,0 +1,71 @@
+{
+  "matching_release_files": 1317,
+  "archive_sha256": "ff3694f7a9038caf756545049dd7aef74e3d0d8fe3586e87aa881045704dd6f9",
+  "startup_complete_log": true,
+  "sitl_waited_for_tcp": true,
+  "telemetry_retained": true,
+  "pages": {
+    "cube": {
+      "image_sha256": "dccce2826ef14a63ab1fba0789c251453bf562d8a2af36ef8ba820f7f0442ad0",
+      "tree_sha256": "e99e08e316120be7ecc681d68ffe9b3624617a0a8cd4bab9c8388e8e37e6190c",
+      "ftp_first_6s": [],
+      "all_gcs_ids_first_6s": {
+        "0": 6,
+        "111": 1
+      },
+      "selected_gcs_messages_first_6s": {
+        "HEARTBEAT": 6
+      },
+      "gcs_commands_first_6s": {}
+    },
+    "can": {
+      "image_sha256": "2d444c5493cc3943dafe4218466c0006db8a55dfc7e3f00f1abf9d8964816955",
+      "tree_sha256": "6ce76e8ec3f8400df250095f0c141845ae0f4429cd81590aacb1261be7cd17c4",
+      "ftp_first_6s": [],
+      "all_gcs_ids_first_6s": {
+        "0": 6
+      },
+      "selected_gcs_messages_first_6s": {
+        "HEARTBEAT": 6
+      },
+      "gcs_commands_first_6s": {}
+    }
+  },
+  "startup_evidence_sha256": {
+    "startup.png": "5d7a88e0f931d18834a258b0b0dbb2153d924e987a33a8062e452bd89e0ce60c",
+    "windows-startup.txt": "789e8681db36f7322684a8061b48aa843c39b61b0a2f22b88f61cce4c0768ee3",
+    "release.log": "2b5b24a47d7fdb6929a830b3b2d9d2c27c0fc8bfb7d54e1f77f551a8d04e1445",
+    "observation.log": "b867c49967901e0021ebc2367069dde765759cc6f3145363207154e9780bc7af",
+    "copter.log": "8c6b81261b40d3c49936a13da6b46a52d9ff5f8dca4321efa838177165521577"
+  },
+  "application_logged_tcp_open": true,
+  "application_logged_autoconnect_start": true,
+  "heartbeats": 333,
+  "armed_heartbeats": 0,
+  "tlog_gz_sha256": "e833a22727cb47a967f2ee65d99d1937846891d86f5f9393a16f0e173bb110a9",
+  "all_gcs_ids": {
+    "0": 334,
+    "110": 3,
+    "111": 33,
+    "183": 1,
+    "253": 3,
+    "66": 96,
+    "76": 41
+  },
+  "selected_gcs_messages": {
+    "COMMAND_LONG": 41,
+    "FILE_TRANSFER_PROTOCOL": 3,
+    "HEARTBEAT": 334,
+    "REQUEST_DATA_STREAM": 96
+  },
+  "gcs_commands": {
+    "42428": 2,
+    "511": 8,
+    "512": 30,
+    "520": 1
+  },
+  "optional_menu_rows": [
+    "CubeID Update",
+    "DroneCAN/UAVCAN"
+  ]
+}

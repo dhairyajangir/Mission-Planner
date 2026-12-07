@@ -1,0 +1,471 @@
+{
+ "session": "um-acro-mag",
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/arducopter",
+  "-w",
+  "--model",
+  "X",
+  "--defaults",
+  "/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm,/home/think/cg-fault-batch-b-I16/um-acro-mag/extra.parm",
+  "-I",
+  "16",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.165230,584.000000,0"
+ ],
+ "instance": 16,
+ "dataflash": [
+  {
+   "file": "dataflash-00000001.BIN.gz",
+   "raw_bytes": 9547776,
+   "raw_sha256": "f5ab10b43193ffc1805d6ee4d35feb427ed26054f83dc6aa1ef71737762c5eda"
+  }
+ ],
+ "events": [
+  {
+   "t": 0.01,
+   "phase": "boot",
+   "event": "started",
+   "cmd": [
+    "/home/think/ap-snapshot/build/sitl/bin/arducopter",
+    "-w",
+    "--model",
+    "X",
+    "--defaults",
+    "/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm,/home/think/cg-fault-batch-b-I16/um-acro-mag/extra.parm",
+    "-I",
+    "16",
+    "-s",
+    "1",
+    "--home",
+    "-35.363261,149.165230,584.000000,0"
+   ],
+   "pid": 3774
+  },
+  {
+   "t": 1.92,
+   "phase": "boot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 1.95,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 1.95,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 1.95,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 1.95,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 1.95,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 1.95,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 1.95,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 1.97,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 1.97,
+   "phase": "boot",
+   "event": "disarmed"
+  },
+  {
+   "t": 2.84,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 2.84,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 3.37,
+   "phase": "boot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 3.67,
+   "phase": "boot",
+   "event": "text",
+   "text": "RC7: SaveWaypoint LOW"
+  },
+  {
+   "t": 5.37,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 5.37,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 5.38,
+   "phase": "boot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 6.72,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 6.72,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 6.82,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 6.82,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 10.73,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 10.75,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 20.95,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 20.97,
+   "phase": "boot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 21.14,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 31.26,
+   "phase": "boot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 31.27,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 4
+  },
+  {
+   "t": 31.39,
+   "phase": "boot",
+   "event": "text",
+   "text": "PreArm: Need Position Estimate"
+  },
+  {
+   "t": 32.36,
+   "phase": "boot",
+   "event": "set_mode",
+   "name": "GUIDED",
+   "ack": 0,
+   "now": 4
+  },
+  {
+   "t": 32.37,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 32.37,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 36.38,
+   "phase": "boot",
+   "event": "text",
+   "text": "PreArm: Need Position Estimate"
+  },
+  {
+   "t": 36.47,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 36.47,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 40.57,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 4
+  },
+  {
+   "t": 40.57,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arm: Need Position Estimate"
+  },
+  {
+   "t": 42.55,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 42.56,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 44.67,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 44.68,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arming motors"
+  },
+  {
+   "t": 44.97,
+   "phase": "boot",
+   "event": "armed"
+  },
+  {
+   "t": 45.78,
+   "phase": "boot",
+   "event": "arm",
+   "ack": 0,
+   "ok": true
+  },
+  {
+   "t": 45.79,
+   "phase": "takeoff 30 m",
+   "event": "phase"
+  },
+  {
+   "t": 45.82,
+   "phase": "takeoff 30 m",
+   "event": "ack",
+   "command": 22,
+   "result": 0
+  },
+  {
+   "t": 45.84,
+   "phase": "takeoff 30 m",
+   "event": "takeoff",
+   "alt": 30,
+   "ack": 0
+  },
+  {
+   "t": 50.34,
+   "phase": "takeoff 30 m",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+  },
+  {
+   "t": 50.35,
+   "phase": "takeoff 30 m",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 in-flight yaw alignment complete"
+  },
+  {
+   "t": 64.47,
+   "phase": "mode ACRO",
+   "event": "phase"
+  },
+  {
+   "t": 64.51,
+   "phase": "mode ACRO",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 64.51,
+   "phase": "mode ACRO",
+   "event": "mode",
+   "custom_mode": 1
+  },
+  {
+   "t": 65.57,
+   "phase": "mode ACRO",
+   "event": "set_mode",
+   "name": "ACRO",
+   "ack": 0,
+   "now": 1
+  },
+  {
+   "t": 75.67,
+   "phase": "ACRO with fault {'SIM_MAG1_FAIL': 1, 'SIM_MAG2_FAIL': 1, 'SIM_MAG3_FAIL': 1}",
+   "event": "phase"
+  },
+  {
+   "t": 75.68,
+   "phase": "ACRO with fault {'SIM_MAG1_FAIL': 1, 'SIM_MAG2_FAIL': 1, 'SIM_MAG3_FAIL': 1}",
+   "event": "param_set",
+   "name": "SIM_MAG1_FAIL",
+   "sent": 1,
+   "readback": 1.0
+  },
+  {
+   "t": 75.69,
+   "phase": "ACRO with fault {'SIM_MAG1_FAIL': 1, 'SIM_MAG2_FAIL': 1, 'SIM_MAG3_FAIL': 1}",
+   "event": "param_set",
+   "name": "SIM_MAG2_FAIL",
+   "sent": 1,
+   "readback": 1.0
+  },
+  {
+   "t": 75.69,
+   "phase": "ACRO with fault {'SIM_MAG1_FAIL': 1, 'SIM_MAG2_FAIL': 1, 'SIM_MAG3_FAIL': 1}",
+   "event": "param_set",
+   "name": "SIM_MAG3_FAIL",
+   "sent": 1,
+   "readback": 1.0
+  },
+  {
+   "t": 100.78,
+   "phase": "fault cleared",
+   "event": "phase"
+  },
+  {
+   "t": 100.81,
+   "phase": "fault cleared",
+   "event": "param_set",
+   "name": "SIM_MAG1_FAIL",
+   "sent": 0,
+   "readback": 0.0
+  },
+  {
+   "t": 100.84,
+   "phase": "fault cleared",
+   "event": "param_set",
+   "name": "SIM_MAG2_FAIL",
+   "sent": 0,
+   "readback": 0.0
+  },
+  {
+   "t": 100.85,
+   "phase": "fault cleared",
+   "event": "param_set",
+   "name": "SIM_MAG3_FAIL",
+   "sent": 0,
+   "readback": 0.0
+  },
+  {
+   "t": 120.89,
+   "phase": "LAND",
+   "event": "phase"
+  },
+  {
+   "t": 120.92,
+   "phase": "LAND",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 120.92,
+   "phase": "LAND",
+   "event": "mode",
+   "custom_mode": 9
+  },
+  {
+   "t": 121.99,
+   "phase": "LAND",
+   "event": "set_mode",
+   "name": "LAND",
+   "ack": 0,
+   "now": 9
+  },
+  {
+   "t": 167.81,
+   "phase": "LAND",
+   "event": "end",
+   "result": "still armed"
+  },
+  {
+   "t": 167.81,
+   "phase": "LAND",
+   "event": "stopped",
+   "code": 0
+  }
+ ]
+}

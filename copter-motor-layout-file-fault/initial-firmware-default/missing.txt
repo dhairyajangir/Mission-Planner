@@ -1,0 +1,28 @@
+type=MissionPlanner.GCSViews.ConfigurationView.ConfigMotorTest
+stream_open=False
+vehicle_type=QUADROTOR
+input=FRAME_CLASS:1,FRAME_TYPE:0
+firmware=ArduPlane
+layout_exists=False
+GroupBox	Motor Test	10	10	539	316
+Label	Type: unknown	139	55	87	17
+Label	Class: unknown	16	55	90	17
+Label	Set the min % that will be output when flying	373	68	159	41
+MyButton	Set Motor Spin Min	292	68	75	41
+Label	Set the min % that will be output when armed, but still on the ground	373	21	159	41
+MyButton	Set Motor Spin Arm	292	21	75	41
+Label	Throttle %	16	26	60	17
+Label	Duration (s)	139	26	68	17
+NumericUpDown	5	78	26	54	20
+UpDownTextBox	5	78	26	50	13
+NumericUpDown	2	213	26	54	20
+UpDownTextBox	2	213	26	50	13
+Label	NOTE: PLEASE HOLD DOWN YOUR UAV This will test your motors are working. Motors are tested in a clockwise rotation  starting at the front right.	289	112	226	59
+LinkLabel	Please click here to see your motor numbers, scroll to the bottom of the page	289	167	254	31
+MyButton	Test motor A	16	85	75	23
+MyButton	Test motor B	16	110	75	23
+MyButton	Test motor C	16	135	75	23
+MyButton	Test motor D	16	160	75	23
+MyButton	Test all motors	16	185	75	37
+MyButton	Stop all motors	16	224	75	37
+MyButton	Test all in Sequence	16	263	75	37

@@ -1,0 +1,32 @@
+proxy 127.0.0.1:57374 (all HTTP/HTTPS forced through it; external hosts refused)
+after static-ctor background GetList (default URL, refused by proxy): Manifest=null
+GetList(good fixture, force): Manifest.Firmware.Length=11 format-version=1.0.0
+  GetRelease(OFFICIAL) -> Copter 4.5.7 CubeOrange apj http://127.0.0.1/fixture/Copter/CubeOrange/4.5.7.apj
+  GetRelease(OFFICIAL) -> Copter 4.5.7 SITL_x86_64_linux_gnu ELF http://127.0.0.1/fixture/Copter/SITL_x86_64_linux_gnu/4.5.7.ELF
+  GetRelease(OFFICIAL) -> Copter 4.5.7 CubeOrange hex http://127.0.0.1/fixture/Copter/CubeOrange/4.5.7.hex
+  GetRelease(OFFICIAL) -> FIXED_WING 4.5.7 CubeOrange apj http://127.0.0.1/fixture/FIXED_WING/CubeOrange/4.5.7.apj
+  GetRelease(OFFICIAL) -> GROUND_ROVER 4.5.7 CubeOrange apj http://127.0.0.1/fixture/GROUND_ROVER/CubeOrange/4.5.7.apj
+  GetRelease(OFFICIAL) -> SUBMARINE 4.5.3 CubeOrange apj http://127.0.0.1/fixture/SUBMARINE/CubeOrange/4.5.3.apj
+  GetRelease(OFFICIAL) -> HELICOPTER 4.5.7 CubeOrange apj http://127.0.0.1/fixture/HELICOPTER/CubeOrange/4.5.7.apj
+  GetRelease(OFFICIAL) -> ANTENNA_TRACKER 4.5.7 CubeOrange apj http://127.0.0.1/fixture/ANTENNA_TRACKER/CubeOrange/4.5.7.apj
+  GetRelease(OFFICIAL) count=8
+  GetRelease(BETA) -> Copter 4.6.0 CubeOrange apj http://127.0.0.1/fixture/Copter/CubeOrange/4.6.0.apj
+  GetRelease(BETA) count=1
+  GetRelease(DEV) -> Copter 4.7.0 CubeOrange apj http://127.0.0.1/fixture/Copter/CubeOrange/4.7.0.apj
+  GetRelease(DEV) count=1
+  GetBoardID(board=CubeOrange, hwid=) -> 140
+  GetBoardID(board=CubeOrange-BL, hwid=) -> 140
+  GetBoardID(board=UnknownBoard, hwid=USB\VID_2DAE&PID_1016&REV_0200) -> 140
+  GetBoardID(board=UnknownBoard, hwid=USB\VID_1234&PID_5678&REV_0200) -> null
+  GetBoardID(board=UnknownBoard, hwid=) -> null
+FAULT malformed JSON:
+  GetList(malformed, force) [manifest from previous good load retained?]: Manifest.Firmware.Length=11 format-version=1.0.0
+FAULT one entry has mav-firmware-version "4.6.0-beta2" (not a System.Version):
+  GetList(bad version, force): Manifest.Firmware.Length=11 format-version=1.0.0
+FAULT body not gzip:
+  GetList(not gzip, force): Manifest.Firmware.Length=11 format-version=1.0.0
+FAULT 404:
+  GetList(404, force): Manifest.Firmware.Length=11 format-version=1.0.0
+FAULT malformed JSON with no previous manifest:
+  GetList(malformed, force): Manifest=null
+  GetRelease(OFFICIAL) with no manifest -> EXCEPTION System.NullReferenceException: Object reference not set to an instance of an object.

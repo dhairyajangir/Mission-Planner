@@ -1,0 +1,15 @@
+{
+  "source_archive_commit": "72b238201f5ea3b556e3809b2ec704fcf701474a",
+  "local_build_checkout": "/home/think/ap-snapshot",
+  "build_checkout_git_head": "15a10bb4744df88c73fa2b8f87ce8f9423356e89",
+  "build_checkout_git_parents": [],
+  "build_checkout_subject": "throwaway repository for version headers (not the pinned commit)",
+  "copter_binary_sha256": "24afb2e186bcdf66c66d7cb5b88fb7afeaa2a0b89bf63c9d58e4fb2029ac2b54",
+  "build_checkout_file_sha256": {
+    "libraries/AP_Mission/AP_Mission.cpp": "f1af9c9a70a0ad623f99fc272775e2d12a22c71b7cd88342ddbcc02e68f47c30",
+    "libraries/GCS_MAVLink/MissionItemProtocol.cpp": "8cb435d5488f20732107429dca0621b7c2c73eceda0abce21d6882f5c8494ffa",
+    "libraries/GCS_MAVLink/MissionItemProtocol_Waypoints.cpp": "683b17a5b1b04b83bb06ee3dae268e0c1ac11c8b97aa8b808c5a7cd47edb1dec",
+    "libraries/AP_Common/Location.h": "efd4d2cdc68b3f7e1d072fd011e06be6d118c7fac710ebb27df77dc15dad42cd",
+    "libraries/GCS_MAVLink/GCS_Common.cpp": "345233ce691a29f21e66d50b81ce75db9672eb29e9d39ac2d0e9e139e92836ec"
+  }
+}

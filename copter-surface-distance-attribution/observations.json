@@ -1,0 +1,142 @@
+{
+  "pinned_source": "72b238201f5ea3b556e3809b2ec704fcf701474a",
+  "transcript_firmware_banners": {
+    "Copter": "ArduCopter V4.8.0-dev (15a10bb4)",
+    "Sub": "ArduSub V4.8.0-dev (15a10bb4)"
+  },
+  "cases": [
+    {
+      "vehicle": "Copter",
+      "case": "SurfaceTracking",
+      "run": "Copter-speedup8-run1",
+      "result": "PASSED",
+      "attributed_path": "AP_SurfaceDistance",
+      "test_source_line": 6576,
+      "transcript_start": 44345,
+      "transcript_pass": 45701,
+      "observations": [
+        {
+          "line": 45449,
+          "text": "AT-0650.8: Distance: 14.894590m abs-alt-delta: 1.390000m"
+        }
+      ]
+    },
+    {
+      "vehicle": "Copter",
+      "case": "SurfaceTracking2",
+      "run": "Copter-speedup8-run1",
+      "result": "PASSED",
+      "attributed_path": "AP_SurfaceDistance",
+      "test_source_line": 6635,
+      "transcript_start": 45703,
+      "transcript_pass": 46659,
+      "observations": [
+        {
+          "line": 46154,
+          "text": "AT-0671.9: SURFTRAK_GLDST is now 4.000000"
+        },
+        {
+          "line": 46374,
+          "text": "AT-0675.9: SURFTRAK_GLSAM is now 0.000000"
+        }
+      ]
+    },
+    {
+      "vehicle": "Copter",
+      "case": "SurfaceTrackingCornerCases",
+      "run": "Copter-speedup8-run1",
+      "result": "PASSED",
+      "attributed_path": "AP_SurfaceDistance",
+      "test_source_line": 6708,
+      "transcript_start": 184972,
+      "transcript_pass": 185523,
+      "observations": [
+        {
+          "line": 185196,
+          "text": "AT-4609.8: ---------- Fly over building and come back.  ----------"
+        },
+        {
+          "line": 185317,
+          "text": "AT-4611.9: ---------- Fly with interference from an underslung tether.  ----------"
+        }
+      ]
+    },
+    {
+      "vehicle": "Sub",
+      "case": "Surftrak",
+      "run": "Sub-speedup8",
+      "result": "PASSED",
+      "attributed_path": "Sub SURFTRAK",
+      "test_source_line": 311,
+      "transcript_start": 24171,
+      "transcript_pass": 24493,
+      "observations": [
+        {
+          "line": 24399,
+          "text": "AT-0219.7: AP: rangefinder target is 26.25 meters"
+        }
+      ]
+    },
+    {
+      "vehicle": "Sub",
+      "case": "SimTerrainSurftrak",
+      "run": "Sub-speedup8",
+      "result": "PASSED",
+      "attributed_path": "Sub SURFTRAK",
+      "test_source_line": 415,
+      "transcript_start": 24495,
+      "transcript_pass": 25684,
+      "observations": [
+        {
+          "line": 25100,
+          "text": "AT-0244.0: Distance to be watched: 15.00 (+/- 1.50)"
+        },
+        {
+          "line": 25221,
+          "text": "AT-0252.6: Distance hold done. Max delta:0.64m"
+        }
+      ]
+    },
+    {
+      "vehicle": "Sub",
+      "case": "SurfaceSensorless",
+      "run": "Sub-speedup8",
+      "result": "PASSED",
+      "attributed_path": "Sub SURFACE",
+      "test_source_line": 1356,
+      "transcript_start": 41154,
+      "transcript_pass": 41543,
+      "observations": [
+        {
+          "line": 41419,
+          "text": "AT-0963.6: Vehicle resurfaced"
+        },
+        {
+          "line": 41423,
+          "text": "AT-0963.6: Baro-less Surface mode OK"
+        }
+      ]
+    }
+  ],
+  "sha256": {
+    "sitl-evidence/autotest/autotest-final.csv": "8f2b4f084f58b775b0bac90f06ae464a89d9cd72486920a0680d2e0085b06fda",
+    "sitl-evidence/autotest/autotest-results.csv": "d07df4f1f0b516dc791e7452194f9152dec77045c4266e998fcd9f0fce77c0c3",
+    "sitl-evidence/autotest-helicopter/autotest-results.csv": "77f3ae730b809fe5882b51df0d49390ded845de6719b86d73fdad740c87c7122",
+    "sitl-evidence/autotest-plane/autotest-results.csv": "f6fbce5505d3bdad399eb590ca9279ebc4b95518358404c1ddece600b9a8f835",
+    "ardupilot-source/ardupilot-master/Tools/autotest/arducopter.py": "db6cd5b1fcc0aeb1614a6034ab0a998c9bba9e966f6cae8a20adff94ea19f614",
+    "sitl-evidence/autotest/Copter.log.gz": "7c8924813084a1dabc3da69beaf4ee5c6877a740e1cc78480713ae765930ae13",
+    "ardupilot-source/ardupilot-master/Tools/autotest/ardusub.py": "2758497ab3b1c8e7f406704900eabac918facf356aad445b4d73cffe024b5ced",
+    "sitl-evidence/autotest/Sub.log.gz": "316bfb72146bedfb7cc32b718fd55cb6926d3632ec399e517697f803d0fa90a9",
+    "ardupilot-source/ardupilot-master/ArduCopter/Copter.h": "efd22dbe8567746cc3c2059ae85ec9457cb413b04165527bd4e947d7b5220c1c",
+    "ardupilot-source/ardupilot-master/ArduCopter/sensors.cpp": "364d1bd99a10586a6fe7f3502bb44d8aa85e482fdbd965cf60f89c7cb20efc7e",
+    "ardupilot-source/ardupilot-master/ArduCopter/mode_loiter.cpp": "24918c714966507715a40fbee09f835cd0f4595652463973568c44d9ae464a05",
+    "ardupilot-source/ardupilot-master/ArduCopter/surface_tracking.cpp": "5b13481b80ab7ebbe42fa631f4b503088dc322f030223efe8e999cc397d5297f",
+    "ardupilot-source/ardupilot-master/libraries/AP_SurfaceDistance/AP_SurfaceDistance.cpp": "11bc62fe84fd02466b6a58efa6704603d5a7537901258a2c1737910836e54049",
+    "ardupilot-source/ardupilot-master/ArduSub/Sub.h": "f3334406e083cb033aa3c7c78993849185bad5a5d157225415377fb719580ed2",
+    "ardupilot-source/ardupilot-master/ArduSub/sensors.cpp": "7f65e1e6add53e83a22d0bb232952f6ccad8811150b7772cb0eee0fcba738ec1",
+    "ardupilot-source/ardupilot-master/ArduSub/mode.h": "1c04efd3c757886d4282168a84abe6fcd86cf5726e20817a31dbccc0196d378a",
+    "ardupilot-source/ardupilot-master/ArduSub/mode.cpp": "2bb464508c132a119dce4a60f27275d4a95e30b420a85ccfd32b11b82b2d6361",
+    "ardupilot-source/ardupilot-master/ArduSub/mode_surftrak.cpp": "70b7acfb357071a1f02fa8155e2eee5f0541ec19f877fb79a5ded7f600cf6dd3",
+    "ardupilot-source/ardupilot-master/ArduSub/mode_surface.cpp": "b9ffced7010616f9f37bc99e051fc391bc51e7410a7b17c0a22a0e988d37611e"
+  }
+}

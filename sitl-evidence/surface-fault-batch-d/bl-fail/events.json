@@ -1,0 +1,405 @@
+{
+ "session": "bl-fail",
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/blimp",
+  "-w",
+  "--model",
+  "blimp-motor",
+  "--defaults",
+  "/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm,/home/think/ap-snapshot/Tools/autotest/default_params/blimp-motor.parm",
+  "-I",
+  "16",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.165230,584,0"
+ ],
+ "instance": 16,
+ "events": [
+  {
+   "t": 0.01,
+   "phase": "boot",
+   "event": "started",
+   "cmd": [
+    "/home/think/ap-snapshot/build/sitl/bin/blimp",
+    "-w",
+    "--model",
+    "blimp-motor",
+    "--defaults",
+    "/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm,/home/think/ap-snapshot/Tools/autotest/default_params/blimp-motor.parm",
+    "-I",
+    "16",
+    "-s",
+    "1",
+    "--home",
+    "-35.363261,149.165230,584,0"
+   ],
+   "pid": 1316
+  },
+  {
+   "t": 1.97,
+   "phase": "boot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 1.99,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 1.99,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 1.99,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 1.99,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 1.99,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.01,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 1
+  },
+  {
+   "t": 2.01,
+   "phase": "boot",
+   "event": "disarmed"
+  },
+  {
+   "t": 2.71,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 2.71,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 3.24,
+   "phase": "boot",
+   "event": "text",
+   "text": "Setting up FourMotor."
+  },
+  {
+   "t": 3.33,
+   "phase": "boot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 3.38,
+   "phase": "boot",
+   "event": "text",
+   "text": "RCInput: decoding UDP (Pulses)"
+  },
+  {
+   "t": 3.54,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 3
+  },
+  {
+   "t": 4.48,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 4.48,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 5.26,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 5.26,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 6.25,
+   "phase": "boot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 6.86,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 6.86,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 6.94,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 6.94,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 9.72,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 9.72,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 10.52,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 10.54,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 20.78,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 20.86,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 20.9,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU0 origin set"
+  },
+  {
+   "t": 21.06,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU1 origin set"
+  },
+  {
+   "t": 21.31,
+   "phase": "boot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 27.52,
+   "phase": "boot",
+   "event": "params",
+   "values": {
+    "FRAME_CLASS": 2.0,
+    "SERVO1_FUNCTION": 33.0,
+    "SERVO1_MIN": 1000.0,
+    "SERVO1_MAX": 2000.0,
+    "SERVO1_TRIM": 1500.0
+   }
+  },
+  {
+   "t": 27.54,
+   "phase": "boot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 27.54,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 1
+  },
+  {
+   "t": 28.6,
+   "phase": "boot",
+   "event": "set_mode",
+   "name": "MANUAL",
+   "ack": 0,
+   "now": 1
+  },
+  {
+   "t": 28.64,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 28.67,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arming motors"
+  },
+  {
+   "t": 29.02,
+   "phase": "boot",
+   "event": "armed"
+  },
+  {
+   "t": 29.54,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 lane switch 1"
+  },
+  {
+   "t": 29.56,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 primary changed:1"
+  },
+  {
+   "t": 29.7,
+   "phase": "boot",
+   "event": "arm",
+   "ack": 0,
+   "ok": true,
+   "force": false
+  },
+  {
+   "t": 29.78,
+   "phase": "forward RC2 1900",
+   "event": "phase"
+  },
+  {
+   "t": 40.63,
+   "phase": "forward RC2 1900",
+   "event": "text",
+   "text": "EKF2 IMU0 is using GPS"
+  },
+  {
+   "t": 40.63,
+   "phase": "forward RC2 1900",
+   "event": "text",
+   "text": "EKF2 IMU1 is using GPS"
+  },
+  {
+   "t": 42.97,
+   "phase": "forward RC2 1900",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 42.97,
+   "phase": "forward RC2 1900",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 44.81,
+   "phase": "fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)",
+   "event": "phase"
+  },
+  {
+   "t": 44.89,
+   "phase": "fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)",
+   "event": "param_set",
+   "name": "SIM_ENGINE_MUL",
+   "sent": 0,
+   "readback": 0.0
+  },
+  {
+   "t": 45.04,
+   "phase": "fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)",
+   "event": "param_set",
+   "name": "SIM_ENGINE_FAIL",
+   "sent": 1,
+   "readback": 1.0
+  },
+  {
+   "t": 65.11,
+   "phase": "fault cleared",
+   "event": "phase"
+  },
+  {
+   "t": 65.13,
+   "phase": "fault cleared",
+   "event": "param_set",
+   "name": "SIM_ENGINE_FAIL",
+   "sent": 0,
+   "readback": 0.0
+  },
+  {
+   "t": 75.22,
+   "phase": "stop",
+   "event": "phase"
+  },
+  {
+   "t": 80.34,
+   "phase": "stop",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 80.34,
+   "phase": "stop",
+   "event": "text",
+   "text": "Disarming motors"
+  },
+  {
+   "t": 80.36,
+   "phase": "stop",
+   "event": "text",
+   "text": "EKF3 primary changed:0"
+  },
+  {
+   "t": 81.04,
+   "phase": "stop",
+   "event": "disarmed"
+  },
+  {
+   "t": 83.55,
+   "phase": "stop",
+   "event": "stopped",
+   "code": 0
+  }
+ ]
+}

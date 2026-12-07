@@ -1,0 +1,6 @@
+mt-nan-seq {'t': 0.13, 'phase': 'boot', 'event': 'started', 'cmd': ['gdb', '-batch', '-x', '/mnt/e/DroneProject/The', 'Drone', 'Project/mission-planner-rea-upload/sitl-evidence/copter-fault-batch-b/gdb-commands.txt', '--args', '/home/think/ap-snapshot/build/sitl/bin/arducopter', '-w', '--model', 'X', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm', '-I', '15', '-s', '1', '--home', '-35.363261,149.165230,584.000000,0'], 'pid': 426}
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+mt-nan-seq SESSION EXCEPTION RuntimeError('simulator exited 0')

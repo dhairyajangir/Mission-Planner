@@ -1,0 +1,58 @@
+[Errno 111] Connection refused sleeping
+run1 1.39 STATUSTEXT Barometer 1 calibration complete
+run1 1.39 STATUSTEXT Barometer 2 calibration complete
+run1 1.6 STATUSTEXT ArduPilot Ready
+run1 1.6 STATUSTEXT RCInput: decoding UDP (Pulses)
+run1 8.2 STATUSTEXT EKF3 IMU0 initialised
+run1 8.2 STATUSTEXT EKF3 IMU1 initialised
+run1 8.2 STATUSTEXT AHRS: EKF3 active
+run1 15.79 STATUSTEXT EKF3 IMU0 tilt alignment complete
+run1 15.8 STATUSTEXT EKF3 IMU1 tilt alignment complete
+run1 16.11 STATUSTEXT EKF3 IMU0 MAG0 initial yaw alignment complete
+run1 16.11 STATUSTEXT EKF3 IMU1 MAG0 initial yaw alignment complete
+run1 24.2 STATUSTEXT GPS 1: probing for u-blox at 230400 baud
+run1 24.2 STATUSTEXT GPS 1: detected u-blox
+run1 57.18 STATUSTEXT EKF3 IMU0 origin set
+run1 57.18 STATUSTEXT EKF3 IMU1 origin set
+run1 137.15 STATUSTEXT EKF3 IMU0 is using GPS
+run1 137.15 STATUSTEXT EKF3 IMU1 is using GPS
+start MANUAL {'FRAME_CONFIG': None, 'MOT_1_DIRECTION': None, 'MOT_2_DIRECTION': None, 'MOT_3_DIRECTION': None, 'MOT_4_DIRECTION': None, 'MOT_5_DIRECTION': None, 'MOT_6_DIRECTION': None, 'MOT_7_DIRECTION': None, 'MOT_8_DIRECTION': None, 'SERVO1_FUNCTION': None, 'SERVO2_FUNCTION': None, 'SERVO3_FUNCTION': None, 'SERVO4_FUNCTION': None, 'SERVO5_FUNCTION': None, 'SERVO6_FUNCTION': None, 'SERVO7_FUNCTION': None, 'SERVO8_FUNCTION': None}
+run1 310.17 STATUSTEXT No such mode 22
+run1 311.33 STATUSTEXT No such mode 255
+disarmed {'set_mode_20': ('ACCEPTED', 0.34), 'mode_after_10s': 'MOTOR_DETECT', 'armed': False, 'servo': [1500, 1500, 1500, 1500, 1500, 1500, 0, 1500]}
+run1 326.71 STATUSTEXT Arming motors
+run1 327.72 STATUSTEXT Thruster 1 is ok!
+run1 329.07 STATUSTEXT Thruster 2 is ok!
+run1 330.43 STATUSTEXT Thruster 3 is ok!
+run1 331.79 STATUSTEXT Thruster 4 is ok!
+run1 333.42 STATUSTEXT Thruster 5 is ok!
+run1 335.27 STATUSTEXT EKF3 IMU0 MAG0 in-flight yaw alignment complete
+run1 335.27 STATUSTEXT EKF3 IMU1 MAG0 in-flight yaw alignment complete
+run1 335.55 STATUSTEXT Thruster 6 is ok!
+run1 335.55 STATUSTEXT Motor direction detection is complete.
+run1 335.55 STATUSTEXT Disarming motors
+armed_default_frame {'set_mode_20': ('ACCEPTED', 0.01), 'mode_before_arm': 'MOTOR_DETECT', 'arm': ('ACCEPTED', 0.0), 'armed_seen': True, 'watch_s': 9.1, 'mode_end': 'MANUAL', 'armed_end': False, 'directions_after': {'MOT_1_DIRECTION': 1.0, 'MOT_2_DIRECTION': 1.0, 'MOT_3_DIRECTION': 1.0, 'MOT_4_DIRECTION': 1.0, 'MOT_5_DIRECTION': 1.0, 'MOT_6_DIRECTION': 1.0, 'MOT_7_DIRECTION': 1.0, 'MOT_8_DIRECTION': 1.0}}
+[Errno 111] Connection refused sleeping
+run2 1.6 STATUSTEXT Barometer 1 calibration complete
+run2 1.6 STATUSTEXT Barometer 2 calibration complete
+run2 1.64 STATUSTEXT ArduPilot Ready
+run2 1.64 STATUSTEXT RCInput: decoding UDP (Pulses)
+run2 3.6 STATUSTEXT EKF3 IMU0 initialised
+run2 3.6 STATUSTEXT EKF3 IMU1 initialised
+run2 3.61 STATUSTEXT AHRS: EKF3 active
+run2 5.15 STATUSTEXT EKF3 IMU0 tilt alignment complete
+run2 5.15 STATUSTEXT EKF3 IMU1 tilt alignment complete
+run2 5.23 STATUSTEXT EKF3 IMU0 MAG0 initial yaw alignment complete
+run2 5.24 STATUSTEXT EKF3 IMU1 MAG0 initial yaw alignment complete
+run2 8.93 STATUSTEXT GPS 1: probing for u-blox at 230400 baud
+run2 8.96 STATUSTEXT GPS 1: detected u-blox
+run2 19.15 STATUSTEXT EKF3 IMU0 origin set
+run2 19.34 STATUSTEXT EKF3 IMU1 origin set
+run2 22.2 STATUSTEXT Arming motors
+run2 23.21 STATUSTEXT Thruster 1 is reversed! Saving it!
+run2 24.62 STATUSTEXT Thruster 2 is reversed! Saving it!
+run2 25.94 STATUSTEXT Bad thrust read, trying to push the other way...
+run2 27.26 STATUSTEXT Bad thrust read, trying to push the other way...
+run2 27.26 STATUSTEXT Failed! Please check Thruster 3 and frame setup!
+run2 27.26 STATUSTEXT Disarming motors
+armed_frame_0 {'set_mode_20': ('ACCEPTED', 0.01), 'mode_before_arm': 'MOTOR_DETECT', 'arm': ('ACCEPTED', 0.0), 'armed_seen': True, 'watch_s': 5.1, 'mode_end': 'MANUAL', 'armed_end': False, 'directions_after': {'MOT_1_DIRECTION': -1.0, 'MOT_2_DIRECTION': -1.0, 'MOT_3_DIRECTION': 1.0, 'MOT_4_DIRECTION': 1.0, 'MOT_5_DIRECTION': 1.0, 'MOT_6_DIRECTION': 1.0, 'MOT_7_DIRECTION': 1.0, 'MOT_8_DIRECTION': 1.0}}

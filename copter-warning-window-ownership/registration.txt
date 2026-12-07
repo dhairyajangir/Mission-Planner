@@ -1,0 +1,34 @@
+SHA256 a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a
+MVID b0e70e19-ad56-4dc7-bb0b-8e33a4ca21c0
+Owner MissionPlanner.Warnings.WarningsManager : System.Windows.Forms.Form
+System.Void MissionPlanner.temp::InitializeComponent()
+IL_2594: ldfld MissionPlanner.Controls.MyButton MissionPlanner.temp::button3
+IL_2599: ldarg.0
+IL_259a: ldftn System.Void MissionPlanner.temp::button3_Click(System.Object,System.EventArgs)
+IL_25a0: newobj System.Void System.EventHandler::.ctor(System.Object,System.IntPtr)
+IL_25a5: callvirt System.Void System.Windows.Forms.Control::add_Click(System.EventHandler)
+System.Void MissionPlanner.temp::button3_Click(System.Object,System.EventArgs)
+IL_0000: newobj System.Void MissionPlanner.Warnings.WarningsManager::.ctor()
+IL_0005: callvirt System.Void System.Windows.Forms.Control::Show()
+IL_000a: ret
+System.Void MissionPlanner.GCSViews.ConfigurationView.ConfigAdvanced::InitializeComponent()
+IL_01e7: ldfld MissionPlanner.Controls.MyButton MissionPlanner.GCSViews.ConfigurationView.ConfigAdvanced::but_warningmanager
+IL_01ec: ldarg.0
+IL_01ed: ldftn System.Void MissionPlanner.GCSViews.ConfigurationView.ConfigAdvanced::but_warningmanager_Click(System.Object,System.EventArgs)
+IL_01f3: newobj System.Void System.EventHandler::.ctor(System.Object,System.IntPtr)
+IL_01f8: callvirt System.Void System.Windows.Forms.Control::add_Click(System.EventHandler)
+System.Void MissionPlanner.GCSViews.ConfigurationView.ConfigAdvanced::but_warningmanager_Click(System.Object,System.EventArgs)
+IL_0000: newobj System.Void MissionPlanner.Warnings.WarningsManager::.ctor()
+IL_0005: call System.Void System.Windows.Forms.Control::Show()
+IL_000a: ret
+System.Void MissionPlanner.Warnings.WarningsManager::.ctor()
+IL_0000: ldarg.0
+IL_0001: call System.Void System.Windows.Forms.Form::.ctor()
+IL_0006: ldarg.0
+IL_0007: call System.Void MissionPlanner.Warnings.WarningsManager::InitializeComponent()
+IL_000c: ldarg.0
+IL_000d: call System.Void MissionPlanner.Warnings.WarningsManager::reload()
+IL_0012: ret
+System.Void MissionPlanner.Warnings.WarningsManager::BUT_save_Click(System.Object,System.EventArgs)
+IL_0000: call System.Void MissionPlanner.Warnings.WarningEngine::SaveConfig()
+IL_0005: ret

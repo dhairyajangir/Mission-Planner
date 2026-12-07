@@ -1,0 +1,422 @@
+{
+ "binary": "/home/think/ap-snapshot/build/sitl/bin/antennatracker",
+ "instance": 9,
+ "port": 5850,
+ "pid": 803,
+ "initial": {
+  "mode": 10,
+  "mode_name": "AUTO",
+  "servo": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0
+  }
+ },
+ "set_mode_servotest": {
+  "ack": "ACCEPTED",
+  "mode_after": 3,
+  "armed_after": true,
+  "servo": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0
+  }
+ },
+ "hold_yaw_1250_5s": [
+  1250,
+  1250,
+  1250,
+  1250,
+  1250
+ ],
+ "set_mode_auto": {
+  "ack": "ACCEPTED",
+  "mode_after": "AUTO"
+ },
+ "invalid_servo_from_auto": {
+  "ack": "FAILED",
+  "mode_after": "SERVO_TEST",
+  "servo": {
+   "1": 1250,
+   "2": 1500,
+   "3": 0,
+   "4": 0
+  }
+ },
+ "valid_servo_from_manual": {
+  "mode_before": "MANUAL",
+  "ack": "ACCEPTED",
+  "mode_after": "SERVO_TEST",
+  "servo": {
+   "1": 1500,
+   "2": 1650,
+   "3": 0,
+   "4": 0
+  }
+ },
+ "exit_code": 0,
+ "params": {
+  "SERVO1_FUNCTION": 71.0,
+  "SERVO1_MIN": 1100.0,
+  "SERVO1_MAX": 1900.0,
+  "SERVO1_TRIM": 1500.0,
+  "SERVO2_FUNCTION": 72.0,
+  "SERVO2_MIN": 1100.0,
+  "SERVO2_MAX": 1900.0,
+  "SERVO2_TRIM": 1500.0,
+  "INITIAL_MODE": 10.0
+ },
+ "cases": [
+  {
+   "case": "valid yaw 1300",
+   "servo_param1": 1,
+   "pwm_param2": 1300,
+   "message": "COMMAND_LONG",
+   "ack": "ACCEPTED",
+   "ack_latency_s": 0.01,
+   "sim_time_per_wall_s": 0.94,
+   "mode_after": "SERVO_TEST",
+   "servo1_before": 0,
+   "servo2_before": 0,
+   "servo1_after": 1300,
+   "servo2_after": 0
+  },
+  {
+   "case": "valid yaw 1700",
+   "servo_param1": 1,
+   "pwm_param2": 1700,
+   "message": "COMMAND_LONG",
+   "ack": "ACCEPTED",
+   "ack_latency_s": 0.07,
+   "sim_time_per_wall_s": 0.92,
+   "mode_after": "SERVO_TEST",
+   "servo1_before": 1300,
+   "servo2_before": 0,
+   "servo1_after": 1700,
+   "servo2_after": 0
+  },
+  {
+   "case": "valid pitch 1200",
+   "servo_param1": 2,
+   "pwm_param2": 1200,
+   "message": "COMMAND_LONG",
+   "ack": "ACCEPTED",
+   "ack_latency_s": 0.07,
+   "sim_time_per_wall_s": 0.95,
+   "mode_after": "SERVO_TEST",
+   "servo1_before": 1700,
+   "servo2_before": 0,
+   "servo1_after": 1700,
+   "servo2_after": 1200
+  },
+  {
+   "case": "valid pitch 1800 (COMMAND_INT)",
+   "servo_param1": 2,
+   "pwm_param2": 1800,
+   "message": "COMMAND_INT",
+   "ack": "ACCEPTED",
+   "ack_latency_s": 0.41,
+   "sim_time_per_wall_s": 1.03,
+   "mode_after": "SERVO_TEST",
+   "servo1_before": 1700,
+   "servo2_before": 1200,
+   "servo1_after": 1700,
+   "servo2_after": 1800
+  },
+  {
+   "case": "invalid servo 0",
+   "servo_param1": 0,
+   "pwm_param2": 1600,
+   "message": "COMMAND_LONG",
+   "ack": "FAILED",
+   "ack_latency_s": 0.38,
+   "sim_time_per_wall_s": 0.95,
+   "mode_after": "SERVO_TEST",
+   "servo1_before": 1700,
+   "servo2_before": 1800,
+   "servo1_after": 1700,
+   "servo2_after": 1800
+  },
+  {
+   "case": "invalid servo 3",
+   "servo_param1": 3,
+   "pwm_param2": 1600,
+   "message": "COMMAND_LONG",
+   "ack": "FAILED",
+   "ack_latency_s": 0.45,
+   "sim_time_per_wall_s": 0.75,
+   "mode_after": "SERVO_TEST",
+   "servo1_before": 1700,
+   "servo2_before": 1800,
+   "servo1_after": 1700,
+   "servo2_after": 1800
+  },
+  {
+   "case": "invalid servo 9",
+   "servo_param1": 9,
+   "pwm_param2": 1600,
+   "message": "COMMAND_LONG",
+   "ack": "FAILED",
+   "ack_latency_s": 0.66,
+   "sim_time_per_wall_s": 0.93,
+   "mode_after": "SERVO_TEST",
+   "servo1_before": 1700,
+   "servo2_before": 1800,
+   "servo1_after": 1700,
+   "servo2_after": 1800
+  },
+  {
+   "case": "invalid servo -1",
+   "servo_param1": -1,
+   "pwm_param2": 1600,
+   "message": "COMMAND_LONG",
+   "ack": "FAILED",
+   "ack_latency_s": 0.83,
+   "sim_time_per_wall_s": 1.13,
+   "mode_after": "SERVO_TEST",
+   "servo1_before": 1700,
+   "servo2_before": 1800,
+   "servo1_after": 1700,
+   "servo2_after": 1800
+  },
+  {
+   "case": "pwm below SERVO1_MIN (900)",
+   "servo_param1": 1,
+   "pwm_param2": 900,
+   "message": "COMMAND_LONG",
+   "ack": "ACCEPTED",
+   "ack_latency_s": 0.0,
+   "sim_time_per_wall_s": 0.99,
+   "mode_after": "SERVO_TEST",
+   "servo1_before": 1500,
+   "servo2_before": 1800,
+   "servo1_after": 1100,
+   "servo2_after": 1800
+  },
+  {
+   "case": "pwm above SERVO1_MAX (2500)",
+   "servo_param1": 1,
+   "pwm_param2": 2500,
+   "message": "COMMAND_LONG",
+   "ack": "ACCEPTED",
+   "ack_latency_s": 0.01,
+   "sim_time_per_wall_s": 0.6,
+   "mode_after": "SERVO_TEST",
+   "servo1_before": 1500,
+   "servo2_before": 1800,
+   "servo1_after": 1900,
+   "servo2_after": 1800
+  },
+  {
+   "case": "pwm 0",
+   "servo_param1": 2,
+   "pwm_param2": 0,
+   "message": "COMMAND_LONG",
+   "ack": "ACCEPTED",
+   "ack_latency_s": 1.65,
+   "sim_time_per_wall_s": 0.81,
+   "mode_after": "SERVO_TEST",
+   "servo1_before": 1900,
+   "servo2_before": 1500,
+   "servo1_after": 1900,
+   "servo2_after": 1100
+  },
+  {
+   "case": "pwm 65535 (int16 -1)",
+   "servo_param1": 2,
+   "pwm_param2": 65535,
+   "message": "COMMAND_LONG",
+   "ack": "ACCEPTED",
+   "ack_latency_s": 1.13,
+   "sim_time_per_wall_s": 1.41,
+   "mode_after": "SERVO_TEST",
+   "servo1_before": 1900,
+   "servo2_before": 1500,
+   "servo1_after": 1900,
+   "servo2_after": 1100
+  },
+  {
+   "case": "pwm 40000 (int16 negative)",
+   "servo_param1": 1,
+   "pwm_param2": 40000,
+   "message": "COMMAND_LONG",
+   "ack": "ACCEPTED",
+   "ack_latency_s": 0.01,
+   "sim_time_per_wall_s": 1.0,
+   "mode_after": "SERVO_TEST",
+   "servo1_before": 1500,
+   "servo2_before": 1100,
+   "servo1_after": 1100,
+   "servo2_after": 1100
+  },
+  {
+   "case": "restore yaw 1500",
+   "servo_param1": 1,
+   "pwm_param2": 1500,
+   "message": "COMMAND_LONG",
+   "ack": "ACCEPTED",
+   "ack_latency_s": 0.1,
+   "sim_time_per_wall_s": 0.92,
+   "mode_after": "SERVO_TEST",
+   "servo1_before": 1500,
+   "servo2_before": 1100,
+   "servo1_after": 1500,
+   "servo2_after": 1100
+  },
+  {
+   "case": "restore pitch 1500",
+   "servo_param1": 2,
+   "pwm_param2": 1500,
+   "message": "COMMAND_LONG",
+   "ack": "ACCEPTED",
+   "ack_latency_s": 0.53,
+   "sim_time_per_wall_s": 0.84,
+   "mode_after": "SERVO_TEST",
+   "servo1_before": 1500,
+   "servo2_before": 1500,
+   "servo1_after": 1500,
+   "servo2_after": 1500
+  }
+ ],
+ "events": [
+  {
+   "t": 1795281649.33,
+   "event": "mode",
+   "custom_mode": 16,
+   "name": "INITIALISING"
+  },
+  {
+   "t": 1795281650.34,
+   "event": "statustext",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 1795281650.34,
+   "event": "statustext",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 1795281651.35,
+   "event": "mode",
+   "custom_mode": 10,
+   "name": "AUTO"
+  },
+  {
+   "t": 1795281651.48,
+   "event": "statustext",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 1795281651.48,
+   "event": "statustext",
+   "text": "RCInput: decoding UDP (Pulses)"
+  },
+  {
+   "t": 1795281653.38,
+   "event": "statustext",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 1795281653.38,
+   "event": "statustext",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 1795281654.5,
+   "event": "statustext",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 1795281655.15,
+   "event": "statustext",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 1795281655.15,
+   "event": "statustext",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 1795281655.15,
+   "event": "statustext",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 1795281655.31,
+   "event": "statustext",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 1795281659.51,
+   "event": "statustext",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 1795281659.64,
+   "event": "statustext",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 1795281661.62,
+   "event": "mode",
+   "custom_mode": 3,
+   "name": "SERVO_TEST"
+  },
+  {
+   "t": 1795281670.53,
+   "event": "statustext",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 1795281670.53,
+   "event": "statustext",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 1795281680.3,
+   "event": "statustext",
+   "text": "PreArm: 3D Accel calibration needed"
+  },
+  {
+   "t": 1795281694.64,
+   "event": "statustext",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 1795281694.64,
+   "event": "statustext",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 1795281711.33,
+   "event": "statustext",
+   "text": "PreArm: 3D Accel calibration needed"
+  },
+  {
+   "t": 1795281727.7,
+   "event": "mode",
+   "custom_mode": 10,
+   "name": "AUTO"
+  },
+  {
+   "t": 1795281731.24,
+   "event": "mode",
+   "custom_mode": 3,
+   "name": "SERVO_TEST"
+  },
+  {
+   "t": 1795281737.03,
+   "event": "mode",
+   "custom_mode": 0,
+   "name": "MANUAL"
+  },
+  {
+   "t": 1795281740.2,
+   "event": "mode",
+   "custom_mode": 3,
+   "name": "SERVO_TEST"
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "session": "heli",
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/arducopter-heli",
+  "-w",
+  "--model",
+  "heli",
+  "--defaults",
+  "/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli.parm,/home/think/cg-heli-inflight-fault-I14/heli/extra.parm",
+  "-I",
+  "14",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.165230,584.000000,0"
+ ],
+ "instance": 14,
+ "dataflash": [
+  {
+   "file": "00000001.BIN.gz",
+   "raw_bytes": 36884480,
+   "raw_sha256": "568b7fbad85e57c9eaebd4cfc075001e852a2b83e08a674e5a6a23ed144e2b24"
+  }
+ ],
+ "events": [
+  {
+   "t": 0.01,
+   "phase": "boot",
+   "event": "started",
+   "cmd": [
+    "/home/think/ap-snapshot/build/sitl/bin/arducopter-heli",
+    "-w",
+    "--model",
+    "heli",
+    "--defaults",
+    "/home/think/ap-snapshot/Tools/autotest/default_params/copter-heli.parm,/home/think/cg-heli-inflight-fault-I14/heli/extra.parm",
+    "-I",
+    "14",
+    "-s",
+    "1",
+    "--home",
+    "-35.363261,149.165230,584.000000,0"
+   ],
+   "pid": 106
+  },
+  {
+   "t": 2.74,
+   "phase": "boot",
+   "event": "connected"
+  },
+  {
+   "t": 2.74,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 0,
+   "name": "STABILIZE"
+  },
+  {
+   "t": 2.74,
+   "phase": "boot",
+   "event": "disarmed"
+  },
+  {
+   "t": 2.75,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.75,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.75,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.75,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.75,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 3.23,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 3.23,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 3.77,
+   "phase": "boot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 3.77,
+   "phase": "boot",
+   "event": "text",
+   "text": "RCInput: decoding UDP (Pulses)"
+  },
+  {
+   "t": 4.05,
+   "phase": "boot",
+   "event": "text",
+   "text": "RC8: MotorInterlock LOW"
+  },
+  {
+   "t": 5.75,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 5.77,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 5.77,
+   "phase": "boot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 7.1,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 7.1,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 7.2,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 7.2,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 11.11,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 11.13,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 21.33,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 21.36,
+   "phase": "boot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 21.52,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 33.21,
+   "phase": "boot",
+   "event": "heli_rsc_output",
+   "channel": 8
+  },
+  {
+   "t": 33.22,
+   "phase": "boot",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 34.26,
+   "phase": "boot",
+   "event": "set_mode",
+   "name": "STABILIZE",
+   "ack": 0,
+   "now": 0
+  },
+  {
+   "t": 34.27,
+   "phase": "boot",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 34.29,
+   "phase": "boot",
+   "event": "text",
+   "text": "Arming motors"
+  },
+  {
+   "t": 34.51,
+   "phase": "boot",
+   "event": "armed"
+  },
+  {
+   "t": 37.36,
+   "phase": "interlock high, runup",
+   "event": "phase"
+  },
+  {
+   "t": 37.67,
+   "phase": "interlock high, runup",
+   "event": "text",
+   "text": "RC8: MotorInterlock HIGH"
+  },
+  {
+   "t": 42.92,
+   "phase": "interlock high, runup",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 42.92,
+   "phase": "interlock high, runup",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 47.67,
+   "phase": "interlock high, runup",
+   "event": "text",
+   "text": "Runup Complete"
+  },
+  {
+   "t": 67.38,
+   "phase": "interlock high, runup",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 67.38,
+   "phase": "interlock high, runup",
+   "event": "mode",
+   "custom_mode": 4,
+   "name": "GUIDED"
+  },
+  {
+   "t": 68.38,
+   "phase": "interlock high, runup",
+   "event": "set_mode",
+   "name": "GUIDED",
+   "ack": 0,
+   "now": 4
+  },
+  {
+   "t": 68.38,
+   "phase": "takeoff 30 m",
+   "event": "phase"
+  },
+  {
+   "t": 68.38,
+   "phase": "takeoff 30 m",
+   "event": "ack",
+   "command": 22,
+   "result": 0
+  },
+  {
+   "t": 68.38,
+   "phase": "takeoff 30 m",
+   "event": "takeoff",
+   "ack": 0
+  },
+  {
+   "t": 71.93,
+   "phase": "takeoff 30 m",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 in-flight yaw alignment complete"
+  },
+  {
+   "t": 71.93,
+   "phase": "takeoff 30 m",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+  },
+  {
+   "t": 87.2,
+   "phase": "FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)",
+   "event": "phase"
+  },
+  {
+   "t": 87.2,
+   "phase": "FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)",
+   "event": "param_set",
+   "name": "SIM_ENGINE_MUL",
+   "sent": 0,
+   "readback": 0.0
+  },
+  {
+   "t": 87.2,
+   "phase": "FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)",
+   "event": "param_set",
+   "name": "SIM_ENGINE_FAIL",
+   "sent": 128,
+   "readback": 128.0
+  },
+  {
+   "t": 89.78,
+   "phase": "FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)",
+   "event": "text",
+   "text": "Potential Thrust Loss (1)"
+  },
+  {
+   "t": 108.52,
+   "phase": "FAULT rotor-speed loss: SIM_ENGINE_MUL 0 + SIM_ENGINE_FAIL bit of output 8 (HeliRSC)",
+   "event": "text",
+   "text": "SIM Hit ground at 1.577828 m/s"
+  },
+  {
+   "t": 112.1,
+   "phase": "fault cleared, LAND",
+   "event": "phase"
+  },
+  {
+   "t": 112.1,
+   "phase": "fault cleared, LAND",
+   "event": "param_set",
+   "name": "SIM_ENGINE_FAIL",
+   "sent": 0,
+   "readback": 0.0
+  },
+  {
+   "t": 112.11,
+   "phase": "fault cleared, LAND",
+   "event": "param_set",
+   "name": "SIM_ENGINE_MUL",
+   "sent": 1,
+   "readback": 1.0
+  },
+  {
+   "t": 112.11,
+   "phase": "fault cleared, LAND",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 112.11,
+   "phase": "fault cleared, LAND",
+   "event": "mode",
+   "custom_mode": 9,
+   "name": "LAND"
+  },
+  {
+   "t": 113.2,
+   "phase": "fault cleared, LAND",
+   "event": "set_mode",
+   "name": "LAND",
+   "ack": 0,
+   "now": 9
+  },
+  {
+   "t": 128.5,
+   "phase": "fault cleared, LAND",
+   "event": "text",
+   "text": "Disarming motors"
+  },
+  {
+   "t": 128.56,
+   "phase": "fault cleared, LAND",
+   "event": "disarmed"
+  },
+  {
+   "t": 128.93,
+   "phase": "fault cleared, LAND",
+   "event": "result",
+   "variant": "heli",
+   "model": "heli",
+   "defaults": "copter-heli.parm",
+   "params": {
+    "FRAME_CLASS": 6.0,
+    "H_RSC_MODE": 2.0,
+    "H_TAIL_TYPE": 0.0
+   },
+   "rsc_output": 8,
+   "alt_at_injection_m": 29.96,
+   "mode_at_injection": "GUIDED",
+   "rpm_before": 1500.0,
+   "thrust_loss_text_after_s": 2.6,
+   "ground_contact_after_s": 21.6,
+   "during_fault": {
+    "min_alt_m": -0.12,
+    "max_descent_mps": 1.6,
+    "max_abs_roll_deg": 2.9,
+    "max_abs_pitch_deg": 0.3,
+    "rpm_first_last": [
+     1431.0,
+     200.0
+    ],
+    "modes": [
+     "GUIDED"
+    ],
+    "texts": [
+     "Potential Thrust Loss (1)",
+     "SIM Hit ground at 1.577828 m/s"
+    ]
+   },
+   "armed_end_of_fault_window": true,
+   "after_clear": {
+    "min_alt_m": -0.07,
+    "max_descent_mps": -0.0,
+    "max_abs_roll_deg": 0.0,
+    "max_abs_pitch_deg": 0.1,
+    "rpm_first_last": [
+     181.0,
+     250.0
+    ],
+    "modes": [
+     "LAND"
+    ],
+    "texts": [
+     "Disarming motors"
+    ],
+    "outcome_45s": "disarmed"
+   },
+   "result": "completed"
+  },
+  {
+   "t": 128.94,
+   "phase": "fault cleared, LAND",
+   "event": "stopped",
+   "code": 0
+  }
+ ]
+}

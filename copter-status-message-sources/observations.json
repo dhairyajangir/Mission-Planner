@@ -1,0 +1,149 @@
+{
+  "input_sha256": "79bb59a5924eb9befae0b74387df1da9efed82f439996a29f602308759d20976",
+  "cases": {
+    "mixed": {
+      "library": {
+        "1:1": [
+          "Barometer 1 calibration complete",
+          "Barometer 2 calibration complete",
+          "ArduPilot Ready",
+          "RC7: SaveWaypoint LOW",
+          "EKF3 IMU0 initialised",
+          "EKF3 IMU1 initialised",
+          "AHRS: EKF3 active",
+          "EKF3 IMU0 tilt alignment complete",
+          "EKF3 IMU1 tilt alignment complete",
+          "EKF3 IMU0 MAG0 initial yaw alignment complete",
+          "EKF3 IMU1 MAG0 initial yaw alignment complete",
+          "GPS 1: probing for u-blox at 230400 baud",
+          "GPS 1: detected u-blox",
+          "EKF3 IMU0 origin set",
+          "Field Elevation Set: 584m",
+          "EKF3 IMU1 origin set",
+          "ArduCopter V4.8.0-dev (72b23820)",
+          "\ufffd04cfea5c7cf4f1fb8b47f8b3e8289cf",
+          "Frame: QUAD/PLUS"
+        ],
+        "2:1": [
+          "Barometer 1 calibration complete",
+          "Barometer 2 calibration complete",
+          "ArduPilot Ready",
+          "RC7: SaveWaypoint LOW",
+          "EKF3 IMU0 initialised",
+          "EKF3 IMU1 initialised",
+          "AHRS: EKF3 active",
+          "EKF3 IMU0 tilt alignment complete",
+          "EKF3 IMU1 tilt alignment complete",
+          "EKF3 IMU0 MAG0 initial yaw alignment complete",
+          "EKF3 IMU1 MAG0 initial yaw alignment complete",
+          "GPS 1: probing for u-blox at 230400 baud",
+          "GPS 1: detected u-blox",
+          "EKF3 IMU0 origin set",
+          "Field Elevation Set: 584m",
+          "EKF3 IMU1 origin set"
+        ]
+      },
+      "metadata": {
+        "packets": "140",
+        "selected": "1:1"
+      },
+      "prototype": [
+        "EKF3 IMU0 tilt alignment complete",
+        "EKF3 IMU1 tilt alignment complete",
+        "EKF3 IMU0 MAG0 initial yaw alignment complete",
+        "EKF3 IMU1 MAG0 initial yaw alignment complete",
+        "GPS 1: probing for u-blox at 230400 baud",
+        "GPS 1: detected u-blox",
+        "EKF3 IMU0 origin set",
+        "Field Elevation Set: 584m",
+        "EKF3 IMU1 origin set",
+        "EKF3 IMU0 origin set",
+        "Field Elevation Set: 584m",
+        "EKF3 IMU1 origin set",
+        "ArduCopter V4.8.0-dev (72b23820)",
+        "\ufffd04cfea5c7cf4f1fb8b47f8b3e8289cf",
+        "Frame: QUAD/PLUS"
+      ]
+    },
+    "system_one": {
+      "library": {
+        "1:1": [
+          "Barometer 1 calibration complete",
+          "Barometer 2 calibration complete",
+          "ArduPilot Ready",
+          "RC7: SaveWaypoint LOW",
+          "EKF3 IMU0 initialised",
+          "EKF3 IMU1 initialised",
+          "AHRS: EKF3 active",
+          "EKF3 IMU0 tilt alignment complete",
+          "EKF3 IMU1 tilt alignment complete",
+          "EKF3 IMU0 MAG0 initial yaw alignment complete",
+          "EKF3 IMU1 MAG0 initial yaw alignment complete",
+          "GPS 1: probing for u-blox at 230400 baud",
+          "GPS 1: detected u-blox",
+          "EKF3 IMU0 origin set",
+          "Field Elevation Set: 584m",
+          "EKF3 IMU1 origin set",
+          "ArduCopter V4.8.0-dev (72b23820)",
+          "\ufffd04cfea5c7cf4f1fb8b47f8b3e8289cf",
+          "Frame: QUAD/PLUS"
+        ]
+      },
+      "metadata": {
+        "packets": "72",
+        "selected": "1:1"
+      },
+      "prototype": [
+        "EKF3 IMU0 initialised",
+        "EKF3 IMU1 initialised",
+        "AHRS: EKF3 active",
+        "EKF3 IMU0 tilt alignment complete",
+        "EKF3 IMU1 tilt alignment complete",
+        "EKF3 IMU0 MAG0 initial yaw alignment complete",
+        "EKF3 IMU1 MAG0 initial yaw alignment complete",
+        "GPS 1: probing for u-blox at 230400 baud",
+        "GPS 1: detected u-blox",
+        "EKF3 IMU0 origin set",
+        "Field Elevation Set: 584m",
+        "EKF3 IMU1 origin set",
+        "ArduCopter V4.8.0-dev (72b23820)",
+        "\ufffd04cfea5c7cf4f1fb8b47f8b3e8289cf",
+        "Frame: QUAD/PLUS"
+      ]
+    },
+    "component_control": {
+      "library": {
+        "1:1": [
+          "Component 1:1 ready",
+          "100 : Component 1:100 ready"
+        ],
+        "1:100": [
+          "Component 1:100 ready"
+        ],
+        "2:1": [
+          "Component 2:1 ready"
+        ],
+        "2:100": [
+          "Component 2:100 ready"
+        ]
+      },
+      "metadata": {
+        "packets": "8",
+        "selected": "1:1"
+      },
+      "prototype": [
+        "Component 1:1 ready",
+        "Component 1:100 ready",
+        "Component 2:1 ready",
+        "Component 2:100 ready"
+      ]
+    }
+  },
+  "assemblies": {
+    "MAVLink.dll": "122552511cfca19931f64ccbc148499d7073c295ff3480637132ab664a8969d6",
+    "MissionPlanner.ArduPilot.dll": "107fa88e20dbf4c6b2e23f4a71d79030867b61cfe7b596cbc9f63b7f86187c8c",
+    "MissionPlanner.Comms.dll": "90f727cfe0404c81ba332b7ddc23d43c3f025969cc9cac797986559eb947d814",
+    "System.ValueTuple.dll": "e905d102585b22c6df04f219af5cbdbfa7bc165979e9788b62df6dcc165e10f4",
+    "MissionPlanner.Utilities.dll": "0ca12a6f602ec54f7ed087cd16f125db33b6f64b57a7108fbb151851c3168a71"
+  }
+}

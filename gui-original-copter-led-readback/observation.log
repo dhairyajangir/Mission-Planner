@@ -1,0 +1,110 @@
+Sun Nov 22 05:36:40 UTC 2026
+Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+total 0
+lrwxrwxrwx 1  1000  1000   11 Nov 22 05:36 core -> /proc/kcore
+lrwxrwxrwx 1  1000  1000   13 Nov 22 05:36 fd -> /proc/self/fd
+crw-rw-rw- 1 65534 65534 1, 7 Nov 22 05:34 full
+crw-rw-rw- 1 65534 65534 1, 3 Nov 22 05:34 null
+lrwxrwxrwx 1  1000  1000    8 Nov 22 05:36 ptmx -> pts/ptmx
+drwxr-xr-x 2  1000  1000    0 Nov 22 05:36 pts
+crw-rw-rw- 1 65534 65534 1, 8 Nov 22 05:34 random
+drwxr-xr-x 2  1000  1000   40 Nov 22 05:36 shm
+lrwxrwxrwx 1  1000  1000   15 Nov 22 05:36 stderr -> /proc/self/fd/2
+lrwxrwxrwx 1  1000  1000   15 Nov 22 05:36 stdin -> /proc/self/fd/0
+lrwxrwxrwx 1  1000  1000   15 Nov 22 05:36 stdout -> /proc/self/fd/1
+crw-rw-rw- 1 65534 65534 5, 0 Nov 22 05:34 tty
+crw-rw-rw- 1 65534 65534 1, 9 Nov 22 05:34 urandom
+crw-rw-rw- 1 65534 65534 1, 5 Nov 22 05:34 zero
+Mono JIT compiler version 6.8.0.105 (Debian 6.8.0.105+dfsg-3.6ubuntu2 Sun Mar 31 02:55:28 UTC 2024)
+Copyright (C) 2002-2014 Novell, Inc, Xamarin Inc and Contributors. www.mono-project.com
+	TLS:           __thread
+	SIGSEGV:       altstack
+	Notifications: epoll
+	Architecture:  amd64
+	Disabled:      none
+	Misc:          softdebug 
+	Interpreter:   yes
+	LLVM:          supported, not enabled.
+	Suspend:       hybrid
+	GC:            sgen (concurrent by default)
+a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a  MissionPlanner.exe
+0ca12a6f602ec54f7ed087cd16f125db33b6f64b57a7108fbb151851c3168a71  MissionPlanner.Utilities.dll
+90f727cfe0404c81ba332b7ddc23d43c3f025969cc9cac797986559eb947d814  MissionPlanner.Comms.dll
+7abb3f1300bc32751c2b94c252a727f2ae6a6ad5e58b241eedcc4473dc738336  MissionPlanner.Controls.dll
+24afb2e186bcdf66c66d7cb5b88fb7afeaa2a0b89bf63c9d58e4fb2029ac2b54  /sim/arducopter
+Saved the exact test user profile as initial-user-config.xml.
+xwininfo: can not set locale properly
+2026-11-22T05:38:46Z: click (263,116) label config
+xwininfo: can not set locale properly
+2026-11-22T05:38:57Z: click (173,315) label full-list
+xwininfo: can not set locale properly
+2026-11-22T05:40:07Z: click (12,12) label list-ready
+xwininfo: can not set locale properly
+2026-11-22T05:40:16Z: click (635,425) label list-open
+xwininfo: can not set locale properly
+2026-11-22T05:40:26Z: click (1125,448) label filter-initial
+xwininfo: can not set locale properly
+2026-11-22T05:42:33Z: click (635,425) label warning-ok
+xwininfo: can not set locale properly
+2026-11-22T05:42:43Z: click (1125,448) label filter-confirmed
+xwininfo: can not set locale properly
+2026-11-22T05:44:50Z: click (632,425) label warning-settled
+xwininfo: can not set locale properly
+2026-11-22T05:44:58Z: click (1126,448) label filter-settled
+xwininfo: can not set locale properly
+2026-11-22T05:45:44Z: click (611,190) label draft-two
+xwininfo: can not set locale properly
+2026-11-22T05:45:59Z: click (1122,225) label confirm-two
+xwininfo: can not set locale properly
+2026-11-22T05:47:01Z: click (12,12) label review-two
+xwininfo: can not set locale properly
+2026-11-22T05:47:51Z: click (392,166) label saved-two
+xwininfo: can not set locale properly
+2026-11-22T05:48:07Z: click (12,12) label saved-result
+xwininfo: can not set locale properly
+2026-11-22T05:48:54Z: click (394,165) label approve-two
+xwininfo: can not set locale properly
+2026-11-22T05:49:04Z: click (12,12) label post-approve
+xwininfo: can not set locale properly
+2026-11-22T05:50:47Z: click (393,165) label approve-ready
+xwininfo: can not set locale properly
+2026-11-22T05:51:40Z: click (263,114) label success-ok
+xwininfo: can not set locale properly
+2026-11-22T05:51:48Z: click (150,195) label leave-saved
+xwininfo: can not set locale properly
+2026-11-22T05:51:58Z: click (160,314) label reopen
+xwininfo: can not set locale properly
+2026-11-22T05:52:10Z: click (12,12) label reopen-wait
+xwininfo: can not set locale properly
+2026-11-22T05:53:01Z: click (260,114) label saved-ok-settled
+xwininfo: can not set locale properly
+2026-11-22T05:53:09Z: click (149,195) label basic-after-save
+xwininfo: can not set locale properly
+2026-11-22T05:54:04Z: click (635,425) label reopen-ack
+xwininfo: can not set locale properly
+2026-11-22T05:54:10Z: click (1124,448) label filter-reopened
+xwininfo: can not set locale properly
+2026-11-22T05:54:52Z: click (612,190) label draft-three
+xwininfo: can not set locale properly
+2026-11-22T05:55:07Z: click (1124,224) label confirm-three
+xwininfo: can not set locale properly
+2026-11-22T05:55:13Z: click (12,12) label restore-review
+xwininfo: can not set locale properly
+2026-11-22T05:56:03Z: click (438,209) label saved-three
+xwininfo: can not set locale properly
+2026-11-22T05:56:15Z: click (12,12) label restore-result
+xwininfo: can not set locale properly
+2026-11-22T05:57:11Z: click (306,158) label restore-ok
+xwininfo: can not set locale properly
+2026-11-22T05:57:17Z: click (1124,448) label filter-restored
+xwininfo: can not set locale properly
+2026-11-22T05:57:31Z: click (12,12) label restored-window
+xwininfo: can not set locale properly
+.
+..
+.cache
+.config
+.local
+.mono

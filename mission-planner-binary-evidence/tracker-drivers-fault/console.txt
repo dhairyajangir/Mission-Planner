@@ -1,0 +1,737 @@
+Antenna dll: E:\DroneProject\The Drone Project\mission-planner-isolated\MissionPlanner.Antenna.dll
+Comms dll: E:\DroneProject\The Drone Project\mission-planner-isolated\MissionPlanner.Comms.dll
+Maestro normal init Init() -> ret=True exc= bytes= [] box=
+Maestro normal setup Setup() -> ret=True exc= bytes=87001400870114008900050089010500 [speed:ch0=20 speed:ch1=20 accel:ch0=5 accel:ch1=5] box=
+Maestro normal pt PanAndTilt(0,0) -> ret=True exc= bytes=8401702E8400702E [target:ch1=1500us target:ch0=1500us] box=
+Maestro normal pt PanAndTilt(90,10) -> ret=True exc= bytes=84012C3284005836 [target:ch1=1611us target:ch0=1750us] box=
+Maestro normal pt PanAndTilt(270,-20) -> ret=True exc= bytes=8401742784000827 [target:ch1=1277us target:ch0=1250us] box=
+Maestro normal pt PanAndTilt(180,45) -> ret=True exc= bytes=8401403E8400403E [target:ch1=2000us target:ch0=2000us] box=
+Maestro normal pt PanAndTilt(359.9,0) -> ret=True exc= bytes=8401702E84006C2E [target:ch1=1500us target:ch0=1499us] box=
+Maestro normal close Close() -> ret=True exc= bytes= [] box=
+CustomMessageBox.Show
+Maestro open-throws init Init() -> ret=False exc= bytes= [] box=Error: Error Connecting
+Access to the port 'COM99' is denied.
+Maestro open-throws pt-without-open PanAndTilt(0,0) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+CustomMessageBox.Show
+Maestro open-throws-no-msgbox-hook init Init() -> ret= exc=System.Exception: ShowEvent Not Set bytes= [] box=
+Maestro write-throws init Init() -> ret=True exc= bytes= [] box=
+Maestro write-throws setup Setup() -> ret= exc=System.IO.IOException: injected: write failed (device removed) bytes= [] box=
+Maestro write-throws pt PanAndTilt(0,0) -> ret= exc=System.IO.IOException: injected: write failed (device removed) bytes= [] box=
+Maestro write-fails-after-5 init Init() -> ret=True exc= bytes= [] box=
+Maestro write-fails-after-5 setup Setup() -> ret=True exc= bytes=87001400870114008900050089010500 [speed:ch0=20 speed:ch1=20 accel:ch0=5 accel:ch1=5] box=
+Maestro write-fails-after-5 pt PanAndTilt(0,0) -> ret= exc=System.IO.IOException: injected: write failed (device removed) bytes=8401702E [target:ch1=1500us] box=
+Maestro write-fails-after-5 pt-after-failure PanAndTilt(90,10) -> ret= exc=System.IO.IOException: injected: write failed (device removed) bytes= [] box=
+Maestro closed-mid-session init Init() -> ret=True exc= bytes= [] box=
+Maestro closed-mid-session setup Setup() -> ret=True exc= bytes=87001400870114008900050089010500 [speed:ch0=20 speed:ch1=20 accel:ch0=5 accel:ch1=5] box=
+Maestro closed-mid-session pt PanAndTilt(0,0) -> ret=True exc= bytes=8401702E8400702E [target:ch1=1500us target:ch0=1500us] box=
+Maestro closed-mid-session close Close() -> ret=True exc= bytes= [] box=
+Maestro closed-mid-session pt-after-close PanAndTilt(90,10) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+Maestro port-dropped init Init() -> ret=True exc= bytes= [] box=
+Maestro port-dropped setup Setup() -> ret=True exc= bytes=87001400870114008900050089010500 [speed:ch0=20 speed:ch1=20 accel:ch0=5 accel:ch1=5] box=
+Maestro port-dropped pt PanAndTilt(0,0) -> ret=True exc= bytes=8401702E8400702E [target:ch1=1500us target:ch0=1500us] box=
+Maestro port-dropped pt-after-drop PanAndTilt(90,10) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+Maestro close-null-baseport close Close() with _baseport=null -> ret=True exc= bytes= [] box=
+Maestro angles init Init() -> ret=True exc= bytes= [] box=
+Maestro angles setup Setup() -> ret=True exc= bytes=87001400870114008900050089010500 [speed:ch0=20 speed:ch1=20 accel:ch0=5 accel:ch1=5] box=
+Maestro angles pt PanAndTilt(0,0) -> ret=True exc= bytes=8401702E8400702E [target:ch1=1500us target:ch0=1500us] box=
+Maestro angles-pan pt PanAndTilt(NaN,10) -> ret=True exc= bytes=84012C3284000000 [target:ch1=1611us target:ch0=0us] box=
+Maestro angles-pan pt PanAndTilt(Infinity,10) -> ret=True exc= bytes=84012C328400403E [target:ch1=1611us target:ch0=2000us] box=
+Maestro angles-pan pt PanAndTilt(-Infinity,10) -> ret=True exc= bytes=84012C328400201F [target:ch1=1611us target:ch0=1000us] box=
+Maestro angles-pan pt PanAndTilt(540,10) -> ret=True exc= bytes=84012C328400403E [target:ch1=1611us target:ch0=2000us] box=
+Maestro angles-pan pt PanAndTilt(720,10) -> ret=True exc= bytes=84012C328400403E [target:ch1=1611us target:ch0=2000us] box=
+Maestro angles-pan pt PanAndTilt(-540,10) -> ret=True exc= bytes=84012C328400201F [target:ch1=1611us target:ch0=1000us] box=
+Maestro angles-pan pt PanAndTilt(-720,10) -> ret=True exc= bytes=84012C328400201F [target:ch1=1611us target:ch0=1000us] box=
+Maestro angles-pan pt PanAndTilt(1000000000,10) -> ret=True exc= bytes=84012C328400403E [target:ch1=1611us target:ch0=2000us] box=
+Maestro angles-pan pt PanAndTilt(-1000000000,10) -> ret=True exc= bytes=84012C328400201F [target:ch1=1611us target:ch0=1000us] box=
+Maestro angles-pan pt PanAndTilt(1.7976931348623157E+308,10) -> ret=True exc= bytes=84012C328400403E [target:ch1=1611us target:ch0=2000us] box=
+Maestro angles-pan pt PanAndTilt(3276.8,10) -> ret=True exc= bytes=84012C328400403E [target:ch1=1611us target:ch0=2000us] box=
+Maestro angles-pan pt PanAndTilt(3276.7,10) -> ret=True exc= bytes=84012C328400403E [target:ch1=1611us target:ch0=2000us] box=
+Maestro angles-tilt pt PanAndTilt(90,NaN) -> ret=True exc= bytes=8401000084005836 [target:ch1=0us target:ch0=1750us] box=
+Maestro angles-tilt pt PanAndTilt(90,Infinity) -> ret=True exc= bytes=8401403E84005836 [target:ch1=2000us target:ch0=1750us] box=
+Maestro angles-tilt pt PanAndTilt(90,-Infinity) -> ret=True exc= bytes=8401201F84005836 [target:ch1=1000us target:ch0=1750us] box=
+Maestro angles-tilt pt PanAndTilt(90,91) -> ret=True exc= bytes=8401403E84005836 [target:ch1=2000us target:ch0=1750us] box=
+Maestro angles-tilt pt PanAndTilt(90,180) -> ret=True exc= bytes=8401403E84005836 [target:ch1=2000us target:ch0=1750us] box=
+Maestro angles-tilt pt PanAndTilt(90,-180) -> ret=True exc= bytes=8401201F84005836 [target:ch1=1000us target:ch0=1750us] box=
+Maestro angles-tilt pt PanAndTilt(90,1000) -> ret=True exc= bytes=8401403E84005836 [target:ch1=2000us target:ch0=1750us] box=
+Maestro angles-tilt pt PanAndTilt(90,-1000) -> ret=True exc= bytes=8401201F84005836 [target:ch1=1000us target:ch0=1750us] box=
+Maestro angles-tilt pt PanAndTilt(90,3276.8) -> ret=True exc= bytes=8401403E84005836 [target:ch1=2000us target:ch0=1750us] box=
+Maestro angles-tilt180 init Init() -> ret=True exc= bytes= [] box=
+Maestro angles-tilt180 setup Setup() -> ret=True exc= bytes=87001400870114008900050089010500 [speed:ch0=20 speed:ch1=20 accel:ch0=5 accel:ch1=5] box=
+0
+Maestro angles-tilt180 pt PanAndTilt(0,0) -> ret=True exc= bytes=8401702E8400702E [target:ch1=1500us target:ch0=1500us] box=
+NaN
+Maestro angles-tilt180 pt PanAndTilt(NaN,10) -> ret=True exc= bytes=84014C3084000000 [target:ch1=1555us target:ch0=0us] box=
+135
+Maestro angles-tilt180 pt PanAndTilt(135,NaN) -> ret=True exc= bytes=8401000084004C3A [target:ch1=0us target:ch0=1875us] box=
+135
+Maestro angles-tilt180 pt PanAndTilt(135,Infinity) -> ret=True exc= bytes=8401201F84004C3A [target:ch1=1000us target:ch0=1875us] box=
+180
+Maestro angles-tilt180 pt PanAndTilt(540,10) -> ret=True exc= bytes=8401403E8400403E [target:ch1=2000us target:ch0=2000us] box=
+Maestro trim-nan init Init() -> ret=True exc= bytes= [] box=
+Maestro trim-nan setup Setup() -> ret=True exc= bytes=87001400870114008900050089010500 [speed:ch0=20 speed:ch1=20 accel:ch0=5 accel:ch1=5] box=
+Maestro trim-nan pt PanAndTilt(0,0) -> ret=True exc= bytes=8401000084000000 [target:ch1=0us target:ch0=0us] box=
+Maestro trim-nan pt PanAndTilt(90,10) -> ret=True exc= bytes=8401000084000000 [target:ch1=0us target:ch0=0us] box=
+CustomMessageBox.Show
+Maestro pan-range-zero init Init() -> ret=False exc= bytes= [] box=Error: Invalid Pan Range
+Maestro pan-range-zero setup Setup() -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+Maestro pan-range-zero pt PanAndTilt(0,0) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+Maestro pan-range-zero pt PanAndTilt(90,10) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+Maestro pan-range-zero pt PanAndTilt(270,-20) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+Maestro pan-range-zero pt PanAndTilt(45,30) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+CustomMessageBox.Show
+Maestro tilt-range-zero init Init() -> ret=False exc= bytes= [] box=Error: Invalid Tilt Range
+Maestro tilt-range-zero setup Setup() -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+Maestro tilt-range-zero pt PanAndTilt(0,0) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+Maestro tilt-range-zero pt PanAndTilt(90,10) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+Maestro tilt-range-zero pt PanAndTilt(270,-20) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+Maestro tilt-range-zero pt PanAndTilt(45,30) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+Maestro pan-range-inverted init Init() -> ret=True exc= bytes= [] box=
+Maestro pan-range-inverted setup Setup() -> ret=True exc= bytes=87001400870114008900050089010500 [speed:ch0=20 speed:ch1=20 accel:ch0=5 accel:ch1=5] box=
+Maestro pan-range-inverted pt PanAndTilt(0,0) -> ret=True exc= bytes=8401702E8400702E [target:ch1=1500us target:ch0=1500us] box=
+Maestro pan-range-inverted pt PanAndTilt(90,10) -> ret=True exc= bytes=84012C3284005836 [target:ch1=1611us target:ch0=1750us] box=
+Maestro pan-range-inverted pt PanAndTilt(270,-20) -> ret=True exc= bytes=8401742784000827 [target:ch1=1277us target:ch0=1250us] box=
+Maestro pan-range-inverted pt PanAndTilt(45,30) -> ret=True exc= bytes=8401243984006432 [target:ch1=1833us target:ch0=1625us] box=
+Maestro tilt-range-inverted init Init() -> ret=True exc= bytes= [] box=
+Maestro tilt-range-inverted setup Setup() -> ret=True exc= bytes=87001400870114008900050089010500 [speed:ch0=20 speed:ch1=20 accel:ch0=5 accel:ch1=5] box=
+Maestro tilt-range-inverted pt PanAndTilt(0,0) -> ret=True exc= bytes=8401702E8400702E [target:ch1=1500us target:ch0=1500us] box=
+Maestro tilt-range-inverted pt PanAndTilt(90,10) -> ret=True exc= bytes=84012C3284005836 [target:ch1=1611us target:ch0=1750us] box=
+Maestro tilt-range-inverted pt PanAndTilt(270,-20) -> ret=True exc= bytes=8401742784000827 [target:ch1=1277us target:ch0=1250us] box=
+Maestro tilt-range-inverted pt PanAndTilt(45,30) -> ret=True exc= bytes=8401243984006432 [target:ch1=1833us target:ch0=1625us] box=
+Maestro pwm-range-zero init Init() -> ret=True exc= bytes= [] box=
+Maestro pwm-range-zero setup Setup() -> ret=True exc= bytes=87001400870114008900050089010500 [speed:ch0=20 speed:ch1=20 accel:ch0=5 accel:ch1=5] box=
+Maestro pwm-range-zero pt PanAndTilt(0,0) -> ret=True exc= bytes=8401702E8400702E [target:ch1=1500us target:ch0=1500us] box=
+Maestro pwm-range-zero pt PanAndTilt(90,10) -> ret=True exc= bytes=8401702E8400702E [target:ch1=1500us target:ch0=1500us] box=
+Maestro pwm-range-zero pt PanAndTilt(270,-20) -> ret=True exc= bytes=8401702E8400702E [target:ch1=1500us target:ch0=1500us] box=
+Maestro pwm-range-zero pt PanAndTilt(45,30) -> ret=True exc= bytes=8401702E8400702E [target:ch1=1500us target:ch0=1500us] box=
+Maestro pwm-range-negative init Init() -> ret=True exc= bytes= [] box=
+Maestro pwm-range-negative setup Setup() -> ret=True exc= bytes=87001400870114008900050089010500 [speed:ch0=20 speed:ch1=20 accel:ch0=5 accel:ch1=5] box=
+Maestro pwm-range-negative pt PanAndTilt(0,0) -> ret=True exc= bytes=8401403E8400403E [target:ch1=2000us target:ch0=2000us] box=
+Maestro pwm-range-negative pt PanAndTilt(90,10) -> ret=True exc= bytes=8401403E8400403E [target:ch1=2000us target:ch0=2000us] box=
+Maestro pwm-range-negative pt PanAndTilt(270,-20) -> ret=True exc= bytes=8401403E8400403E [target:ch1=2000us target:ch0=2000us] box=
+Maestro pwm-range-negative pt PanAndTilt(45,30) -> ret=True exc= bytes=8401403E8400403E [target:ch1=2000us target:ch0=2000us] box=
+Maestro pwm-center-zero init Init() -> ret=True exc= bytes= [] box=
+Maestro pwm-center-zero setup Setup() -> ret=True exc= bytes=87001400870114008900050089010500 [speed:ch0=20 speed:ch1=20 accel:ch0=5 accel:ch1=5] box=
+Maestro pwm-center-zero pt PanAndTilt(0,0) -> ret=True exc= bytes=8401000084000000 [target:ch1=0us target:ch0=0us] box=
+Maestro pwm-center-zero pt PanAndTilt(90,10) -> ret=True exc= bytes=84013C0384006807 [target:ch1=111us target:ch0=250us] box=
+Maestro pwm-center-zero pt PanAndTilt(270,-20) -> ret=True exc= bytes=84018400 [target:ch1=<no data bytes> target:ch0=<no data bytes>] box=
+Maestro pwm-center-zero pt PanAndTilt(45,30) -> ret=True exc= bytes=8401340A84007403 [target:ch1=333us target:ch0=125us] box=
+Maestro pwm-center-10000 init Init() -> ret=True exc= bytes= [] box=
+Maestro pwm-center-10000 setup Setup() -> ret=True exc= bytes=87001400870114008900050089010500 [speed:ch0=20 speed:ch1=20 accel:ch0=5 accel:ch1=5] box=
+Maestro pwm-center-10000 pt PanAndTilt(0,0) -> ret=True exc= bytes=84018400 [target:ch1=<no data bytes> target:ch0=<no data bytes>] box=
+Maestro pwm-center-10000 pt PanAndTilt(90,10) -> ret=True exc= bytes=84018400 [target:ch1=<no data bytes> target:ch0=<no data bytes>] box=
+Maestro pwm-center-10000 pt PanAndTilt(270,-20) -> ret=True exc= bytes=84018400 [target:ch1=<no data bytes> target:ch0=<no data bytes>] box=
+Maestro pwm-center-10000 pt PanAndTilt(45,30) -> ret=True exc= bytes=84018400 [target:ch1=<no data bytes> target:ch0=<no data bytes>] box=
+Maestro pwm-range-70000 init Init() -> ret=True exc= bytes= [] box=
+Maestro pwm-range-70000 setup Setup() -> ret=True exc= bytes=87001400870114008900050089010500 [speed:ch0=20 speed:ch1=20 accel:ch0=5 accel:ch1=5] box=
+Maestro pwm-range-70000 pt PanAndTilt(0,0) -> ret=True exc= bytes=8401702E8400702E [target:ch1=1500us target:ch0=1500us] box=
+Maestro pwm-range-70000 pt PanAndTilt(90,10) -> ret=True exc= bytes=840184006051 [target:ch1=<no data bytes> target:ch0=2616us] box=
+Maestro pwm-range-70000 pt PanAndTilt(270,-20) -> ret=True exc= bytes=840164488400000C [target:ch1=2329us target:ch0=384us] box=
+Maestro pwm-range-70000 pt PanAndTilt(45,30) -> ret=True exc= bytes=84018400 [target:ch1=<no data bytes> target:ch0=<no data bytes>] box=
+Maestro speed-accel-out-of-range init Init() -> ret=True exc= bytes= [] box=
+Maestro speed-accel-out-of-range setup Setup() -> ret=True exc= bytes=870070228701890000028901 [speed:ch0=4464 speed:ch1=<no data bytes> accel:ch0=256 accel:ch1=<no data bytes>] box=
+Maestro speed-accel-out-of-range pt PanAndTilt(0,0) -> ret=True exc= bytes=8401702E8400702E [target:ch1=1500us target:ch0=1500us] box=
+Maestro speed-accel-out-of-range pt PanAndTilt(90,10) -> ret=True exc= bytes=84012C3284005836 [target:ch1=1611us target:ch0=1750us] box=
+Maestro speed-accel-out-of-range pt PanAndTilt(270,-20) -> ret=True exc= bytes=8401742784000827 [target:ch1=1277us target:ch0=1250us] box=
+Maestro speed-accel-out-of-range pt PanAndTilt(45,30) -> ret=True exc= bytes=8401243984006432 [target:ch1=1833us target:ch0=1625us] box=
+Maestro range-zeroed-after-init init Init() -> ret=True exc= bytes= [] box=
+Maestro range-zeroed-after-init setup Setup() -> ret=True exc= bytes=87001400870114008900050089010500 [speed:ch0=20 speed:ch1=20 accel:ch0=5 accel:ch1=5] box=
+Maestro range-zeroed-after-init pt PanAndTilt(0,0) -> ret=True exc= bytes=8401702E8400702E [target:ch1=1500us target:ch0=1500us] box=
+Maestro range-zeroed-after-init pt PanAndTilt(90,10) -> ret=True exc= bytes=8401403E8400403E [target:ch1=2000us target:ch0=2000us] box=
+Maestro range-zeroed-after-init pt PanAndTilt(0,0) -> ret=True exc= bytes=8401000084000000 [target:ch1=0us target:ch0=0us] box=
+ArduTracker normal init Init() -> ret=True exc= bytes= [] box=
+ArduTracker normal setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:1500,TLT:1500
+ArduTracker normal pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313530300A [!!!PAN:1500,TLT:1500
+] box=
+!!!PAN:1750,TLT:1611
+ArduTracker normal pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A313735302C544C543A313631310A [!!!PAN:1750,TLT:1611
+] box=
+!!!PAN:1250,TLT:1277
+ArduTracker normal pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A313235302C544C543A313237370A [!!!PAN:1250,TLT:1277
+] box=
+!!!PAN:2000,TLT:2000
+ArduTracker normal pt PanAndTilt(180,45) -> ret=False exc= bytes=21212150414E3A323030302C544C543A323030300A [!!!PAN:2000,TLT:2000
+] box=
+!!!PAN:1500,TLT:1500
+ArduTracker normal pt PanAndTilt(359.9,0) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313530300A [!!!PAN:1500,TLT:1500
+] box=
+ArduTracker normal close Close() -> ret=True exc= bytes= [] box=
+CustomMessageBox.Show
+ArduTracker open-throws init Init() -> ret=False exc= bytes= [] box=Error: Error Connecting
+Access to the port 'COM99' is denied.
+!!!PAN:1500,TLT:1500
+ArduTracker open-throws pt-without-open PanAndTilt(0,0) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+CustomMessageBox.Show
+ArduTracker open-throws-no-msgbox-hook init Init() -> ret= exc=System.Exception: ShowEvent Not Set bytes= [] box=
+ArduTracker write-throws init Init() -> ret=True exc= bytes= [] box=
+ArduTracker write-throws setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:1500,TLT:1500
+ArduTracker write-throws pt PanAndTilt(0,0) -> ret= exc=System.IO.IOException: injected: write failed (device removed) bytes= [] box=
+ArduTracker write-fails-after-1 init Init() -> ret=True exc= bytes= [] box=
+ArduTracker write-fails-after-1 setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:1500,TLT:1500
+ArduTracker write-fails-after-1 pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313530300A [!!!PAN:1500,TLT:1500
+] box=
+!!!PAN:1750,TLT:1611
+ArduTracker write-fails-after-1 pt-after-failure PanAndTilt(90,10) -> ret= exc=System.IO.IOException: injected: write failed (device removed) bytes= [] box=
+ArduTracker closed-mid-session init Init() -> ret=True exc= bytes= [] box=
+ArduTracker closed-mid-session setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:1500,TLT:1500
+ArduTracker closed-mid-session pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313530300A [!!!PAN:1500,TLT:1500
+] box=
+ArduTracker closed-mid-session close Close() -> ret=True exc= bytes= [] box=
+!!!PAN:1750,TLT:1611
+ArduTracker closed-mid-session pt-after-close PanAndTilt(90,10) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+ArduTracker port-dropped init Init() -> ret=True exc= bytes= [] box=
+ArduTracker port-dropped setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:1500,TLT:1500
+ArduTracker port-dropped pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313530300A [!!!PAN:1500,TLT:1500
+] box=
+!!!PAN:1750,TLT:1611
+ArduTracker port-dropped pt-after-drop PanAndTilt(90,10) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+ArduTracker close-null-baseport close Close() with _baseport=null -> ret=True exc= bytes= [] box=
+ArduTracker angles init Init() -> ret=True exc= bytes= [] box=
+ArduTracker angles setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:1500,TLT:1500
+ArduTracker angles pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313530300A [!!!PAN:1500,TLT:1500
+] box=
+!!!PAN:1500,TLT:1611
+ArduTracker angles-pan pt PanAndTilt(NaN,10) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313631310A [!!!PAN:1500,TLT:1611
+] box=
+!!!PAN:2000,TLT:1611
+ArduTracker angles-pan pt PanAndTilt(Infinity,10) -> ret=False exc= bytes=21212150414E3A323030302C544C543A313631310A [!!!PAN:2000,TLT:1611
+] box=
+!!!PAN:1000,TLT:1611
+ArduTracker angles-pan pt PanAndTilt(-Infinity,10) -> ret=False exc= bytes=21212150414E3A313030302C544C543A313631310A [!!!PAN:1000,TLT:1611
+] box=
+!!!PAN:2000,TLT:1611
+ArduTracker angles-pan pt PanAndTilt(540,10) -> ret=False exc= bytes=21212150414E3A323030302C544C543A313631310A [!!!PAN:2000,TLT:1611
+] box=
+!!!PAN:2000,TLT:1611
+ArduTracker angles-pan pt PanAndTilt(720,10) -> ret=False exc= bytes=21212150414E3A323030302C544C543A313631310A [!!!PAN:2000,TLT:1611
+] box=
+!!!PAN:1000,TLT:1611
+ArduTracker angles-pan pt PanAndTilt(-540,10) -> ret=False exc= bytes=21212150414E3A313030302C544C543A313631310A [!!!PAN:1000,TLT:1611
+] box=
+!!!PAN:1000,TLT:1611
+ArduTracker angles-pan pt PanAndTilt(-720,10) -> ret=False exc= bytes=21212150414E3A313030302C544C543A313631310A [!!!PAN:1000,TLT:1611
+] box=
+!!!PAN:2000,TLT:1611
+ArduTracker angles-pan pt PanAndTilt(1000000000,10) -> ret=False exc= bytes=21212150414E3A323030302C544C543A313631310A [!!!PAN:2000,TLT:1611
+] box=
+!!!PAN:1000,TLT:1611
+ArduTracker angles-pan pt PanAndTilt(-1000000000,10) -> ret=False exc= bytes=21212150414E3A313030302C544C543A313631310A [!!!PAN:1000,TLT:1611
+] box=
+!!!PAN:2000,TLT:1611
+ArduTracker angles-pan pt PanAndTilt(1.7976931348623157E+308,10) -> ret=False exc= bytes=21212150414E3A323030302C544C543A313631310A [!!!PAN:2000,TLT:1611
+] box=
+!!!PAN:2000,TLT:1611
+ArduTracker angles-pan pt PanAndTilt(3276.8,10) -> ret=False exc= bytes=21212150414E3A323030302C544C543A313631310A [!!!PAN:2000,TLT:1611
+] box=
+!!!PAN:2000,TLT:1611
+ArduTracker angles-pan pt PanAndTilt(3276.7,10) -> ret=False exc= bytes=21212150414E3A323030302C544C543A313631310A [!!!PAN:2000,TLT:1611
+] box=
+!!!PAN:1750,TLT:1500
+ArduTracker angles-tilt pt PanAndTilt(90,NaN) -> ret=False exc= bytes=21212150414E3A313735302C544C543A313530300A [!!!PAN:1750,TLT:1500
+] box=
+!!!PAN:1750,TLT:2000
+ArduTracker angles-tilt pt PanAndTilt(90,Infinity) -> ret=False exc= bytes=21212150414E3A313735302C544C543A323030300A [!!!PAN:1750,TLT:2000
+] box=
+!!!PAN:1750,TLT:1000
+ArduTracker angles-tilt pt PanAndTilt(90,-Infinity) -> ret=False exc= bytes=21212150414E3A313735302C544C543A313030300A [!!!PAN:1750,TLT:1000
+] box=
+!!!PAN:1750,TLT:2000
+ArduTracker angles-tilt pt PanAndTilt(90,91) -> ret=False exc= bytes=21212150414E3A313735302C544C543A323030300A [!!!PAN:1750,TLT:2000
+] box=
+!!!PAN:1750,TLT:2000
+ArduTracker angles-tilt pt PanAndTilt(90,180) -> ret=False exc= bytes=21212150414E3A313735302C544C543A323030300A [!!!PAN:1750,TLT:2000
+] box=
+!!!PAN:1750,TLT:1000
+ArduTracker angles-tilt pt PanAndTilt(90,-180) -> ret=False exc= bytes=21212150414E3A313735302C544C543A313030300A [!!!PAN:1750,TLT:1000
+] box=
+!!!PAN:1750,TLT:2000
+ArduTracker angles-tilt pt PanAndTilt(90,1000) -> ret=False exc= bytes=21212150414E3A313735302C544C543A323030300A [!!!PAN:1750,TLT:2000
+] box=
+!!!PAN:1750,TLT:1000
+ArduTracker angles-tilt pt PanAndTilt(90,-1000) -> ret=False exc= bytes=21212150414E3A313735302C544C543A313030300A [!!!PAN:1750,TLT:1000
+] box=
+!!!PAN:1750,TLT:2000
+ArduTracker angles-tilt pt PanAndTilt(90,3276.8) -> ret=False exc= bytes=21212150414E3A313735302C544C543A323030300A [!!!PAN:1750,TLT:2000
+] box=
+ArduTracker angles-tilt180 init Init() -> ret=True exc= bytes= [] box=
+ArduTracker angles-tilt180 setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:1500,TLT:1500
+ArduTracker angles-tilt180 pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313530300A [!!!PAN:1500,TLT:1500
+] box=
+!!!PAN:1500,TLT:1555
+ArduTracker angles-tilt180 pt PanAndTilt(NaN,10) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313535350A [!!!PAN:1500,TLT:1555
+] box=
+!!!PAN:1875,TLT:1500
+ArduTracker angles-tilt180 pt PanAndTilt(135,NaN) -> ret=False exc= bytes=21212150414E3A313837352C544C543A313530300A [!!!PAN:1875,TLT:1500
+] box=
+!!!PAN:1875,TLT:2000
+ArduTracker angles-tilt180 pt PanAndTilt(135,Infinity) -> ret=False exc= bytes=21212150414E3A313837352C544C543A323030300A [!!!PAN:1875,TLT:2000
+] box=
+!!!PAN:2000,TLT:1555
+ArduTracker angles-tilt180 pt PanAndTilt(540,10) -> ret=False exc= bytes=21212150414E3A323030302C544C543A313535350A [!!!PAN:2000,TLT:1555
+] box=
+ArduTracker trim-nan init Init() -> ret=True exc= bytes= [] box=
+ArduTracker trim-nan setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:1500,TLT:1500
+ArduTracker trim-nan pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313530300A [!!!PAN:1500,TLT:1500
+] box=
+!!!PAN:1500,TLT:1500
+ArduTracker trim-nan pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313530300A [!!!PAN:1500,TLT:1500
+] box=
+CustomMessageBox.Show
+ArduTracker pan-range-zero init Init() -> ret=False exc= bytes= [] box=Error: Invalid Pan Range
+ArduTracker pan-range-zero setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:-2147483648,TLT:1500
+ArduTracker pan-range-zero pt PanAndTilt(0,0) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+!!!PAN:-2147483648,TLT:1611
+ArduTracker pan-range-zero pt PanAndTilt(90,10) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+!!!PAN:-2147483648,TLT:1277
+ArduTracker pan-range-zero pt PanAndTilt(270,-20) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+!!!PAN:-2147483648,TLT:1833
+ArduTracker pan-range-zero pt PanAndTilt(45,30) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+CustomMessageBox.Show
+ArduTracker tilt-range-zero init Init() -> ret=False exc= bytes= [] box=Error: Invalid Tilt Range
+ArduTracker tilt-range-zero setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:1500,TLT:-2147483648
+ArduTracker tilt-range-zero pt PanAndTilt(0,0) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+!!!PAN:1750,TLT:-2147483648
+ArduTracker tilt-range-zero pt PanAndTilt(90,10) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+!!!PAN:1250,TLT:-2147483648
+ArduTracker tilt-range-zero pt PanAndTilt(270,-20) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+!!!PAN:1625,TLT:-2147483648
+ArduTracker tilt-range-zero pt PanAndTilt(45,30) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+ArduTracker pan-range-inverted init Init() -> ret=True exc= bytes= [] box=
+ArduTracker pan-range-inverted setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:2000,TLT:1500
+ArduTracker pan-range-inverted pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A323030302C544C543A313530300A [!!!PAN:2000,TLT:1500
+] box=
+!!!PAN:2000,TLT:1611
+ArduTracker pan-range-inverted pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A323030302C544C543A313631310A [!!!PAN:2000,TLT:1611
+] box=
+!!!PAN:2000,TLT:1277
+ArduTracker pan-range-inverted pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A323030302C544C543A313237370A [!!!PAN:2000,TLT:1277
+] box=
+!!!PAN:2000,TLT:1833
+ArduTracker pan-range-inverted pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A323030302C544C543A313833330A [!!!PAN:2000,TLT:1833
+] box=
+ArduTracker tilt-range-inverted init Init() -> ret=True exc= bytes= [] box=
+ArduTracker tilt-range-inverted setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:1500,TLT:2000
+ArduTracker tilt-range-inverted pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A313530302C544C543A323030300A [!!!PAN:1500,TLT:2000
+] box=
+!!!PAN:1750,TLT:2000
+ArduTracker tilt-range-inverted pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A313735302C544C543A323030300A [!!!PAN:1750,TLT:2000
+] box=
+!!!PAN:1250,TLT:2000
+ArduTracker tilt-range-inverted pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A313235302C544C543A323030300A [!!!PAN:1250,TLT:2000
+] box=
+!!!PAN:1625,TLT:2000
+ArduTracker tilt-range-inverted pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A313632352C544C543A323030300A [!!!PAN:1625,TLT:2000
+] box=
+ArduTracker pwm-range-zero init Init() -> ret=True exc= bytes= [] box=
+ArduTracker pwm-range-zero setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:1500,TLT:1500
+ArduTracker pwm-range-zero pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313530300A [!!!PAN:1500,TLT:1500
+] box=
+!!!PAN:1500,TLT:1500
+ArduTracker pwm-range-zero pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313530300A [!!!PAN:1500,TLT:1500
+] box=
+!!!PAN:1500,TLT:1500
+ArduTracker pwm-range-zero pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313530300A [!!!PAN:1500,TLT:1500
+] box=
+!!!PAN:1500,TLT:1500
+ArduTracker pwm-range-zero pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313530300A [!!!PAN:1500,TLT:1500
+] box=
+ArduTracker pwm-range-negative init Init() -> ret=True exc= bytes= [] box=
+ArduTracker pwm-range-negative setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:1500,TLT:1500
+ArduTracker pwm-range-negative pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313530300A [!!!PAN:1500,TLT:1500
+] box=
+!!!PAN:1250,TLT:1388
+ArduTracker pwm-range-negative pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A313235302C544C543A313338380A [!!!PAN:1250,TLT:1388
+] box=
+!!!PAN:1750,TLT:1722
+ArduTracker pwm-range-negative pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A313735302C544C543A313732320A [!!!PAN:1750,TLT:1722
+] box=
+!!!PAN:1375,TLT:1166
+ArduTracker pwm-range-negative pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A313337352C544C543A313136360A [!!!PAN:1375,TLT:1166
+] box=
+ArduTracker pwm-center-zero init Init() -> ret=True exc= bytes= [] box=
+ArduTracker pwm-center-zero setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+ArduTracker pwm-center-zero pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:0250,TLT:0111
+ArduTracker pwm-center-zero pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A303235302C544C543A303131310A [!!!PAN:0250,TLT:0111
+] box=
+!!!PAN:-0250,TLT:-0222
+ArduTracker pwm-center-zero pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A2D303235302C544C543A2D303232320A [!!!PAN:-0250,TLT:-0222
+] box=
+!!!PAN:0125,TLT:0333
+ArduTracker pwm-center-zero pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A303132352C544C543A303333330A [!!!PAN:0125,TLT:0333
+] box=
+ArduTracker pwm-center-10000 init Init() -> ret=True exc= bytes= [] box=
+ArduTracker pwm-center-10000 setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:10000,TLT:10000
+ArduTracker pwm-center-10000 pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A31303030302C544C543A31303030300A [!!!PAN:10000,TLT:10000
+] box=
+!!!PAN:10250,TLT:10111
+ArduTracker pwm-center-10000 pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A31303235302C544C543A31303131310A [!!!PAN:10250,TLT:10111
+] box=
+!!!PAN:9750,TLT:9777
+ArduTracker pwm-center-10000 pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A393735302C544C543A393737370A [!!!PAN:9750,TLT:9777
+] box=
+!!!PAN:10125,TLT:10333
+ArduTracker pwm-center-10000 pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A31303132352C544C543A31303333330A [!!!PAN:10125,TLT:10333
+] box=
+ArduTracker pwm-range-70000 init Init() -> ret=True exc= bytes= [] box=
+ArduTracker pwm-range-70000 setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:1500,TLT:1500
+ArduTracker pwm-range-70000 pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313530300A [!!!PAN:1500,TLT:1500
+] box=
+!!!PAN:19000,TLT:9277
+ArduTracker pwm-range-70000 pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A31393030302C544C543A393237370A [!!!PAN:19000,TLT:9277
+] box=
+!!!PAN:-16000,TLT:-14055
+ArduTracker pwm-range-70000 pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A2D31363030302C544C543A2D31343035350A [!!!PAN:-16000,TLT:-14055
+] box=
+!!!PAN:10250,TLT:24833
+ArduTracker pwm-range-70000 pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A31303235302C544C543A32343833330A [!!!PAN:10250,TLT:24833
+] box=
+ArduTracker speed-accel-out-of-range init Init() -> ret=True exc= bytes= [] box=
+ArduTracker speed-accel-out-of-range setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:1500,TLT:1500
+ArduTracker speed-accel-out-of-range pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313530300A [!!!PAN:1500,TLT:1500
+] box=
+!!!PAN:1750,TLT:1611
+ArduTracker speed-accel-out-of-range pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A313735302C544C543A313631310A [!!!PAN:1750,TLT:1611
+] box=
+!!!PAN:1250,TLT:1277
+ArduTracker speed-accel-out-of-range pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A313235302C544C543A313237370A [!!!PAN:1250,TLT:1277
+] box=
+!!!PAN:1625,TLT:1833
+ArduTracker speed-accel-out-of-range pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A313632352C544C543A313833330A [!!!PAN:1625,TLT:1833
+] box=
+ArduTracker range-zeroed-after-init init Init() -> ret=True exc= bytes= [] box=
+ArduTracker range-zeroed-after-init setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:1500,TLT:1500
+ArduTracker range-zeroed-after-init pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A313530302C544C543A313530300A [!!!PAN:1500,TLT:1500
+] box=
+!!!PAN:-2147483648,TLT:-2147483648
+ArduTracker range-zeroed-after-init pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A2D323134373438333634382C544C543A2D323134373438333634380A [!!!PAN:-2147483648,TLT:-2147483648
+] box=
+!!!PAN:-2147483648,TLT:-2147483648
+ArduTracker range-zeroed-after-init pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A2D323134373438333634382C544C543A2D323134373438333634380A [!!!PAN:-2147483648,TLT:-2147483648
+] box=
+DegreeTracker normal init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker normal setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker normal pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:0900,TLT:0100
+DegreeTracker normal pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A303930302C544C543A303130300A [!!!PAN:0900,TLT:0100
+] box=
+!!!PAN:2700,TLT:-0200
+DegreeTracker normal pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A323730302C544C543A2D303230300A [!!!PAN:2700,TLT:-0200
+] box=
+!!!PAN:1800,TLT:0450
+DegreeTracker normal pt PanAndTilt(180,45) -> ret=False exc= bytes=21212150414E3A313830302C544C543A303435300A [!!!PAN:1800,TLT:0450
+] box=
+!!!PAN:3599,TLT:0000
+DegreeTracker normal pt PanAndTilt(359.9,0) -> ret=False exc= bytes=21212150414E3A333539392C544C543A303030300A [!!!PAN:3599,TLT:0000
+] box=
+DegreeTracker normal close Close() -> ret=True exc= bytes= [] box=
+CustomMessageBox.Show
+DegreeTracker open-throws init Init() -> ret=False exc= bytes= [] box=Error: Error Connecting
+Access to the port 'COM99' is denied.
+!!!PAN:0000,TLT:0000
+DegreeTracker open-throws pt-without-open PanAndTilt(0,0) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+CustomMessageBox.Show
+DegreeTracker open-throws-no-msgbox-hook init Init() -> ret= exc=System.Exception: ShowEvent Not Set bytes= [] box=
+DegreeTracker write-throws init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker write-throws setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker write-throws pt PanAndTilt(0,0) -> ret= exc=System.IO.IOException: injected: write failed (device removed) bytes= [] box=
+DegreeTracker write-fails-after-1 init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker write-fails-after-1 setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker write-fails-after-1 pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:0900,TLT:0100
+DegreeTracker write-fails-after-1 pt-after-failure PanAndTilt(90,10) -> ret= exc=System.IO.IOException: injected: write failed (device removed) bytes= [] box=
+DegreeTracker closed-mid-session init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker closed-mid-session setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker closed-mid-session pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+DegreeTracker closed-mid-session close Close() -> ret=True exc= bytes= [] box=
+!!!PAN:0900,TLT:0100
+DegreeTracker closed-mid-session pt-after-close PanAndTilt(90,10) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+DegreeTracker port-dropped init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker port-dropped setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker port-dropped pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:0900,TLT:0100
+DegreeTracker port-dropped pt-after-drop PanAndTilt(90,10) -> ret= exc=System.InvalidOperationException: The port is closed. bytes= [] box=
+DegreeTracker close-null-baseport close Close() with _baseport=null -> ret=True exc= bytes= [] box=
+DegreeTracker angles init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker angles setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker angles pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:-2147483648,TLT:0100
+DegreeTracker angles-pan pt PanAndTilt(NaN,10) -> ret=False exc= bytes=21212150414E3A2D323134373438333634382C544C543A303130300A [!!!PAN:-2147483648,TLT:0100
+] box=
+!!!PAN:-2147483648,TLT:0100
+DegreeTracker angles-pan pt PanAndTilt(Infinity,10) -> ret=False exc= bytes=21212150414E3A2D323134373438333634382C544C543A303130300A [!!!PAN:-2147483648,TLT:0100
+] box=
+!!!PAN:-2147483648,TLT:0100
+DegreeTracker angles-pan pt PanAndTilt(-Infinity,10) -> ret=False exc= bytes=21212150414E3A2D323134373438333634382C544C543A303130300A [!!!PAN:-2147483648,TLT:0100
+] box=
+!!!PAN:5400,TLT:0100
+DegreeTracker angles-pan pt PanAndTilt(540,10) -> ret=False exc= bytes=21212150414E3A353430302C544C543A303130300A [!!!PAN:5400,TLT:0100
+] box=
+!!!PAN:7200,TLT:0100
+DegreeTracker angles-pan pt PanAndTilt(720,10) -> ret=False exc= bytes=21212150414E3A373230302C544C543A303130300A [!!!PAN:7200,TLT:0100
+] box=
+!!!PAN:-5400,TLT:0100
+DegreeTracker angles-pan pt PanAndTilt(-540,10) -> ret=False exc= bytes=21212150414E3A2D353430302C544C543A303130300A [!!!PAN:-5400,TLT:0100
+] box=
+!!!PAN:-7200,TLT:0100
+DegreeTracker angles-pan pt PanAndTilt(-720,10) -> ret=False exc= bytes=21212150414E3A2D373230302C544C543A303130300A [!!!PAN:-7200,TLT:0100
+] box=
+!!!PAN:-2147483648,TLT:0100
+DegreeTracker angles-pan pt PanAndTilt(1000000000,10) -> ret=False exc= bytes=21212150414E3A2D323134373438333634382C544C543A303130300A [!!!PAN:-2147483648,TLT:0100
+] box=
+!!!PAN:-2147483648,TLT:0100
+DegreeTracker angles-pan pt PanAndTilt(-1000000000,10) -> ret=False exc= bytes=21212150414E3A2D323134373438333634382C544C543A303130300A [!!!PAN:-2147483648,TLT:0100
+] box=
+!!!PAN:-2147483648,TLT:0100
+DegreeTracker angles-pan pt PanAndTilt(1.7976931348623157E+308,10) -> ret=False exc= bytes=21212150414E3A2D323134373438333634382C544C543A303130300A [!!!PAN:-2147483648,TLT:0100
+] box=
+!!!PAN:32768,TLT:0100
+DegreeTracker angles-pan pt PanAndTilt(3276.8,10) -> ret=False exc= bytes=21212150414E3A33323736382C544C543A303130300A [!!!PAN:32768,TLT:0100
+] box=
+!!!PAN:32767,TLT:0100
+DegreeTracker angles-pan pt PanAndTilt(3276.7,10) -> ret=False exc= bytes=21212150414E3A33323736372C544C543A303130300A [!!!PAN:32767,TLT:0100
+] box=
+!!!PAN:0900,TLT:-2147483648
+DegreeTracker angles-tilt pt PanAndTilt(90,NaN) -> ret=False exc= bytes=21212150414E3A303930302C544C543A2D323134373438333634380A [!!!PAN:0900,TLT:-2147483648
+] box=
+!!!PAN:0900,TLT:-2147483648
+DegreeTracker angles-tilt pt PanAndTilt(90,Infinity) -> ret=False exc= bytes=21212150414E3A303930302C544C543A2D323134373438333634380A [!!!PAN:0900,TLT:-2147483648
+] box=
+!!!PAN:0900,TLT:-2147483648
+DegreeTracker angles-tilt pt PanAndTilt(90,-Infinity) -> ret=False exc= bytes=21212150414E3A303930302C544C543A2D323134373438333634380A [!!!PAN:0900,TLT:-2147483648
+] box=
+!!!PAN:0900,TLT:0910
+DegreeTracker angles-tilt pt PanAndTilt(90,91) -> ret=False exc= bytes=21212150414E3A303930302C544C543A303931300A [!!!PAN:0900,TLT:0910
+] box=
+!!!PAN:0900,TLT:1800
+DegreeTracker angles-tilt pt PanAndTilt(90,180) -> ret=False exc= bytes=21212150414E3A303930302C544C543A313830300A [!!!PAN:0900,TLT:1800
+] box=
+!!!PAN:0900,TLT:-1800
+DegreeTracker angles-tilt pt PanAndTilt(90,-180) -> ret=False exc= bytes=21212150414E3A303930302C544C543A2D313830300A [!!!PAN:0900,TLT:-1800
+] box=
+!!!PAN:0900,TLT:10000
+DegreeTracker angles-tilt pt PanAndTilt(90,1000) -> ret=False exc= bytes=21212150414E3A303930302C544C543A31303030300A [!!!PAN:0900,TLT:10000
+] box=
+!!!PAN:0900,TLT:-10000
+DegreeTracker angles-tilt pt PanAndTilt(90,-1000) -> ret=False exc= bytes=21212150414E3A303930302C544C543A2D31303030300A [!!!PAN:0900,TLT:-10000
+] box=
+!!!PAN:0900,TLT:32768
+DegreeTracker angles-tilt pt PanAndTilt(90,3276.8) -> ret=False exc= bytes=21212150414E3A303930302C544C543A33323736380A [!!!PAN:0900,TLT:32768
+] box=
+DegreeTracker angles-tilt180 init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker angles-tilt180 setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker angles-tilt180 pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:-2147483648,TLT:0100
+DegreeTracker angles-tilt180 pt PanAndTilt(NaN,10) -> ret=False exc= bytes=21212150414E3A2D323134373438333634382C544C543A303130300A [!!!PAN:-2147483648,TLT:0100
+] box=
+!!!PAN:1350,TLT:-2147483648
+DegreeTracker angles-tilt180 pt PanAndTilt(135,NaN) -> ret=False exc= bytes=21212150414E3A313335302C544C543A2D323134373438333634380A [!!!PAN:1350,TLT:-2147483648
+] box=
+!!!PAN:1350,TLT:-2147483648
+DegreeTracker angles-tilt180 pt PanAndTilt(135,Infinity) -> ret=False exc= bytes=21212150414E3A313335302C544C543A2D323134373438333634380A [!!!PAN:1350,TLT:-2147483648
+] box=
+!!!PAN:5400,TLT:0100
+DegreeTracker angles-tilt180 pt PanAndTilt(540,10) -> ret=False exc= bytes=21212150414E3A353430302C544C543A303130300A [!!!PAN:5400,TLT:0100
+] box=
+DegreeTracker trim-nan init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker trim-nan setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker trim-nan pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:0900,TLT:0100
+DegreeTracker trim-nan pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A303930302C544C543A303130300A [!!!PAN:0900,TLT:0100
+] box=
+DegreeTracker pan-range-zero init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker pan-range-zero setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker pan-range-zero pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:0900,TLT:0100
+DegreeTracker pan-range-zero pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A303930302C544C543A303130300A [!!!PAN:0900,TLT:0100
+] box=
+!!!PAN:2700,TLT:-0200
+DegreeTracker pan-range-zero pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A323730302C544C543A2D303230300A [!!!PAN:2700,TLT:-0200
+] box=
+!!!PAN:0450,TLT:0300
+DegreeTracker pan-range-zero pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A303435302C544C543A303330300A [!!!PAN:0450,TLT:0300
+] box=
+DegreeTracker tilt-range-zero init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker tilt-range-zero setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker tilt-range-zero pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:0900,TLT:0100
+DegreeTracker tilt-range-zero pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A303930302C544C543A303130300A [!!!PAN:0900,TLT:0100
+] box=
+!!!PAN:2700,TLT:-0200
+DegreeTracker tilt-range-zero pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A323730302C544C543A2D303230300A [!!!PAN:2700,TLT:-0200
+] box=
+!!!PAN:0450,TLT:0300
+DegreeTracker tilt-range-zero pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A303435302C544C543A303330300A [!!!PAN:0450,TLT:0300
+] box=
+DegreeTracker pan-range-inverted init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker pan-range-inverted setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker pan-range-inverted pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:0900,TLT:0100
+DegreeTracker pan-range-inverted pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A303930302C544C543A303130300A [!!!PAN:0900,TLT:0100
+] box=
+!!!PAN:2700,TLT:-0200
+DegreeTracker pan-range-inverted pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A323730302C544C543A2D303230300A [!!!PAN:2700,TLT:-0200
+] box=
+!!!PAN:0450,TLT:0300
+DegreeTracker pan-range-inverted pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A303435302C544C543A303330300A [!!!PAN:0450,TLT:0300
+] box=
+DegreeTracker tilt-range-inverted init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker tilt-range-inverted setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker tilt-range-inverted pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:0900,TLT:0100
+DegreeTracker tilt-range-inverted pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A303930302C544C543A303130300A [!!!PAN:0900,TLT:0100
+] box=
+!!!PAN:2700,TLT:-0200
+DegreeTracker tilt-range-inverted pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A323730302C544C543A2D303230300A [!!!PAN:2700,TLT:-0200
+] box=
+!!!PAN:0450,TLT:0300
+DegreeTracker tilt-range-inverted pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A303435302C544C543A303330300A [!!!PAN:0450,TLT:0300
+] box=
+DegreeTracker pwm-range-zero init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker pwm-range-zero setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker pwm-range-zero pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:0900,TLT:0100
+DegreeTracker pwm-range-zero pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A303930302C544C543A303130300A [!!!PAN:0900,TLT:0100
+] box=
+!!!PAN:2700,TLT:-0200
+DegreeTracker pwm-range-zero pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A323730302C544C543A2D303230300A [!!!PAN:2700,TLT:-0200
+] box=
+!!!PAN:0450,TLT:0300
+DegreeTracker pwm-range-zero pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A303435302C544C543A303330300A [!!!PAN:0450,TLT:0300
+] box=
+DegreeTracker pwm-range-negative init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker pwm-range-negative setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker pwm-range-negative pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:0900,TLT:0100
+DegreeTracker pwm-range-negative pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A303930302C544C543A303130300A [!!!PAN:0900,TLT:0100
+] box=
+!!!PAN:2700,TLT:-0200
+DegreeTracker pwm-range-negative pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A323730302C544C543A2D303230300A [!!!PAN:2700,TLT:-0200
+] box=
+!!!PAN:0450,TLT:0300
+DegreeTracker pwm-range-negative pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A303435302C544C543A303330300A [!!!PAN:0450,TLT:0300
+] box=
+DegreeTracker pwm-center-zero init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker pwm-center-zero setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker pwm-center-zero pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:0900,TLT:0100
+DegreeTracker pwm-center-zero pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A303930302C544C543A303130300A [!!!PAN:0900,TLT:0100
+] box=
+!!!PAN:2700,TLT:-0200
+DegreeTracker pwm-center-zero pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A323730302C544C543A2D303230300A [!!!PAN:2700,TLT:-0200
+] box=
+!!!PAN:0450,TLT:0300
+DegreeTracker pwm-center-zero pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A303435302C544C543A303330300A [!!!PAN:0450,TLT:0300
+] box=
+DegreeTracker pwm-center-10000 init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker pwm-center-10000 setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker pwm-center-10000 pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:0900,TLT:0100
+DegreeTracker pwm-center-10000 pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A303930302C544C543A303130300A [!!!PAN:0900,TLT:0100
+] box=
+!!!PAN:2700,TLT:-0200
+DegreeTracker pwm-center-10000 pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A323730302C544C543A2D303230300A [!!!PAN:2700,TLT:-0200
+] box=
+!!!PAN:0450,TLT:0300
+DegreeTracker pwm-center-10000 pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A303435302C544C543A303330300A [!!!PAN:0450,TLT:0300
+] box=
+DegreeTracker pwm-range-70000 init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker pwm-range-70000 setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker pwm-range-70000 pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:0900,TLT:0100
+DegreeTracker pwm-range-70000 pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A303930302C544C543A303130300A [!!!PAN:0900,TLT:0100
+] box=
+!!!PAN:2700,TLT:-0200
+DegreeTracker pwm-range-70000 pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A323730302C544C543A2D303230300A [!!!PAN:2700,TLT:-0200
+] box=
+!!!PAN:0450,TLT:0300
+DegreeTracker pwm-range-70000 pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A303435302C544C543A303330300A [!!!PAN:0450,TLT:0300
+] box=
+DegreeTracker speed-accel-out-of-range init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker speed-accel-out-of-range setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker speed-accel-out-of-range pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:0900,TLT:0100
+DegreeTracker speed-accel-out-of-range pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A303930302C544C543A303130300A [!!!PAN:0900,TLT:0100
+] box=
+!!!PAN:2700,TLT:-0200
+DegreeTracker speed-accel-out-of-range pt PanAndTilt(270,-20) -> ret=False exc= bytes=21212150414E3A323730302C544C543A2D303230300A [!!!PAN:2700,TLT:-0200
+] box=
+!!!PAN:0450,TLT:0300
+DegreeTracker speed-accel-out-of-range pt PanAndTilt(45,30) -> ret=False exc= bytes=21212150414E3A303435302C544C543A303330300A [!!!PAN:0450,TLT:0300
+] box=
+DegreeTracker range-zeroed-after-init init Init() -> ret=True exc= bytes= [] box=
+DegreeTracker range-zeroed-after-init setup Setup() -> ret=True exc= bytes= [] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker range-zeroed-after-init pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+!!!PAN:0900,TLT:0100
+DegreeTracker range-zeroed-after-init pt PanAndTilt(90,10) -> ret=False exc= bytes=21212150414E3A303930302C544C543A303130300A [!!!PAN:0900,TLT:0100
+] box=
+!!!PAN:0000,TLT:0000
+DegreeTracker range-zeroed-after-init pt PanAndTilt(0,0) -> ret=False exc= bytes=21212150414E3A303030302C544C543A303030300A [!!!PAN:0000,TLT:0000
+] box=
+Maestro read-no-device init Init() -> ret=True exc= bytes= [] box=
+Maestro read-no-device getCenterPWs: still running after 2 s (abandoned); exception=; PanPWMCenter=1500 TiltPWMCenter=1500; BytesToRead polls=37371199; Read calls=0 bytes=A293
+Maestro read-reply-preloaded-before-write init Init() -> ret=True exc= bytes= [] box=
+Maestro read-reply-preloaded-before-write getCenterPWs: still running after 2 s (abandoned); exception=; PanPWMCenter=1500 TiltPWMCenter=1500; BytesToRead polls=18688070; Read calls=0 bytes=A293
+Maestro read-garbage-streamed init Init() -> ret=True exc= bytes= [] box=
+Maestro read-garbage-streamed getCenterPWs: returned; exception=; PanPWMCenter=65535 TiltPWMCenter=4660; BytesToRead polls=6855444; Read calls=3 bytes=A29390009001
+Maestro read-always-moving init Init() -> ret=True exc= bytes= [] box=
+Maestro read-always-moving getCenterPWs: still running after 2 s (abandoned); exception=; PanPWMCenter=1500 TiltPWMCenter=1500; BytesToRead polls=20835066; Read calls=1 bytes=A29393
+Maestro read-throws-timeout init Init() -> ret=True exc= bytes= [] box=
+Maestro read-throws-timeout getCenterPWs: threw; exception=System.TimeoutException: injected: read timed out; PanPWMCenter=1500 TiltPWMCenter=1500; BytesToRead polls=1127516; Read calls=1 bytes=A293
+ROWS=394

@@ -1,0 +1,18 @@
+proxy 127.0.0.1:63074 (all HTTP/HTTPS forced through it; external hosts refused)
+Bad Toggle 1060
+Bad Toggle 1060
+encoded NodeStatus SLCAN: T1401550A89210000040EFBEC3\r
+encoded LogMessage SLCAN (9 frames): T183FFF0A89F7E446C69667485\rT183FFF0A86D702D6C69667425\rT183FFF0A8206D756C74692D05\rT183FFF0A86672616D65206C25\rT183FFF0A86F67206D65737305\rT183FFF0A8616765206F766525\rT183FFF0A87220534C43414E05\rT183FFF0A82066697874757225\rT183FFF0A26545\r
+decode NodeStatus (ReadMessageSLCAN): messages=1 frameErrors=0 | uavcan_protocol_NodeStatus src=10 uptime_sec=4242 health=1 mode=0 sub_mode=0 vendor_specific_status_code=48879
+decode LogMessage (ReadMessageSLCAN): messages=1 frameErrors=0 | uavcan_protocol_debug_LogMessage src=10 level=2 source='lift' text='mp-lift multi-frame log message over SLCAN fixture'
+decode LogMessage (ReadSLCAN byte stream): messages=1
+Bad Message CRC Fail 16383
+FAULT one payload nibble flipped in frame 2 (CRC must fail): messages=0 frameErrors=1
+Bad Toggle 16383
+FAULT middle frame dropped: messages=0 frameErrors=1
+FAULT last frame only (no start-of-transfer): messages=0 frameErrors=0
+FAULT non-hex identifier 'TZZZZZZZZ8...': messages=0 frameErrors=0 EXCEPTION System.FormatException: Could not find any recognizable digits.;
+FAULT truncated line 'T1E': messages=0 frameErrors=0
+FAULT dlc larger than data: messages=0 frameErrors=0
+No Message ID msg 32767
+FAULT unknown message type id: messages=0 frameErrors=0

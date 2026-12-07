@@ -1,0 +1,7 @@
+proxy 127.0.0.1:58730 (all HTTP/HTTPS forced through it; external hosts refused)
+Script(redirectOutput:true) constructed
+runScript(01-hello.py) OutputWriter: 'lift hello 42\n'
+runScript(02-reads-state.py) OutputWriter: 'roll=0.0 mode=Unknown\nslept\n'
+runScript(03-syntax-error.py) OutputWriter: '  File "E:\DroneProject\The Drone Project\mission-planner-rea-upload\mission-planner-binary-evidence\lift-l3\fixtures\script\03-syntax-error.py", line 1\n    print('unterminated\n          ^\nSyntaxError: EOL while scanning string literal' [exception escaped runScript: System.Exception: ShowEvent Not Set]
+runScript(04-runtime-error.py) OutputWriter: 'before\nTraceback (most recent call last):\n  File "E:\DroneProject\The Drone Project\mission-planner-rea-upload\mission-planner-binary-evidence\lift-l3\fixtures\script\04-runtime-error.py", line 2, in <module>\nZeroDivisionError: Attempted to divide by zero.' [exception escaped runScript: System.Exception: ShowEvent Not Set]
+runScript(datetime.py) OutputWriter: '  File "E:\DroneProject\The Drone Project\mission-planner-isolated\Scripts\datetime.py", line 8\n    print st\n          ^\nSyntaxError: invalid syntax' [exception escaped runScript: System.Exception: ShowEvent Not Set]

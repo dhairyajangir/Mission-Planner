@@ -1,0 +1,19 @@
+Setting SIM_SPEEDUP=1.000000
+SKID Steering Rover Simulation Started
+Home: -35.363261 149.165230 alt=584.000000m hdg=0.000000
+Starting sketch 'Rover'
+Starting SITL input
+Using Irlock at port : 9145
+Using \clock topic for DDS timing: disabled
+bind port 5900 for SERIAL0
+SERIAL0 on TCP port 5900
+Waiting for connection ....
+Connection on serial port 5900
+Loaded defaults from @ROMFS/default_params/rover.parm,@ROMFS/default_params/rover-skid.parm,/home/think/ap-snapshot/Tools/autotest/default_params/rover.parm,/home/think/ap-snapshot/Tools/autotest/default_params/rover-skid.parm
+bind port 5902 for SERIAL1
+SERIAL1 on TCP port 5902
+bind port 5903 for SERIAL2
+SERIAL2 on TCP port 5903
+validate_structures:546: Validating structures
+Waiting for internal clock bits to be set (current=0x00)
+Exitting

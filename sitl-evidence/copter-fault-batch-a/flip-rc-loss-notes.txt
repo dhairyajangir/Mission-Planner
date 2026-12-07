@@ -1,0 +1,66 @@
+t=   0.00 connected tcp 5900 (sitl pid 110), RC udp 5641
+t=   0.01 heartbeat mode=STABILIZE armed=False dist=None true_dist=None alt=None
+t=   0.63 vehicle: Barometer 1 calibration complete
+t=   0.66 vehicle: Barometer 2 calibration complete
+t=   1.16 vehicle: ArduPilot Ready
+t=   1.46 vehicle: RC7: SaveWaypoint MIDDLE
+t=   3.16 vehicle: EKF3 IMU0 initialised
+t=   3.17 vehicle: EKF3 IMU1 initialised
+t=   3.18 vehicle: AHRS: EKF3 active
+t=   4.51 vehicle: EKF3 IMU0 tilt alignment complete
+t=   4.52 vehicle: EKF3 IMU1 tilt alignment complete
+t=   4.61 vehicle: EKF3 IMU0 MAG0 initial yaw alignment complete
+t=   4.62 vehicle: EKF3 IMU1 MAG0 initial yaw alignment complete
+t=   8.52 vehicle: GPS 1: probing for u-blox at 230400 baud
+t=   8.54 vehicle: GPS 1: detected u-blox
+t=  15.79 readback FLTMODE_CH=0.0 FS_THR_ENABLE=1.0 FS_THR_VALUE=975.0 RC_FS_TIMEOUT=1.0 FS_EKF_ACTION=1.0 FS_EKF_THRESH=0.800000011920929 FS_GCS_ENABLE=0.0 FS_GCS_TIMEOUT=5.0 FS_OPTIONS=16.0 AVOID_ENABLE=3.0 FENCE_ENABLE=0.0 FENCE_TYPE=7.0 FENCE_RADIUS=150.0 FENCE_ACTION=1.0 FENCE_MARGIN=2.0 ZIGZ_AUTO_ENABLE=0.0 ZIGZ_SIDE_DIST=None RC8_OPTION=0.0 RC9_OPTION=0.0 SIM_GPS1_ENABLE=1.0 SIM_RC_FAIL=0.0 MIS_RESTART=0.0 AUTOTUNE_AXES=7.0 FLIP_RATE=400.0 EK3_ENABLE=1.0 AHRS_EKF_TYPE=3.0
+t=  15.81 COMMAND_ACK command=511 result=0
+t=  15.81 COMMAND_ACK command=511 result=0
+t=  15.81 COMMAND_ACK command=511 result=0
+t=  15.82 COMMAND_ACK command=511 result=0
+t=  15.82 COMMAND_ACK command=511 result=0
+t=  15.83 COMMAND_ACK command=511 result=0
+t=  15.83 COMMAND_ACK command=511 result=0
+t=  15.83 COMMAND_ACK command=511 result=0
+t=  16.30 MISSION_CURRENT seq=0
+t=  16.42 EKF_STATUS_REPORT flags=0xa7 (pos_horiz_abs=0) pos_var=0.00
+t=  18.74 vehicle: EKF3 IMU0 origin set
+t=  18.79 vehicle: Field Elevation Set: 584m
+t=  19.22 GUIDED: GUIDED active
+t=  44.01 arm: armed (ack result 0)
+t=  44.02 COMMAND_ACK command=22 result=0
+t=  44.21 heartbeat mode=GUIDED armed=True dist=0.0 true_dist=0.0 alt=0.0
+t=  44.31 EKF_STATUS_REPORT flags=0x33f (pos_horiz_abs=1) pos_var=0.00
+t=  49.53 vehicle: EKF3 IMU0 MAG0 in-flight yaw alignment complete
+t=  49.63 vehicle: EKF3 IMU1 MAG0 in-flight yaw alignment complete
+t=  64.23 takeoff alt=30.0
+t=  64.24 COMMAND_ACK command=176 result=0
+t=  64.39 heartbeat mode=ALT_HOLD armed=True dist=0.0 true_dist=0.0 alt=30.0
+t=  68.24 set_mode ALT_HOLD -> ack 0, mode now ALT_HOLD
+t=  68.28 COMMAND_ACK command=176 result=0
+t=  68.36 heartbeat mode=FLIP armed=True dist=0.2 true_dist=0.3 alt=30.0
+t=  68.40 param SIM_RC_FAIL := 1 echo 1.0
+t=  69.36 heartbeat mode=RTL armed=True dist=0.8 true_dist=0.9 alt=29.0
+t=  69.38 vehicle: Radio Failsafe
+t=  78.46 param SIM_RC_FAIL := 0 echo 0.0
+t=  78.48 vehicle: Radio Failsafe Cleared
+t=  84.49 FLIP RESULT {"label": "rc-fail-1-no-pulses", "SIM_RC_FAIL": 1, "alt_start": 30.0, "flip_seen_s": 0.1, "t_fault_after_request_s": 0.1, "peak_roll_rate_dps": 415.0, "alt_min": 27.2, "mode_sequence_from_request": [[0.01, "ALT_HOLD"], [0.1, "FLIP"], [1.11, "RTL"]], "texts": [[69.38, "Radio Failsafe"]], "first_near_level_after_fault_s": 0.1, "mode_after_restore": "RTL", "armed": true}
+t=  84.60 COMMAND_ACK command=176 result=0
+t=  84.61 heartbeat mode=GUIDED armed=True dist=0.0 true_dist=0.0 alt=23.4
+t=  85.56 set_mode GUIDED -> ack 0, mode now GUIDED
+t=  85.68 COMMAND_ACK command=22 result=4
+t=  90.26 COMMAND_ACK command=176 result=0
+t=  90.29 heartbeat mode=ALT_HOLD armed=True dist=0.0 true_dist=0.0 alt=28.7
+t=  94.28 set_mode ALT_HOLD -> ack 0, mode now ALT_HOLD
+t=  94.30 COMMAND_ACK command=176 result=0
+t=  94.31 heartbeat mode=FLIP armed=True dist=0.1 true_dist=0.2 alt=29.6
+t=  94.32 param SIM_RC_FAIL := 2 echo 2.0
+t=  94.39 heartbeat mode=RTL armed=True dist=0.1 true_dist=0.2 alt=29.6
+t=  94.40 vehicle: Radio Failsafe
+t= 104.36 param SIM_RC_FAIL := 0 echo 0.0
+t= 104.43 vehicle: Radio Failsafe Cleared
+t= 110.38 FLIP RESULT {"label": "rc-fail-2-throttle-950", "SIM_RC_FAIL": 2, "alt_start": 29.6, "flip_seen_s": 0.02, "t_fault_after_request_s": 0.02, "peak_roll_rate_dps": -182.0, "alt_min": 29.27, "mode_sequence_from_request": [[0.0, "ALT_HOLD"], [0.02, "FLIP"], [0.11, "RTL"]], "texts": [[94.4, "Radio Failsafe"]], "first_near_level_after_fault_s": 0.02, "mode_after_restore": "RTL", "armed": true}
+t= 138.28 vehicle: SIM Hit ground at 0.499137 m/s
+t= 140.39 vehicle: Disarming motors
+t= 140.48 heartbeat mode=RTL armed=False dist=0.0 true_dist=0.0 alt=-0.0
+t= 140.49 finish: armed=False mode=RTL

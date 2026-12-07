@@ -156,6 +156,11 @@
       "detail": "One log downloaded through the original library and parsed independently; no GUI playback."
     },
     {
+      "name": "Copter DataFlash text export numeric fields",
+      "passed": true,
+      "detail": "Seven selected message types in one saved binary and its release-converter export."
+    },
+    {
       "name": "empty UNIT conversion reproduction",
       "passed": true,
       "detail": "One extracted record and a one-byte synthetic control; exception is swallowed by converter."
@@ -1206,39 +1211,1064 @@
       "detail": "Saved simulator observations; failure cause and physical behavior unproven."
     },
     {
-      "name": "DroneCAN disconnected capture integrity and retained attempts",
+      "name": "nine Copter geofence observations",
       "passed": true,
-      "detail": "Two failed harness attempts retained; PNGs are off-screen modified-copy renders."
+      "detail": "17,102 saved positions across seven lateral breaches and two avoidance cases."
     },
     {
-      "name": "DroneCAN REA and portable executable provenance",
+      "name": "Copter mode labels in release DataFlash exports",
       "passed": true,
-      "detail": "Original executable; redirected Utilities dependency, not unmodified GUI."
+      "detail": "Offline bundled metadata and the desktop log conversion callback, with a numeric control."
     },
     {
-      "name": "DroneCAN disconnected selection cancellation and teardown",
+      "name": "Copter flight-mode channel display",
       "passed": true,
-      "detail": "Harness-observed Cancel state mismatch; no CAN forwarding, vehicle, network-monitor or hardware claim."
+      "detail": "Two disconnected release-component captures, including parameter removal after a valid sample."
     },
     {
-      "name": "Terminal page capture integrity and binary provenance",
+      "name": "warning rule persistence in release DLL",
       "passed": true,
-      "detail": "Retained off-screen captures; RichTextBox bitmap contents are not claimed as rendered text."
+      "detail": "Two separate processes saved and restored a compound rule against synthetic telemetry."
     },
     {
-      "name": "Terminal REA handlers and null-shell Load observation",
+      "name": "Copter GPS altitude in both Log Browser axis modes",
       "passed": true,
-      "detail": "Missing application shell warning intercepted; no connect or reboot handler invoked."
+      "detail": "Release component graph data compared with GPS records from the same DataFlash binary."
     },
     {
-      "name": "Terminal in-memory text command bytes and history boundaries",
+      "name": "Copter battery percentage state after unknown readings",
       "passed": true,
-      "detail": "Explicit backing-text and in-memory fixtures; Enter includes preinserted newline, not native keyboard proof."
+      "detail": "Synthetic messages through the release CurrentState component."
     },
     {
-      "name": "Firmware manifest Copter label dispatch and shared controls",
+      "name": "Copter HUD battery readings in dual-battery text and icon layouts",
       "passed": true,
-      "detail": "Original label handler in an off-screen fixture; no catalogue or firmware operation."
+      "detail": "Nine crops of the release HUD software renderer, with synthetic battery states."
+    },
+    {
+      "name": "Copter GPS state and HUD after fix loss and recovery",
+      "passed": true,
+      "detail": "Synthetic valid messages and software-rendered GPS fix indicator in release components."
+    },
+    {
+      "name": "helicopter autotest confirms mode 26 entry",
+      "passed": true,
+      "detail": "Direct confirmation in the retained helicopter test transcript, distinct from a disarmed quad refusal."
+    },
+    {
+      "name": "Copter switch PWM versus observed release-page slot",
+      "passed": true,
+      "detail": "Two fresh disarmed SITL runs, ten integer threshold samples swept in both directions per run."
+    },
+    {
+      "name": "disconnected original Mission Planner release on Linux/Mono",
+      "passed": true,
+      "detail": "Full release started with optional plugins disabled in a temporary profile, all ZIP files matched after exit."
+    },
+    {
+      "name": "original Mono GUI disconnected startup",
+      "passed": true,
+      "detail": "Visually reviewed release-window capture and X11 control tree; no connected vehicle in this run."
+    },
+    {
+      "name": "original Mono GUI disconnected setup",
+      "passed": true,
+      "detail": "Visually reviewed release-window capture and X11 control tree; no connected vehicle in this run."
+    },
+    {
+      "name": "original Mono GUI disconnected config",
+      "passed": true,
+      "detail": "Visually reviewed release-window capture and X11 control tree; no connected vehicle in this run."
+    },
+    {
+      "name": "original Mono GUI disconnected data-return",
+      "passed": true,
+      "detail": "Visually reviewed release-window capture and X11 control tree; no connected vehicle in this run."
+    },
+    {
+      "name": "connected original Mono release and simulator provenance",
+      "passed": true,
+      "detail": "One isolated release and disposable Copter under Mono; startup plugins disabled."
+    },
+    {
+      "name": "original Mono GUI Copter startup",
+      "passed": true,
+      "detail": "Reviewed release-window PNG and X11 control tree from the disarmed core observation."
+    },
+    {
+      "name": "original Mono GUI Copter setup",
+      "passed": true,
+      "detail": "Reviewed release-window PNG and X11 control tree from the disarmed core observation."
+    },
+    {
+      "name": "original Mono GUI Copter mandatory",
+      "passed": true,
+      "detail": "Reviewed release-window PNG and X11 control tree from the disarmed core observation."
+    },
+    {
+      "name": "original Mono GUI Copter frame-type",
+      "passed": true,
+      "detail": "Reviewed release-window PNG and X11 control tree from the disarmed core observation."
+    },
+    {
+      "name": "original Mono GUI Copter flight-modes",
+      "passed": true,
+      "detail": "Reviewed release-window PNG and X11 control tree from the disarmed core observation."
+    },
+    {
+      "name": "original Mono GUI Copter failsafe",
+      "passed": true,
+      "detail": "Reviewed release-window PNG and X11 control tree from the disarmed core observation."
+    },
+    {
+      "name": "Copter core disarmed SERIAL1 observations",
+      "passed": true,
+      "detail": "Raw bounded capture decoded separately from the saved observer summary; no airborne inference."
+    },
+    {
+      "name": "original Mono PLAN local import and save",
+      "passed": true,
+      "detail": "Two disconnected guests, local home and two waypoints, 36 fields; command catalogue reported Plane."
+    },
+    {
+      "name": "ConfigFlightModes compiled method bodies and call edge",
+      "passed": true,
+      "detail": "Release IL listing tied to indexed method hashes and the timer callback's readSwitch call."
+    },
+    {
+      "name": "nine supplemental original Mono Copter setup pages",
+      "passed": true,
+      "detail": "Each reviewed PNG is paired with the exact ordered release page activation and navigation event."
+    },
+    {
+      "name": "supplemental GUI telemetry and battery-page parameter write",
+      "passed": true,
+      "detail": "Disarmed samples bracket every page. After battery navigation the GCS sent the existing multiplier and later a preflight storage command; the returned multiplier matched."
+    },
+    {
+      "name": "original Copter flight-mode save and restore",
+      "passed": true,
+      "detail": "Independent simulator readbacks, reopened GUI labels and intact release files matched."
+    },
+    {
+      "name": "original Copter parameter views and packed file",
+      "passed": true,
+      "detail": "Original CONFIG window, tree filtering and current/default values checked against contiguous MAVFTP data."
+    },
+    {
+      "name": "Copter battery page activation and storage timing",
+      "passed": true,
+      "detail": "Release IL, original numeric conversion and the recorded write, echo and storage request matched."
+    },
+    {
+      "name": "connected original Copter peripheral pages under the Mono interpreter",
+      "passed": true,
+      "detail": "Three screened page types, recorded navigation, original release and simulator heartbeats matched."
+    },
+    {
+      "name": "original Serial Ports page reads the simulator UART report",
+      "passed": true,
+      "detail": "During the first six seconds, the link reset the FTP session, opened the report and requested ten reads."
+    },
+    {
+      "name": "original Log Browser time graph and first-point legend discrepancy",
+      "passed": true,
+      "detail": "The stock graph included the first altitude. The legend differed from the complete series. The original and downloaded files ended with the same 31-byte MAG record fragment."
+    },
+    {
+      "name": "original ZedGraph DrawCurve method for Copter log legend",
+      "passed": true,
+      "detail": "Archive method body matched the indexed method digest and the retained disassembly excerpt was pinned."
+    },
+    {
+      "name": "legacy compass fit with missing vertical orientations",
+      "passed": true,
+      "detail": "A planar fixture fit the observed ring but missed both held-out poles. Full-sphere and two-pole controls recovered the bias."
+    },
+    {
+      "name": "original joystick worker observes device loss on a closed link",
+      "passed": true,
+      "detail": "The invalid device left channel values cached until an explicit clear. All archived mapping vectors matched."
+    },
+    {
+      "name": "time-matched JPEG geotag and missing capture time",
+      "passed": true,
+      "detail": "Independent decoding matched the expected GPS fix. A second photo without capture time produced no tagged copy."
+    },
+    {
+      "name": "connected original Copter optical flow and range finder pages",
+      "passed": true,
+      "detail": "Both sessions reproduced the release identity and telemetry record. ADS-B activation yielded a blank pane."
+    },
+    {
+      "name": "original Help page and Warning Manager control tree",
+      "passed": true,
+      "detail": "Help rendered in the main window. The separate warning dialog had nine named controls and a black interior."
+    },
+    {
+      "name": "original Geo Ref Images mode selection",
+      "passed": true,
+      "detail": "Named controls and dialog pixels show the two selections and the corresponding editable fields."
+    },
+    {
+      "name": "offline Auto Analysis missing external runner",
+      "passed": true,
+      "detail": "The file picker accepted the converted log. Two error dialogs followed the failed runner download."
+    },
+    {
+      "name": "time alignment and missing simulator truth in altitude comparison",
+      "passed": true,
+      "detail": "The archived flight and both modified offline log sequences reproduce the altitude statistics and stale matches."
+    },
+    {
+      "name": "disconnected original Joystick Setup with no input device",
+      "passed": true,
+      "detail": "The joystick page opened with an empty selector and an ArduPlane label in the disconnected profile."
+    },
+    {
+      "name": "original Copter FFT Setup and Initial Tune Parameters pages",
+      "passed": true,
+      "detail": "The two setup pages rendered with the simulator connected. The FFT panel painted after the first blank capture."
+    },
+    {
+      "name": "prototype telemetry display during loss and recovery",
+      "passed": true,
+      "detail": "The ordinary browser screen kept the previous position, reset general message age and displayed the satellite sentinel as 255."
+    },
+    {
+      "name": "disconnected original plugin manager and saved settings",
+      "passed": true,
+      "detail": "The built-in Grid and disabled external examples were visible. The operator retained the same plugin settings."
+    },
+    {
+      "name": "original primary and secondary GPS unknown fields",
+      "passed": true,
+      "detail": "The primary kept the last count, the secondary stored 255, and both accepted zero and recovered values."
+    },
+    {
+      "name": "hardware OSD page and Mono gate for the onboard editor",
+      "passed": true,
+      "detail": "The connected SETUP page rendered its hardware controls. The distinct onboard editor was absent on Mono."
+    },
+    {
+      "name": "default Copter CONFIG menu, directory listing and partial Extended Tuning render",
+      "passed": true,
+      "detail": "MAVFtp displayed the directory listing and Extended Tuning painted numeric controls. The friendly parameter pages were absent."
+    },
+    {
+      "name": "connected ESC and compass/motor calibration page displays",
+      "passed": true,
+      "detail": "The settled views show both calibration pages. Frame Type opened the modern selector."
+    },
+    {
+      "name": "sparse altitude samples in Copter tracking reports",
+      "passed": true,
+      "detail": "Two heights kept the entire roll interval. Removing all heights left only the battery row."
+    },
+    {
+      "name": "released parameter file exchange with a full prototype backup",
+      "passed": true,
+      "detail": "Six entries were filtered, retained values round-tripped, and the duplicate produced different parser outcomes."
+    },
+    {
+      "name": "original connected firmware notice and disconnected menu entries",
+      "passed": true,
+      "detail": "The connected menu opened the disconnect notice. Two distinct firmware entries were visible when disconnected."
+    },
+    {
+      "name": "original simulator selection page and launch defaults",
+      "passed": true,
+      "detail": "The Simulation page rendered its defaults, and process and cache evidence confirmed no simulator launch or download."
+    },
+    {
+      "name": "original Airspeed and PX4 Flow pages on the connected Copter",
+      "passed": true,
+      "detail": "The pin control displayed a choice without a corresponding vehicle parameter. The PX4 Flow viewer had no image stream."
+    },
+    {
+      "name": "released parameter comparison grid against the Copter backup",
+      "passed": true,
+      "detail": "All 102 checked release rows matched at float32 precision. The prototype reported zero changes."
+    },
+    {
+      "name": "original connected CubeID and DroneCAN setup pages",
+      "passed": true,
+      "detail": "Both original pages rendered. The six seconds after each selection contained no device command."
+    },
+    {
+      "name": "original ADS-B blank pane across a window resize",
+      "passed": true,
+      "detail": "The control tree contained labels while the private framebuffer contained a single color across the pane."
+    },
+    {
+      "name": "original Bluetooth and ESP8266 setup without attached peripherals",
+      "passed": true,
+      "detail": "Bluetooth rendered setup controls. ESP8266 rendered disabled controls and requested the absent bridge once."
+    },
+    {
+      "name": "original comparison grid against captured Copter parameter values",
+      "passed": true,
+      "detail": "The release selected 103 rows. Only STAT_RUNTIME differed at wire precision."
+    },
+    {
+      "name": "original embedded SiK radio setup without a modem",
+      "passed": true,
+      "detail": "The embedded Radio page rendered both panels. The standalone executable remains unobserved."
+    },
+    {
+      "name": "original Copter motor and parachute setup displays",
+      "passed": true,
+      "detail": "Both pages rendered for the idle simulator. The retained session contains no actuation or parameter writes."
+    },
+    {
+      "name": "original Copter camera mount and embedded antenna tracker displays",
+      "passed": true,
+      "detail": "The disabled mount form and embedded tracker form rendered. No external hardware was connected."
+    },
+    {
+      "name": "two-Copter status histories in the release and the prototype",
+      "passed": true,
+      "detail": "The release retained a history for each system. The prototype combined the sources in the display state."
+    },
+    {
+      "name": "release Warning Manager form ownership and blank captures",
+      "passed": true,
+      "detail": "The tools button opened a separate window. All pixels within its two captured rectangles were black."
+    },
+    {
+      "name": "release Airspeed pin selector availability and rebinding",
+      "passed": true,
+      "detail": "Fresh and rebound controls had the same fallback label and different enabled states after a missing binding."
+    },
+    {
+      "name": "released Log Browser GPS field units with and without the Copter mapping",
+      "passed": true,
+      "detail": "Removing only the GPS mapping changed the lookup results while both plotted series remained identical."
+    },
+    {
+      "name": "Copter GPS log schema and writer metadata in two independent runs",
+      "passed": true,
+      "detail": "The two recordings identify 72b23820 and contain the declared GPS unit and scaling mapping before the first GPS sample."
+    },
+    {
+      "name": "original Advanced setup and visible Warning Manager form",
+      "passed": true,
+      "detail": "Both routes are documented. The Advanced route painted the empty rules grid in the original release."
+    },
+    {
+      "name": "original raw parameter grid edit with independent Copter readback",
+      "passed": true,
+      "detail": "The raw grid saved a benign LED setting, then reopened at the value independently read from the simulator. Both writes were echoed."
+    },
+    {
+      "name": "Copter setup source names against independent runtime parameter lists",
+      "passed": true,
+      "detail": "Both lists contained 1,431 names. A controlled missing Airspeed pin binding links the map to observed widget behavior."
+    },
+    {
+      "name": "release survey area and output count for a zero-area input",
+      "passed": true,
+      "detail": "All four offline area and count cases matched. No vehicle or upload was involved."
+    },
+    {
+      "name": "original connected PLAN download against a second read-only client",
+      "passed": true,
+      "detail": "The selected GUI download and a second client agreed on home and one stored waypoint."
+    },
+    {
+      "name": "original pop-out ADSB form and stale pixels after exposure",
+      "passed": true,
+      "detail": "A separately owned page window retained the covered image after exposure. Operator-visible page contents remain unverified."
+    },
+    {
+      "name": "ADSB page-switch return and subsequent paint observations",
+      "passed": true,
+      "detail": "The normal page switch returned. Its traced menu-button paints stopped and the page contents remained unverified."
+    },
+    {
+      "name": "Copter estimator quality under recorded GPS loss and recovery",
+      "passed": true,
+      "detail": "Both cores recorded bad-fix status during each controlled outage. In the extended run the status cleared after disarm."
+    },
+    {
+      "name": "Copter Save Modes feedback after a closed-link save",
+      "passed": true,
+      "detail": "Only the changed-slot case requested an error dialog. The completed caption alone did not establish a write."
+    },
+    {
+      "name": "Copter Serial Ports visible rows and complete UART read against the component exception",
+      "passed": true,
+      "detail": "The release showed seven rows. The separate Windows component record identified only Activate."
+    },
+    {
+      "name": "Copter battery monitor selector with lost and restored bindings",
+      "passed": true,
+      "detail": "The reused page retained a label on loss and remained disabled after the missing parameter returned."
+    },
+    {
+      "name": "Copter log report reader and form omit the final XML result",
+      "passed": true,
+      "detail": "Moving VCC to the front made it appear. A one-result report produced no test lines in the stock form."
+    },
+    {
+      "name": "Original PLAN Write accepted and independently read back in disarmed Copter",
+      "passed": true,
+      "detail": "The pre-write and post-write downloads matched for both items. Outgoing home altitude alone changed by one float32 step."
+    },
+    {
+      "name": "Native Windows ADS-B component paint and UI dispatch on a private desktop",
+      "passed": true,
+      "detail": "All four labels received paint before an image was requested. This was a stock component in a separate host."
+    },
+    {
+      "name": "Original Copter Loading page while parameter download is incomplete",
+      "passed": true,
+      "detail": "The release showed Loading and Retry Now while only twelve of 1,431 distinct parameters had reached the application."
+    },
+    {
+      "name": "Mono ADS-B component dispatch, framebuffer and heading rectangles",
+      "passed": true,
+      "detail": "Two headings remained blank while the directly captured pane showed descriptions, dropdowns and identification fields."
+    },
+    {
+      "name": "Stock Retry Now sends a new request and reopens SETUP after Copter parameters recover",
+      "passed": true,
+      "detail": "The foreground request followed the click while data was still withheld. SETUP reopened after the full download."
+    },
+    {
+      "name": "Copter battery alert values and monitor health at the exact logged event",
+      "passed": true,
+      "detail": "Reported voltage and consumed charge matched the rounded log values. The monitor remained healthy during the alert."
+    },
+    {
+      "name": "Stock plugin loader skips a disabled assembly and reports a missing dependency in the log",
+      "passed": true,
+      "detail": "Only the complete enabled case reached Init and Loaded. ErrorInfo stayed empty in each case."
+    },
+    {
+      "name": "Copter tuning control color and staged edit after a disconnected write",
+      "passed": true,
+      "detail": "Reactivation discarded the pending edit and restored the cached value while its green color remained."
+    },
+    {
+      "name": "Two Copter catalogue actions against stock windows and recorded transfers",
+      "passed": true,
+      "detail": "The Loading retry and raw-grid parameter write matched their source handlers. The timer column excludes designer code."
+    },
+    {
+      "name": "Legacy Copter frame page gate on fresh and reused release components",
+      "passed": true,
+      "detail": "Restoring the legacy FRAME key selected X on the reused page while all six frame selectors remained disabled."
+    },
+    {
+      "name": "Onboard Copter altitudes and event ordering during two archived mission pauses",
+      "passed": true,
+      "detail": "The rejected run reached ground before the resume request was rejected. The comparison remained near five metres and resumed."
+    },
+    {
+      "name": "Original disconnected firmware catalogue and legacy page windows",
+      "passed": true,
+      "detail": "Both pages showed their own controls offline. The Legacy catalogue lookup error was visible."
+    },
+    {
+      "name": "Advanced menu Terminal and Script REPL registration in the released assembly",
+      "passed": true,
+      "detail": "Both registrations are present. The disconnected stock Advanced menu contained Terminal only of the two."
+    },
+    {
+      "name": "Original disconnected Terminal setup page before opening a port",
+      "passed": true,
+      "detail": "The initial page face stayed unchanged for six seconds. The preset text was present before any command or port input."
+    },
+    {
+      "name": "Disconnected original Secure setup display",
+      "passed": true,
+      "detail": "The stock release displayed three empty file fields and Generate Key. Only navigation was exercised."
+    },
+    {
+      "name": "Strength of recorded simulator evidence for each pinned Copter mode file",
+      "passed": true,
+      "detail": "The audit distinguishes ground requests from measured windows and retained scenario outcomes."
+    },
+    {
+      "name": "Eleven Copter operator workflows and controls traced to retained evidence",
+      "passed": true,
+      "detail": "Each workflow identifies an operator action, fault or limitation, independent evidence and outstanding work."
+    },
+    {
+      "name": "Original disconnected Survey Grid settings and three visible preview strips",
+      "passed": true,
+      "detail": "The stock application rendered the locally loaded polygon in its built-in settings dialog."
+    },
+    {
+      "name": "Friendly-page switches in release display presets and local custom profiles",
+      "passed": true,
+      "detail": "Valid Custom XML enabled both flags. Missing and incomplete files left both off."
+    },
+    {
+      "name": "Warning saved and reopened through the original application in a fresh process",
+      "passed": true,
+      "detail": "The original release displayed the saved message after a process restart using the same disposable profile."
+    },
+    {
+      "name": "Rendered log report text with and without the release theme on standalone Mono",
+      "passed": true,
+      "detail": "The form contained 16 test lines. Its themed text and background were both white."
+    },
+    {
+      "name": "Individual Copter frame suites and dedicated DataFlash hashes and build identities",
+      "passed": true,
+      "detail": "The six unmatched catalog names remain open. The archived recordings identify firmware revision 15a10bb4."
+    },
+    {
+      "name": "Stock ADS-B window during sampled UI thread execution on a disarmed loopback link",
+      "passed": true,
+      "detail": "Base Thread ran for 5.385 of 5.63 seconds on the blank pane. Mandatory Hardware painted in the same process."
+    },
+    {
+      "name": "Archived vehicle builds, family differences and shared client behavior",
+      "passed": true,
+      "detail": "Six executable hashes and smoke results were matched. Family-specific comparisons and software results were checked separately."
+    },
+    {
+      "name": "Original ADS-B setup displayed in the timed 90-second framebuffer and X capture",
+      "passed": true,
+      "detail": "Both dropdowns and identification fields appeared by the final observation. The 45-second pane was still blank."
+    },
+    {
+      "name": "Startup boundary of the ADS-B managed-stack diagnostic",
+      "passed": true,
+      "detail": "This opt-in debugger run stopped at the splash screen before connecting and provided no stack attribution."
+    },
+    {
+      "name": "Original Flight Data map rendered a local fictional restriction after zoom",
+      "passed": true,
+      "detail": "The initial map crops matched. A zoom increment produced the polygon only in the fixture session."
+    },
+    {
+      "name": "Stock Quad/Plus motor label display against the recorded frame and packaged layout",
+      "passed": true,
+      "detail": "Four stock rows were visible. The three fallback cases have separate component evidence."
+    },
+    {
+      "name": "Release predicates for twelve page types outside the original Copter display sweep",
+      "passed": true,
+      "detail": "The release contains thirteen registration sites. The audit distinguishes profile, runtime, firmware, parameter and vehicle gates."
+    },
+    {
+      "name": "Original connected Script REPL page before starting a scripting session",
+      "passed": true,
+      "detail": "The rendered initial prompt and both buttons remained visible with the page selected through termination."
+    },
+    {
+      "name": "Original log-based compass calibration utility reports missing magnetometer data",
+      "passed": true,
+      "detail": "The framebuffer showed the error message; the separately read X root had a black modal region."
+    },
+    {
+      "name": "Original connected Standard Params and Advanced Params screens under an in-session Custom layout",
+      "passed": true,
+      "detail": "The two original pages showed distinct readable parameter rows; Advanced still showed a blank pane at the 45-second capture."
+    },
+    {
+      "name": "Bundled HUD Items plugin in enabled and disabled stock GUI profiles",
+      "passed": true,
+      "detail": "The enabled plugin added thirteen checked display items in the disconnected release."
+    },
+    {
+      "name": "Window observations during a release updater run with an empty update directory",
+      "passed": true,
+      "detail": "The X display showed the positive control. The updater console helper exited after its relaunch attempt."
+    },
+    {
+      "name": "Quad/Plus motor layout component before, during and after layout file removal",
+      "passed": true,
+      "detail": "Four number and rotation labels disappeared in the missing-file case. Restoring the file recovered the original pixels."
+    },
+    {
+      "name": "Stock DATA Scripts selection, reported error and completing control",
+      "passed": true,
+      "detail": "The trace names the failing statement. The control completed in a separate disconnected run."
+    },
+    {
+      "name": "Shipped INF inventory and read-only MSI and SetupAPI results",
+      "passed": true,
+      "detail": "The Windows parser read twelve AMD64 entries. Installer execution and device binding remain open."
+    },
+    {
+      "name": "ArduPilot RTC pre-epoch inputs, boundary and valid conversions",
+      "passed": true,
+      "detail": "Two named tests passed in the Linux suite and in a separate hashed SITL-board unit executable."
+    },
+    {
+      "name": "Modern Copter frame-class component when either display key is absent",
+      "passed": true,
+      "detail": "The reused page updated its selection but stayed disabled. A fresh page recovered the baseline."
+    },
+    {
+      "name": "Original Auto Analysis release path when its external runner is unavailable",
+      "passed": true,
+      "detail": "The compiled handler accounts for the observed download failure and subsequent input error."
+    },
+    {
+      "name": "SiK standalone entry point against the portable ZIP and MSI payloads",
+      "passed": true,
+      "detail": "The released main assembly contained the embedded page. Neither package supplied the standalone program."
+    },
+    {
+      "name": "Compass checkbox display with a missing cached parameter",
+      "passed": true,
+      "detail": "The component comparison checks the bound checkbox while its target parameter is present, absent and restored."
+    },
+    {
+      "name": "Mapped battery readiness warning and recovery against the original case transcript",
+      "passed": true,
+      "detail": "The battery case has a source-matched result. The estimator position test was removed from the physical detector map."
+    },
+    {
+      "name": "Copter surface-distance library attribution for the six archived scenario names",
+      "passed": true,
+      "detail": "Three Copter tests match the library path. The three Sub tests exercised separate implementations."
+    },
+    {
+      "name": "Helicopter suite startup calibration error and recovery in two archived runs",
+      "passed": true,
+      "detail": "Both cases recovered after restoring the simulated inputs. The complete unmodified suite passed 36 of 37 cases."
+    },
+    {
+      "name": "Missing layouts on the disconnected Hexa and Octa motor pages",
+      "passed": true,
+      "detail": "Each single-entry omission removed only its own frame labels. The other frame and both restored displays matched their originals."
+    },
+    {
+      "name": "Copter suite terminal results, feature skip and sensor error restoration",
+      "passed": true,
+      "detail": "The final count covers 424 named cases. The transcript distinguishes the OSD skip from the sensor fault comparison."
+    },
+    {
+      "name": "Pinned leak detector logic with simulated wet, dry and unavailable input",
+      "passed": true,
+      "detail": "The host component exercised the analog and digital implementations with controlled inputs and elapsed time."
+    },
+    {
+      "name": "Copter no-request receive windows and pre-count sleeps",
+      "passed": true,
+      "detail": "The collector saved aggregate receive counts. Neither packet-level source rates nor a matched fault interval can be reconstructed."
+    },
+    {
+      "name": "Two debugger handshakes during original stock startup",
+      "passed": true,
+      "detail": "Both app instances stopped before the TCP-open marker. No UI-thread sample completed in either run."
+    },
+    {
+      "name": "Named WinForms UI thread stack in the guest debugger positive control",
+      "passed": true,
+      "detail": "The ordered callback chain was recovered from the control process."
+    },
+    {
+      "name": "Four original UI stacks and parameter sorting intervals on the approved multicopter build",
+      "passed": true,
+      "detail": "The first ADS-B sample was in metadata lookup. The later samples were in Flight Data bindings."
+    },
+    {
+      "name": "Legacy Copter parameter data and original offline registration gates",
+      "passed": true,
+      "detail": "The archived parameter set has 491 entries. Normal log playback leaves the transport closed."
+    },
+    {
+      "name": "AP_DAL replay origin accounting in an archived Copter run",
+      "passed": true,
+      "detail": "The original scanner reported three origin records and zero inside an open replay frame."
+    },
+    {
+      "name": "Ordinary ADS-B pane before and after a measured foreground cover",
+      "passed": true,
+      "detail": "The pane first painted during an untouched interval. It was already populated before the cover."
+    },
+    {
+      "name": "Copter metadata generator and MAVProxy cached, missing and restored help lookup",
+      "passed": true,
+      "detail": "{\"selected_parameter\": \"OSD_TYPE\", \"metadata_entries\": 5799, \"present_heading\": \"OSD_TYPE: OSD type\", \"warm_after_removal\": \"identical help body\", \"fresh_after_removal\": \"Param XML (<local path>) does not exist\", \"same_fresh_reader_after_restoration\": \"identical complete output\"}"
+    },
+    {
+      "name": "Passive Copter message count with original and deliberately withheld file input",
+      "passed": true,
+      "detail": "before_gap 327 packets, 2 timeouts, 5999999 us\ninside_gap 0 packets, 5 timeouts, 5000000 us\nafter_gap 657 packets, 0 timeouts, 5061328 us\nmatched_complete 328 packets, 0 timeouts, 5151267 us\nmatched_withheld 0 packets, 5 timeouts, 5000000 us\nnext_complete 331 packets, 0 timeouts, 5221085 us\nnext_received 331 packets, 0 timeouts, 5221085 us\nPASS 327 known records withheld in matched trial"
+    },
+    {
+      "name": "Pinned ROMFS reads an independent file when the Copter defaults member is absent",
+      "passed": true,
+      "detail": "default_params/copter.parm found=1 stat_size=1957 data=present read_size=1957\nlabel.txt found=1 stat_size=14 data=present read_size=14\ndefault_params/copter.parm found=0 stat_size=123456 data=null read_size=123456\nlabel.txt found=1 stat_size=14 data=present read_size=14\ndefault_params/copter.parm found=1 stat_size=1957 data=present read_size=1957"
+    },
+    {
+      "name": "Released offline Multirotor selector reports a firmware options error and returns on OK",
+      "passed": true,
+      "detail": "Stock Multirotor selector, handled options lookup error, and return to selector verified."
+    },
+    {
+      "name": "Disconnected original Swarm form opens from Tools and closes",
+      "passed": true,
+      "detail": "{\n  \"attempts\": 5,\n  \"original_files_matching_each\": 1317,\n  \"application_loads_completed\": 2,\n  \"tools_window_trees\": 2,\n  \"visible_disconnected_formation_forms\": 1,\n  \"matched_closes\": 1,\n  \"telemetry_files_in_final_guest_home\": 0,\n  \"root_form_region_black\": true\n}"
+    },
+    {
+      "name": "Pinned JSON loader reads, reports missing file, and recovers after restoration",
+      "passed": true,
+      "detail": "present: theme=blue\nNo such json file settings.json\nmissing: nullptr\nrestored: theme=blue\nOriginal Copter GDB: load_json=1 hit, parse=1 hit"
+    },
+    {
+      "name": "Pinned temperature getter expires its cached result at 5000 ms and recovers on the next sample",
+      "passed": true,
+      "detail": "PASS: archived Copter update 962 hits; host reproduced all 8 temperature rows."
+    },
+    {
+      "name": "Copter accelerometer calibration survives a simulated storage restart",
+      "passed": true,
+      "detail": "Twenty-three fields in eleven stored records match the calibration downlink and fourteen have separate restart readbacks."
+    },
+    {
+      "name": "Released ADS-B labels on Mono draw both known captions at 17 pixels",
+      "passed": true,
+      "detail": "Both headings were blank at 16 pixels and disappeared again after restoring the original height."
+    },
+    {
+      "name": "Offline Copter heartbeat reads drive the released link-quality display",
+      "passed": true,
+      "detail": "A stale sample rendered zero and the next packet restored the populated HUD indicator."
+    },
+    {
+      "name": "Copter onboard mission restart comparison",
+      "passed": true,
+      "detail": "Compare four pre-pause snapshots, all ten item starts on return and their timing relative to disarm."
+    },
+    {
+      "name": "Copter stock compass annotation and Errors checkbox",
+      "passed": true,
+      "detail": "Check archived pixels, healthy magnetometer records and firmware error semantics."
+    },
+    {
+      "name": "Copter stock ADS-B UI thread and whole-pane timing",
+      "passed": true,
+      "detail": "Check captured framebuffer samples against stock binding callbacks and ordinary controls."
+    },
+    {
+      "name": "Stock GPS outage and same-build control graphs",
+      "passed": true,
+      "detail": "Compare two archived DataFlash inputs with their captured disconnected stock Log Browser results."
+    },
+    {
+      "name": "Archived protective responses in three Copter workflows",
+      "passed": true,
+      "detail": "Check fault, protective mode and terminal disarm against the original notes and sampled status."
+    },
+    {
+      "name": "Shipped Drivers helper help invocation under Wine",
+      "passed": true,
+      "detail": "Verify original payload identity, help resource, launcher result and absence of an attributable window."
+    },
+    {
+      "name": "Thirteen archived frame and vehicle fault comparisons",
+      "passed": true,
+      "detail": "Check the 35 archived inputs, airborne observations, ground-only cases and telemetry against the retained manifest."
+    },
+    {
+      "name": "Stock Copter connection diagnostic and its observed boundary",
+      "passed": true,
+      "detail": "Compare the 100%, crossed-out and restored HUD, one interrupted GUI socket, two sessions and disarmed vehicle heartbeats."
+    },
+    {
+      "name": "Shipped x86 driver helper help invocation in the existing 32-bit Wine runtime",
+      "passed": true,
+      "detail": "Check the x86 resource, private guest capture and absence of a helper-owned window."
+    },
+    {
+      "name": "Archived output workflow faults for Rover, Sub and Blimp",
+      "passed": true,
+      "detail": "Compare ordinary output behavior and a deliberate fault within each sampled workflow."
+    },
+    {
+      "name": "Stock client completed two packed parameter downloads across manual reconnect",
+      "passed": true,
+      "detail": "Checks both byte counts, contiguous reads, parameter names, defaults and current-value differences against the saved stock application log."
+    },
+    {
+      "name": "Stock Copter GPS playback displayed loss and recovery against source packet time",
+      "passed": true,
+      "detail": "Checks the retained before, loss and recovery HUD frames against timestamped archived telemetry."
+    },
+    {
+      "name": "Archived frame records qualify the named Copter suite and seven helicopter runs",
+      "passed": true,
+      "detail": "Compares the instrumented suite and recorded airborne variant events against the two original row criteria."
+    },
+    {
+      "name": "Scripted profile displays in stock Mission Planner",
+      "passed": true,
+      "detail": "Checks retained stock display images, page identities and the source of the connected profile."
+    },
+    {
+      "name": "Archived Plane Basic Tuning display in stock Mission Planner",
+      "passed": true,
+      "detail": "Checks release provenance, cache completion, the ConfigArduplane page and disarmed aircraft identity in archived telemetry."
+    },
+    {
+      "name": "Stock Copter TCP recovery paths and timing of the manual reconnection",
+      "passed": true,
+      "detail": "Checks release metadata against the retained application log and observer times."
+    },
+    {
+      "name": "Original Copter HUD battery and later independent sample",
+      "passed": true,
+      "detail": "The HUD showed 12.60 V and 0.0 A. The second-port observation began over five minutes later and returned matching values."
+    },
+    {
+      "name": "Copter library return and later vehicle mode reports",
+      "passed": true,
+      "detail": "Compare five captured downlinks with 25 heartbeat reads after the library calls returned."
+    },
+    {
+      "name": "Copter mission item text after recorded disarm",
+      "passed": true,
+      "detail": "Compare the onboard item start, disarm, position samples and client observations from the archived session."
+    },
+    {
+      "name": "Copter accelerometer completion feedback in three archived client sessions",
+      "passed": true,
+      "detail": "Compare the sequence of prompts, position acknowledgments, status text and client verdict in the successful, partial and refused runs."
+    },
+    {
+      "name": "Copter fence item fields across archived transfers and reboot",
+      "passed": true,
+      "detail": "Compare each returned fence item with its proper baseline and distinguish a failed replacement from a reboot that never reached the fence download."
+    },
+    {
+      "name": "Stock switch assignment draft, button caption and vehicle readbacks",
+      "passed": true,
+      "detail": "Compare the pending restore with captured writes, echoes, active slot and vehicle-reported mode."
+    },
+    {
+      "name": "Names and values in two stock Copter partial parameter downloads",
+      "passed": true,
+      "detail": "Compare the relayed and stock records for the staged names, numbered indices and completion values."
+    },
+    {
+      "name": "Stock Copter map fallback during disconnected playback",
+      "passed": true,
+      "detail": "Compare the retained tile region and vehicle overlay across three frames, the renderer identity and the guest interface list."
+    },
+    {
+      "name": "Copter simulator terrain cache compared with archived elevation blocks",
+      "passed": true,
+      "detail": "Check the local elevation result, message counts and final saved cache contents of three ordinary synthetic-tile sessions."
+    },
+    {
+      "name": "Stock Log Browser loading window and recorded scan totals",
+      "passed": true,
+      "detail": "Compare the matched opening frame, scan transcript and all 61 message-type counts with the archived input."
+    },
+    {
+      "name": "Stock Copter Radio Calibration display against incoming RC samples",
+      "passed": true,
+      "detail": "Check each readable channel across the page visit and identify the number of inputs the simulator advertised."
+    },
+    {
+      "name": "Stock Servo Output positions and settings in captured telemetry",
+      "passed": true,
+      "detail": "Compare all 16 displayed rows with the servo reports and earlier configuration values."
+    },
+    {
+      "name": "Stock map overlay for two archived Copter rally items",
+      "passed": true,
+      "detail": "Compare the original item frames with two retained release marker positions, tags and altitude fields."
+    },
+    {
+      "name": "Stock scan windows for identical Copter log input in two sessions",
+      "passed": true,
+      "detail": "Check the captured window identities, time bounds, input hash, release and later completed scan."
+    },
+    {
+      "name": "Copter rally item fields across six archived downloads",
+      "passed": true,
+      "detail": "Compare recorded sent items and vehicle replies, and check the separate rejection report and restart coverage."
+    },
+    {
+      "name": "Stock Compass display and its parameter records",
+      "passed": true,
+      "detail": "Compare displayed device configuration and idle progress bars against the archived telemetry."
+    },
+    {
+      "name": "Released Compass result text and indicators for 18 archived reports",
+      "passed": true,
+      "detail": "Check the retained control readbacks against reconstructed report payloads from four simulator suite cases."
+    },
+    {
+      "name": "Three assigned compass profiles across four priority orders",
+      "passed": true,
+      "detail": "Compare 45 assigned fields with each reboot readback and verify the priority IDs."
+    },
+    {
+      "name": "Onboard compass calibration activity in retained stock GUI telemetry",
+      "passed": true,
+      "detail": "Decode the compressed recordings and check for start, accept, cancel, progress and result records."
+    },
+    {
+      "name": "Onboard log of the modified-app parameter edit",
+      "passed": true,
+      "detail": "Compare the recorded logging parameter and its default to the two independent client reads."
+    },
+    {
+      "name": "Copter compass fit reports and accepted parameter values",
+      "passed": true,
+      "detail": "Compare nine fit reports with the calibration components read before and after acceptance in four suite cases."
+    },
+    {
+      "name": "Archived Copter downlink separates 106 frames from four startup text spans",
+      "passed": true,
+      "detail": "Four non-frame spans account for all 53 bytes logged as bad prefixes when fed individually."
+    },
+    {
+      "name": "Two analyzers read the same Copter log and return five different statuses",
+      "passed": true,
+      "detail": "Both reported zero skipped lines and identical values for 1,431 parameters."
+    },
+    {
+      "name": "Independent output samples for supported and invalid selections on two Copter frames",
+      "passed": true,
+      "detail": "Eight observation windows matched across the two archived simulator sessions."
+    },
+    {
+      "name": "Recorded HUD tape and decimal speeds agree with the archived Copter telemetry",
+      "passed": true,
+      "detail": "The retained frames distinguish airspeed from groundspeed on the stock playback display."
+    },
+    {
+      "name": "Released HUD selects groundspeed at zero airspeed",
+      "passed": true,
+      "detail": "At 0.01 m/s airspeed the primary tape displayed zero with a distinct nonzero groundspeed."
+    },
+    {
+      "name": "Stock DATA altitude warning colors the bound Quick tile",
+      "passed": true,
+      "detail": "The equality and greater-than rules produced different tile colors in matched disconnected sessions."
+    },
+    {
+      "name": "Stock DATA warning appears and clears during archived Copter log playback",
+      "passed": true,
+      "detail": "A greater-than-10-metre rule colored the Quick tile across eight sampled frames between two dark controls."
+    },
+    {
+      "name": "Stock warning speech produces matching Festival audio in three writes",
+      "passed": true,
+      "detail": "The false control produced no speech request or waveform. The positive output matched independent synthesis."
+    },
+    {
+      "name": "Stock PLAN displays the GeoPackage marker with reversed latitude and longitude",
+      "passed": true,
+      "detail": "Across empty, point and restored empty layers, the complete first and last map frames matched."
+    },
+    {
+      "name": "Original PLAN point callback assigns the same GeoPackage marker to two overlays",
+      "passed": true,
+      "detail": "The array constructor used X as latitude and Y as longitude. The implicit array operator gave the opposite order."
+    },
+    {
+      "name": "Original Wine-hosted Auto Analysis creates a fresh Copter report and displays 16 results",
+      "passed": true,
+      "detail": "All 1,317 release files matched. The official runner generated 17 tests and the visible stock window ended with VCC."
+    },
+    {
+      "name": "Official Windows analyzer XML and release parser on the stock picker input",
+      "passed": true,
+      "detail": "The official runner reported 17 tests and 1,431 final parameter values. The released reader exposed the first 16 results."
+    },
+    {
+      "name": "Stock ADS-B heading rectangles and adjacent rendered descriptions",
+      "passed": true,
+      "detail": "Four rendered observations pair blank parameter headings with visible descriptions."
+    },
+    {
+      "name": "Released Log Browser error annotation with original and renamed column",
+      "passed": true,
+      "detail": "The original graph gained one red annotation. The same error record with renamed schema produced none."
+    },
+    {
+      "name": "Archived protected write in the Plane suite and paired QuadPlane transition outcomes",
+      "passed": true,
+      "detail": "The protected value was retained. The QuadPlane onboard records identify ordinary completion and a protective timeout."
+    },
+    {
+      "name": "Copter interrupted and ordinary mode exits in archived observations",
+      "passed": true,
+      "detail": "Two ordinary entries, an earlier return in the interrupted trial and an explicit vehicle refusal in the negative control."
+    },
+    {
+      "name": "Copter AutoTune matched ordinary and adverse requests",
+      "passed": true,
+      "detail": "The two unsuitable inputs were refused and both corresponding ordinary requests were accepted."
+    },
+    {
+      "name": "Prototype identity output with an incomplete Copter parameter list",
+      "passed": true,
+      "detail": "The CLI returned success for 1431, 12 and 1430 names. Missing frame fields printed as None."
+    },
+    {
+      "name": "Rally list receiver preserves the previous file after incomplete reads",
+      "passed": true,
+      "detail": "Two error returns preserved existing file bytes and the successful two-item comparison wrote a new list."
+    },
+    {
+      "name": "Selected ADS-B navigation button paint and sampled pane images",
+      "passed": true,
+      "detail": "Three ordinary runs recorded a subsequent paint. The managed debugger trace ended without one."
+    },
+    {
+      "name": "Archived Copter completion notifications and operator text",
+      "passed": true,
+      "detail": "Two identical loiter patterns and six paired loop events distinguish the recorded channels."
+    },
+    {
+      "name": "Original startup defaults and matched follow-ups for three refused frames",
+      "passed": true,
+      "detail": "All three early recordings logged a zero value and default. Both were one in all three later recordings."
+    },
+    {
+      "name": "Archived AUTO pause and resume with duplicate requests",
+      "passed": true,
+      "detail": "All eight requests received accepted acknowledgments, followed by later mission items and disarm."
+    },
+    {
+      "name": "Pinned pause handler feedback on accepted, declined and unsupported input",
+      "passed": true,
+      "detail": "Two matched decline cases supplied an informational message. The unsupported selector called neither mode callback."
+    },
+    {
+      "name": "Dedicated Copter mode initialization refusal after withdrawn input",
+      "passed": true,
+      "detail": "Three archived result sets record refusal and a later accepted comparison. The mode field came from a cached heartbeat."
+    },
+    {
+      "name": "Normal and battery-interrupted prototype mission status",
+      "passed": true,
+      "detail": "The five-item definitions match. The interrupted flight reached item 1 and disarmed in LAND."
+    },
+    {
+      "name": "Visible stock SETUP menu switches on scripted download recovery",
+      "passed": true,
+      "detail": "Install Firmware moved up one row. The old Loading control remained under a one-pixel host."
+    },
+    {
+      "name": "Recorded Copter control targets and mode rejection during mission pause",
+      "passed": true,
+      "detail": "All 1431 parameters matched. The 105 paired throttle and controller samples show different altitude targets."
+    },
+    {
+      "name": "Released driver-cleanup entry and MSI display boundary",
+      "passed": true,
+      "detail": "The Tools handler invokes cleanup. Driver actions are scheduled in the installer execute sequence."
+    },
+    {
+      "name": "Released PLAN vector import on x86 and x64 with matching native libraries",
+      "passed": true,
+      "detail": "Retained evidence verified for x64 and x86, 14 release DLLs, five PLAN call sites, portable ZIP digest verified."
     }
   ],
   "passed": true

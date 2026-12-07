@@ -1,0 +1,113 @@
+{
+ "case": "mission-pause-faults",
+ "instance": 14,
+ "tcp": 5900,
+ "rc_udp": 5641,
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/arducopter",
+  "-w",
+  "--model",
+  "+",
+  "-I",
+  "14",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.16523,584.0,0",
+  "--defaults",
+  "/mnt/e/DroneProject/The Drone Project/mission-planner-rea-upload/sitl-evidence/copter-fault-batch-a/mission-pause-faults-defaults.parm"
+ ],
+ "pid": 222,
+ "defaults": {
+  "FLTMODE_CH": 0
+ },
+ "readback": {
+  "FLTMODE_CH": 0.0,
+  "FS_THR_ENABLE": 1.0,
+  "FS_THR_VALUE": 975.0,
+  "RC_FS_TIMEOUT": 1.0,
+  "FS_EKF_ACTION": 1.0,
+  "FS_EKF_THRESH": 0.800000011920929,
+  "FS_GCS_ENABLE": 0.0,
+  "FS_GCS_TIMEOUT": 5.0,
+  "FS_OPTIONS": 16.0,
+  "AVOID_ENABLE": 3.0,
+  "FENCE_ENABLE": 0.0,
+  "FENCE_TYPE": 7.0,
+  "FENCE_RADIUS": 150.0,
+  "FENCE_ACTION": 1.0,
+  "FENCE_MARGIN": 2.0,
+  "ZIGZ_AUTO_ENABLE": 0.0,
+  "ZIGZ_SIDE_DIST": null,
+  "RC8_OPTION": 0.0,
+  "RC9_OPTION": 0.0,
+  "SIM_GPS1_ENABLE": 1.0,
+  "SIM_RC_FAIL": 0.0,
+  "MIS_RESTART": 0.0,
+  "AUTOTUNE_AXES": 7.0,
+  "FLIP_RATE": 400.0,
+  "EK3_ENABLE": 1.0,
+  "AHRS_EKF_TYPE": 3.0
+ },
+ "upload_ack": 0,
+ "cruise_speed": 9.11,
+ "exception": "ConnectionResetError(104, 'Connection reset by peer')",
+ "sitl_exit_code": -6,
+ "acks": [
+  [
+   15.905308485031128,
+   511,
+   0
+  ],
+  [
+   15.927152872085571,
+   511,
+   0
+  ],
+  [
+   15.9414963722229,
+   511,
+   0
+  ],
+  [
+   15.954418420791626,
+   511,
+   0
+  ],
+  [
+   15.959980726242065,
+   511,
+   0
+  ],
+  [
+   15.963850736618042,
+   511,
+   0
+  ],
+  [
+   15.969348907470703,
+   511,
+   0
+  ],
+  [
+   16.005537748336792,
+   511,
+   0
+  ],
+  [
+   41.530205726623535,
+   22,
+   0
+  ],
+  [
+   57.98125982284546,
+   176,
+   0
+  ],
+  [
+   64.53636169433594,
+   193,
+   2
+  ]
+ ]
+}

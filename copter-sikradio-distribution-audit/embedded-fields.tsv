@@ -1,0 +1,74 @@
+page	MissionPlanner.Radio.Sikradio	System.Windows.Forms.UserControl	SikRadio.ISikRadioForm|System.IDisposable
+helper	RFDLib.GUI.Settings.TLabelEditorPairRegister	System.Object
+pair	IL_0489	_LocalLabelEditorPairs	lblNODEID	NODEID	toolTip1
+pair	IL_04a6	_LocalLabelEditorPairs	lblDESTID	DESTID	toolTip1
+pair	IL_04c3	_LocalLabelEditorPairs	lblTX_ENCAP_METHOD	TX_ENCAP_METHOD	toolTip1
+pair	IL_04e0	_LocalLabelEditorPairs	lblRX_ENCAP_METHOD	RX_ENCAP_METHOD	toolTip1
+pair	IL_04fd	_LocalLabelEditorPairs	lblMAX_DATA	MAX_DATA	toolTip1
+pair	IL_051a	_LocalLabelEditorPairs	lblMAX_RETRIES	MAX_RETRIES	toolTip1
+pair	IL_0537	_LocalLabelEditorPairs	lblGLOBAL_RETRIES	GLOBAL_RETRIES	toolTip1
+pair	IL_0554	_LocalLabelEditorPairs	lblSER_BRK_DETMS	SER_BRK_DETMS	toolTip1
+pair	IL_0571	_LocalLabelEditorPairs	label54	FSFRAMELOSS	toolTip1
+pair	IL_058e	_LocalLabelEditorPairs	lblNETID	NETID	toolTip1
+pair	IL_05ab	_LocalLabelEditorPairs	lblTXPOWER	TXPOWER	toolTip1
+pair	IL_05c8	_LocalLabelEditorPairs	lblECC	ECC	toolTip1
+pair	IL_05e5	_LocalLabelEditorPairs	lblMAVLINK	MAVLINK	toolTip1
+pair	IL_0602	_LocalLabelEditorPairs	lblOPPRESEND	OPPRESEND	toolTip1
+pair	IL_061f	_LocalLabelEditorPairs	lblGPI1_1R_CIN	GPI1_1R_CIN	toolTip1
+pair	IL_063c	_LocalLabelEditorPairs	lblGPO1_1R_COUT	GPO1_1R_COUT	toolTip1
+pair	IL_0659	_LocalLabelEditorPairs	lblGPO1_3STATLED	GPO1_3STATLED	toolTip1
+pair	IL_0676	_LocalLabelEditorPairs	lblGPI1_2AUXIN	GPI1_2AUXIN	toolTip1
+pair	IL_0693	_LocalLabelEditorPairs	lblGPO1_3AUXOUT	GPO1_3AUXOUT	toolTip1
+pair	IL_06b0	_LocalLabelEditorPairs	lblMIN_FREQ	MIN_FREQ	toolTip1
+pair	IL_06cd	_LocalLabelEditorPairs	lblMAX_FREQ	MAX_FREQ	toolTip1
+pair	IL_06ea	_LocalLabelEditorPairs	lblNUM_CHANNELS	NUM_CHANNELS	toolTip1
+pair	IL_0707	_LocalLabelEditorPairs	lblDUTY_CYCLE	DUTY_CYCLE	toolTip1
+pair	IL_0724	_LocalLabelEditorPairs	lblLBT_RSSI	LBT_RSSI	toolTip1
+pair	IL_0741	_LocalLabelEditorPairs	lblRTSCTS	RTSCTS	toolTip1
+pair	IL_075e	_LocalLabelEditorPairs	lblMAX_WINDOW	MAX_WINDOW	toolTip1
+pair	IL_077b	_LocalLabelEditorPairs	lblENCRYPTION_LEVEL	ENCRYPTION_LEVEL	toolTip1
+pair	IL_0798	_LocalLabelEditorPairs	lblGPO1_0TXEN485	GPO1_0TXEN485	toolTip1
+pair	IL_07b5	_LocalLabelEditorPairs	lblGPIO1_1FUNC	GPIO1_1FUNC	toolTip1
+pair	IL_07d2	_RemoteLabelEditorPairs	lblRNODEID	RNODEID	toolTip1
+pair	IL_07ef	_RemoteLabelEditorPairs	lblRDESTID	RDESTID	toolTip1
+pair	IL_080c	_RemoteLabelEditorPairs	lblRTX_ENCAP_METHOD	RTX_ENCAP_METHOD	toolTip1
+pair	IL_0829	_RemoteLabelEditorPairs	lblRRX_ENCAP_METHOD	RRX_ENCAP_METHOD	toolTip1
+pair	IL_0846	_RemoteLabelEditorPairs	lblRMAX_DATA	RMAX_DATA	toolTip1
+pair	IL_0863	_RemoteLabelEditorPairs	lblRMAX_RETRIES	RMAX_RETRIES	toolTip1
+pair	IL_0880	_RemoteLabelEditorPairs	lblRGLOBAL_RETRIES	RGLOBAL_RETRIES	toolTip1
+pair	IL_089d	_RemoteLabelEditorPairs	lblRSER_BRK_DETMS	RSER_BRK_DETMS	toolTip1
+pair	IL_08ba	_RemoteLabelEditorPairs	lblRFSFRAMELOSS	RFSFRAMELOSS	toolTip1
+pair	IL_08d7	_RemoteLabelEditorPairs	lblRNETID	RNETID	toolTip1
+pair	IL_08f4	_RemoteLabelEditorPairs	lblRTXPOWER	RTXPOWER	toolTip1
+pair	IL_0911	_RemoteLabelEditorPairs	lblRECC	RECC	toolTip1
+pair	IL_092e	_RemoteLabelEditorPairs	lblRMAVLINK	RMAVLINK	toolTip1
+pair	IL_094b	_RemoteLabelEditorPairs	lblROPPRESEND	ROPPRESEND	toolTip1
+pair	IL_0968	_RemoteLabelEditorPairs	lblRGPI1_1R_CIN	RGPI1_1R_CIN	toolTip1
+pair	IL_0985	_RemoteLabelEditorPairs	lblRGPO1_1R_COUT	RGPO1_1R_COUT	toolTip1
+pair	IL_09a2	_RemoteLabelEditorPairs	lblRGPO1_3STATLED	RGPO1_3STATLED	toolTip1
+pair	IL_09bf	_RemoteLabelEditorPairs	lblRGPI1_2AUXIN	RGPI1_2AUXIN	toolTip1
+pair	IL_09dc	_RemoteLabelEditorPairs	lblRGPO1_3AUXOUT	RGPO1_3AUXOUT	toolTip1
+pair	IL_09f9	_RemoteLabelEditorPairs	lblRMIN_FREQ	RMIN_FREQ	toolTip1
+pair	IL_0a16	_RemoteLabelEditorPairs	lblRMAX_FREQ	RMAX_FREQ	toolTip1
+pair	IL_0a33	_RemoteLabelEditorPairs	lblRNUM_CHANNELS	RNUM_CHANNELS	toolTip1
+pair	IL_0a50	_RemoteLabelEditorPairs	lblRDUTY_CYCLE	RDUTY_CYCLE	toolTip1
+pair	IL_0a6d	_RemoteLabelEditorPairs	lblRLBT_RSSI	RLBT_RSSI	toolTip1
+pair	IL_0a8a	_RemoteLabelEditorPairs	lblRRTSCTS	RRTSCTS	toolTip1
+pair	IL_0aa7	_RemoteLabelEditorPairs	lblRMAX_WINDOW	RMAX_WINDOW	toolTip1
+pair	IL_0ac4	_RemoteLabelEditorPairs	lblRENCRYPTION_LEVEL	RENCRYPTION_LEVEL	toolTip1
+pair	IL_0ae1	_RemoteLabelEditorPairs	lblRGPO1_0TXEN485	RGPO1_0TXEN485	toolTip1
+pair	IL_0afe	_RemoteLabelEditorPairs	lblRGPIO1_1FUNC	RGPIO1_1FUNC	toolTip1
+last_branch_target	IL_02e8
+last_branch	IL_02de
+add	IL_0000: ldarg.0
+add	IL_0001: ldarg.1
+add	IL_0002: ldarg.2
+add	IL_0003: ldarg.3
+add	IL_0004: newobj System.Void RFDLib.GUI.Settings.TOrigLabelEditorPair::.ctor(System.Windows.Forms.Label,System.Windows.Forms.Control,System.Windows.Forms.ToolTip)
+add	IL_0009: call System.Void RFDLib.GUI.Settings.TLabelEditorPairRegister::Add(RFDLib.GUI.Settings.TOrigLabelEditorPair)
+add	IL_000e: ret
+remember	System.Void RFDLib.GUI.Settings.TLabelEditorPair::.ctor(System.Windows.Forms.Label,System.Windows.Forms.Control)
+remember	System.String System.Windows.Forms.Control::get_Text()
+remember	System.String System.Windows.Forms.Control::get_Name()
+remember	System.Boolean System.Windows.Forms.Control::get_Visible()
+remember	System.String System.Windows.Forms.ToolTip::GetToolTip(System.Windows.Forms.Control)

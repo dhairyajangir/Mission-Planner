@@ -1,0 +1,49 @@
+simulator: /home/think/ap-snapshot/build/sitl/bin/arduplane -w --model plane -I 12 -s 1 --home -35.363261,149.16523,584.0,0 (cwd /home/think/cg-fault-I12)
+simulator pid 543
+== baseline mission (takeoff, two waypoints, LAND)
+OK   baseline uploaded
+== item 2 with unknown command 9999 (passes the prototype check)
+     upload -> returned 3
+OK   vehicle refused the mission with command 9999 (ack not 0)   [('ok', 3)]
+     after command 9999: vehicle holds 5 items, equal to the baseline: True
+== item 2 latitude 95 (prototype check bypassed)
+     upload -> returned 10
+OK   vehicle refused the mission with latitude 95 (ack not 0)   [('ok', 10)]
+     after latitude 95: vehicle holds 5 items, equal to the baseline: True
+== item 2 at latitude 0, longitude 0 (the prototype's range check skips 0,0; the item is otherwise valid)
+     upload -> returned 0
+     after the 0,0 upload: vehicle holds 5 items, equal to the baseline: False
+     item 2 as returned: Item(seq=2, frame=3, command=16, current=0, autocontinue=1, param1=0.0, param2=0.0, param3=0.0, param4=0.0, x=0.0, y=0.0, z=60.0)
+== fly the 0,0 mission in AUTO
+OK   armed   [armed (ack result 0)]
+OK   AUTO accepted   [AUTO active]
+     t=  0.0 s vehicle: Mission: 1 Takeoff
+     t=  0.0 s vehicle: Armed AUTO, xaccel = 0.0 m/s/s, waiting 0.2 sec
+     t=  0.2 s vehicle: Triggered AUTO. GPS speed = 0.0
+     t=  1.0 s heartbeat: ARMED, mode AUTO
+     t=  1.4 s vehicle: Autoland direction= 0
+     t=  1.5 s vehicle: Holding course 35999 at 5.4m/s (0.0)
+     t=  7.7 s vehicle: Takeoff level-off starting at 20m
+     t=  9.7 s item 1 reached at -35.361572, 149.165226, 59.2 m
+     t=  9.7 s vehicle: Takeoff complete at 60.02m
+     t=  9.7 s vehicle: Mission: 2 WP
+     t=  9.8 s item 2 reached at -35.361547, 149.165226, 60.2 m
+     t=  9.8 s vehicle: Reached waypoint #2 dist 2m
+     t=  9.8 s vehicle: Mission: 3 WP
+     t= 23.5 s item 3 reached at -35.360770, 149.167993, 59.1 m
+     t= 23.5 s vehicle: Reached waypoint #3 dist 52m
+     t= 23.5 s vehicle: Mission: 4 Land
+     t= 23.5 s vehicle: Landing approach start at 59.1m
+     t= 33.0 s vehicle: Landing glide slope 8.9 degrees
+     t= 45.3 s vehicle: Flare 7.9m sink=2.62 speed=16.1 dist=86.1
+     t= 53.2 s vehicle: SIM Hit ground at 1.192315 m/s
+     t= 63.5 s vehicle: Throttle disarmed
+     t= 63.5 s vehicle: Auto disarmed
+     t= 63.6 s vehicle: Distance from LAND point=21.12m
+     t= 64.0 s heartbeat: DISARMED, mode AUTO
+     last position -35.363398, 149.165068, -0.0 m up, 21.2 m from home
+     reached [1, 2, 3]; farthest from home 414 m; vehicle texts mentioning the mission: ['Mission: 1 Takeoff', 'Mission: 2 WP', 'Mission: 3 WP', 'Mission: 4 Land']
+OK   the aircraft did not head for latitude 0, longitude 0 (stayed within 2 km of home)   [414 m]
+simulator still running at the end: True (exit code None)
+
+RESULT all checks passed

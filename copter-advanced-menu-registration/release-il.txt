@@ -1,0 +1,86 @@
+MVID app b0e70e19-ad56-4dc7-bb0b-8e33a4ca21c0 utilities c7cb5fd3-49cd-49ff-bca2-79b7c11182d1
+TYPE MissionPlanner.GCSViews.ConfigurationView.ConfigAdvanced : System.Windows.Forms.MyUserControl
+TYPE MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal : System.Windows.Forms.MyUserControl
+TYPE MissionPlanner.GCSViews.ConfigurationView.ConfigREPL : System.Windows.Forms.MyUserControl
+REGISTRATION System.Void MissionPlanner.GCSViews.InitialSetup::HardwareConfig_Load(System.Object,System.EventArgs)
+IL_0921: call MissionPlanner.Utilities.DisplayView MissionPlanner.MainV2::get_DisplayConfiguration()
+IL_0926: callvirt System.Boolean MissionPlanner.Utilities.DisplayView::get_isAdvancedMode()
+IL_092b: brfalse.s IL_0998
+IL_092d: ldarg.0
+IL_092e: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigAdvanced
+IL_0933: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_0938: ldstr "Advanced"
+IL_093d: ldc.i4.1
+IL_093e: ldnull
+IL_093f: ldc.i4.0
+IL_0940: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.InitialSetup::AddBackstageViewPage(System.Type,System.String,System.Boolean,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_0945: stloc.s V_4
+IL_0947: call MissionPlanner.Utilities.DisplayView MissionPlanner.MainV2::get_DisplayConfiguration()
+IL_094c: callvirt System.Boolean MissionPlanner.Utilities.DisplayView::get_displayTerminal()
+IL_0951: brfalse.s IL_096d
+IL_0953: ldarg.0
+IL_0954: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigTerminal
+IL_0959: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_095e: ldstr "Terminal"
+IL_0963: ldc.i4.1
+IL_0964: ldloc.s V_4
+IL_0966: ldc.i4.0
+IL_0967: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.InitialSetup::AddBackstageViewPage(System.Type,System.String,System.Boolean,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_096c: pop
+IL_096d: call MissionPlanner.Utilities.DisplayView MissionPlanner.MainV2::get_DisplayConfiguration()
+IL_0972: callvirt System.Boolean MissionPlanner.Utilities.DisplayView::get_displayREPL()
+IL_0977: brfalse.s IL_0998
+IL_0979: ldarg.0
+IL_097a: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigREPL
+IL_097f: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_0984: ldstr "Script REPL"
+IL_0989: ldarg.0
+IL_098a: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_isConnected()
+IL_098f: ldloc.s V_4
+IL_0991: ldc.i4.0
+IL_0992: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.InitialSetup::AddBackstageViewPage(System.Type,System.String,System.Boolean,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_0997: pop
+IL_0998: ldsfld System.Collections.Generic.List`1<MissionPlanner.GCSViews.InitialSetup/pluginPage> MissionPlanner.GCSViews.InitialSetup::pluginViewPages
+METHOD System.Boolean MissionPlanner.GCSViews.InitialSetup::get_isConnected()
+IL_0000: call MissionPlanner.MAVLinkInterface MissionPlanner.MainV2::get_comPort()
+IL_0005: callvirt MissionPlanner.Comms.ICommsSerial MissionPlanner.MAVLinkInterface::get_BaseStream()
+IL_000a: callvirt System.Boolean MissionPlanner.Comms.ICommsSerial::get_IsOpen()
+IL_000f: ret
+METHOD MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.InitialSetup::AddBackstageViewPage(System.Type,System.String,System.Boolean,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_0000: ldarg.3
+IL_0001: brfalse.s IL_0017
+IL_0003: ldarg.0
+IL_0004: ldfld MissionPlanner.Controls.BackstageView.BackstageView MissionPlanner.GCSViews.InitialSetup::backstageView
+IL_0009: ldarg.1
+IL_000a: ldarg.2
+IL_000b: ldarg.s Parent
+IL_000d: ldarg.s advanced
+IL_000f: callvirt MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.Controls.BackstageView.BackstageView::AddPage(System.Type,System.String,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+IL_0014: stloc.0
+IL_0015: leave.s IL_002b
+IL_0017: leave.s IL_0029
+IL_0019: stloc.1
+IL_001a: ldsfld log4net.ILog MissionPlanner.GCSViews.InitialSetup::log
+IL_001f: ldloc.1
+IL_0020: callvirt System.Void log4net.ILog::Error(System.Object)
+IL_0025: ldnull
+IL_0026: stloc.0
+IL_0027: leave.s IL_002b
+IL_0029: ldnull
+IL_002a: ret
+IL_002b: ldloc.0
+IL_002c: ret
+PRESET Basic
+IL_0187: ldc.i4.1
+IL_0188: callvirt System.Void MissionPlanner.Utilities.DisplayView::set_displayREPL(System.Boolean)
+IL_018e: ldc.i4.0
+IL_018f: callvirt System.Void MissionPlanner.Utilities.DisplayView::set_displayTerminal(System.Boolean)
+IL_01f7: ldc.i4.0
+IL_01f8: callvirt System.Void MissionPlanner.Utilities.DisplayView::set_isAdvancedMode(System.Boolean)
+PRESET Advanced
+IL_0187: ldc.i4.1
+IL_0188: callvirt System.Void MissionPlanner.Utilities.DisplayView::set_displayREPL(System.Boolean)
+IL_018e: ldc.i4.1
+IL_018f: callvirt System.Void MissionPlanner.Utilities.DisplayView::set_displayTerminal(System.Boolean)
+IL_01f7: ldc.i4.1
+IL_01f8: callvirt System.Void MissionPlanner.Utilities.DisplayView::set_isAdvancedMode(System.Boolean)

@@ -1,0 +1,778 @@
+sb-nan-testtype {'t': 0.01, 'phase': 'boot', 'event': 'started', 'cmd': ['gdb', '-batch', '-ex', 'run', '-ex', 'bt', '-ex', 'info registers rip', '--args', '/home/think/ap-snapshot/build/sitl/bin/ardusub', '-w', '--model', 'vectored', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/sub.parm', '-I', '15', '-s', '1', '--home', '-35.363261,149.165230,-0.5,0'], 'pid': 305}
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+sb-nan-testtype {'t': 10.41, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+sb-nan-testtype {'t': 10.42, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-testtype {'t': 10.42, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-testtype {'t': 10.42, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-testtype {'t': 10.43, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-testtype {'t': 10.43, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-testtype {'t': 11.04, 'phase': 'boot', 'event': 'mode', 'custom_mode': 19}
+sb-nan-testtype {'t': 11.04, 'phase': 'boot', 'event': 'disarmed'}
+sb-nan-testtype {'t': 11.81, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+sb-nan-testtype {'t': 11.82, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+sb-nan-testtype {'t': 11.84, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+sb-nan-testtype {'t': 11.85, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+sb-nan-testtype {'t': 14.38, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+sb-nan-testtype {'t': 14.45, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+sb-nan-testtype {'t': 14.58, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+sb-nan-testtype {'t': 15.46, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+sb-nan-testtype {'t': 15.54, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+sb-nan-testtype {'t': 15.57, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+sb-nan-testtype {'t': 15.64, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+sb-nan-testtype {'t': 19.14, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+sb-nan-testtype {'t': 19.15, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+sb-nan-testtype {'t': 29.34, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+sb-nan-testtype {'t': 29.36, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+sb-nan-testtype {'t': 30.69, 'phase': 'boot', 'event': 'params', 'values': {'FRAME_CONFIG': 1.0, 'SERVO7_FUNCTION': 0.0, 'SERVO8_FUNCTION': 7.0}}
+sb-nan-testtype {'t': 30.72, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+sb-nan-testtype {'t': 31.75, 'phase': 'boot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 19}
+sb-nan-testtype {'t': 31.79, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+sb-nan-testtype {'t': 32.87, 'phase': 'boot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 19}
+sb-nan-testtype {'t': 32.88, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+sb-nan-testtype {'t': 32.89, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+sb-nan-testtype {'t': 33.1, 'phase': 'boot', 'event': 'armed'}
+sb-nan-testtype {'t': 33.89, 'phase': 'boot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': True}
+sb-nan-testtype {'t': 33.89, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'phase'}
+sb-nan-testtype {'t': 33.99, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-testtype {'t': 34.17, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-testtype {'t': 34.49, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-testtype {'t': 34.78, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-testtype {'t': 35.09, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-testtype {'t': 35.38, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-testtype {'t': 35.61, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'case_result', 'case': 'baseline motor 0 pwm 1700', 'params': [0, 1, 1700, 0, 0, 2], 'acks': {'0': 6}, 'max_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-nan-testtype {'t': 35.63, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-testtype {'t': 35.89, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-testtype {'t': 36.14, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-testtype {'t': 36.47, 'phase': 'motor test: test type NaN (param6)', 'event': 'phase'}
+sb-nan-testtype {'t': 36.49, 'phase': 'motor test: test type NaN (param6)', 'event': 'ack', 'command': 209, 'result': 4}
+sb-nan-testtype {'t': 36.51, 'phase': 'motor test: test type NaN (param6)', 'event': 'text', 'text': 'bad test type 0.00'}
+sb-nan-testtype {'t': 36.77, 'phase': 'motor test: test type NaN (param6)', 'event': 'ack', 'command': 209, 'result': 4}
+sb-nan-testtype {'t': 36.78, 'phase': 'motor test: test type NaN (param6)', 'event': 'text', 'text': 'bad test type 0.00'}
+sb-nan-testtype {'t': 37.06, 'phase': 'motor test: test type NaN (param6)', 'event': 'ack', 'command': 209, 'result': 4}
+sb-nan-testtype {'t': 37.08, 'phase': 'motor test: test type NaN (param6)', 'event': 'text', 'text': 'bad test type 0.00'}
+sb-nan-testtype {'t': 37.41, 'phase': 'motor test: test type NaN (param6)', 'event': 'ack', 'command': 209, 'result': 4}
+sb-nan-testtype {'t': 37.43, 'phase': 'motor test: test type NaN (param6)', 'event': 'text', 'text': 'bad test type 0.00'}
+sb-nan-testtype {'t': 37.68, 'phase': 'motor test: test type NaN (param6)', 'event': 'ack', 'command': 209, 'result': 4}
+sb-nan-testtype {'t': 37.7, 'phase': 'motor test: test type NaN (param6)', 'event': 'text', 'text': 'bad test type 0.00'}
+sb-nan-testtype {'t': 37.98, 'phase': 'motor test: test type NaN (param6)', 'event': 'ack', 'command': 209, 'result': 4}
+sb-nan-testtype {'t': 37.99, 'phase': 'motor test: test type NaN (param6)', 'event': 'text', 'text': 'bad test type 0.00'}
+sb-nan-testtype {'t': 38.27, 'phase': 'motor test: test type NaN (param6)', 'event': 'case_result', 'case': 'test type NaN (param6)', 'params': [1, 1, 1700, 0, 0, nan], 'acks': {'4': 6}, 'max_pwm': {'s1': 1500, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'texts': ['bad test type 0.00', 'bad test type 0.00', 'bad test type 0.00', 'bad test type 0.00', 'bad test type 0.00', 'bad test type 0.00'], 'armed_end': True, 'sim_alive': True}
+sb-nan-testtype {'t': 38.29, 'phase': 'motor test: test type NaN (param6)', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-testtype {'t': 38.61, 'phase': 'motor test: test type NaN (param6)', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-testtype {'t': 38.89, 'phase': 'motor test: test type NaN (param6)', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-testtype {'t': 39.74, 'phase': 'motor test: test type NaN (param6)', 'event': 'stopped', 'code': 0}
+sb-nan-timeout {'t': 0.11, 'phase': 'boot', 'event': 'started', 'cmd': ['gdb', '-batch', '-ex', 'run', '-ex', 'bt', '-ex', 'info registers rip', '--args', '/home/think/ap-snapshot/build/sitl/bin/ardusub', '-w', '--model', 'vectored', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/sub.parm', '-I', '15', '-s', '1', '--home', '-35.363261,149.165230,-0.5,0'], 'pid': 376}
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+sb-nan-timeout {'t': 7.34, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+sb-nan-timeout {'t': 7.36, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-timeout {'t': 7.37, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-timeout {'t': 7.37, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-timeout {'t': 7.38, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-timeout {'t': 7.39, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-timeout {'t': 7.42, 'phase': 'boot', 'event': 'text', 'text': 'Calibrating barometer'}
+sb-nan-timeout {'t': 8.21, 'phase': 'boot', 'event': 'mode', 'custom_mode': 19}
+sb-nan-timeout {'t': 8.34, 'phase': 'boot', 'event': 'disarmed'}
+sb-nan-timeout {'t': 8.98, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+sb-nan-timeout {'t': 9.17, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+sb-nan-timeout {'t': 9.21, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+sb-nan-timeout {'t': 9.31, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+sb-nan-timeout {'t': 10.98, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+sb-nan-timeout {'t': 11.0, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+sb-nan-timeout {'t': 11.02, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+sb-nan-timeout {'t': 12.54, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+sb-nan-timeout {'t': 12.55, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+sb-nan-timeout {'t': 12.61, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+sb-nan-timeout {'t': 12.62, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+sb-nan-timeout {'t': 16.3, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+sb-nan-timeout {'t': 16.33, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+sb-nan-timeout {'t': 26.51, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+sb-nan-timeout {'t': 26.52, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+sb-nan-timeout {'t': 27.66, 'phase': 'boot', 'event': 'params', 'values': {'FRAME_CONFIG': 1.0, 'SERVO7_FUNCTION': 0.0, 'SERVO8_FUNCTION': 7.0}}
+sb-nan-timeout {'t': 27.67, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+sb-nan-timeout {'t': 28.72, 'phase': 'boot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 19}
+sb-nan-timeout {'t': 28.73, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+sb-nan-timeout {'t': 29.76, 'phase': 'boot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 19}
+sb-nan-timeout {'t': 29.78, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+sb-nan-timeout {'t': 29.78, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+sb-nan-timeout {'t': 30.26, 'phase': 'boot', 'event': 'armed'}
+sb-nan-timeout {'t': 30.83, 'phase': 'boot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': True}
+sb-nan-timeout {'t': 30.83, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'phase'}
+sb-nan-timeout {'t': 30.84, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-timeout {'t': 31.13, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-timeout {'t': 31.43, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-timeout {'t': 31.73, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-timeout {'t': 32.03, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-timeout {'t': 32.33, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-timeout {'t': 32.63, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'case_result', 'case': 'baseline motor 0 pwm 1700', 'params': [0, 1, 1700, 0, 0, 2], 'acks': {'0': 6}, 'max_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-nan-timeout {'t': 32.63, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-timeout {'t': 32.93, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-timeout {'t': 33.21, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-timeout {'t': 33.53, 'phase': 'motor test: timeout NaN (param4)', 'event': 'phase'}
+sb-nan-timeout {'t': 33.54, 'phase': 'motor test: timeout NaN (param4)', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-timeout {'t': 33.78, 'phase': 'motor test: timeout NaN (param4)', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-timeout {'t': 34.13, 'phase': 'motor test: timeout NaN (param4)', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-timeout {'t': 34.43, 'phase': 'motor test: timeout NaN (param4)', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-timeout {'t': 34.73, 'phase': 'motor test: timeout NaN (param4)', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-timeout {'t': 35.03, 'phase': 'motor test: timeout NaN (param4)', 'event': 'case_result', 'case': 'timeout NaN (param4)', 'params': [1, 1, 1700, nan, 0, 2], 'acks': {'0': 5}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-nan-timeout {'t': 35.05, 'phase': 'motor test: timeout NaN (param4)', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-timeout {'t': 35.33, 'phase': 'motor test: timeout NaN (param4)', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-timeout {'t': 35.63, 'phase': 'motor test: timeout NaN (param4)', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-timeout {'t': 36.19, 'phase': 'motor test: timeout NaN (param4)', 'event': 'stopped', 'code': 0}
+sb-frame {'t': 0.02, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/ardusub', '-w', '--model', 'vectored', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/sub.parm', '-I', '15', '-s', '1', '--home', '-35.363261,149.165230,-0.5,0'], 'pid': 440}
+[Errno 111] Connection refused sleeping
+sb-frame {'t': 1.18, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+sb-frame {'t': 1.18, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 1.18, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 1.2, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 1.2, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 1.2, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 1.23, 'phase': 'boot', 'event': 'text', 'text': 'Calibrating barometer'}
+sb-frame {'t': 2.04, 'phase': 'boot', 'event': 'mode', 'custom_mode': 19}
+sb-frame {'t': 2.04, 'phase': 'boot', 'event': 'disarmed'}
+sb-frame {'t': 2.8, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+sb-frame {'t': 2.8, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+sb-frame {'t': 2.81, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+sb-frame {'t': 2.81, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+sb-frame {'t': 4.82, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+sb-frame {'t': 4.83, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+sb-frame {'t': 4.84, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+sb-frame {'t': 6.36, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+sb-frame {'t': 6.37, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+sb-frame {'t': 6.44, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+sb-frame {'t': 6.44, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+sb-frame {'t': 10.13, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+sb-frame {'t': 10.14, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+sb-frame {'t': 20.34, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+sb-frame {'t': 20.34, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+sb-frame {'t': 21.26, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'phase'}
+sb-frame {'t': 21.26, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'param_set', 'name': 'FRAME_CONFIG', 'sent': 1, 'readback': 1.0}
+sb-frame {'t': 23.36, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'ack', 'command': 246, 'result': 0}
+sb-frame {'t': 23.36, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'reboot_sent', 'ack': 0}
+sb-frame {'t': 26.47, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'connected', 'sysid': 1}
+sb-frame {'t': 26.48, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 26.48, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 26.49, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 26.49, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 26.5, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 26.51, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'Calibrating barometer'}
+sb-frame {'t': 27.36, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'mode', 'custom_mode': 19}
+sb-frame {'t': 27.36, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'disarmed'}
+sb-frame {'t': 28.08, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+sb-frame {'t': 28.08, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+sb-frame {'t': 28.1, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'ArduPilot Ready'}
+sb-frame {'t': 28.1, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+sb-frame {'t': 30.08, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+sb-frame {'t': 30.08, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+sb-frame {'t': 30.09, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+sb-frame {'t': 31.62, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+sb-frame {'t': 31.63, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+sb-frame {'t': 31.71, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+sb-frame {'t': 31.71, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+sb-frame {'t': 35.58, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+sb-frame {'t': 35.63, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+sb-frame {'t': 41.57, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'params', 'values': {'FRAME_CONFIG': 1.0}}
+sb-frame {'t': 41.58, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'ack', 'command': 176, 'result': 0}
+sb-frame {'t': 42.66, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 19}
+sb-frame {'t': 42.68, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'ack', 'command': 400, 'result': 0}
+sb-frame {'t': 42.72, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'Arming motors'}
+sb-frame {'t': 42.72, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'Compass performance degraded'}
+sb-frame {'t': 43.37, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'armed'}
+sb-frame {'t': 43.76, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': False}
+sb-frame {'t': 43.77, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 43.78, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 44.07, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 44.36, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 44.68, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 44.96, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 1 motor 0 pwm 1700', 'params': (0, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 44.97, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 45.27, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 45.57, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 45.81, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+sb-frame {'t': 45.82, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 45.84, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+sb-frame {'t': 45.84, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 46.17, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 46.47, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 46.77, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 47.02, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 1 motor 1 pwm 1700', 'params': (1, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'texts': ['EKF3 IMU1 origin set'], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 47.03, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 47.35, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 47.67, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 47.97, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 47.98, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 48.27, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 48.57, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 48.88, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 49.17, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 1 motor 2 pwm 1700', 'params': (2, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 49.18, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 49.48, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 49.77, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 50.02, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 50.02, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 50.28, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 50.58, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 50.88, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 51.17, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 1 motor 3 pwm 1700', 'params': (3, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 51.19, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 51.47, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 51.78, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 52.07, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 52.08, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 52.36, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 52.68, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 52.99, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 53.27, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 1 motor 4 pwm 1700', 'params': (4, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1500, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1500, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1500, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 53.28, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 53.58, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 53.88, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 54.17, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 54.17, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 54.48, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 54.78, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 54.93, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 in-flight yaw alignment complete'}
+sb-frame {'t': 54.95, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 in-flight yaw alignment complete'}
+sb-frame {'t': 55.09, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 55.35, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 1 motor 5 pwm 1700', 'params': (5, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'texts': ['EKF3 IMU0 MAG0 in-flight yaw alignment complete', 'EKF3 IMU1 MAG0 in-flight yaw alignment complete'], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 55.35, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 55.68, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 55.98, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 56.27, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 56.28, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 56.58, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 56.88, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 57.18, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 57.47, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 1 motor 6 pwm 1700', 'params': (6, 1, 1700, 0, 0, 2), 'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 57.48, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 57.78, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 58.08, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 58.35, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 58.35, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 58.68, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 58.98, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 59.29, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 59.57, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 1 motor 7 pwm 1700', 'params': (7, 1, 1700, 0, 0, 2), 'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 59.59, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 59.88, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 60.18, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 60.43, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'frame_result', 'frame_config': 1, 'readback': {'FRAME_CONFIG': 1.0}, 'armed_normally': True, 'per_motor': {0: {'acks': {'0': 4}, 'max_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}}, 1: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}}, 2: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}}, 3: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}}, 4: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1500, 's7': 0, 's8': 1500}}, 5: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}}, 6: {'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}}, 7: {'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}}}}
+sb-frame {'t': 60.44, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'ack', 'command': 400, 'result': 0}
+sb-frame {'t': 60.45, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'text', 'text': 'Disarming motors'}
+sb-frame {'t': 60.69, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'text', 'text': 'Motor test timed out!'}
+sb-frame {'t': 61.4, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'disarmed'}
+sb-frame {'t': 73.48, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'phase'}
+sb-frame {'t': 73.51, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'param_set', 'name': 'FRAME_CONFIG', 'sent': 99, 'readback': 99.0}
+sb-frame {'t': 75.61, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'ack', 'command': 246, 'result': 0}
+sb-frame {'t': 75.61, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'reboot_sent', 'ack': 0}
+sb-frame {'t': 78.74, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'connected', 'sysid': 1}
+sb-frame {'t': 78.74, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 78.75, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 78.75, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 78.75, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 78.76, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 78.76, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'text', 'text': 'Calibrating barometer'}
+sb-frame {'t': 79.63, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'mode', 'custom_mode': 19}
+sb-frame {'t': 79.64, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'disarmed'}
+sb-frame {'t': 80.35, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+sb-frame {'t': 80.35, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+sb-frame {'t': 80.37, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'text', 'text': 'ArduPilot Ready'}
+sb-frame {'t': 80.38, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+sb-frame {'t': 82.36, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+sb-frame {'t': 82.36, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+sb-frame {'t': 82.36, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+sb-frame {'t': 83.91, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+sb-frame {'t': 83.91, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+sb-frame {'t': 83.99, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+sb-frame {'t': 84.0, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+sb-frame {'t': 87.7, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+sb-frame {'t': 87.71, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+sb-frame {'t': 93.77, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'params', 'values': {'FRAME_CONFIG': 99.0}}
+sb-frame {'t': 93.78, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'ack', 'command': 176, 'result': 0}
+sb-frame {'t': 94.85, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 19}
+sb-frame {'t': 94.86, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'ack', 'command': 400, 'result': 0}
+sb-frame {'t': 94.89, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'text', 'text': 'Arming motors'}
+sb-frame {'t': 94.9, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'text', 'text': 'Compass performance degraded'}
+sb-frame {'t': 95.66, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'armed'}
+sb-frame {'t': 95.99, 'phase': 'FRAME_CONFIG 99 + reboot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': False}
+sb-frame {'t': 95.99, 'phase': 'motor test: FRAME_CONFIG 99 motor 0 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 96.01, 'phase': 'motor test: FRAME_CONFIG 99 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 96.29, 'phase': 'motor test: FRAME_CONFIG 99 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 96.56, 'phase': 'motor test: FRAME_CONFIG 99 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 96.88, 'phase': 'motor test: FRAME_CONFIG 99 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 97.16, 'phase': 'motor test: FRAME_CONFIG 99 motor 0 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 99 motor 0 pwm 1700', 'params': (0, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 97.18, 'phase': 'motor test: FRAME_CONFIG 99 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 97.47, 'phase': 'motor test: FRAME_CONFIG 99 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 97.72, 'phase': 'motor test: FRAME_CONFIG 99 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 97.96, 'phase': 'motor test: FRAME_CONFIG 99 motor 1 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 97.98, 'phase': 'motor test: FRAME_CONFIG 99 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 98.1, 'phase': 'motor test: FRAME_CONFIG 99 motor 1 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+sb-frame {'t': 98.1, 'phase': 'motor test: FRAME_CONFIG 99 motor 1 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+sb-frame {'t': 98.27, 'phase': 'motor test: FRAME_CONFIG 99 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 98.57, 'phase': 'motor test: FRAME_CONFIG 99 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 98.87, 'phase': 'motor test: FRAME_CONFIG 99 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 99.16, 'phase': 'motor test: FRAME_CONFIG 99 motor 1 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 99 motor 1 pwm 1700', 'params': (1, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'texts': ['EKF3 IMU0 origin set', 'EKF3 IMU1 origin set'], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 99.3, 'phase': 'motor test: FRAME_CONFIG 99 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 99.57, 'phase': 'motor test: FRAME_CONFIG 99 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 99.87, 'phase': 'motor test: FRAME_CONFIG 99 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 100.17, 'phase': 'motor test: FRAME_CONFIG 99 motor 2 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 100.24, 'phase': 'motor test: FRAME_CONFIG 99 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 100.48, 'phase': 'motor test: FRAME_CONFIG 99 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 100.74, 'phase': 'motor test: FRAME_CONFIG 99 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 101.05, 'phase': 'motor test: FRAME_CONFIG 99 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 101.37, 'phase': 'motor test: FRAME_CONFIG 99 motor 2 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 99 motor 2 pwm 1700', 'params': (2, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 101.61, 'phase': 'motor test: FRAME_CONFIG 99 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 101.75, 'phase': 'motor test: FRAME_CONFIG 99 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 101.99, 'phase': 'motor test: FRAME_CONFIG 99 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 102.3, 'phase': 'motor test: FRAME_CONFIG 99 motor 3 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 102.3, 'phase': 'motor test: FRAME_CONFIG 99 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 102.61, 'phase': 'motor test: FRAME_CONFIG 99 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 102.88, 'phase': 'motor test: FRAME_CONFIG 99 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 103.22, 'phase': 'motor test: FRAME_CONFIG 99 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 103.52, 'phase': 'motor test: FRAME_CONFIG 99 motor 3 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 99 motor 3 pwm 1700', 'params': (3, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 103.57, 'phase': 'motor test: FRAME_CONFIG 99 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 103.81, 'phase': 'motor test: FRAME_CONFIG 99 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 104.1, 'phase': 'motor test: FRAME_CONFIG 99 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 104.4, 'phase': 'motor test: FRAME_CONFIG 99 motor 4 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 104.44, 'phase': 'motor test: FRAME_CONFIG 99 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 104.71, 'phase': 'motor test: FRAME_CONFIG 99 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 105.03, 'phase': 'motor test: FRAME_CONFIG 99 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 105.31, 'phase': 'motor test: FRAME_CONFIG 99 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 105.55, 'phase': 'motor test: FRAME_CONFIG 99 motor 4 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 99 motor 4 pwm 1700', 'params': (4, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 105.56, 'phase': 'motor test: FRAME_CONFIG 99 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 105.81, 'phase': 'motor test: FRAME_CONFIG 99 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 106.11, 'phase': 'motor test: FRAME_CONFIG 99 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 106.4, 'phase': 'motor test: FRAME_CONFIG 99 motor 5 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 106.42, 'phase': 'motor test: FRAME_CONFIG 99 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 106.72, 'phase': 'motor test: FRAME_CONFIG 99 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 107.01, 'phase': 'motor test: FRAME_CONFIG 99 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 107.32, 'phase': 'motor test: FRAME_CONFIG 99 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 107.6, 'phase': 'motor test: FRAME_CONFIG 99 motor 5 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 99 motor 5 pwm 1700', 'params': (5, 1, 1700, 0, 0, 2), 'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 107.61, 'phase': 'motor test: FRAME_CONFIG 99 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 107.88, 'phase': 'motor test: FRAME_CONFIG 99 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 108.21, 'phase': 'motor test: FRAME_CONFIG 99 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 108.5, 'phase': 'motor test: FRAME_CONFIG 99 motor 6 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 108.54, 'phase': 'motor test: FRAME_CONFIG 99 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 108.81, 'phase': 'motor test: FRAME_CONFIG 99 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 109.11, 'phase': 'motor test: FRAME_CONFIG 99 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 109.41, 'phase': 'motor test: FRAME_CONFIG 99 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 109.71, 'phase': 'motor test: FRAME_CONFIG 99 motor 6 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 99 motor 6 pwm 1700', 'params': (6, 1, 1700, 0, 0, 2), 'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 109.71, 'phase': 'motor test: FRAME_CONFIG 99 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 110.02, 'phase': 'motor test: FRAME_CONFIG 99 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 110.31, 'phase': 'motor test: FRAME_CONFIG 99 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 110.61, 'phase': 'motor test: FRAME_CONFIG 99 motor 7 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 110.61, 'phase': 'motor test: FRAME_CONFIG 99 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 110.88, 'phase': 'motor test: FRAME_CONFIG 99 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 111.21, 'phase': 'motor test: FRAME_CONFIG 99 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 111.51, 'phase': 'motor test: FRAME_CONFIG 99 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 111.81, 'phase': 'motor test: FRAME_CONFIG 99 motor 7 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 99 motor 7 pwm 1700', 'params': (7, 1, 1700, 0, 0, 2), 'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 111.82, 'phase': 'motor test: FRAME_CONFIG 99 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 112.11, 'phase': 'motor test: FRAME_CONFIG 99 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 112.42, 'phase': 'motor test: FRAME_CONFIG 99 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 112.7, 'phase': 'motor test: FRAME_CONFIG 99 motor 7 pwm 1700', 'event': 'frame_result', 'frame_config': 99, 'readback': {'FRAME_CONFIG': 99.0}, 'armed_normally': True, 'per_motor': {0: {'acks': {'0': 4}, 'max_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}}, 1: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}}, 2: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}}, 3: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}}, 4: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}}, 5: {'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}}, 6: {'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}}, 7: {'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}}}}
+sb-frame {'t': 112.72, 'phase': 'motor test: FRAME_CONFIG 99 motor 7 pwm 1700', 'event': 'ack', 'command': 400, 'result': 0}
+sb-frame {'t': 112.72, 'phase': 'motor test: FRAME_CONFIG 99 motor 7 pwm 1700', 'event': 'text', 'text': 'Disarming motors'}
+sb-frame {'t': 112.92, 'phase': 'motor test: FRAME_CONFIG 99 motor 7 pwm 1700', 'event': 'disarmed'}
+sb-frame {'t': 112.93, 'phase': 'motor test: FRAME_CONFIG 99 motor 7 pwm 1700', 'event': 'text', 'text': 'Motor test timed out!'}
+sb-frame {'t': 121.56, 'phase': 'motor test: FRAME_CONFIG 99 motor 7 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+sb-frame {'t': 121.56, 'phase': 'motor test: FRAME_CONFIG 99 motor 7 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+sb-frame {'t': 125.82, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'phase'}
+sb-frame {'t': 125.82, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'param_set', 'name': 'FRAME_CONFIG', 'sent': 8, 'readback': 8.0}
+sb-frame {'t': 127.87, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'ack', 'command': 246, 'result': 0}
+sb-frame {'t': 127.87, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'reboot_sent', 'ack': 0}
+sb-frame {'t': 130.98, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'connected', 'sysid': 1}
+sb-frame {'t': 130.98, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 130.98, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 130.99, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 130.99, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 130.99, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 130.99, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'text', 'text': 'Calibrating barometer'}
+sb-frame {'t': 131.87, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'mode', 'custom_mode': 19}
+sb-frame {'t': 131.87, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'disarmed'}
+sb-frame {'t': 132.59, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+sb-frame {'t': 132.59, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+sb-frame {'t': 132.6, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'text', 'text': 'ArduPilot Ready'}
+sb-frame {'t': 132.6, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+sb-frame {'t': 134.6, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+sb-frame {'t': 134.61, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+sb-frame {'t': 134.61, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+sb-frame {'t': 136.15, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+sb-frame {'t': 136.15, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+sb-frame {'t': 136.24, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+sb-frame {'t': 136.24, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+sb-frame {'t': 139.94, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+sb-frame {'t': 139.96, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+sb-frame {'t': 146.0, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'params', 'values': {'FRAME_CONFIG': 8.0}}
+sb-frame {'t': 146.01, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'ack', 'command': 176, 'result': 0}
+sb-frame {'t': 147.09, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 19}
+sb-frame {'t': 147.1, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'ack', 'command': 400, 'result': 0}
+sb-frame {'t': 147.12, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'text', 'text': 'Arming motors'}
+sb-frame {'t': 147.12, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'text', 'text': 'Compass performance degraded'}
+sb-frame {'t': 147.9, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'armed'}
+sb-frame {'t': 148.19, 'phase': 'FRAME_CONFIG 8 + reboot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': False}
+sb-frame {'t': 148.19, 'phase': 'motor test: FRAME_CONFIG 8 motor 0 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 148.2, 'phase': 'motor test: FRAME_CONFIG 8 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 148.5, 'phase': 'motor test: FRAME_CONFIG 8 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 148.79, 'phase': 'motor test: FRAME_CONFIG 8 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 149.1, 'phase': 'motor test: FRAME_CONFIG 8 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 149.39, 'phase': 'motor test: FRAME_CONFIG 8 motor 0 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 8 motor 0 pwm 1700', 'params': (0, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 149.41, 'phase': 'motor test: FRAME_CONFIG 8 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 149.69, 'phase': 'motor test: FRAME_CONFIG 8 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 150.01, 'phase': 'motor test: FRAME_CONFIG 8 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 150.29, 'phase': 'motor test: FRAME_CONFIG 8 motor 1 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 150.3, 'phase': 'motor test: FRAME_CONFIG 8 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 150.33, 'phase': 'motor test: FRAME_CONFIG 8 motor 1 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+sb-frame {'t': 150.33, 'phase': 'motor test: FRAME_CONFIG 8 motor 1 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+sb-frame {'t': 150.6, 'phase': 'motor test: FRAME_CONFIG 8 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 150.88, 'phase': 'motor test: FRAME_CONFIG 8 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 151.19, 'phase': 'motor test: FRAME_CONFIG 8 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 151.5, 'phase': 'motor test: FRAME_CONFIG 8 motor 1 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 8 motor 1 pwm 1700', 'params': (1, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'texts': ['EKF3 IMU0 origin set', 'EKF3 IMU1 origin set'], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 151.51, 'phase': 'motor test: FRAME_CONFIG 8 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 151.8, 'phase': 'motor test: FRAME_CONFIG 8 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 152.1, 'phase': 'motor test: FRAME_CONFIG 8 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 152.39, 'phase': 'motor test: FRAME_CONFIG 8 motor 2 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 152.4, 'phase': 'motor test: FRAME_CONFIG 8 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 152.7, 'phase': 'motor test: FRAME_CONFIG 8 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 153.0, 'phase': 'motor test: FRAME_CONFIG 8 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 153.3, 'phase': 'motor test: FRAME_CONFIG 8 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 153.59, 'phase': 'motor test: FRAME_CONFIG 8 motor 2 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 8 motor 2 pwm 1700', 'params': (2, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 153.6, 'phase': 'motor test: FRAME_CONFIG 8 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 153.87, 'phase': 'motor test: FRAME_CONFIG 8 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 154.2, 'phase': 'motor test: FRAME_CONFIG 8 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 154.49, 'phase': 'motor test: FRAME_CONFIG 8 motor 3 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 154.5, 'phase': 'motor test: FRAME_CONFIG 8 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 154.79, 'phase': 'motor test: FRAME_CONFIG 8 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 155.09, 'phase': 'motor test: FRAME_CONFIG 8 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 155.4, 'phase': 'motor test: FRAME_CONFIG 8 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 155.69, 'phase': 'motor test: FRAME_CONFIG 8 motor 3 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 8 motor 3 pwm 1700', 'params': (3, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 155.7, 'phase': 'motor test: FRAME_CONFIG 8 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 156.0, 'phase': 'motor test: FRAME_CONFIG 8 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 156.3, 'phase': 'motor test: FRAME_CONFIG 8 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 156.59, 'phase': 'motor test: FRAME_CONFIG 8 motor 4 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 156.61, 'phase': 'motor test: FRAME_CONFIG 8 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 156.88, 'phase': 'motor test: FRAME_CONFIG 8 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 157.2, 'phase': 'motor test: FRAME_CONFIG 8 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 157.56, 'phase': 'motor test: FRAME_CONFIG 8 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 157.74, 'phase': 'motor test: FRAME_CONFIG 8 motor 4 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 8 motor 4 pwm 1700', 'params': (4, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 157.89, 'phase': 'motor test: FRAME_CONFIG 8 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 158.11, 'phase': 'motor test: FRAME_CONFIG 8 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 158.4, 'phase': 'motor test: FRAME_CONFIG 8 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 158.69, 'phase': 'motor test: FRAME_CONFIG 8 motor 5 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 158.7, 'phase': 'motor test: FRAME_CONFIG 8 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 159.0, 'phase': 'motor test: FRAME_CONFIG 8 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 159.3, 'phase': 'motor test: FRAME_CONFIG 8 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 159.6, 'phase': 'motor test: FRAME_CONFIG 8 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 159.87, 'phase': 'motor test: FRAME_CONFIG 8 motor 5 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 8 motor 5 pwm 1700', 'params': (5, 1, 1700, 0, 0, 2), 'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 159.87, 'phase': 'motor test: FRAME_CONFIG 8 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 160.2, 'phase': 'motor test: FRAME_CONFIG 8 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 160.51, 'phase': 'motor test: FRAME_CONFIG 8 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 160.8, 'phase': 'motor test: FRAME_CONFIG 8 motor 6 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 160.81, 'phase': 'motor test: FRAME_CONFIG 8 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 161.11, 'phase': 'motor test: FRAME_CONFIG 8 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 161.41, 'phase': 'motor test: FRAME_CONFIG 8 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 161.71, 'phase': 'motor test: FRAME_CONFIG 8 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 162.02, 'phase': 'motor test: FRAME_CONFIG 8 motor 6 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 8 motor 6 pwm 1700', 'params': (6, 1, 1700, 0, 0, 2), 'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 162.06, 'phase': 'motor test: FRAME_CONFIG 8 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 162.35, 'phase': 'motor test: FRAME_CONFIG 8 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 162.6, 'phase': 'motor test: FRAME_CONFIG 8 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 162.87, 'phase': 'motor test: FRAME_CONFIG 8 motor 7 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 162.87, 'phase': 'motor test: FRAME_CONFIG 8 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 163.2, 'phase': 'motor test: FRAME_CONFIG 8 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 163.51, 'phase': 'motor test: FRAME_CONFIG 8 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 163.8, 'phase': 'motor test: FRAME_CONFIG 8 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 164.1, 'phase': 'motor test: FRAME_CONFIG 8 motor 7 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 8 motor 7 pwm 1700', 'params': (7, 1, 1700, 0, 0, 2), 'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 164.11, 'phase': 'motor test: FRAME_CONFIG 8 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 164.41, 'phase': 'motor test: FRAME_CONFIG 8 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 164.7, 'phase': 'motor test: FRAME_CONFIG 8 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 165.0, 'phase': 'motor test: FRAME_CONFIG 8 motor 7 pwm 1700', 'event': 'frame_result', 'frame_config': 8, 'readback': {'FRAME_CONFIG': 8.0}, 'armed_normally': True, 'per_motor': {0: {'acks': {'0': 4}, 'max_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}}, 1: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}}, 2: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}}, 3: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}}, 4: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}}, 5: {'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}}, 6: {'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}}, 7: {'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}}}}
+sb-frame {'t': 165.02, 'phase': 'motor test: FRAME_CONFIG 8 motor 7 pwm 1700', 'event': 'ack', 'command': 400, 'result': 0}
+sb-frame {'t': 165.03, 'phase': 'motor test: FRAME_CONFIG 8 motor 7 pwm 1700', 'event': 'text', 'text': 'Disarming motors'}
+sb-frame {'t': 165.21, 'phase': 'motor test: FRAME_CONFIG 8 motor 7 pwm 1700', 'event': 'text', 'text': 'Motor test timed out!'}
+sb-frame {'t': 165.91, 'phase': 'motor test: FRAME_CONFIG 8 motor 7 pwm 1700', 'event': 'disarmed'}
+sb-frame {'t': 173.56, 'phase': 'motor test: FRAME_CONFIG 8 motor 7 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+sb-frame {'t': 173.57, 'phase': 'motor test: FRAME_CONFIG 8 motor 7 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+sb-frame {'t': 178.11, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'phase'}
+sb-frame {'t': 178.14, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'param_set', 'name': 'FRAME_CONFIG', 'sent': -1, 'readback': -1.0}
+sb-frame {'t': 180.21, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'ack', 'command': 246, 'result': 0}
+sb-frame {'t': 180.21, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'reboot_sent', 'ack': 0}
+sb-frame {'t': 183.28, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'connected', 'sysid': 1}
+sb-frame {'t': 183.28, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 183.28, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 183.28, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 183.28, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 183.29, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 183.29, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'text', 'text': 'Calibrating barometer'}
+sb-frame {'t': 184.17, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'mode', 'custom_mode': 19}
+sb-frame {'t': 184.17, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'disarmed'}
+sb-frame {'t': 184.89, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+sb-frame {'t': 184.89, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+sb-frame {'t': 184.91, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'text', 'text': 'ArduPilot Ready'}
+sb-frame {'t': 184.91, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+sb-frame {'t': 186.9, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+sb-frame {'t': 186.9, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+sb-frame {'t': 186.9, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+sb-frame {'t': 188.44, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+sb-frame {'t': 188.46, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+sb-frame {'t': 188.53, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+sb-frame {'t': 188.53, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+sb-frame {'t': 192.33, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+sb-frame {'t': 192.35, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+sb-frame {'t': 198.29, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'params', 'values': {'FRAME_CONFIG': -1.0}}
+sb-frame {'t': 198.34, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'ack', 'command': 176, 'result': 0}
+sb-frame {'t': 199.4, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 19}
+sb-frame {'t': 199.55, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'ack', 'command': 400, 'result': 0}
+sb-frame {'t': 199.59, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'text', 'text': 'Arming motors'}
+sb-frame {'t': 199.6, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'text', 'text': 'Compass performance degraded'}
+sb-frame {'t': 200.3, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'armed'}
+sb-frame {'t': 200.59, 'phase': 'FRAME_CONFIG -1 + reboot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': False}
+sb-frame {'t': 200.6, 'phase': 'motor test: FRAME_CONFIG -1 motor 0 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 200.61, 'phase': 'motor test: FRAME_CONFIG -1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 200.94, 'phase': 'motor test: FRAME_CONFIG -1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 201.19, 'phase': 'motor test: FRAME_CONFIG -1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 201.49, 'phase': 'motor test: FRAME_CONFIG -1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 201.79, 'phase': 'motor test: FRAME_CONFIG -1 motor 0 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG -1 motor 0 pwm 1700', 'params': (0, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 201.84, 'phase': 'motor test: FRAME_CONFIG -1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 202.1, 'phase': 'motor test: FRAME_CONFIG -1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 202.39, 'phase': 'motor test: FRAME_CONFIG -1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 202.68, 'phase': 'motor test: FRAME_CONFIG -1 motor 1 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 202.72, 'phase': 'motor test: FRAME_CONFIG -1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 202.74, 'phase': 'motor test: FRAME_CONFIG -1 motor 1 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+sb-frame {'t': 202.75, 'phase': 'motor test: FRAME_CONFIG -1 motor 1 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+sb-frame {'t': 202.99, 'phase': 'motor test: FRAME_CONFIG -1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 203.27, 'phase': 'motor test: FRAME_CONFIG -1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 203.6, 'phase': 'motor test: FRAME_CONFIG -1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 203.89, 'phase': 'motor test: FRAME_CONFIG -1 motor 1 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG -1 motor 1 pwm 1700', 'params': (1, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'texts': ['EKF3 IMU0 origin set', 'EKF3 IMU1 origin set'], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 203.92, 'phase': 'motor test: FRAME_CONFIG -1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 204.19, 'phase': 'motor test: FRAME_CONFIG -1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 204.49, 'phase': 'motor test: FRAME_CONFIG -1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 204.78, 'phase': 'motor test: FRAME_CONFIG -1 motor 2 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 204.81, 'phase': 'motor test: FRAME_CONFIG -1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 205.11, 'phase': 'motor test: FRAME_CONFIG -1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 205.39, 'phase': 'motor test: FRAME_CONFIG -1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 205.71, 'phase': 'motor test: FRAME_CONFIG -1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 205.94, 'phase': 'motor test: FRAME_CONFIG -1 motor 2 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG -1 motor 2 pwm 1700', 'params': (2, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 205.97, 'phase': 'motor test: FRAME_CONFIG -1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 206.27, 'phase': 'motor test: FRAME_CONFIG -1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 206.6, 'phase': 'motor test: FRAME_CONFIG -1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 206.89, 'phase': 'motor test: FRAME_CONFIG -1 motor 3 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 206.91, 'phase': 'motor test: FRAME_CONFIG -1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 207.19, 'phase': 'motor test: FRAME_CONFIG -1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 207.5, 'phase': 'motor test: FRAME_CONFIG -1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 207.82, 'phase': 'motor test: FRAME_CONFIG -1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 208.08, 'phase': 'motor test: FRAME_CONFIG -1 motor 3 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG -1 motor 3 pwm 1700', 'params': (3, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 208.1, 'phase': 'motor test: FRAME_CONFIG -1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 208.39, 'phase': 'motor test: FRAME_CONFIG -1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 208.7, 'phase': 'motor test: FRAME_CONFIG -1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 208.99, 'phase': 'motor test: FRAME_CONFIG -1 motor 4 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 208.99, 'phase': 'motor test: FRAME_CONFIG -1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 209.27, 'phase': 'motor test: FRAME_CONFIG -1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 209.59, 'phase': 'motor test: FRAME_CONFIG -1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 209.9, 'phase': 'motor test: FRAME_CONFIG -1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 210.2, 'phase': 'motor test: FRAME_CONFIG -1 motor 4 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG -1 motor 4 pwm 1700', 'params': (4, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 210.21, 'phase': 'motor test: FRAME_CONFIG -1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 210.49, 'phase': 'motor test: FRAME_CONFIG -1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 210.81, 'phase': 'motor test: FRAME_CONFIG -1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 211.09, 'phase': 'motor test: FRAME_CONFIG -1 motor 5 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 211.14, 'phase': 'motor test: FRAME_CONFIG -1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 211.39, 'phase': 'motor test: FRAME_CONFIG -1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 211.69, 'phase': 'motor test: FRAME_CONFIG -1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 212.0, 'phase': 'motor test: FRAME_CONFIG -1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 212.26, 'phase': 'motor test: FRAME_CONFIG -1 motor 5 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG -1 motor 5 pwm 1700', 'params': (5, 1, 1700, 0, 0, 2), 'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 212.26, 'phase': 'motor test: FRAME_CONFIG -1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 212.6, 'phase': 'motor test: FRAME_CONFIG -1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 212.9, 'phase': 'motor test: FRAME_CONFIG -1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 213.19, 'phase': 'motor test: FRAME_CONFIG -1 motor 6 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 213.2, 'phase': 'motor test: FRAME_CONFIG -1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 213.5, 'phase': 'motor test: FRAME_CONFIG -1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 213.8, 'phase': 'motor test: FRAME_CONFIG -1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 214.1, 'phase': 'motor test: FRAME_CONFIG -1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 214.39, 'phase': 'motor test: FRAME_CONFIG -1 motor 6 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG -1 motor 6 pwm 1700', 'params': (6, 1, 1700, 0, 0, 2), 'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 214.4, 'phase': 'motor test: FRAME_CONFIG -1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 214.69, 'phase': 'motor test: FRAME_CONFIG -1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 215.0, 'phase': 'motor test: FRAME_CONFIG -1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 215.26, 'phase': 'motor test: FRAME_CONFIG -1 motor 7 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 215.36, 'phase': 'motor test: FRAME_CONFIG -1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 215.88, 'phase': 'motor test: FRAME_CONFIG -1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 216.16, 'phase': 'motor test: FRAME_CONFIG -1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 216.29, 'phase': 'motor test: FRAME_CONFIG -1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 216.45, 'phase': 'motor test: FRAME_CONFIG -1 motor 7 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG -1 motor 7 pwm 1700', 'params': (7, 1, 1700, 0, 0, 2), 'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 216.69, 'phase': 'motor test: FRAME_CONFIG -1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 216.89, 'phase': 'motor test: FRAME_CONFIG -1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 217.1, 'phase': 'motor test: FRAME_CONFIG -1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 217.39, 'phase': 'motor test: FRAME_CONFIG -1 motor 7 pwm 1700', 'event': 'frame_result', 'frame_config': -1, 'readback': {'FRAME_CONFIG': -1.0}, 'armed_normally': True, 'per_motor': {0: {'acks': {'0': 4}, 'max_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}}, 1: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}}, 2: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}}, 3: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 0, 's7': 0, 's8': 1500}}, 4: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}}, 5: {'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}}, 6: {'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}}, 7: {'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 0, 's7': 0, 's8': 1500}}}}
+sb-frame {'t': 217.4, 'phase': 'motor test: FRAME_CONFIG -1 motor 7 pwm 1700', 'event': 'ack', 'command': 400, 'result': 0}
+sb-frame {'t': 217.4, 'phase': 'motor test: FRAME_CONFIG -1 motor 7 pwm 1700', 'event': 'text', 'text': 'Disarming motors'}
+sb-frame {'t': 217.6, 'phase': 'motor test: FRAME_CONFIG -1 motor 7 pwm 1700', 'event': 'text', 'text': 'Motor test timed out!'}
+sb-frame {'t': 218.3, 'phase': 'motor test: FRAME_CONFIG -1 motor 7 pwm 1700', 'event': 'disarmed'}
+sb-frame {'t': 225.94, 'phase': 'motor test: FRAME_CONFIG -1 motor 7 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+sb-frame {'t': 225.96, 'phase': 'motor test: FRAME_CONFIG -1 motor 7 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+sb-frame {'t': 230.5, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'phase'}
+sb-frame {'t': 230.51, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'param_set', 'name': 'FRAME_CONFIG', 'sent': 1, 'readback': 1.0}
+sb-frame {'t': 232.59, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'ack', 'command': 246, 'result': 0}
+sb-frame {'t': 232.59, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'reboot_sent', 'ack': 0}
+sb-frame {'t': 235.92, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'connected', 'sysid': 1}
+sb-frame {'t': 235.95, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 235.96, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 235.97, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 235.98, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 235.98, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-frame {'t': 236.0, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'Calibrating barometer'}
+sb-frame {'t': 236.81, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'mode', 'custom_mode': 19}
+sb-frame {'t': 236.82, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'disarmed'}
+sb-frame {'t': 237.53, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+sb-frame {'t': 237.53, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+sb-frame {'t': 237.59, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'ArduPilot Ready'}
+sb-frame {'t': 237.6, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+sb-frame {'t': 239.53, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+sb-frame {'t': 239.53, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+sb-frame {'t': 239.53, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+sb-frame {'t': 241.08, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+sb-frame {'t': 241.08, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+sb-frame {'t': 241.16, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+sb-frame {'t': 241.17, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+sb-frame {'t': 244.86, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+sb-frame {'t': 244.89, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+sb-frame {'t': 251.02, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'params', 'values': {'FRAME_CONFIG': 1.0}}
+sb-frame {'t': 251.03, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'ack', 'command': 176, 'result': 0}
+sb-frame {'t': 252.11, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 19}
+sb-frame {'t': 252.36, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'ack', 'command': 400, 'result': 0}
+sb-frame {'t': 252.42, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'Arming motors'}
+sb-frame {'t': 252.7, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'text', 'text': 'Compass performance degraded'}
+sb-frame {'t': 252.98, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'armed'}
+sb-frame {'t': 253.5, 'phase': 'FRAME_CONFIG 1 + reboot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': False}
+sb-frame {'t': 253.61, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 253.79, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 254.08, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 254.23, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 254.47, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 254.72, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 1 motor 0 pwm 1700', 'params': (0, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'texts': ['EKF3 IMU0 origin set'], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 254.72, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 255.02, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 255.26, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+sb-frame {'t': 255.26, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+sb-frame {'t': 255.27, 'phase': 'motor test: FRAME_CONFIG 1 motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 255.52, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 255.53, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 255.8, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 256.12, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 256.42, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 256.71, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 1 motor 1 pwm 1700', 'params': (1, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'texts': ['EKF3 IMU1 origin set'], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 256.72, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 257.02, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 257.32, 'phase': 'motor test: FRAME_CONFIG 1 motor 1 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 257.62, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 257.62, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 257.92, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 258.22, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 258.48, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 258.8, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 1 motor 2 pwm 1700', 'params': (2, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 258.81, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 259.12, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 259.43, 'phase': 'motor test: FRAME_CONFIG 1 motor 2 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 259.72, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 259.73, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 260.03, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 260.33, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 260.63, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 260.92, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 1 motor 3 pwm 1700', 'params': (3, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 260.93, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 261.23, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 261.53, 'phase': 'motor test: FRAME_CONFIG 1 motor 3 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 261.8, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 261.81, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 262.13, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 262.43, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 262.73, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 263.02, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 1 motor 4 pwm 1700', 'params': (4, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1500, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1500, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1500, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 263.03, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 263.33, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 263.63, 'phase': 'motor test: FRAME_CONFIG 1 motor 4 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 263.92, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 263.93, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 264.23, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 264.53, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 264.68, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 in-flight yaw alignment complete'}
+sb-frame {'t': 264.68, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 in-flight yaw alignment complete'}
+sb-frame {'t': 264.8, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 265.13, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 1 motor 5 pwm 1700', 'params': (5, 1, 1700, 0, 0, 2), 'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'texts': ['EKF3 IMU0 MAG0 in-flight yaw alignment complete', 'EKF3 IMU1 MAG0 in-flight yaw alignment complete', 'EKF3 IMU1 MAG0 in-flight yaw alignment complete', 'EKF3 IMU0 MAG0 in-flight yaw alignment complete'], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 265.13, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 265.43, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 265.73, 'phase': 'motor test: FRAME_CONFIG 1 motor 5 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 266.03, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 266.04, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 266.33, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 266.63, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 266.93, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 267.22, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 1 motor 6 pwm 1700', 'params': (6, 1, 1700, 0, 0, 2), 'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 267.23, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 267.53, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 267.8, 'phase': 'motor test: FRAME_CONFIG 1 motor 6 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 268.13, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'phase'}
+sb-frame {'t': 268.14, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 268.43, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 268.73, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 269.03, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 4}
+sb-frame {'t': 269.33, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'case_result', 'case': 'FRAME_CONFIG 1 motor 7 pwm 1700', 'params': (7, 1, 1700, 0, 0, 2), 'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}, 'texts': ['Disarming motors', 'Motor test timed out!'], 'armed_end': True, 'sim_alive': True}
+sb-frame {'t': 269.33, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 269.73, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 269.98, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-frame {'t': 270.24, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'frame_result', 'frame_config': 1, 'readback': {'FRAME_CONFIG': 1.0}, 'armed_normally': True, 'per_motor': {0: {'acks': {'0': 4}, 'max_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}}, 1: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}}, 2: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}}, 3: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}}, 4: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1500, 's7': 0, 's8': 1500}}, 5: {'acks': {'0': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}}, 6: {'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}}, 7: {'acks': {'4': 4}, 'max_pwm': {'s1': 1500, 's2': 1700, 's3': 1700, 's4': 1700, 's5': 1700, 's6': 1700, 's7': 0, 's8': 1500}}}}
+sb-frame {'t': 270.36, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'ack', 'command': 400, 'result': 0}
+sb-frame {'t': 270.42, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'text', 'text': 'Disarming motors'}
+sb-frame {'t': 270.65, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'text', 'text': 'Motor test timed out!'}
+sb-frame {'t': 270.85, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'disarmed'}
+sb-frame {'t': 283.51, 'phase': 'motor test: FRAME_CONFIG 1 motor 7 pwm 1700', 'event': 'stopped', 'code': 0}
+sb-fail {'t': 0.01, 'phase': 'boot', 'event': 'started', 'cmd': ['/home/think/ap-snapshot/build/sitl/bin/ardusub', '-w', '--model', 'vectored', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/sub.parm', '-I', '15', '-s', '1', '--home', '-35.363261,149.165230,-0.5,0'], 'pid': 1089}
+[Errno 111] Connection refused sleeping
+sb-fail {'t': 1.41, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+sb-fail {'t': 1.53, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-fail {'t': 1.54, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-fail {'t': 1.56, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-fail {'t': 1.61, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-fail {'t': 1.62, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-fail {'t': 1.64, 'phase': 'boot', 'event': 'text', 'text': 'Calibrating barometer'}
+sb-fail {'t': 2.28, 'phase': 'boot', 'event': 'mode', 'custom_mode': 19}
+sb-fail {'t': 2.29, 'phase': 'boot', 'event': 'disarmed'}
+sb-fail {'t': 3.04, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+sb-fail {'t': 3.07, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+sb-fail {'t': 3.07, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+sb-fail {'t': 3.08, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+sb-fail {'t': 5.05, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+sb-fail {'t': 5.05, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+sb-fail {'t': 5.05, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+sb-fail {'t': 6.6, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+sb-fail {'t': 6.6, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+sb-fail {'t': 6.68, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+sb-fail {'t': 6.68, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+sb-fail {'t': 10.36, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+sb-fail {'t': 10.38, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+sb-fail {'t': 20.58, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+sb-fail {'t': 20.58, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+sb-fail {'t': 22.02, 'phase': 'boot', 'event': 'params', 'values': {'FRAME_CONFIG': 1.0, 'SERVO1_FUNCTION': 33.0, 'SERVO1_MIN': 1100.0, 'SERVO1_MAX': 1900.0, 'SERVO1_TRIM': 1500.0}}
+sb-fail {'t': 22.03, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+sb-fail {'t': 23.09, 'phase': 'boot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 19}
+sb-fail {'t': 23.1, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+sb-fail {'t': 23.1, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+sb-fail {'t': 23.32, 'phase': 'boot', 'event': 'armed'}
+sb-fail {'t': 24.19, 'phase': 'boot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': True}
+sb-fail {'t': 24.19, 'phase': 'forward RC5 1800', 'event': 'phase'}
+sb-fail {'t': 39.33, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'phase'}
+sb-fail {'t': 39.88, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'param_set', 'name': 'SIM_ENGINE_MUL', 'sent': 0, 'readback': 0.0}
+sb-fail {'t': 40.53, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 1, 'readback': 1.0}
+sb-fail {'t': 42.73, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS'}
+sb-fail {'t': 42.74, 'phase': 'fault SIM_ENGINE_MUL 0 SIM_ENGINE_FAIL 1 (servo1 = motor 1)', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS'}
+sb-fail {'t': 60.56, 'phase': 'fault cleared', 'event': 'phase'}
+sb-fail {'t': 60.56, 'phase': 'fault cleared', 'event': 'param_set', 'name': 'SIM_ENGINE_FAIL', 'sent': 0, 'readback': 0.0}
+sb-fail {'t': 70.57, 'phase': 'stop', 'event': 'phase'}
+sb-fail {'t': 75.6, 'phase': 'stop', 'event': 'ack', 'command': 400, 'result': 0}
+sb-fail {'t': 75.6, 'phase': 'stop', 'event': 'text', 'text': 'Disarming motors'}
+sb-fail {'t': 75.71, 'phase': 'stop', 'event': 'disarmed'}
+sb-fail {'t': 78.68, 'phase': 'stop', 'event': 'stopped', 'code': 0}

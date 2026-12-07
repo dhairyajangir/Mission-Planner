@@ -1,0 +1,58 @@
+{
+ "auth": true,
+ "unknown_frame_hex": "fd080000070101debc0a11111111111111114fa5",
+ "engineers": [
+  {
+   "label": "good_1",
+   "connect_at": 373.006,
+   "connect_error": null,
+   "eof": null,
+   "counts": {
+    "HEARTBEAT": 1,
+    "SYSTEM_TIME": 2
+   },
+   "markers": [
+    21,
+    22
+   ],
+   "statustext": [],
+   "signed_frames_rx": 0
+  },
+  {
+   "label": "good_2",
+   "connect_at": 373.007,
+   "connect_error": null,
+   "eof": null,
+   "counts": {
+    "SYSTEM_TIME": 2
+   },
+   "markers": [
+    21,
+    22
+   ],
+   "statustext": [],
+   "signed_frames_rx": 0
+  }
+ ],
+ "proxy_alive": true,
+ "session_end": {
+  "child_exit_seen": true,
+  "tcp_listen_user": [
+   "tcp:0100007F"
+  ],
+  "tcp_listen_eng": [
+   "tcp:0100007F"
+  ]
+ },
+ "log": [
+  "[24553] New child 877",
+  "[24553] 2026-11-21 17:24:18 have TCP conn2[1] for from 127.0.0.1",
+  "[24553] 2026-11-21 17:24:18 have UDP conn1 for from 127.0.0.1",
+  "[24553] 2026-11-21 17:24:18 have TCP conn2[2] for from 127.0.0.1",
+  "[24553] Got good signature",
+  "[24553] Got good signature",
+  "[24553] 2026-11-21 17:24:31 Closed connection count1=4 count2=13",
+  "[24553] Child 877 exited"
+ ],
+ "elapsed_s": 15.05
+}

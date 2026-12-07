@@ -1,0 +1,36 @@
+SHA256 a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a
+MVID b0e70e19-ad56-4dc7-bb0b-8e33a4ca21c0
+System.Void MissionPlanner.GCSViews.InitialSetup::HardwareConfig_Load(System.Object,System.EventArgs) / ConfigHWBT
+IL_0826: call MissionPlanner.Utilities.DisplayView MissionPlanner.MainV2::get_DisplayConfiguration()
+IL_082b: callvirt System.Boolean MissionPlanner.Utilities.DisplayView::get_displayBluetooth()
+IL_0830: brfalse.s IL_0851
+IL_0832: ldarg.0
+IL_0833: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigHWBT
+IL_0838: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_083d: ldloc.0
+IL_083e: ldstr "backstageViewPagehwbt.Text"
+IL_0843: callvirt System.String System.Resources.ResourceManager::GetString(System.String)
+IL_0848: ldc.i4.1
+IL_0849: ldloc.2
+IL_084a: ldc.i4.0
+IL_084b: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.InitialSetup::AddBackstageViewPage(System.Type,System.String,System.Boolean,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)
+System.Void MissionPlanner.GCSViews.InitialSetup::HardwareConfig_Load(System.Object,System.EventArgs) / ConfigHWESP8266
+IL_088c: call MissionPlanner.Utilities.DisplayView MissionPlanner.MainV2::get_DisplayConfiguration()
+IL_0891: callvirt System.Boolean MissionPlanner.Utilities.DisplayView::get_displayEsp()
+IL_0896: brfalse.s IL_08c7
+IL_0898: ldarg.0
+IL_0899: ldtoken MissionPlanner.GCSViews.ConfigurationView.ConfigHWESP8266
+IL_089e: call System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL_08a3: ldloc.0
+IL_08a4: ldstr "backstageViewPageESP.Text"
+IL_08a9: callvirt System.String System.Resources.ResourceManager::GetString(System.String)
+IL_08ae: ldarg.0
+IL_08af: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_isConnected()
+IL_08b4: brfalse.s IL_08be
+IL_08b6: ldarg.0
+IL_08b7: call System.Boolean MissionPlanner.GCSViews.InitialSetup::get_gotAllParams()
+IL_08bc: br.s IL_08bf
+IL_08be: ldc.i4.0
+IL_08bf: ldloc.2
+IL_08c0: ldc.i4.0
+IL_08c1: call MissionPlanner.Controls.BackstageView.BackstageViewPage MissionPlanner.GCSViews.InitialSetup::AddBackstageViewPage(System.Type,System.String,System.Boolean,MissionPlanner.Controls.BackstageView.BackstageViewPage,System.Boolean)

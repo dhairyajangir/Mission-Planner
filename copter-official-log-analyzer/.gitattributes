@@ -1,0 +1,6 @@
+observed/report.xml -text
+observed/stdout.txt -text
+observed/stderr.txt -text
+matched-input/observed/report.xml -text
+matched-input/observed/stdout.txt -text
+matched-input/observed/stderr.txt -text

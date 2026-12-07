@@ -1,0 +1,65 @@
+{
+ "started_utc": "2026-11-21T17:18:05Z",
+ "ports": [
+  24552,
+  24553
+ ],
+ "binary_sha256": "24b53a1d9d64de4e79ce3499faea96f85c58392c567a8b2d05cdfad907e15bc8",
+ "interposer": "/mnt/e/DroneProject/The Drone Project/mission-planner-rea-upload/supportproxy-deps/loopback-bind.so",
+ "interposer_sha256": "d65b6051f2a4882c9eac73fcde28b2d280f4e239bd060e2553af2df7f2551c75",
+ "ports_in_use_before": {
+  "tcp": [],
+  "udp": []
+ },
+ "harness_sha256": "e7fd71672c41a8c77652c4f6b5ce2705e445f3d333bfb4b190c06a0544815402",
+ "shared_db_setup": [
+  {
+   "args": [
+    "initialise"
+   ],
+   "rc": 0,
+   "out": "Database keys.tdb initialised\n"
+  },
+  {
+   "args": [
+    "add",
+    "<ports/name/passphrase>"
+   ],
+   "rc": 0,
+   "out": "Added 24552/24553 'fault_user' counts=0/0 connections=0 ts=0\n"
+  }
+ ],
+ "shared_started": true,
+ "shared_bind_addresses": {
+  "tcp": [
+   "tcp:0100007F",
+   "tcp:0100007F"
+  ],
+  "udp": [
+   "udp:0100007F",
+   "udp:0100007F"
+  ]
+ },
+ "shared_stop": {
+  "exit_before_stop": null,
+  "session_pids_at_stop": [
+   868,
+   870
+  ],
+  "session_pids_after_stop": [],
+  "returncode": -15
+ },
+ "stage_dir": "/tmp/sp-fault-hmlxt5e3",
+ "finished_utc": "2026-11-21T17:26:04Z",
+ "tests": [
+  "missing_db",
+  "corrupt_db",
+  "port_in_use",
+  "corrupt_frames_udp",
+  "unknown_msgid_udp",
+  "corrupt_frames_tcp_user",
+  "bad_auth_tcp",
+  "abrupt_disconnect",
+  "flood"
+ ]
+}

@@ -1,0 +1,69 @@
+
+This GDB supports auto-downloading debuginfo from the following URLs:
+  <https://debuginfod.ubuntu.com>
+Enable debuginfod for this session? (y or [n]) [answered N; input not from terminal]
+Debuginfod has been disabled.
+To make this setting permanent, add 'set debuginfod enabled off' to .gdbinit.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+Setting SIM_SPEEDUP=1.000000
+Home: -35.363261 149.165230 alt=584.000000m hdg=0.000000
+Starting sketch 'AntennaTracker'
+Starting SITL input
+Using Irlock at port : 9095
+Using \clock topic for DDS timing: disabled
+bind port 5850 for SERIAL0
+SERIAL0 on TCP port 5850
+Waiting for connection ....
+Connection on serial port 5850
+bind port 5852 for SERIAL1
+SERIAL1 on TCP port 5852
+bind port 5853 for SERIAL2
+SERIAL2 on TCP port 5853
+validate_structures:546: Validating structures
+[New Thread 0x7ffff77ff6c0 (LWP 530)]
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=0.0 pitch=-10.0 yaw=90.0 rates=0.0/0.0/0.0 in=0.000,0.000
+roll=-0.0 pitch=-9.9 yaw=88.9 rates=0.0/1.0/-9.0 in=0.470,0.116
+roll=0.2 pitch=-7.9 yaw=106.8 rates=-0.2/1.0/9.0 in=0.800,0.500
+roll=0.5 pitch=-6.0 yaw=124.9 rates=-0.5/1.0/9.0 in=0.800,0.604
+roll=0.3 pitch=-4.1 yaw=134.5 rates=-0.3/1.0/1.5 in=0.800,0.684
+roll=0.1 pitch=-2.1 yaw=135.8 rates=-0.1/1.0/0.2 in=0.800,0.738
+roll=0.0 pitch=-0.1 yaw=136.0 rates=-0.0/1.0/0.0 in=0.800,0.766
+
+Thread 1 "antennatracker" received signal SIGFPE, Arithmetic exception.
+0x00005555555bfd58 in find_atmosphere_layer_by_pressure (pressure=nan(0x400000)) at ../../libraries/AP_Baro/AP_Baro_atmosphere.cpp:114
+114	        if (atmospheric_1976_consts[idx].pressure_Pa < pressure) {
+#0  0x00005555555bfd58 in find_atmosphere_layer_by_pressure (pressure=nan(0x400000)) at ../../libraries/AP_Baro/AP_Baro_atmosphere.cpp:114
+#1  0x00005555555bfef1 in AP_Baro::get_altitude_from_pressure (this=0x5555559f1548 <tracker+1928>, pressure=nan(0x400000)) at ../../libraries/AP_Baro/AP_Baro_atmosphere.cpp:162
+#2  0x00005555555c062d in AP_Baro::get_altitude_difference (this=0x5555559f1548 <tracker+1928>, base_pressure=94505.4609, pressure=nan(0x400000)) at ../../libraries/AP_Baro/AP_Baro_atmosphere.cpp:267
+#3  0x00005555555b1885 in Tracker::tracking_update_pressure (this=0x5555559f0dc0 <tracker>, msg=...) at ../../AntennaTracker/tracking.cpp:172
+#4  0x00005555555a848e in GCS_MAVLINK_Tracker::packetReceived (this=0x555555a958e0, status=..., msg=...) at ../../AntennaTracker/GCS_MAVLink_Tracker.cpp:283
+#5  0x0000555555689afa in GCS_MAVLINK::raw_packetReceived (this=0x555555a958e0, framing_status=1 '\001', status=..., msg=...) at ../../libraries/GCS_MAVLink/GCS_Common.cpp:1889
+#6  0x0000555555689e21 in GCS_MAVLINK::update_receive (this=0x555555a958e0, max_time_us=1000) at ../../libraries/GCS_MAVLink/GCS_Common.cpp:1976
+#7  0x000055555568bd12 in GCS::update_receive (this=0x5555559fa238 <tracker+38008>) at ../../libraries/GCS_MAVLink/GCS_Common.cpp:2798
+#8  0x00005555555ae00a in Functor<void>::method_wrapper<GCS, &GCS::update_receive> (obj=0x5555559fa238 <tracker+38008>) at ../../libraries/AP_HAL/utility/functor.h:88
+#9  0x0000555555620344 in Functor<void>::operator() (this=0x5555559cd160 <Tracker::scheduler_tasks+224>) at ../../libraries/AP_HAL/utility/functor.h:54
+#10 0x0000555555664d49 in AP_Scheduler::run (this=0x5555559f0f10 <tracker+336>, time_available=20000) at ../../libraries/AP_Scheduler/AP_Scheduler.cpp:270
+#11 0x00005555556651fa in AP_Scheduler::loop (this=0x5555559f0f10 <tracker+336>) at ../../libraries/AP_Scheduler/AP_Scheduler.cpp:399
+#12 0x0000555555668705 in AP_Vehicle::loop (this=0x5555559f0dc0 <tracker>) at ../../libraries/AP_Vehicle/AP_Vehicle.cpp:580
+#13 0x0000555555741126 in HAL_SITL::run (this=0x555555a0db00 <hal_sitl_inst>, argc=10, argv=0x7fffffffe078, callbacks=0x5555559f0dc0 <tracker>) at ../../libraries/AP_HAL_SITL/HAL_SITL_Class.cpp:303
+#14 0x00005555555adb96 in main (argc=10, argv=0x7fffffffe078) at ../../AntennaTracker/Tracker.cpp:165
+A debugging session is active.
+
+	Inferior 1 [process 527] will be killed.
+
+Quit anyway? (y or n) [answered Y; input not from terminal]
+Exception ignored in: <module 'threading' from '/usr/lib/python3.12/threading.py'>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1573, in _shutdown
+    def _shutdown():
+    
+KeyboardInterrupt: 

@@ -1,0 +1,14 @@
+INFO MissionPlanner.Utilities.Speech - TTS: init, mono = True
+/bin/bash: line 1: festival: command not found
+INFO MissionPlanner.Utilities.Speech - TTS: start 11/22/2026 15:47:04
+INFO MissionPlanner.Utilities.Speech - TTS: say Offline audio check
+INFO MissionPlanner.MainV2 - appload time
+INFO MissionPlanner.Utilities.Speech - TTS: start 11/22/2026 15:47:12
+INFO MissionPlanner.Utilities.Speech - TTS: say Offline audio check
+/bin/bash: line 1: festival: command not found
+INFO MissionPlanner.Utilities.Speech - TTS: start 11/22/2026 15:47:19
+INFO MissionPlanner.Utilities.Speech - TTS: say Offline audio check
+/bin/bash: line 1: festival: command not found
+INFO MissionPlanner.Utilities.Speech - TTS: start 11/22/2026 15:47:26
+INFO MissionPlanner.Utilities.Speech - TTS: say Offline audio check
+/bin/bash: line 1: festival: command not found

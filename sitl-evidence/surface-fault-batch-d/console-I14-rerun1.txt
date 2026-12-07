@@ -1,0 +1,153 @@
+sb-nan-motor {'t': 0.02, 'phase': 'boot', 'event': 'started', 'cmd': ['gdb', '-batch', '-ex', 'run', '-ex', 'bt', '-ex', 'info registers rip', '--args', '/home/think/ap-snapshot/build/sitl/bin/ardusub', '-w', '--model', 'vectored', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/sub.parm', '-I', '14', '-s', '1', '--home', '-35.363261,149.165230,-0.5,0'], 'pid': 1177}
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+sb-nan-motor {'t': 7.64, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+sb-nan-motor {'t': 7.66, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-motor {'t': 7.67, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-motor {'t': 7.69, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-motor {'t': 7.69, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-motor {'t': 7.7, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-motor {'t': 8.11, 'phase': 'boot', 'event': 'mode', 'custom_mode': 19}
+sb-nan-motor {'t': 8.13, 'phase': 'boot', 'event': 'disarmed'}
+sb-nan-motor {'t': 8.89, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+sb-nan-motor {'t': 8.89, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+sb-nan-motor {'t': 8.93, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+sb-nan-motor {'t': 8.96, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+sb-nan-motor {'t': 10.89, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+sb-nan-motor {'t': 10.91, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+sb-nan-motor {'t': 10.92, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+sb-nan-motor {'t': 12.44, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+sb-nan-motor {'t': 12.44, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+sb-nan-motor {'t': 12.52, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+sb-nan-motor {'t': 12.54, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+sb-nan-motor {'t': 16.2, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+sb-nan-motor {'t': 16.22, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+sb-nan-motor {'t': 26.53, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+sb-nan-motor {'t': 26.76, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+sb-nan-motor {'t': 28.06, 'phase': 'boot', 'event': 'params', 'values': {'FRAME_CONFIG': 1.0, 'SERVO7_FUNCTION': 0.0, 'SERVO8_FUNCTION': 7.0}}
+sb-nan-motor {'t': 28.08, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+sb-nan-motor {'t': 29.11, 'phase': 'boot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 19}
+sb-nan-motor {'t': 29.13, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+sb-nan-motor {'t': 30.14, 'phase': 'boot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 19}
+sb-nan-motor {'t': 30.16, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+sb-nan-motor {'t': 30.16, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+sb-nan-motor {'t': 30.17, 'phase': 'boot', 'event': 'armed'}
+sb-nan-motor {'t': 31.18, 'phase': 'boot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': True}
+sb-nan-motor {'t': 31.18, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'phase'}
+sb-nan-motor {'t': 31.21, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-motor {'t': 31.48, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-motor {'t': 31.75, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-motor {'t': 32.0, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-motor {'t': 32.34, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-motor {'t': 32.65, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-motor {'t': 32.93, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'case_result', 'case': 'baseline motor 0 pwm 1700', 'params': [0, 1, 1700, 0, 0, 2], 'acks': {'0': 6}, 'max_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-nan-motor {'t': 32.94, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-motor {'t': 33.24, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-motor {'t': 33.54, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-motor {'t': 33.84, 'phase': 'motor test: motor NaN', 'event': 'phase'}
+sb-nan-motor {'t': 35.46, 'phase': 'motor test: motor NaN', 'event': 'case_result', 'case': 'motor NaN', 'params': [nan, 1, 1700, 0, 0, 2], 'acks': {}, 'max_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-nan-motor {'t': 36.53, 'phase': 'motor test: motor NaN', 'event': 'stopped', 'code': 0}
+sb-nan-throttle {'t': 0.01, 'phase': 'boot', 'event': 'started', 'cmd': ['gdb', '-batch', '-ex', 'run', '-ex', 'bt', '-ex', 'info registers rip', '--args', '/home/think/ap-snapshot/build/sitl/bin/ardusub', '-w', '--model', 'vectored', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/sub.parm', '-I', '14', '-s', '1', '--home', '-35.363261,149.165230,-0.5,0'], 'pid': 1247}
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+sb-nan-throttle {'t': 3.16, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+sb-nan-throttle {'t': 3.17, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-throttle {'t': 3.17, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-throttle {'t': 3.19, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-throttle {'t': 3.19, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-throttle {'t': 3.2, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-throttle {'t': 3.2, 'phase': 'boot', 'event': 'text', 'text': 'Calibrating barometer'}
+sb-nan-throttle {'t': 4.02, 'phase': 'boot', 'event': 'mode', 'custom_mode': 19}
+sb-nan-throttle {'t': 4.03, 'phase': 'boot', 'event': 'disarmed'}
+sb-nan-throttle {'t': 4.79, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+sb-nan-throttle {'t': 4.79, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+sb-nan-throttle {'t': 4.81, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+sb-nan-throttle {'t': 4.82, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+sb-nan-throttle {'t': 6.79, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+sb-nan-throttle {'t': 6.79, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+sb-nan-throttle {'t': 6.79, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+sb-nan-throttle {'t': 8.33, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+sb-nan-throttle {'t': 8.34, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+sb-nan-throttle {'t': 8.42, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+sb-nan-throttle {'t': 8.42, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+sb-nan-throttle {'t': 12.1, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+sb-nan-throttle {'t': 12.12, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+sb-nan-throttle {'t': 22.31, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+sb-nan-throttle {'t': 22.32, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+sb-nan-throttle {'t': 23.46, 'phase': 'boot', 'event': 'params', 'values': {'FRAME_CONFIG': 1.0, 'SERVO7_FUNCTION': 0.0, 'SERVO8_FUNCTION': 7.0}}
+sb-nan-throttle {'t': 23.47, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+sb-nan-throttle {'t': 24.53, 'phase': 'boot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 19}
+sb-nan-throttle {'t': 24.53, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+sb-nan-throttle {'t': 25.56, 'phase': 'boot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 19}
+sb-nan-throttle {'t': 25.57, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+sb-nan-throttle {'t': 25.57, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+sb-nan-throttle {'t': 26.06, 'phase': 'boot', 'event': 'armed'}
+sb-nan-throttle {'t': 26.63, 'phase': 'boot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': True}
+sb-nan-throttle {'t': 26.63, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'phase'}
+sb-nan-throttle {'t': 26.64, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-throttle {'t': 26.93, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-throttle {'t': 27.23, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-throttle {'t': 27.53, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-throttle {'t': 27.83, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-throttle {'t': 28.09, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-throttle {'t': 28.33, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'case_result', 'case': 'baseline motor 0 pwm 1700', 'params': [0, 1, 1700, 0, 0, 2], 'acks': {'0': 6}, 'max_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1500, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-nan-throttle {'t': 28.34, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-throttle {'t': 28.63, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-throttle {'t': 28.95, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-throttle {'t': 29.23, 'phase': 'motor test: pwm NaN', 'event': 'phase'}
+sb-nan-throttle {'t': 30.84, 'phase': 'motor test: pwm NaN', 'event': 'case_result', 'case': 'pwm NaN', 'params': [1, 1, nan, 0, 0, 2], 'acks': {}, 'max_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-nan-throttle {'t': 32.72, 'phase': 'motor test: pwm NaN', 'event': 'stopped', 'code': 0}
+sb-nan-type {'t': 0.01, 'phase': 'boot', 'event': 'started', 'cmd': ['gdb', '-batch', '-ex', 'run', '-ex', 'bt', '-ex', 'info registers rip', '--args', '/home/think/ap-snapshot/build/sitl/bin/ardusub', '-w', '--model', 'vectored', '--defaults', '/home/think/ap-snapshot/Tools/autotest/default_params/sub.parm', '-I', '14', '-s', '1', '--home', '-35.363261,149.165230,-0.5,0'], 'pid': 1295}
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+[Errno 111] Connection refused sleeping
+sb-nan-type {'t': 4.06, 'phase': 'boot', 'event': 'connected', 'sysid': 1}
+sb-nan-type {'t': 4.07, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-type {'t': 4.07, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-type {'t': 4.07, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-type {'t': 4.07, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-type {'t': 4.07, 'phase': 'boot', 'event': 'ack', 'command': 511, 'result': 0}
+sb-nan-type {'t': 4.09, 'phase': 'boot', 'event': 'text', 'text': 'Calibrating barometer'}
+sb-nan-type {'t': 4.93, 'phase': 'boot', 'event': 'mode', 'custom_mode': 19}
+sb-nan-type {'t': 4.93, 'phase': 'boot', 'event': 'disarmed'}
+sb-nan-type {'t': 5.68, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete'}
+sb-nan-type {'t': 5.69, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete'}
+sb-nan-type {'t': 5.7, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready'}
+sb-nan-type {'t': 5.7, 'phase': 'boot', 'event': 'text', 'text': 'RCInput: decoding UDP (Pulses)'}
+sb-nan-type {'t': 7.69, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised'}
+sb-nan-type {'t': 7.71, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised'}
+sb-nan-type {'t': 7.74, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active'}
+sb-nan-type {'t': 9.24, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete'}
+sb-nan-type {'t': 9.25, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete'}
+sb-nan-type {'t': 9.33, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+sb-nan-type {'t': 9.33, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+sb-nan-type {'t': 13.01, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+sb-nan-type {'t': 13.03, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox'}
+sb-nan-type {'t': 23.22, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set'}
+sb-nan-type {'t': 23.23, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set'}
+sb-nan-type {'t': 24.37, 'phase': 'boot', 'event': 'params', 'values': {'FRAME_CONFIG': 1.0, 'SERVO7_FUNCTION': 0.0, 'SERVO8_FUNCTION': 7.0}}
+sb-nan-type {'t': 24.38, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+sb-nan-type {'t': 25.43, 'phase': 'boot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 19}
+sb-nan-type {'t': 25.44, 'phase': 'boot', 'event': 'ack', 'command': 176, 'result': 0}
+sb-nan-type {'t': 26.47, 'phase': 'boot', 'event': 'set_mode', 'name': 'MANUAL', 'ack': 0, 'now': 19}
+sb-nan-type {'t': 26.48, 'phase': 'boot', 'event': 'ack', 'command': 400, 'result': 0}
+sb-nan-type {'t': 26.48, 'phase': 'boot', 'event': 'text', 'text': 'Arming motors'}
+sb-nan-type {'t': 26.97, 'phase': 'boot', 'event': 'armed'}
+sb-nan-type {'t': 27.54, 'phase': 'boot', 'event': 'arm', 'ack': 0, 'ok': True, 'force': True}
+sb-nan-type {'t': 27.54, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'phase'}
+sb-nan-type {'t': 27.54, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-type {'t': 27.84, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-type {'t': 28.14, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-type {'t': 28.45, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-type {'t': 28.8, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-type {'t': 29.2, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-type {'t': 29.31, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'case_result', 'case': 'baseline motor 0 pwm 1700', 'params': [0, 1, 1700, 0, 0, 2], 'acks': {'0': 6}, 'max_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'min_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'last_pwm': {'s1': 1700, 's2': 1500, 's3': 1500, 's4': 1500, 's5': 1500, 's6': 1500, 's7': 0, 's8': 1500}, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-nan-type {'t': 29.69, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-type {'t': 29.98, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-type {'t': 30.24, 'phase': 'motor test: baseline motor 0 pwm 1700', 'event': 'ack', 'command': 209, 'result': 0}
+sb-nan-type {'t': 30.44, 'phase': 'motor test: throttle type NaN', 'event': 'phase'}
+sb-nan-type {'t': 32.12, 'phase': 'motor test: throttle type NaN', 'event': 'case_result', 'case': 'throttle type NaN', 'params': [1, nan, 1700, 0, 0, 2], 'acks': {}, 'max_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'min_pwm': {'s1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0}, 'last_pwm': None, 'texts': [], 'armed_end': True, 'sim_alive': True}
+sb-nan-type {'t': 33.98, 'phase': 'motor test: throttle type NaN', 'event': 'stopped', 'code': 0}

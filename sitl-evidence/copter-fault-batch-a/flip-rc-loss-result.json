@@ -1,0 +1,196 @@
+{
+ "case": "flip-rc-loss",
+ "instance": 14,
+ "tcp": 5900,
+ "rc_udp": 5641,
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/arducopter",
+  "-w",
+  "--model",
+  "+",
+  "-I",
+  "14",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.16523,584.0,0",
+  "--defaults",
+  "/mnt/e/DroneProject/The Drone Project/mission-planner-rea-upload/sitl-evidence/copter-fault-batch-a/flip-rc-loss-defaults.parm"
+ ],
+ "pid": 110,
+ "defaults": {
+  "FLTMODE_CH": 0
+ },
+ "readback": {
+  "FLTMODE_CH": 0.0,
+  "FS_THR_ENABLE": 1.0,
+  "FS_THR_VALUE": 975.0,
+  "RC_FS_TIMEOUT": 1.0,
+  "FS_EKF_ACTION": 1.0,
+  "FS_EKF_THRESH": 0.800000011920929,
+  "FS_GCS_ENABLE": 0.0,
+  "FS_GCS_TIMEOUT": 5.0,
+  "FS_OPTIONS": 16.0,
+  "AVOID_ENABLE": 3.0,
+  "FENCE_ENABLE": 0.0,
+  "FENCE_TYPE": 7.0,
+  "FENCE_RADIUS": 150.0,
+  "FENCE_ACTION": 1.0,
+  "FENCE_MARGIN": 2.0,
+  "ZIGZ_AUTO_ENABLE": 0.0,
+  "ZIGZ_SIDE_DIST": null,
+  "RC8_OPTION": 0.0,
+  "RC9_OPTION": 0.0,
+  "SIM_GPS1_ENABLE": 1.0,
+  "SIM_RC_FAIL": 0.0,
+  "MIS_RESTART": 0.0,
+  "AUTOTUNE_AXES": 7.0,
+  "FLIP_RATE": 400.0,
+  "EK3_ENABLE": 1.0,
+  "AHRS_EKF_TYPE": 3.0
+ },
+ "flips": [
+  {
+   "label": "rc-fail-1-no-pulses",
+   "SIM_RC_FAIL": 1,
+   "alt_start": 30.0,
+   "flip_seen_s": 0.1,
+   "t_fault_after_request_s": 0.1,
+   "peak_roll_rate_dps": 415.0,
+   "alt_min": 27.2,
+   "mode_sequence_from_request": [
+    [
+     0.01,
+     "ALT_HOLD"
+    ],
+    [
+     0.1,
+     "FLIP"
+    ],
+    [
+     1.11,
+     "RTL"
+    ]
+   ],
+   "texts": [
+    [
+     69.38,
+     "Radio Failsafe"
+    ]
+   ],
+   "first_near_level_after_fault_s": 0.1,
+   "mode_after_restore": "RTL",
+   "armed": true
+  },
+  {
+   "label": "rc-fail-2-throttle-950",
+   "SIM_RC_FAIL": 2,
+   "alt_start": 29.6,
+   "flip_seen_s": 0.02,
+   "t_fault_after_request_s": 0.02,
+   "peak_roll_rate_dps": -182.0,
+   "alt_min": 29.27,
+   "mode_sequence_from_request": [
+    [
+     0.0,
+     "ALT_HOLD"
+    ],
+    [
+     0.02,
+     "FLIP"
+    ],
+    [
+     0.11,
+     "RTL"
+    ]
+   ],
+   "texts": [
+    [
+     94.4,
+     "Radio Failsafe"
+    ]
+   ],
+   "first_near_level_after_fault_s": 0.02,
+   "mode_after_restore": "RTL",
+   "armed": true
+  }
+ ],
+ "sitl_exit_code": 0,
+ "acks": [
+  [
+   15.805289030075073,
+   511,
+   0
+  ],
+  [
+   15.808712005615234,
+   511,
+   0
+  ],
+  [
+   15.813360452651978,
+   511,
+   0
+  ],
+  [
+   15.816754579544067,
+   511,
+   0
+  ],
+  [
+   15.818766355514526,
+   511,
+   0
+  ],
+  [
+   15.82557487487793,
+   511,
+   0
+  ],
+  [
+   15.826833009719849,
+   511,
+   0
+  ],
+  [
+   15.82939624786377,
+   511,
+   0
+  ],
+  [
+   44.018572092056274,
+   22,
+   0
+  ],
+  [
+   64.24383568763733,
+   176,
+   0
+  ],
+  [
+   68.27744555473328,
+   176,
+   0
+  ],
+  [
+   84.59822463989258,
+   176,
+   0
+  ],
+  [
+   85.67793846130371,
+   22,
+   4
+  ],
+  [
+   90.25857973098755,
+   176,
+   0
+  ],
+  [
+   94.2982542514801,
+   176,
+   0
+  ]
+ ]
+}

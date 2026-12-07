@@ -1,0 +1,9 @@
+Gtk not found (missing LD_LIBRARY_PATH to libgtk-x11-2.0.so.0?), using built-in colorscheme
+Activate 07.041
+Disposed 07.050
+Sorted 07.062
+next 07.062
+add ctl ADSB_TYPE 07.126
+add ctl AVD_ENABLE 07.132
+Add done07.159
+Activate Done 07.159

@@ -1,0 +1,6 @@
+patching file Tools/autotest/arducopter.py
+patching file Tools/autotest/autotest.py
+patching file Tools/autotest/pysim/util.py
+patching file Tools/autotest/sim_vehicle.py
+patching file Tools/autotest/vehicle_test_suite.py
+exit 0

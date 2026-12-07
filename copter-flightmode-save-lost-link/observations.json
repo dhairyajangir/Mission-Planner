@@ -1,0 +1,34 @@
+{
+  "rows": {
+    "unchanged": {
+      "button_before": "Save Modes",
+      "button_after": "Complete",
+      "port_open": false,
+      "writes": 0,
+      "cached": "7,9,6,3,5,0",
+      "selected": "7,9,6,3,5,0",
+      "message_box": "",
+      "timeout": "",
+      "unread_bytes": 0
+    },
+    "changed": {
+      "button_before": "Save Modes",
+      "button_after": "Complete",
+      "port_open": false,
+      "writes": 0,
+      "cached": "7,9,6,3,5,0",
+      "selected": "9,9,6,3,5,0",
+      "message_box": "Error|Error setting parameter ",
+      "timeout": "Timeout on read - setParam FLTMODE1",
+      "unread_bytes": 0
+    }
+  },
+  "assemblies": {
+    "MissionPlanner.exe": "a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a",
+    "MissionPlanner.ArduPilot.dll": "107fa88e20dbf4c6b2e23f4a71d79030867b61cfe7b596cbc9f63b7f86187c8c",
+    "MissionPlanner.Utilities.dll": "0ca12a6f602ec54f7ed087cd16f125db33b6f64b57a7108fbb151851c3168a71",
+    "MAVLink.dll": "122552511cfca19931f64ccbc148499d7073c295ff3480637132ab664a8969d6",
+    "MissionPlanner.Comms.dll": "90f727cfe0404c81ba332b7ddc23d43c3f025969cc9cac797986559eb947d814",
+    "Interfaces.dll": "04cab52e4da182d5aaf2dc11fb3041f8cd2b2fa275be43fbe088736640ec8205"
+  }
+}

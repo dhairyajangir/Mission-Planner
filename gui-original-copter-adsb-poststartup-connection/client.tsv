@@ -1,0 +1,8 @@
+2026-11-22T11:20:23.3833860Z	connect begin
+2026-11-22T11:20:24.7465560Z	connect returned
+2026-11-22T11:20:24.7466420Z	vmstart get event begin
+2026-11-22T11:20:24.7504860Z	event VMStart
+2026-11-22T11:20:24.7505680Z	vmstart resume begin
+2026-11-22T11:20:24.7646880Z	vmstart resume returned
+2026-11-22T11:22:14.1201070Z	stop before mandatory
+2026-11-22T11:22:14.1314870Z	detach returned

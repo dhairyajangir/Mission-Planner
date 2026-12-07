@@ -1,0 +1,81 @@
+[Errno 111] Connection refused sleeping
+{'t': 0.0, 'phase': 'boot', 'event': 'heartbeat', 'mode': 'INITIALISING', 'armed': False}
+{'t': 0.25, 'phase': 'boot', 'event': 'heartbeat', 'mode': 'MANUAL', 'armed': False}
+{'t': 0.25, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete', 'severity': 6}
+{'t': 0.25, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete', 'severity': 6}
+{'t': 0.25, 'phase': 'boot', 'event': 'text', 'text': 'Airspeed 1 calibration started', 'severity': 6}
+{'t': 0.25, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready', 'severity': 6}
+{'t': 0.26, 'phase': 'boot', 'event': 'text', 'text': 'Throttle failsafe off', 'severity': 4}
+{'t': 1.94, 'phase': 'boot', 'event': 'text', 'text': 'Airspeed 1 calibrated', 'severity': 6}
+{'t': 7.58, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud', 'severity': 6}
+{'t': 7.6, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox', 'severity': 6}
+{'t': 8.1, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 MAG0 initial yaw alignment complete', 'severity': 6}
+{'t': 8.1, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 MAG0 initial yaw alignment complete', 'severity': 6}
+{'t': 8.81, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised', 'severity': 6}
+{'t': 8.81, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised', 'severity': 6}
+{'t': 10.81, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete', 'severity': 6}
+{'t': 10.81, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete', 'severity': 6}
+{'t': 11.07, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete', 'severity': 6}
+{'t': 11.07, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete', 'severity': 6}
+{'t': 13.38, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 tilt alignment complete', 'severity': 6}
+{'t': 13.39, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 tilt alignment complete', 'severity': 6}
+{'t': 18.01, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 origin set', 'severity': 6}
+{'t': 18.01, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 origin set', 'severity': 6}
+{'t': 18.01, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set', 'severity': 6}
+{'t': 18.01, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set', 'severity': 6}
+{'t': 18.05, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m', 'severity': 6}
+{'t': 19.1, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS', 'severity': 6}
+{'t': 19.1, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS', 'severity': 6}
+{'t': 19.1, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active', 'severity': 6}
+{'t': 40.15, 'phase': 'boot', 'event': 'mission_upload', 'ack': 0}
+{'t': 40.15, 'phase': 'MANUAL before arming', 'event': 'text', 'text': 'Flight plan received', 'severity': 6}
+{'t': 40.17, 'phase': 'MANUAL before arming', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 43.2, 'phase': 'MANUAL before arming', 'event': 'mode_request', 'requested': 0, 'base_mode': 1, 'mode_before': 'MANUAL', 'acks': [0], 'texts': ['Flight plan received'], 'mode_after': 'MANUAL', 'armed_after': False, 'alt_after': -0.0}
+{'t': 43.25, 'phase': 'arm', 'event': 'command_ack', 'command': 400, 'result': 0}
+{'t': 43.41, 'phase': 'arm', 'event': 'text', 'text': 'Throttle armed', 'severity': 6}
+{'t': 43.59, 'phase': 'arm', 'event': 'heartbeat', 'mode': 'MANUAL', 'armed': True}
+{'t': 43.61, 'phase': 'AUTO takeoff', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 43.61, 'phase': 'AUTO takeoff', 'event': 'heartbeat', 'mode': 'AUTO', 'armed': True}
+{'t': 43.61, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'Mission: 1 Takeoff', 'severity': 6}
+{'t': 43.63, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'Armed AUTO, xaccel = 0.0 m/s/s, waiting 0.2 sec', 'severity': 6}
+{'t': 43.83, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'Triggered AUTO. GPS speed = 0.0', 'severity': 6}
+{'t': 44.11, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'EKF2 IMU0 is using GPS', 'severity': 6}
+{'t': 44.11, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'EKF2 IMU1 is using GPS', 'severity': 6}
+{'t': 45.03, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'Autoland direction= 0', 'severity': 6}
+{'t': 45.09, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'Holding course 35999 at 5.4m/s (0.0)', 'severity': 6}
+{'t': 46.63, 'phase': 'AUTO takeoff', 'event': 'mode_request', 'requested': 10, 'base_mode': 1, 'mode_before': 'MANUAL', 'acks': [0], 'texts': ['Mission: 1 Takeoff', 'Armed AUTO, xaccel = 0.0 m/s/s, waiting 0.2 sec', 'Triggered AUTO. GPS speed = 0.0', 'EKF2 IMU0 is using GPS', 'EKF2 IMU1 is using GPS', 'Autoland direction= 0', 'Holding course 35999 at 5.4m/s (0.0)'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 0.1}
+{'t': 51.33, 'phase': 'climb', 'event': 'text', 'text': 'Takeoff level-off starting at 20m', 'severity': 6}
+{'t': 53.33, 'phase': 'climb', 'event': 'text', 'text': 'Takeoff complete at 60.17m', 'severity': 6}
+{'t': 53.33, 'phase': 'climb', 'event': 'text', 'text': 'Mission: 2 LoitUnlim', 'severity': 6}
+{'t': 54.77, 'phase': 'climb', 'event': 'climb', 'reached_70m': True, 'alt': 70.4}
+{'t': 85.14, 'phase': 'wrapped mode 256 (low byte 0)', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 85.14, 'phase': 'wrapped mode 256 (low byte 0)', 'event': 'heartbeat', 'mode': 'MANUAL', 'armed': True}
+{'t': 89.81, 'phase': 'wrapped mode 256 (low byte 0)', 'event': 'mode_request', 'requested': 256, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [0], 'texts': [], 'mode_after': 'MANUAL', 'armed_after': True, 'alt_after': 52.9}
+{'t': 89.86, 'phase': 'back to AUTO after 256', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 89.86, 'phase': 'back to AUTO after 256', 'event': 'heartbeat', 'mode': 'AUTO', 'armed': True}
+{'t': 89.86, 'phase': 'back to AUTO after 256', 'event': 'text', 'text': 'Mission: 2 LoitUnlim', 'severity': 6}
+{'t': 92.88, 'phase': 'back to AUTO after 256', 'event': 'mode_request', 'requested': 10, 'base_mode': 1, 'mode_before': 'MANUAL', 'acks': [0], 'texts': ['Mission: 2 LoitUnlim'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 38.1}
+{'t': 93.74, 'phase': 'wrapped mode 267 (low byte 11)', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 93.74, 'phase': 'wrapped mode 267 (low byte 11)', 'event': 'heartbeat', 'mode': 'RTL', 'armed': True}
+{'t': 97.94, 'phase': 'wrapped mode 267 (low byte 11)', 'event': 'mode_request', 'requested': 267, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [0], 'texts': [], 'mode_after': 'RTL', 'armed_after': True, 'alt_after': 55.2}
+{'t': 97.94, 'phase': 'back to AUTO after 267', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 97.94, 'phase': 'back to AUTO after 267', 'event': 'heartbeat', 'mode': 'AUTO', 'armed': True}
+{'t': 97.94, 'phase': 'back to AUTO after 267', 'event': 'text', 'text': 'Mission: 2 LoitUnlim', 'severity': 6}
+{'t': 100.94, 'phase': 'back to AUTO after 267', 'event': 'mode_request', 'requested': 10, 'base_mode': 1, 'mode_before': 'RTL', 'acks': [0], 'texts': ['Mission: 2 LoitUnlim'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 64.5}
+{'t': 100.96, 'phase': 'wrapped mode 65548 (low byte 12)', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 100.96, 'phase': 'wrapped mode 65548 (low byte 12)', 'event': 'heartbeat', 'mode': 'LOITER', 'armed': True}
+{'t': 105.95, 'phase': 'wrapped mode 65548 (low byte 12)', 'event': 'mode_request', 'requested': 65548, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [0], 'texts': [], 'mode_after': 'LOITER', 'armed_after': True, 'alt_after': 65.0}
+{'t': 105.97, 'phase': 'back to AUTO after 65548', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 105.97, 'phase': 'back to AUTO after 65548', 'event': 'heartbeat', 'mode': 'AUTO', 'armed': True}
+{'t': 105.97, 'phase': 'back to AUTO after 65548', 'event': 'text', 'text': 'Mission: 2 LoitUnlim', 'severity': 6}
+{'t': 109.01, 'phase': 'back to AUTO after 65548', 'event': 'mode_request', 'requested': 10, 'base_mode': 1, 'mode_before': 'LOITER', 'acks': [0], 'texts': ['Mission: 2 LoitUnlim'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 66.8}
+{'t': 109.11, 'phase': 'wrapped mode 16777223 (low byte 7)', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 109.11, 'phase': 'wrapped mode 16777223 (low byte 7)', 'event': 'heartbeat', 'mode': 'AUTOTUNE', 'armed': True}
+{'t': 109.11, 'phase': 'wrapped mode 16777223 (low byte 7)', 'event': 'text', 'text': 'Started autotune', 'severity': 6}
+{'t': 109.11, 'phase': 'wrapped mode 16777223 (low byte 7)', 'event': 'text', 'text': 'Autotuning roll pitch yaw', 'severity': 6}
+{'t': 114.05, 'phase': 'wrapped mode 16777223 (low byte 7)', 'event': 'mode_request', 'requested': 16777223, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [0], 'texts': ['Started autotune', 'Autotuning roll pitch yaw'], 'mode_after': 'AUTOTUNE', 'armed_after': True, 'alt_after': 63.9}
+{'t': 114.16, 'phase': 'back to AUTO after 16777223', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 114.16, 'phase': 'back to AUTO after 16777223', 'event': 'heartbeat', 'mode': 'AUTO', 'armed': True}
+{'t': 114.16, 'phase': 'back to AUTO after 16777223', 'event': 'text', 'text': 'Mission: 2 LoitUnlim', 'severity': 6}
+{'t': 114.18, 'phase': 'back to AUTO after 16777223', 'event': 'text', 'text': 'Stopped autotune', 'severity': 6}
+{'t': 117.05, 'phase': 'back to AUTO after 16777223', 'event': 'mode_request', 'requested': 10, 'base_mode': 1, 'mode_before': 'AUTOTUNE', 'acks': [0], 'texts': ['Mission: 2 LoitUnlim', 'Stopped autotune'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 69.6}

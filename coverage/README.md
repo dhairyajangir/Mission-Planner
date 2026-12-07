@@ -2,6 +2,8 @@
 
 `matrix.csv` has one row per Mission Planner 1.3.83 / ArduPilot item (setup pages, source modules, ArduPilot libraries, vehicles, modes) plus one row per workflow in `Reverse-Engineering-Coverage.md`. `summary.md` counts rows per area.
 
+For Copter, the [scope report](copter-scope.md) connects setup page registrations to the captured menu, simulator observations and remaining original-GUI checks. Regenerate it with `python research-tools/build-copter-scope.py` after updating the matrix.
+
 ## Columns that carry evidence
 
 | Column | Meaning |
@@ -12,13 +14,17 @@
 | `target` / `at_target` | Required minimum: `L3`, `L3+fault`, or `L3+gui` (original GUI). Defaults per area are in `build-coverage-matrix.py`. |
 | `evidence`, `evidence_sha12` | Files backing an L3 claim and the first 12 hex digits of each file's SHA-256. |
 
-Level is the strongest evidence kind reached, **not breadth**: nearly every L3 row is partial. Read `note` and the cited trace before relying on a row.
+Level records the strongest kind of evidence reached. Nearly every L3 row covers part of the workflow. For an original-GUI claim, read the row's note for the operating system, runtime, connection state and observed action. A release component loaded in a separate probe process cannot satisfy the original-GUI target.
 
 ## Updating
 
 1. Add or edit a row in `claims.csv` (`row_id`, `level`, `fault_injected`, `gui_kind`, `evidence` as `;`-separated repo-relative paths, `note`).
 2. `python research-tools/build-coverage-matrix.py` rewrites `matrix.csv` and `summary.md`.
 3. `python research-tools/build-coverage-matrix.py --check` fails if an evidence file is missing, a claim names an unknown row, an L3 claim has no evidence, or the committed matrix is stale. Run it before committing.
+
+The library autotest map joins historical results to libraries by test name. These rows record an attributed scenario. Confirming that a library branch ran requires a matching test body, runtime observation or direct instrumentation. For example, the archived battery case has all eight relevant transcript lines, while the GPS position test once matched to the water-leak detector checks the estimator. [Case audit](../copter-autotest-library-case-audit/README.md)
+
+Run `python research-tools/build-ap-lib-autotest-map.py --check` for a read-only map comparison. After changing a library level, rebuild the matrix, regenerate the library map and then rebuild the matrix again. The map reads the matrix level and the matrix records the resulting map hash.
 
 Claims are made by hand and only checked for existence, not truth. A cited file proves that a capture exists, not that the claim follows from it.
 

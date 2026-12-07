@@ -1,0 +1,409 @@
+{
+ "session": "rv-nan-type",
+ "cmd": [
+  "gdb",
+  "-batch",
+  "-ex",
+  "run",
+  "-ex",
+  "bt",
+  "-ex",
+  "info registers rip",
+  "--args",
+  "/home/think/ap-snapshot/build/sitl/bin/ardurover",
+  "-w",
+  "--model",
+  "rover",
+  "--defaults",
+  "/home/think/ap-snapshot/Tools/autotest/default_params/rover.parm",
+  "-I",
+  "13",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.165230,584,0"
+ ],
+ "instance": 13,
+ "events": [
+  {
+   "t": 0.01,
+   "phase": "boot",
+   "event": "started",
+   "cmd": [
+    "gdb",
+    "-batch",
+    "-ex",
+    "run",
+    "-ex",
+    "bt",
+    "-ex",
+    "info registers rip",
+    "--args",
+    "/home/think/ap-snapshot/build/sitl/bin/ardurover",
+    "-w",
+    "--model",
+    "rover",
+    "--defaults",
+    "/home/think/ap-snapshot/Tools/autotest/default_params/rover.parm",
+    "-I",
+    "13",
+    "-s",
+    "1",
+    "--home",
+    "-35.363261,149.165230,584,0"
+   ],
+   "pid": 676
+  },
+  {
+   "t": 3.96,
+   "phase": "boot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 3.98,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 3.99,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 3.99,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 3.99,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 3.99,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 4.0,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 16
+  },
+  {
+   "t": 4.0,
+   "phase": "boot",
+   "event": "disarmed"
+  },
+  {
+   "t": 4.69,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 4.69,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 4.76,
+   "phase": "boot",
+   "event": "text",
+   "text": "Beginning INS calibration. Do not move vehicle"
+  },
+  {
+   "t": 5.35,
+   "phase": "boot",
+   "event": "text",
+   "text": "INS: alloc 6144 bytes for ISB (free=524288)"
+  },
+  {
+   "t": 5.35,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 5.35,
+   "phase": "boot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 5.35,
+   "phase": "boot",
+   "event": "text",
+   "text": "RCInput: decoding UDP (Pulses)"
+  },
+  {
+   "t": 7.36,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 7.36,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 8.96,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 8.96,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 9.04,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 9.04,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 9.04,
+   "phase": "boot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 12.64,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 12.66,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 12.84,
+   "phase": "boot",
+   "event": "text",
+   "text": "Set HOME to -35.36326 149.1652 at 584.00m"
+  },
+  {
+   "t": 22.84,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 22.85,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 22.93,
+   "phase": "boot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 29.01,
+   "phase": "boot",
+   "event": "params",
+   "values": {
+    "FRAME_CLASS": 1.0,
+    "FRAME_TYPE": 0.0,
+    "SERVO1_FUNCTION": 26.0,
+    "SERVO3_FUNCTION": 70.0,
+    "FS_GCS_ENABLE": 0.0,
+    "FS_THR_ENABLE": 1.0,
+    "FS_CRASH_CHECK": 0.0
+   }
+  },
+  {
+   "t": 29.01,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "phase"
+  },
+  {
+   "t": 29.05,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 29.09,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "text",
+   "text": "Throttle armed"
+  },
+  {
+   "t": 30.01,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "armed"
+  },
+  {
+   "t": 31.08,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "text",
+   "text": "Throttle disarmed"
+  },
+  {
+   "t": 31.09,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "text",
+   "text": "AHRS: DCM active"
+  },
+  {
+   "t": 32.02,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "disarmed"
+  },
+  {
+   "t": 32.65,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 33.13,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "case_result",
+   "case": "baseline seq1 (throttle) pct 50 2 s",
+   "seq": 1,
+   "type": 0,
+   "throttle": 50,
+   "timeout": 2,
+   "ack": 0,
+   "max_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1750,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1500,
+    "s2": 0,
+    "s3": 1500,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "Throttle armed",
+    "Throttle disarmed",
+    "AHRS: DCM active",
+    "AHRS: EKF3 active"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 34.05,
+   "phase": "motor test: baseline seq1 (throttle) pct 50 2 s",
+   "event": "text",
+   "text": "AHRS: DCM active"
+  },
+  {
+   "t": 35.13,
+   "phase": "motor test: throttle type NaN",
+   "event": "phase"
+  },
+  {
+   "t": 36.95,
+   "phase": "motor test: throttle type NaN",
+   "event": "simulator_exited",
+   "code": 0
+  },
+  {
+   "t": 36.95,
+   "phase": "motor test: throttle type NaN",
+   "event": "simulator_exited",
+   "code": 0
+  },
+  {
+   "t": 36.95,
+   "phase": "motor test: throttle type NaN",
+   "event": "case_result",
+   "case": "throttle type NaN",
+   "seq": 1,
+   "type": NaN,
+   "throttle": 50,
+   "timeout": 2,
+   "ack": null,
+   "max_pwm": {
+    "s1": 0,
+    "s2": 0,
+    "s3": 0,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 0,
+    "s2": 0,
+    "s3": 0,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": null,
+   "texts": [],
+   "armed_end": false,
+   "sim_alive": false
+  },
+  {
+   "t": 36.95,
+   "phase": "motor test: throttle type NaN",
+   "event": "simulator_exited",
+   "code": 0
+  },
+  {
+   "t": 37.02,
+   "phase": "motor test: throttle type NaN",
+   "event": "stopped",
+   "code": 0
+  }
+ ]
+}

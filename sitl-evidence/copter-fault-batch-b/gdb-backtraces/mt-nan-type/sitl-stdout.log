@@ -1,0 +1,46 @@
+
+This GDB supports auto-downloading debuginfo from the following URLs:
+  <https://debuginfod.ubuntu.com>
+Enable debuginfod for this session? (y or [n]) [answered N; input not from terminal]
+Debuginfod has been disabled.
+To make this setting permanent, add 'set debuginfod enabled off' to .gdbinit.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+Setting SIM_SPEEDUP=1.000000
+Suggested EK3_DRAG_BCOEF_* = 17.209, EK3_DRAG_MCOEF = 0.209
+Home: -35.363261 149.165230 alt=584.000000m hdg=0.000000
+Starting sketch 'ArduCopter'
+Starting SITL input
+Using Irlock at port : 9155
+Using \clock topic for DDS timing: disabled
+bind port 5910 for SERIAL0
+SERIAL0 on TCP port 5910
+Waiting for connection ....
+Connection on serial port 5910
+Loaded defaults from @ROMFS/default_params/copter.parm,@ROMFS/default_params/copter-X.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm
+Smoothing reset at 0.001
+bind port 5912 for SERIAL1
+SERIAL1 on TCP port 5912
+bind port 5913 for SERIAL2
+SERIAL2 on TCP port 5913
+validate_structures:546: Validating structures
+[New Thread 0x7ffff77ff6c0 (LWP 2520)]
+Waiting for internal clock bits to be set (current=0x00)
+Loaded defaults from @ROMFS/default_params/copter.parm,@ROMFS/default_params/copter-X.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm
+
+Thread 1 "arducopter" received signal SIGFPE, Arithmetic exception.
+0x00005555555d0988 in GCS_MAVLINK_Copter::handle_command_int_packet(__mavlink_command_int_t const&, __mavlink_message const&) ()
+#0  0x00005555555d0988 in GCS_MAVLINK_Copter::handle_command_int_packet(__mavlink_command_int_t const&, __mavlink_message const&) ()
+#1  0x00005555556cf47f in GCS_MAVLINK::try_command_long_as_command_int(__mavlink_command_long_t const&, __mavlink_message const&) ()
+#2  0x00005555556cf5c5 in GCS_MAVLINK::handle_command_long(__mavlink_message const&) ()
+#3  0x00005555556cac9b in GCS_MAVLINK::update_receive(unsigned int) [clone .part.0] ()
+#4  0x00005555556d33dd in GCS::update_receive() ()
+#5  0x00005555556ae1bc in AP_Scheduler::run(unsigned int) ()
+#6  0x00005555556aec1b in AP_Scheduler::loop() ()
+#7  0x00005555556b1d99 in AP_Vehicle::loop() ()
+#8  0x00005555557bb3f9 in HAL_SITL::run(int, char* const*, AP_HAL::HAL::Callbacks*) const ()
+#9  0x00005555555c4e54 in main ()
+rip            0x5555555d0988      0x5555555d0988 <GCS_MAVLINK_Copter::handle_command_int_packet(__mavlink_command_int_t const&, __mavlink_message const&)+392>
+=> 0x5555555d0988 <_ZN18GCS_MAVLINK_Copter25handle_command_int_packetERK23__mavlink_command_int_tRK17__mavlink_message+392>:	cvttss2si 0x4(%rsi),%ecx
+   0x5555555d098d <_ZN18GCS_MAVLINK_Copter25handle_command_int_packetERK23__mavlink_command_int_tRK17__mavlink_message+397>:	movss  0x8(%rsi),%xmm0
+   0x5555555d0992 <_ZN18GCS_MAVLINK_Copter25handle_command_int_packetERK23__mavlink_command_int_tRK17__mavlink_message+402>:	cvttss2si (%rsi),%edx

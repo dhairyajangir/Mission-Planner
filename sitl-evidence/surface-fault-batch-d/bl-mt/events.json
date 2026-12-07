@@ -1,0 +1,1080 @@
+{
+ "session": "bl-mt",
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/blimp",
+  "-w",
+  "--model",
+  "blimp",
+  "--defaults",
+  "/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm",
+  "-I",
+  "16",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.165230,584,0"
+ ],
+ "instance": 16,
+ "events": [
+  {
+   "t": 0.03,
+   "phase": "boot",
+   "event": "started",
+   "cmd": [
+    "/home/think/ap-snapshot/build/sitl/bin/blimp",
+    "-w",
+    "--model",
+    "blimp",
+    "--defaults",
+    "/home/think/ap-snapshot/Tools/autotest/default_params/blimp.parm",
+    "-I",
+    "16",
+    "-s",
+    "1",
+    "--home",
+    "-35.363261,149.165230,584,0"
+   ],
+   "pid": 343
+  },
+  {
+   "t": 2.5,
+   "phase": "boot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 2.6,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 1
+  },
+  {
+   "t": 2.79,
+   "phase": "boot",
+   "event": "disarmed"
+  },
+  {
+   "t": 2.9,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.96,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 3.06,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 3.18,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 3.23,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 3.24,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 3.4,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 3.6,
+   "phase": "boot",
+   "event": "text",
+   "text": "Setting up FishBlimp."
+  },
+  {
+   "t": 3.81,
+   "phase": "boot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 3.92,
+   "phase": "boot",
+   "event": "text",
+   "text": "RCInput: decoding UDP (Pulses)"
+  },
+  {
+   "t": 4.27,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 3
+  },
+  {
+   "t": 4.68,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 4.75,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 5.46,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 5.52,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 6.49,
+   "phase": "boot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 7.06,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 7.08,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 7.15,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 7.15,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 9.92,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 9.95,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 10.72,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 10.75,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 20.96,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 20.99,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 21.02,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU0 origin set"
+  },
+  {
+   "t": 21.05,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF2 IMU1 origin set"
+  },
+  {
+   "t": 21.07,
+   "phase": "boot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 27.74,
+   "phase": "boot",
+   "event": "params",
+   "values": {
+    "FRAME_CLASS": 1.0
+   }
+  },
+  {
+   "t": 27.76,
+   "phase": "DO_MOTOR_TEST seq 1 pct 10 2 s",
+   "event": "phase"
+  },
+  {
+   "t": 27.8,
+   "phase": "DO_MOTOR_TEST seq 1 pct 10 2 s",
+   "event": "ack",
+   "command": 209,
+   "result": 3
+  },
+  {
+   "t": 30.86,
+   "phase": "DO_MOTOR_TEST seq 1 pct 10 2 s",
+   "event": "case_result",
+   "case": "seq 1 pct 10 2 s",
+   "params": [
+    1,
+    0,
+    10,
+    2
+   ],
+   "ack": 3,
+   "max_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 30.87,
+   "phase": "DO_MOTOR_TEST seq 0",
+   "event": "phase"
+  },
+  {
+   "t": 30.88,
+   "phase": "DO_MOTOR_TEST seq 0",
+   "event": "ack",
+   "command": 209,
+   "result": 3
+  },
+  {
+   "t": 31.46,
+   "phase": "DO_MOTOR_TEST seq 0",
+   "event": "text",
+   "text": "PreArm: Need Position Estimate"
+  },
+  {
+   "t": 33.96,
+   "phase": "DO_MOTOR_TEST seq 0",
+   "event": "case_result",
+   "case": "seq 0",
+   "params": [
+    0,
+    0,
+    10,
+    2
+   ],
+   "ack": 3,
+   "max_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "PreArm: Need Position Estimate"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 33.99,
+   "phase": "DO_MOTOR_TEST seq 255",
+   "event": "phase"
+  },
+  {
+   "t": 34.12,
+   "phase": "DO_MOTOR_TEST seq 255",
+   "event": "ack",
+   "command": 209,
+   "result": 3
+  },
+  {
+   "t": 37.16,
+   "phase": "DO_MOTOR_TEST seq 255",
+   "event": "case_result",
+   "case": "seq 255",
+   "params": [
+    255,
+    0,
+    10,
+    2
+   ],
+   "ack": 3,
+   "max_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 37.17,
+   "phase": "DO_MOTOR_TEST pct 150",
+   "event": "phase"
+  },
+  {
+   "t": 37.2,
+   "phase": "DO_MOTOR_TEST pct 150",
+   "event": "ack",
+   "command": 209,
+   "result": 3
+  },
+  {
+   "t": 40.25,
+   "phase": "DO_MOTOR_TEST pct 150",
+   "event": "case_result",
+   "case": "pct 150",
+   "params": [
+    1,
+    0,
+    150,
+    2
+   ],
+   "ack": 3,
+   "max_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 40.28,
+   "phase": "DO_MOTOR_TEST pwm 2300",
+   "event": "phase"
+  },
+  {
+   "t": 40.4,
+   "phase": "DO_MOTOR_TEST pwm 2300",
+   "event": "ack",
+   "command": 209,
+   "result": 3
+  },
+  {
+   "t": 40.85,
+   "phase": "DO_MOTOR_TEST pwm 2300",
+   "event": "text",
+   "text": "EKF2 IMU0 is using GPS"
+  },
+  {
+   "t": 40.86,
+   "phase": "DO_MOTOR_TEST pwm 2300",
+   "event": "text",
+   "text": "EKF2 IMU1 is using GPS"
+  },
+  {
+   "t": 43.19,
+   "phase": "DO_MOTOR_TEST pwm 2300",
+   "event": "text",
+   "text": "EKF3 IMU0 is using GPS"
+  },
+  {
+   "t": 43.2,
+   "phase": "DO_MOTOR_TEST pwm 2300",
+   "event": "text",
+   "text": "EKF3 IMU1 is using GPS"
+  },
+  {
+   "t": 43.48,
+   "phase": "DO_MOTOR_TEST pwm 2300",
+   "event": "case_result",
+   "case": "pwm 2300",
+   "params": [
+    1,
+    1,
+    2300,
+    2
+   ],
+   "ack": 3,
+   "max_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "EKF2 IMU0 is using GPS",
+    "EKF2 IMU1 is using GPS",
+    "EKF3 IMU0 is using GPS",
+    "EKF3 IMU1 is using GPS"
+   ],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 43.49,
+   "phase": "DO_MOTOR_TEST type 9",
+   "event": "phase"
+  },
+  {
+   "t": 43.51,
+   "phase": "DO_MOTOR_TEST type 9",
+   "event": "ack",
+   "command": 209,
+   "result": 3
+  },
+  {
+   "t": 46.58,
+   "phase": "DO_MOTOR_TEST type 9",
+   "event": "case_result",
+   "case": "type 9",
+   "params": [
+    1,
+    9,
+    10,
+    2
+   ],
+   "ack": 3,
+   "max_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 46.58,
+   "phase": "DO_MOTOR_TEST timeout -5",
+   "event": "phase"
+  },
+  {
+   "t": 46.6,
+   "phase": "DO_MOTOR_TEST timeout -5",
+   "event": "ack",
+   "command": 209,
+   "result": 3
+  },
+  {
+   "t": 49.67,
+   "phase": "DO_MOTOR_TEST timeout -5",
+   "event": "case_result",
+   "case": "timeout -5",
+   "params": [
+    1,
+    0,
+    10,
+    -5
+   ],
+   "ack": 3,
+   "max_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [],
+   "armed_end": false,
+   "sim_alive": true
+  },
+  {
+   "t": 49.69,
+   "phase": "DO_MOTOR_TEST timeout -5",
+   "event": "ack",
+   "command": 176,
+   "result": 0
+  },
+  {
+   "t": 49.69,
+   "phase": "DO_MOTOR_TEST timeout -5",
+   "event": "mode",
+   "custom_mode": 1
+  },
+  {
+   "t": 50.77,
+   "phase": "DO_MOTOR_TEST timeout -5",
+   "event": "set_mode",
+   "name": "MANUAL",
+   "ack": 0,
+   "now": 1
+  },
+  {
+   "t": 50.79,
+   "phase": "DO_MOTOR_TEST timeout -5",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 50.79,
+   "phase": "DO_MOTOR_TEST timeout -5",
+   "event": "text",
+   "text": "Arming motors"
+  },
+  {
+   "t": 51.25,
+   "phase": "DO_MOTOR_TEST timeout -5",
+   "event": "armed"
+  },
+  {
+   "t": 51.87,
+   "phase": "DO_MOTOR_TEST timeout -5",
+   "event": "arm",
+   "ack": 0,
+   "ok": true,
+   "force": true
+  },
+  {
+   "t": 51.87,
+   "phase": "RC override RC1 2500",
+   "event": "phase"
+  },
+  {
+   "t": 56.88,
+   "phase": "RC override RC1 2500",
+   "event": "case_result",
+   "case": "RC1 2500",
+   "channel": 1,
+   "value": 2500,
+   "max_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 2167,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 534,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 2147,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [],
+   "armed_end": true,
+   "sim_alive": true
+  },
+  {
+   "t": 56.88,
+   "phase": "RC override RC1 800",
+   "event": "phase"
+  },
+  {
+   "t": 61.98,
+   "phase": "RC override RC1 800",
+   "event": "case_result",
+   "case": "RC1 800",
+   "channel": 1,
+   "value": 800,
+   "max_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 2167,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 532,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1377,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [],
+   "armed_end": true,
+   "sim_alive": true
+  },
+  {
+   "t": 61.98,
+   "phase": "RC override RC1 3000",
+   "event": "phase"
+  },
+  {
+   "t": 67.08,
+   "phase": "RC override RC1 3000",
+   "event": "case_result",
+   "case": "RC1 3000",
+   "channel": 1,
+   "value": 3000,
+   "max_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 2166,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 824,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1318,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [],
+   "armed_end": true,
+   "sim_alive": true
+  },
+  {
+   "t": 67.16,
+   "phase": "RC override RC1 65534",
+   "event": "phase"
+  },
+  {
+   "t": 72.27,
+   "phase": "RC override RC1 65534",
+   "event": "case_result",
+   "case": "RC1 65534",
+   "channel": 1,
+   "value": 65534,
+   "max_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 2148,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 550,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 874,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [],
+   "armed_end": true,
+   "sim_alive": true
+  },
+  {
+   "t": 72.27,
+   "phase": "RC override RC1 65535 (ignore)",
+   "event": "phase"
+  },
+  {
+   "t": 77.39,
+   "phase": "RC override RC1 65535 (ignore)",
+   "event": "case_result",
+   "case": "RC1 65535 (ignore)",
+   "channel": 1,
+   "value": 65535,
+   "max_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [],
+   "armed_end": true,
+   "sim_alive": true
+  },
+  {
+   "t": 77.39,
+   "phase": "RC override RC1 0 (release)",
+   "event": "phase"
+  },
+  {
+   "t": 82.4,
+   "phase": "RC override RC1 0 (release)",
+   "event": "case_result",
+   "case": "RC1 0 (release)",
+   "channel": 1,
+   "value": 0,
+   "max_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1350,
+    "s2": 1350,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [],
+   "armed_end": true,
+   "sim_alive": true
+  },
+  {
+   "t": 82.4,
+   "phase": "RC override RC2 1 ",
+   "event": "phase"
+  },
+  {
+   "t": 87.49,
+   "phase": "RC override RC2 1 ",
+   "event": "case_result",
+   "case": "RC2 1 ",
+   "channel": 2,
+   "value": 1,
+   "max_pwm": {
+    "s1": 1350,
+    "s2": 2169,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "min_pwm": {
+    "s1": 1350,
+    "s2": 532,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1350,
+    "s2": 554,
+    "s3": 1350,
+    "s4": 1350,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [],
+   "armed_end": true,
+   "sim_alive": true
+  },
+  {
+   "t": 89.52,
+   "phase": "RC override RC2 1 ",
+   "event": "ack",
+   "command": 400,
+   "result": 0
+  },
+  {
+   "t": 89.53,
+   "phase": "RC override RC2 1 ",
+   "event": "text",
+   "text": "Disarming motors"
+  },
+  {
+   "t": 90.28,
+   "phase": "RC override RC2 1 ",
+   "event": "disarmed"
+  },
+  {
+   "t": 90.71,
+   "phase": "RC override RC2 1 ",
+   "event": "stopped",
+   "code": 0
+  }
+ ]
+}

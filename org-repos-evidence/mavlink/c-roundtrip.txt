@@ -1,0 +1,10 @@
+heartbeat wire bytes=21 magic=0xfd
+decoded msgid=0 type=6 autopilot=8 sys=255 comp=190
+valid                        bytes= 21 frames_ok=1 bad_crc=0 bad_sig=0 parse_error=0 drop_count=0 state_after=1
+bad_crc                      bytes= 21 frames_ok=0 bad_crc=1 bad_sig=0 parse_error=0 drop_count=0 state_after=1
+payload_bitflip              bytes= 21 frames_ok=0 bad_crc=1 bad_sig=0 parse_error=0 drop_count=0 state_after=1
+truncated_half               bytes= 10 frames_ok=0 bad_crc=0 bad_sig=0 parse_error=0 drop_count=0 state_after=11
+truncated_then_valid         bytes= 29 frames_ok=0 bad_crc=1 bad_sig=0 parse_error=0 drop_count=0 state_after=1
+len_inflated_then_2_valid    bytes= 63 frames_ok=0 bad_crc=0 bad_sig=0 parse_error=0 drop_count=0 state_after=11
+unknown_incompat_flag        bytes= 21 frames_ok=0 bad_crc=0 bad_sig=0 parse_error=0 drop_count=0 state_after=1
+compiler: gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0

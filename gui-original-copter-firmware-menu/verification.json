@@ -1,0 +1,69 @@
+{
+  "matching_release_files": 1317,
+  "archive_sha256": "ff3694f7a9038caf756545049dd7aef74e3d0d8fe3586e87aa881045704dd6f9",
+  "startup_complete_log": true,
+  "sitl_waited_for_tcp": true,
+  "telemetry_retained": true,
+  "pages": {
+    "firmware": {
+      "image_sha256": "c43fe28629bf00e168bcb03781c2e45c38165117bfee9921763094a4675359dd",
+      "tree_sha256": "c105fd42ed63fb2bc1a4810d64ce69d112ead41ea366f34cc1a2cbc2ecb0fd53",
+      "ftp_first_6s": [],
+      "all_gcs_ids_first_6s": {
+        "0": 6,
+        "111": 1
+      },
+      "selected_gcs_messages_first_6s": {
+        "HEARTBEAT": 6
+      },
+      "gcs_commands_first_6s": {}
+    }
+  },
+  "startup_evidence_sha256": {
+    "startup.png": "5d52d5dfe5317203ed93f2e0aea33cdbee8f067f67c2a3876813c370b7f3fbed",
+    "windows-startup.txt": "336afcefb687f5d691190fb0694108d2b845565f221296a914ebcdadada40f15",
+    "release.log": "d331334bfb304571a412a0723d596660ed1d4f357365799bb4adbb366aadd46e",
+    "observation.log": "fef0cabf5f8c1e70304325e04a31b8fbc5b696234e3bf2e3af8797e555bc0fd1",
+    "copter.log": "8c6b81261b40d3c49936a13da6b46a52d9ff5f8dca4321efa838177165521577"
+  },
+  "application_logged_tcp_open": true,
+  "application_logged_autoconnect_start": true,
+  "heartbeats": 196,
+  "armed_heartbeats": 0,
+  "tlog_gz_sha256": "967736ed94087e0f965167444057963827720ae013b889a6bdebb9a78cecb02d",
+  "all_gcs_ids": {
+    "0": 197,
+    "110": 3,
+    "111": 19,
+    "183": 2,
+    "253": 3,
+    "66": 76,
+    "76": 30
+  },
+  "selected_gcs_messages": {
+    "COMMAND_LONG": 30,
+    "FILE_TRANSFER_PROTOCOL": 3,
+    "HEARTBEAT": 197,
+    "REQUEST_DATA_STREAM": 76
+  },
+  "gcs_commands": {
+    "42428": 2,
+    "511": 5,
+    "512": 21,
+    "520": 2
+  },
+  "menus": {
+    "connected": [
+      "Install Firmware"
+    ],
+    "disconnected": [
+      "Install Firmware",
+      "Install Firmware Legacy"
+    ]
+  },
+  "prior_disconnected_evidence_sha256": {
+    "setup.png": "74a2c4e50cc370007fcf5b57ea9bd32648881c73dc343839d08818efa61040d3",
+    "windows-setup.txt": "69512307076763bc515635471db2a9ca0f9675a2e070dbd0d62bcddbc707d040",
+    "release.log": "7ef99b33e92aa51e16a6843ddb9d3c3b87c80ed5751ab3fa033b4b7dcc8fd1d4"
+  }
+}

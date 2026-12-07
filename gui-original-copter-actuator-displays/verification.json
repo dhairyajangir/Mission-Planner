@@ -1,0 +1,72 @@
+{
+  "matching_release_files": 1317,
+  "archive_sha256": "ff3694f7a9038caf756545049dd7aef74e3d0d8fe3586e87aa881045704dd6f9",
+  "startup_complete_log": true,
+  "sitl_waited_for_tcp": true,
+  "telemetry_retained": true,
+  "pages": {
+    "motor": {
+      "image_sha256": "b5f64d7e98edef385325f26978e11c308a6a0f0c052de2b694eb8ee4503baf28",
+      "tree_sha256": "f881ace7030a4551459169b66827f68261ccad9126deeb7bfdeb62277354b063",
+      "ftp_first_6s": [],
+      "all_gcs_ids_first_6s": {
+        "0": 6
+      },
+      "selected_gcs_messages_first_6s": {
+        "HEARTBEAT": 6
+      },
+      "gcs_commands_first_6s": {}
+    },
+    "parachute": {
+      "image_sha256": "8f011e0c66c8f1f5d28efadc971dc407a354a9e5c74636e96c2869d3bfe6bf0d",
+      "tree_sha256": "20ff3308f935d4f8beaaef0fc02aa645f9e2630d2a37dc9bb16cce83c79f584e",
+      "ftp_first_6s": [],
+      "all_gcs_ids_first_6s": {
+        "0": 6,
+        "111": 1
+      },
+      "selected_gcs_messages_first_6s": {
+        "HEARTBEAT": 6
+      },
+      "gcs_commands_first_6s": {}
+    }
+  },
+  "startup_evidence_sha256": {
+    "startup.png": "61dfc4235a1d09d1f49e19f7c7e0202e89d20593c348b3660f198e9e94869a41",
+    "windows-startup.txt": "0b1e2f5e2f958bee82c60c103ad600e436e060f45ac389306ad6867a7183dbdd",
+    "release.log": "8f68cf86af0404b7c2094ea4a713538b5e72ba4365597aa0ea8fe4482e451cd8",
+    "observation.log": "41989569e6fdbee5d369666d8d11483acbeadc2e43057b4411cbe1c0e8ca4f49",
+    "copter.log": "0621c61de623f92419d36b5ee0fd4fc3eddac2ad0a8f4bcbeaa15262be40b754"
+  },
+  "application_logged_tcp_open": true,
+  "application_logged_autoconnect_start": true,
+  "heartbeats": 277,
+  "armed_heartbeats": 0,
+  "tlog_gz_sha256": "d3ba0a43fc5d61a12f89b88f752d52e0ea7d242cfcadc537d3d69e514324be9f",
+  "all_gcs_ids": {
+    "0": 278,
+    "110": 3,
+    "111": 27,
+    "183": 1,
+    "253": 3,
+    "66": 82,
+    "76": 38
+  },
+  "selected_gcs_messages": {
+    "COMMAND_LONG": 38,
+    "FILE_TRANSFER_PROTOCOL": 3,
+    "HEARTBEAT": 278,
+    "REQUEST_DATA_STREAM": 82
+  },
+  "gcs_commands": {
+    "42428": 2,
+    "511": 7,
+    "512": 28,
+    "520": 1
+  },
+  "optional_menu": [
+    "Motor Test",
+    "Parachute"
+  ],
+  "settled_parachute_selection_sha256": "1094b2dcb933d944fa215e7006a0aac684a066ee973536192648a648c6253307"
+}

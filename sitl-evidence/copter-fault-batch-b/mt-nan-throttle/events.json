@@ -1,0 +1,378 @@
+{
+ "session": "mt-nan-throttle",
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/arducopter",
+  "-w",
+  "--model",
+  "X",
+  "--defaults",
+  "/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm",
+  "-I",
+  "15",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.165230,584.000000,0"
+ ],
+ "instance": 15,
+ "dataflash": [],
+ "events": [
+  {
+   "t": 0.04,
+   "phase": "boot",
+   "event": "started",
+   "cmd": [
+    "/home/think/ap-snapshot/build/sitl/bin/arducopter",
+    "-w",
+    "--model",
+    "X",
+    "--defaults",
+    "/home/think/ap-snapshot/Tools/autotest/default_params/copter.parm,/home/think/ap-snapshot/Tools/autotest/default_params/copter-X.parm",
+    "-I",
+    "15",
+    "-s",
+    "1",
+    "--home",
+    "-35.363261,149.165230,584.000000,0"
+   ],
+   "pid": 457
+  },
+  {
+   "t": 2.46,
+   "phase": "boot",
+   "event": "connected",
+   "sysid": 1
+  },
+  {
+   "t": 2.47,
+   "phase": "boot",
+   "event": "mode",
+   "custom_mode": 0
+  },
+  {
+   "t": 2.49,
+   "phase": "boot",
+   "event": "disarmed"
+  },
+  {
+   "t": 2.51,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.52,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.52,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.53,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.54,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.54,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 2.55,
+   "phase": "boot",
+   "event": "ack",
+   "command": 511,
+   "result": 0
+  },
+  {
+   "t": 3.06,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 1 calibration complete"
+  },
+  {
+   "t": 3.08,
+   "phase": "boot",
+   "event": "text",
+   "text": "Barometer 2 calibration complete"
+  },
+  {
+   "t": 3.58,
+   "phase": "boot",
+   "event": "text",
+   "text": "ArduPilot Ready"
+  },
+  {
+   "t": 3.87,
+   "phase": "boot",
+   "event": "text",
+   "text": "RC7: SaveWaypoint LOW"
+  },
+  {
+   "t": 5.58,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 initialised"
+  },
+  {
+   "t": 5.59,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 initialised"
+  },
+  {
+   "t": 5.59,
+   "phase": "boot",
+   "event": "text",
+   "text": "AHRS: EKF3 active"
+  },
+  {
+   "t": 6.92,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 tilt alignment complete"
+  },
+  {
+   "t": 6.94,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 tilt alignment complete"
+  },
+  {
+   "t": 7.02,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 7.02,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  },
+  {
+   "t": 10.94,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: probing for u-blox at 230400 baud"
+  },
+  {
+   "t": 10.96,
+   "phase": "boot",
+   "event": "text",
+   "text": "GPS 1: detected u-blox"
+  },
+  {
+   "t": 21.17,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU0 origin set"
+  },
+  {
+   "t": 21.2,
+   "phase": "boot",
+   "event": "text",
+   "text": "Field Elevation Set: 584m"
+  },
+  {
+   "t": 21.36,
+   "phase": "boot",
+   "event": "text",
+   "text": "EKF3 IMU1 origin set"
+  },
+  {
+   "t": 32.09,
+   "phase": "boot",
+   "event": "params",
+   "values": {
+    "FS_THR_ENABLE": 1.0,
+    "FS_GCS_ENABLE": 0.0,
+    "FS_EKF_ACTION": 1.0
+   }
+  },
+  {
+   "t": 32.1,
+   "phase": "motor test: baseline seq1 pct10 2s",
+   "event": "phase"
+  },
+  {
+   "t": 32.13,
+   "phase": "motor test: baseline seq1 pct10 2s",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 32.13,
+   "phase": "motor test: baseline seq1 pct10 2s",
+   "event": "text",
+   "text": "starting motor test"
+  },
+  {
+   "t": 32.19,
+   "phase": "motor test: baseline seq1 pct10 2s",
+   "event": "armed"
+  },
+  {
+   "t": 34.16,
+   "phase": "motor test: baseline seq1 pct10 2s",
+   "event": "text",
+   "text": "finished motor test"
+  },
+  {
+   "t": 34.27,
+   "phase": "motor test: baseline seq1 pct10 2s",
+   "event": "disarmed"
+  },
+  {
+   "t": 36.19,
+   "phase": "motor test: baseline seq1 pct10 2s",
+   "event": "motor_test_result",
+   "case": "baseline seq1 pct10 2s",
+   "seq": 1,
+   "type": 0,
+   "throttle": 10,
+   "timeout": 2,
+   "count": 0,
+   "ack": 0,
+   "peak_pwm": {
+    "s1": 1100,
+    "s2": 1000,
+    "s3": 1000,
+    "s4": 1000,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": {
+    "s1": 1000,
+    "s2": 1000,
+    "s3": 1000,
+    "s4": 1000,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "texts": [
+    "starting motor test",
+    "finished motor test"
+   ]
+  },
+  {
+   "t": 38.2,
+   "phase": "motor test: pct NaN",
+   "event": "phase"
+  },
+  {
+   "t": 38.22,
+   "phase": "motor test: pct NaN",
+   "event": "ack",
+   "command": 209,
+   "result": 0
+  },
+  {
+   "t": 38.22,
+   "phase": "motor test: pct NaN",
+   "event": "text",
+   "text": "starting motor test"
+  },
+  {
+   "t": 39.46,
+   "phase": "motor test: pct NaN",
+   "event": "simulator_exited",
+   "code": -6
+  },
+  {
+   "t": 39.48,
+   "phase": "motor test: pct NaN",
+   "event": "motor_test_result",
+   "case": "pct NaN",
+   "seq": 1,
+   "type": 0,
+   "throttle": NaN,
+   "timeout": 2,
+   "count": 0,
+   "ack": 0,
+   "peak_pwm": {
+    "s1": 0,
+    "s2": 0,
+    "s3": 0,
+    "s4": 0,
+    "s5": 0,
+    "s6": 0,
+    "s7": 0,
+    "s8": 0
+   },
+   "last_pwm": null,
+   "texts": [
+    "starting motor test"
+   ]
+  },
+  {
+   "t": 39.49,
+   "phase": "motor test: pct NaN",
+   "event": "simulator_exited",
+   "code": -6
+  },
+  {
+   "t": 39.5,
+   "phase": "after tests",
+   "event": "phase"
+  },
+  {
+   "t": 39.5,
+   "phase": "after tests",
+   "event": "simulator_exited",
+   "code": -6
+  },
+  {
+   "t": 39.51,
+   "phase": "after tests",
+   "event": "simulator_exited",
+   "code": -6
+  },
+  {
+   "t": 39.51,
+   "phase": "after tests",
+   "event": "simulator_exited",
+   "code": -6
+  },
+  {
+   "t": 39.52,
+   "phase": "after tests",
+   "event": "params",
+   "values": {
+    "FS_THR_ENABLE": null,
+    "FS_GCS_ENABLE": null,
+    "FS_EKF_ACTION": null
+   }
+  },
+  {
+   "t": 39.68,
+   "phase": "after tests",
+   "event": "stopped",
+   "code": -6
+  }
+ ]
+}

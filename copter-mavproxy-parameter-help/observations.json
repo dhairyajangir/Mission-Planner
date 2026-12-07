@@ -1,0 +1,8 @@
+{
+  "selected_parameter": "OSD_TYPE",
+  "metadata_entries": 5799,
+  "present_heading": "OSD_TYPE: OSD type",
+  "warm_after_removal": "identical help body",
+  "fresh_after_removal": "Param XML (<local path>) does not exist",
+  "same_fresh_reader_after_restoration": "identical complete output"
+}

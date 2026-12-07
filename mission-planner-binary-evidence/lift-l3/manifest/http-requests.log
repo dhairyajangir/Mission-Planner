@@ -1,0 +1,9 @@
+22:01:30.608 CONNECT firmware.ardupilot.org:443 -> REFUSED (external TLS tunnel)
+22:01:30.662 GET /manifest-good.json.gz -> SERVED fixture 539 bytes
+22:01:32.391 CONNECT raw.githubusercontent.com:443 -> REFUSED (external TLS tunnel)
+22:01:36.621 GET /manifest-malformed.json.gz -> SERVED fixture 94 bytes
+22:01:36.864 GET /manifest-bad-version.json.gz -> SERVED fixture 545 bytes
+22:01:36.977 GET /manifest-not-gzip.json.gz -> SERVED fixture 5357 bytes
+22:01:37.040 GET /missing.json.gz -> 404 no fixture
+22:01:37.052 GET /manifest-malformed.json.gz -> SERVED fixture 94 bytes
+22:01:37.082 CONNECT firmware.ardupilot.org:443 -> REFUSED (external TLS tunnel)

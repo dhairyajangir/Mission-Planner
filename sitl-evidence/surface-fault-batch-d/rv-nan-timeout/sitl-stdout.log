@@ -1,0 +1,42 @@
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+Setting SIM_SPEEDUP=1.000000
+Home: -35.363261 149.165230 alt=584.000000m hdg=0.000000
+Starting sketch 'Rover'
+Starting SITL input
+Using Irlock at port : 9135
+Using \clock topic for DDS timing: disabled
+bind port 5890 for SERIAL0
+SERIAL0 on TCP port 5890
+Waiting for connection ....
+Connection on serial port 5890
+Loaded defaults from @ROMFS/default_params/rover.parm,/home/think/ap-snapshot/Tools/autotest/default_params/rover.parm
+bind port 5892 for SERIAL1
+SERIAL1 on TCP port 5892
+bind port 5893 for SERIAL2
+SERIAL2 on TCP port 5893
+validate_structures:546: Validating structures
+[New Thread 0x7ffff77ff6c0 (LWP 917)]
+Waiting for internal clock bits to be set (current=0x00)
+
+Thread 1 "ardurover" received signal SIGFPE, Arithmetic exception.
+MIN<float, short> (one=@0x7fffffffd9c4: nan(0x400000), two=@0x55555597ced0: 30000) at ../../libraries/AP_Math/AP_Math.h:302
+302	    return one < two ? one : two;
+#0  MIN<float, short> (one=@0x7fffffffd9c4: nan(0x400000), two=@0x55555597ced0: 30000) at ../../libraries/AP_Math/AP_Math.h:302
+#1  0x00005555555d8873 in Rover::mavlink_motor_test_start (this=0x555555afd020 <rover>, gcs_chan=..., motor_instance=AP_MotorsUGV::MOTOR_TEST_THROTTLE, throttle_type=0 '\000', throttle_value=30, timeout_sec=nan(0x400000)) at ../../Rover/motor_test.cpp:144
+#2  0x00005555555c1d3e in GCS_MAVLINK_Rover::handle_command_int_packet (this=0x555555ba59b0, packet=..., msg=...) at ../../Rover/GCS_MAVLink_Rover.cpp:488
+#3  0x00005555556eb1a6 in GCS_MAVLINK::try_command_long_as_command_int (this=0x555555ba59b0, packet=..., msg=...) at ../../libraries/GCS_MAVLink/GCS_Common.cpp:5330
+#4  0x00005555556eb3e5 in GCS_MAVLINK::handle_command_long (this=0x555555ba59b0, msg=...) at ../../libraries/GCS_MAVLink/GCS_Common.cpp:5383
+#5  0x00005555556e9a2c in GCS_MAVLINK::handle_message (this=0x555555ba59b0, msg=...) at ../../libraries/GCS_MAVLink/GCS_Common.cpp:4400
+#6  0x00005555555c2038 in GCS_MAVLINK_Rover::handle_message (this=0x555555ba59b0, msg=...) at ../../Rover/GCS_MAVLink_Rover.cpp:562
+#7  0x00005555556e3bc5 in GCS_MAVLINK::raw_packetReceived (this=0x555555ba59b0, framing_status=1 '\001', status=..., msg=...) at ../../libraries/GCS_MAVLink/GCS_Common.cpp:1924
+#8  0x00005555556e3e27 in GCS_MAVLINK::update_receive (this=0x555555ba59b0, max_time_us=1000) at ../../libraries/GCS_MAVLink/GCS_Common.cpp:1976
+#9  0x00005555556e5d18 in GCS::update_receive (this=0x555555b09f10 <rover+52976>) at ../../libraries/GCS_MAVLink/GCS_Common.cpp:2798
+#10 0x00005555555cb003 in Functor<void>::method_wrapper<GCS, &GCS::update_receive> (obj=0x555555b09f10 <rover+52976>) at ../../libraries/AP_HAL/utility/functor.h:88
+#11 0x000055555565ebf0 in Functor<void>::operator() (this=0x555555acdae0 <Rover::scheduler_tasks+448>) at ../../libraries/AP_HAL/utility/functor.h:54
+#12 0x00005555556bdd7d in AP_Scheduler::run (this=0x555555afd170 <rover+336>, time_available=20000) at ../../libraries/AP_Scheduler/AP_Scheduler.cpp:270
+#13 0x00005555556be22e in AP_Scheduler::loop (this=0x555555afd170 <rover+336>) at ../../libraries/AP_Scheduler/AP_Scheduler.cpp:399
+#14 0x00005555556c1bff in AP_Vehicle::loop (this=0x555555afd020 <rover>) at ../../libraries/AP_Vehicle/AP_Vehicle.cpp:580
+#15 0x0000555555801348 in HAL_SITL::run (this=0x555555b1e100 <hal_sitl_inst>, argc=12, argv=0x7fffffffe0e8, callbacks=0x555555afd020 <rover>) at ../../libraries/AP_HAL_SITL/HAL_SITL_Class.cpp:303
+#16 0x00005555555caa2e in main (argc=12, argv=0x7fffffffe0e8) at ../../Rover/Rover.cpp:560
+rip            0x5555555d899e      0x5555555d899e <MIN<float, short>(float const&, short const&)+36>

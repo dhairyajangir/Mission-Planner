@@ -1,0 +1,1214 @@
+If your error is about Microsoft.DirectX.DirectInput, please install the latest directx redist from here http://www.microsoft.com/en-us/download/details.aspx?id=35 
+
+
+Debug under mono    MONO_LOG_LEVEL=debug mono MissionPlanner.exe
+To fix any filename case issues under mono use    export MONO_IOMAP=drive:case
+for pinvoke      MONO_LOG_LEVEL=debug MONO_LOG_MASK=dll mono MissionPlanner.exe
+watch -n 1 ls -l /proc/$(pidof mono)/fd
+watch -n 1 lsof -p $(pidof mono)
+Data Dir /home/test/.local/share/Mission Planner/
+Log Dir /home/test/.local/share/Mission Planner/logs
+Running Dir /opt/mp/
+User Data Dir /home/test/.local/share/Mission Planner/
+PlacesRecentDocuments Dir 
+PlacesDesktop Dir /home/test/Desktop
+PlacesPersonal Dir /home/test
+PlacesMyComputer Dir 
+Gtk not found (missing LD_LIBRARY_PATH to libgtk-x11-2.0.so.0?), using built-in colorscheme
+INFO MissionPlanner.Program - ******************* Logging Configured *******************
+INFO MissionPlanner.Program - /opt/mp/x64/libSkiaSharp
+ERROR MissionPlanner.Program - System.DllNotFoundException: libdl.so assembly:<unknown assembly> type:<unknown type> member:(null)
+  at (wrapper managed-to-native) MissionPlanner.Utilities.NativeLibrary.dlopen(string,int)
+  at MissionPlanner.Program.Start (System.String[] args) <0x56bc8099da80 + 0x00424> in <b0e70e19ad564dc7bb0b8e33a4ca21c0>:0 
+4.0.0.0
+Splash .ctor
+IconFile
+Splash.Show()
+Debugger.IsAttached False
+Application.DoEvents
+Application.DoEvents
+Setup GMaps 1
+Setup GMaps 2
+Setup GoogleMapProvider API
+Setup Tracking.productName
+Setup Tracking.primaryScreenBitsPerPixel
+Setup Settings.Instance.UserAgent
+Setup check gdal dir
+Setup gdal
+INFO GDAL.GDAL - GDAL static ctor
+ERROR GDAL.GDAL - System.EntryPointNotFoundException: SetDllDirectory assembly:<unknown assembly> type:<unknown type> member:(null)
+  at (wrapper managed-to-native) GDAL.GDAL.SetDllDirectory(string)
+  at GDAL.GDAL..cctor () <0x56bc81313500 + 0x000c6> in <56f62328a3444c2c8fe767f126f1f736>:0 
+ERROR GDAL.GDAL - System.TypeInitializationException: The type initializer for 'OSGeo.GDAL.GdalPINVOKE' threw an exception. ---> System.TypeInitializationException: The type initializer for 'SWIGExceptionHelper' threw an exception. ---> System.DllNotFoundException: gdal_wrap assembly:<unknown assembly> type:<unknown type> member:(null)
+  at (wrapper managed-to-native) OSGeo.GDAL.GdalPINVOKE+SWIGExceptionHelper.SWIGRegisterExceptionCallbacks_Gdal(OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate)
+  at OSGeo.GDAL.GdalPINVOKE+SWIGExceptionHelper..cctor () <0x56bc81323d28 + 0x0015c> in <48d1eae6ebd945f993d99bbd0863755c>:0 
+   --- End of inner exception stack trace ---
+  at OSGeo.GDAL.GdalPINVOKE..cctor () <0x56bc81320288 + 0x00002> in <48d1eae6ebd945f993d99bbd0863755c>:0 
+   --- End of inner exception stack trace ---
+  at OSGeo.GDAL.Gdal.AllRegister () <0x56bc8131fc68 + 0x00004> in <48d1eae6ebd945f993d99bbd0863755c>:0 
+  at GDAL.GdalConfiguration.ConfigureGdal () <0x56bc8131f458 + 0x0000e> in <56f62328a3444c2c8fe767f126f1f736>:0 
+  at GDAL.GDAL..cctor () <0x56bc81313500 + 0x000ee> in <56f62328a3444c2c8fe767f126f1f736>:0 
+ERROR GDAL.GDAL - System.TypeInitializationException: The type initializer for 'OSGeo.OGR.Ogr' threw an exception. ---> System.TypeInitializationException: The type initializer for 'OSGeo.OGR.OgrPINVOKE' threw an exception. ---> System.TypeInitializationException: The type initializer for 'SWIGExceptionHelper' threw an exception. ---> System.DllNotFoundException: ogr_wrap assembly:<unknown assembly> type:<unknown type> member:(null)
+  at (wrapper managed-to-native) OSGeo.OGR.OgrPINVOKE+SWIGExceptionHelper.SWIGRegisterExceptionCallbacks_Ogr(OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate)
+  at OSGeo.OGR.OgrPINVOKE+SWIGExceptionHelper..cctor () <0x56bc8133a930 + 0x0015c> in <1f4e8e1f025945059652f9c259c5a3b4>:0 
+   --- End of inner exception stack trace ---
+  at OSGeo.OGR.OgrPINVOKE..cctor () <0x56bc81330fd0 + 0x00002> in <1f4e8e1f025945059652f9c259c5a3b4>:0 
+   --- End of inner exception stack trace ---
+  at OSGeo.OGR.Ogr..cctor () <0x56bc81330558 + 0x00014> in <1f4e8e1f025945059652f9c259c5a3b4>:0 
+   --- End of inner exception stack trace ---
+  at GDAL.GdalConfiguration.ConfigureOgr () <0x56bc81321870 + 0x0000e> in <56f62328a3444c2c8fe767f126f1f736>:0 
+  at GDAL.GDAL..cctor () <0x56bc81313500 + 0x00112> in <56f62328a3444c2c8fe767f126f1f736>:0 
+INFO GDAL.GDAL - GDAL static ctor - SpatialReference
+ERROR GDAL.GDAL - System.TypeInitializationException: The type initializer for 'OSGeo.OSR.OsrPINVOKE' threw an exception. ---> System.TypeInitializationException: The type initializer for 'SWIGExceptionHelper' threw an exception. ---> System.DllNotFoundException: osr_wrap assembly:<unknown assembly> type:<unknown type> member:(null)
+  at (wrapper managed-to-native) OSGeo.OSR.OsrPINVOKE+SWIGExceptionHelper.SWIGRegisterExceptionCallbacks_Osr(OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate)
+  at OSGeo.OSR.OsrPINVOKE+SWIGExceptionHelper..cctor () <0x56bc81344608 + 0x0015c> in <39e26f9222b3432085b408e97bb51b0d>:0 
+   --- End of inner exception stack trace ---
+  at OSGeo.OSR.OsrPINVOKE..cctor () <0x56bc80da31e0 + 0x00002> in <39e26f9222b3432085b408e97bb51b0d>:0 
+   --- End of inner exception stack trace ---
+  at OSGeo.OSR.SpatialReference..ctor (System.String wkt) <0x56bc80da2ba8 + 0x0000a> in <39e26f9222b3432085b408e97bb51b0d>:0 
+  at GDAL.GDAL..cctor () <0x56bc81313500 + 0x00152> in <56f62328a3444c2c8fe767f126f1f736>:0 
+Setup proxy
+Setup proxy
+Setup CleanupFiles
+INFO MissionPlanner.Program - 64bit os True, 64bit process True, OS Arch X64, OS Desc Unix 6.6.87.2, FW Desc Mono 6.8.0.105 (Debian 6.8.0.105+dfsg-3.6ubuntu2 Sun Mar 31 02:55:28 UTC 2024)
+INFO MissionPlanner.Program - Runtime Version v4.0.30319
+INFO MissionPlanner.Program - 6.8.0.105 (Debian 6.8.0.105+dfsg-3.6ubuntu2 Sun Mar 31 02:55:28 UTC 2024)
+Application.Run(new MainV2())
+INFO MissionPlanner.MainV2 - Mainv2 ctor
+INFO MissionPlanner.MainV2 - Loading config
+INFO MissionPlanner.MAVLinkInterface - Subscribed .ctor at offset 0 in file:line:column <filename unknown>:0:0 adsb_UpdatePlanePosition MainV2 System.EventHandler`1[MissionPlanner.Utilities.adsb+PointLatLngAltHdg]
+INFO MissionPlanner.MAVLinkInterface - Subscribed .ctor at offset 0 in file:line:column <filename unknown>:0:0 <.ctor>b__106_0 MainV2 System.EventHandler`1[System.ValueTuple`2[System.String,MAVLink+MAV_COLLISION_THREAT_LEVEL]]
+INFO MissionPlanner.MainV2 - myview width 292 height 273
+INFO MissionPlanner.MainV2 - this   width 1109 height 604
+Background to Color [A=255, R=38, G=39, B=40]
+Control Background to Color [A=255, R=67, G=68, B=69]
+Text to Color [White]
+TextBox Background to Color [A=255, R=67, G=68, B=69]
+Button Text to Color [A=255, R=64, G=87, B=4]
+Button Background top to Color [A=255, R=148, G=193, B=31]
+Button Background bottom to Color [A=255, R=205, G=226, B=150]
+ProgressBar Top to Color [A=255, R=102, G=139, B=26]
+ProgressBar Bottom to Color [A=255, R=124, G=164, B=40]
+ProgressBar Outline to Color [A=255, R=150, G=174, B=112]
+BannerColor1 to Color [A=255, R=64, G=87, B=4]
+BannerColor2 to Color [A=255, R=148, G=193, B=31]
+Disabled Button to Color [A=150, R=43, G=58, B=3]
+Button Mouseover to Color [A=73, R=43, G=58, B=3]
+Button Mousedown to Color [A=73, R=43, G=58, B=3]
+CurrentPPM Background to Color [Green]
+Graph Chart Fill to Color [A=255, R=31, G=31, B=32]
+Graph Pane Fill to Color [A=255, R=55, G=55, B=56]
+Graph Legend Fill to Color [A=255, R=133, G=132, B=131]
+Rich Text Box text to Color [WhiteSmoke]
+BackStageView Button Area to Color [Black]
+BSV Unselected Text to Color [WhiteSmoke]
+Horizontal ProgressBar to Color [A=255, R=148, G=193, B=31]
+HUD text and drawings to Color [LightGray]
+HUD Ground top to Color [A=255, R=155, G=184, B=36]
+HUD Ground bottom to Color [A=255, R=65, G=79, B=7]
+HUD Sky top to Color [Blue]
+HUD Sky bottom to Color [LightBlue]
+BurntKermit.mpsystheme theme is loading
+Background to Color [A=255, R=38, G=39, B=40]
+Control Background to Color [A=255, R=67, G=68, B=69]
+Text to Color [White]
+TextBox Background to Color [A=255, R=67, G=68, B=69]
+Button Text to Color [A=255, R=64, G=87, B=4]
+Button Background top to Color [A=255, R=148, G=193, B=31]
+Button Background bottom to Color [A=255, R=205, G=226, B=150]
+ProgressBar Top to Color [A=255, R=102, G=139, B=26]
+ProgressBar Bottom to Color [A=255, R=124, G=164, B=40]
+ProgressBar Outline to Color [A=255, R=150, G=174, B=112]
+BannerColor1 to Color [A=255, R=64, G=87, B=4]
+BannerColor2 to Color [A=255, R=148, G=193, B=31]
+Disabled Button to Color [A=150, R=43, G=58, B=3]
+Button Mouseover to Color [A=73, R=43, G=58, B=3]
+Button Mousedown to Color [A=73, R=43, G=58, B=3]
+CurrentPPM Background to Color [Green]
+Graph Chart Fill to Color [A=255, R=31, G=31, B=32]
+Graph Pane Fill to Color [A=255, R=55, G=55, B=56]
+Graph Legend Fill to Color [A=255, R=133, G=132, B=131]
+Rich Text Box text to Color [WhiteSmoke]
+BackStageView Button Area to Color [Black]
+BSV Unselected Text to Color [WhiteSmoke]
+Horizontal ProgressBar to Color [A=255, R=148, G=193, B=31]
+HUD text and drawings to Color [LightGray]
+HUD Ground top to Color [A=255, R=155, G=184, B=36]
+HUD Ground bottom to Color [A=255, R=65, G=79, B=7]
+HUD Sky top to Color [Blue]
+HUD Sky bottom to Color [LightBlue]
+INFO MissionPlanner.Utilities.srtm - .cctor
+INFO MissionPlanner.Utilities.srtm - requestRunner start
+INFO MissionPlanner.Utilities.srtm - /home/test/.local/share/Mission Planner/srtm
+INFO MissionPlanner.Utilities.Speech - TTS: init, mono = True
+INFO MissionPlanner.MainV2 - Create FD
+INFO MissionPlanner.GCSViews.FlightData - Ctor Start
+INFO MissionPlanner.Controls.HUD - Static HUD ctor
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - Instance HUD ctor
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/SITL/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/AP_Periph/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/ArduSub/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/Rover/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/ArduCopter/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/ArduPlane/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/AntennaTracker/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/Blimp/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/Heli/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e6b20 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b3a430 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x7684a40327a0 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x56bc82b1dbf0 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b08530 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x56bc82b54780 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x56bc82433a18 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e6b20 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b3a430 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x7684a40327a0 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x56bc82b1dbf0 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b08530 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x56bc82b54780 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x56bc82433a18 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e6b20 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b3a430 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x7684a40327a0 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x56bc82b1dbf0 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b08530 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x56bc82b54780 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x56bc82433a18 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e6b20 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b3a430 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x7684a40327a0 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x56bc82b1dbf0 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b08530 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x56bc82b54780 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x56bc82433a18 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e6b20 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b3a430 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x7684a40327a0 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x56bc82b1dbf0 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b08530 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x56bc82b54780 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x56bc82433a18 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e6b20 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b3a430 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x7684a40327a0 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x56bc82b1dbf0 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b08530 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x56bc82b54780 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x56bc82433a18 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e6b20 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b3a430 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x7684a40327a0 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x56bc82b1dbf0 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b08530 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x56bc82b54780 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x56bc82433a18 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e6b20 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b3a430 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x7684a40327a0 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x56bc82b1dbf0 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b08530 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x56bc82b54780 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x56bc82433a18 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e6b20 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b3a430 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x7684a40327a0 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x56bc82b1dbf0 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b08530 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x56bc82b54780 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x56bc82433a18 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+Using backup param data
+INFO MissionPlanner.GCSViews.FlightData - Components Done
+INFO MissionPlanner.GCSViews.FlightData - Tunning Graph Settings
+INFO MissionPlanner.GCSViews.FlightData - HUD Settings
+INFO MissionPlanner.GCSViews.FlightData - Graph Setup
+INFO MissionPlanner.GCSViews.FlightData - Map Setup
+INFO MissionPlanner.MainV2 - Create FP
+INFO MissionPlanner.GCSViews.FlightPlanner - Loading wp params
+INFO MissionPlanner.GCSViews.FlightPlanner - param WP_RADIUS 30
+INFO MissionPlanner.GCSViews.FlightPlanner - param LOITER_RADIUS 45
+INFO MissionPlanner.GCSViews.FlightPlanner - Reading MAV_CMD for ArduPlane
+INFO MissionPlanner.GCSViews.FlightPlanner - Command item count 0 orig list 55
+INFO MissionPlanner.GCSViews.FlightPlanner - Reading MAV_CMD for ArduPlane
+INFO MissionPlanner.GCSViews.FlightPlanner - Command item count 0 orig list 55
+INFO MissionPlanner.GCSViews.FlightPlanner - updateMapType invoke req? False
+INFO MissionPlanner.MainV2 - Create SIM
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.MAVLinkInterface - Subscribed .ctor at offset 0 in file:line:column <filename unknown>:0:0 comPort_MavChanged MainV2 System.EventHandler
+INFO MissionPlanner.MainV2 - Saving config
+INFO MissionPlanner.MainV2 - Load Pluggins
+INFO MissionPlanner.Plugin.PluginLoader - Plugin path: /opt/mp/plugins/
+INFO MissionPlanner.Plugin.PluginLoader - Plugin NodaTime.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example19-multiforward.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Polly.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example19-multiforward.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin MissionPlanner.Stats.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin MissionPlanner.SimpleGrid.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin TrackerHome.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example8-modechange.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin NodaTime.Serialization.JsonNet.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example8-modechange.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin FaceMap.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example16-donate.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin AltitudeAngelWings.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example16-donate.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin AltitudeAngelWings.Plugin.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example18-externalapi.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin opendroneid.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example18-externalapi.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Bulb.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example8.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin MissionPlanner.Gridv2.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example8.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin TerrainMakerPlugin.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example12-forwarding.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example12-forwarding.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Markdig.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example5-latencytracker.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin MavlinkMessagePlugin.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example5-latencytracker.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example11-trace.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example11-trace.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example3.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example3.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example2.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example2.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example6-mapicondesc.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example6-mapicondesc.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example5.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example5.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example9-hudonoff.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example9-hudonoff.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example15-leds.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example15-leds.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example17-menuremove.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example17-menuremove.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example10-canlogfile.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example10-canlogfile.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example22-payloadconfig.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example22-payloadconfig.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example4.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example4.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example7.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example7.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example6.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example6.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example21-persistentsimple.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example21-persistentsimple.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example-watchbutton.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example-watchbutton.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example14-mass.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example14-mass.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example13-herelink2.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example13-herelink2.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example2-menu.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example2-menu.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/generator.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin generator.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example3-fencedist.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example3-fencedist.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example7-canrtcm.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example7-canrtcm.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example4-herelink.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example4-herelink.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example23-switch.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example23-switch.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /opt/mp/plugins/example20-multiplepositions.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example20-multiplepositions.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init Grid 1.3.9384.38250 by Michael Oborne
+INFO MissionPlanner.MainV2 - Load Pluggins... Done
+INFO MissionPlanner.MainV2 - show FlightData
+Open MissionPlanner.GCSViews.FlightData FlightData
+INFO MissionPlanner.GCSViews.FlightData - Activate Called
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnHandleCreated Start
+INFO MissionPlanner.Controls.HUD - OnLoad Start
+INFO MissionPlanner.Controls.HUD - Vendor: Mesa
+INFO MissionPlanner.Controls.HUD - Version: 4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.5
+INFO MissionPlanner.Controls.HUD - Device: llvmpipe (LLVM 20.1.2, 256 bits)
+INFO MissionPlanner.Controls.HUD - OnLoad Done
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize doing
+HUD resize 296 253
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize doing
+HUD resize 296 222
+HUD 1 hz drawtime 844 gl True
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize doing
+HUD resize 296 220
+INFO MissionPlanner.MainV2 - Saving config
+INFO MissionPlanner.MainV2 - show FlightData... Done
+INFO MissionPlanner.MainV2 - start http
+INFO MissionPlanner.MainV2 - start joystick
+INFO MissionPlanner.Utilities.httpserver - Listening for client
+ERROR MissionPlanner.MainV2 - Mono: closing joystick thread
+INFO MissionPlanner.MainV2 - start serialreader
+INFO MissionPlanner.MainV2 - start adsbsender
+INFO MissionPlanner.MainV2 - start plugin thread
+INFO MissionPlanner.MainV2 - start AutoConnect
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/LogMessages/Copter/LogMessages.xml.xz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/LogMessages/Plane/LogMessages.xml.xz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/LogMessages/Rover/LogMessages.xml.xz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/LogMessages/Tracker/LogMessages.xml.xz
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e6b20 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b3a430 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x7684a40327a0 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x56bc82b1dbf0 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b08530 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x56bc82b54780 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x56bc82433a18 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e6b20 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b3a430 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x7684a40327a0 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x56bc82b1dbf0 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b08530 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x56bc82b54780 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x56bc82433a18 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e6b20 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b3a430 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x7684a40327a0 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x56bc82b1dbf0 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b08530 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x56bc82b54780 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x56bc82433a18 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+ERROR MissionPlanner.Utilities.KIndex - System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) <0x56bc8515d0b8 + 0x0008e> in <a85c1a570f9a4f9f9c3d2cfa5504e34f>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) <0x76849c06fd10 + 0x00158> in <a85c1a570f9a4f9f9c3d2cfa5504e34f>:0 
+  at System.Net.WebOperation.Run () <0x76849c068168 + 0x0011c> in <a85c1a570f9a4f9f9c3d2cfa5504e34f>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () <0x7684ac0826b8 + 0x000fa> in <a85c1a570f9a4f9f9c3d2cfa5504e34f>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) <0x7684ac08e408 + 0x00184> in <a85c1a570f9a4f9f9c3d2cfa5504e34f>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) <0x7684a8055808 + 0x00038> in <a85c1a570f9a4f9f9c3d2cfa5504e34f>:0 
+  at MissionPlanner.Utilities.KIndex.kindexcallback (System.IAsyncResult ar) <0x7684a8055188 + 0x0001e> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e6b20 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b3a430 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x7684a40327a0 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x56bc82b1dbf0 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b08530 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x56bc82b54780 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) <0x56bc82433a18 + 0x00154> in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.AutoConnect - {
+  "Label": "Scripted peer port",
+  "Enabled": true,
+  "Port": 15960,
+  "Protocol": "Tcp",
+  "Format": "MAVLink",
+  "Direction": "Outbound",
+  "ConfigString": "127.0.0.1"
+}
+INFO MissionPlanner.Comms.TcpSerial - TCP Open 127.0.0.1 15960
+INFO MissionPlanner.MainV2 - appload time
+INFO MissionPlanner.MainV2 - AutoConnect.NewMavlinkConnection TCP15960
+INFO MissionPlanner.MainV2 - We are connecting to preset TCP15960
+INFO MissionPlanner.MainV2 - Reset connection stats
+INFO MissionPlanner.MainV2 - Set Portname
+INFO MissionPlanner.MainV2 - Set Baudrate
+INFO MissionPlanner.MAVLinkInterface - set giveComport Base Thread current False new True
+INFO MissionPlanner.MainV2 - About to do dtr if needed
+INFO MissionPlanner.MAVLinkInterface - set giveComport Base Thread current True new False
+INFO MissionPlanner.MainV2 - creating logfile 2026-11-22 20-05-47.tlog
+INFO MissionPlanner.Controls.ProgressReporterDialogue - RunBackgroundOperation
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTENDED_STATUS at 2 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream POSITION at 2 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA1 at 4 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA2 at 4 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA3 at 2 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream RAW_SENSORS at 2 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream RC_CHANNELS at 2 hz for 0:0
+bps 0 loss 0 left 0 mem 40.4111328125 mav2 False sign False mav1 0 mav2 0 signed 0      
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType DISTANCE_SENSOR System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType OBSTACLE_DISTANCE System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.Utilities.Proximity - created for 1 - 1
+INFO MissionPlanner.MainV2 - Mav Changed 1
+WARN MissionPlanner.CurrentState - Mode not found bm:1 cm:0
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTENDED_STATUS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream POSITION at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA1 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA2 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA3 at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RAW_SENSORS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RC_CHANNELS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 280 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+bps 35 loss 0 left 0 mem 49.6142578125 mav2 True sign False mav1 0 mav2 2 signed 0      
+INFO MissionPlanner.Controls.ProgressReporterDialogue - Focus ctl 
+INFO MissionPlanner.Controls.ProgressReporterDialogue - in focus invoke
+INFO MissionPlanner.Controls.ProgressReporterDialogue - DoWork
+INFO MissionPlanner.Utilities.TerrainFollow - OnPacketReceived to packets
+INFO MissionPlanner.MAVLinkInterface - Open port with TCP15960 0
+WARN MissionPlanner.Comms.TcpSerial - tcpserial socket already open
+INFO MissionPlanner.Comms.TcpSerial - TcpSerial DiscardInBuffer 0
+INFO MissionPlanner.MAVLinkInterface - 540 Start connect loop 
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new True
+HUD 2 hz drawtime 40 gl True
+bps 21 loss 0 left 0 mem 50.9521484375 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - ID sys 1 comp 1 ver3 type FIXED_WING name GENERIC
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new False
+INFO MissionPlanner.MAVLinkInterface - 374 Start connect loop 
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new True
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 259 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 280 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new True
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new False
+HUD 2 hz drawtime 52 gl True
+ERROR MissionPlanner.MAVLinkInterface -   at MissionPlanner.MAVLinkInterface.set_giveComport (System.Boolean value) [0x00000] in <3f469290027b4f4f9b9cce6b6c47604d>:0 
+  at MissionPlanner.MAVLinkInterface.doCommandAsync (System.Byte sysid, System.Byte compid, MAVLink+MAV_CMD actionid, System.Single p1, System.Single p2, System.Single p3, System.Single p4, System.Single p5, System.Single p6, System.Single p7, System.Boolean requireack, System.Action uicallback) [0x00000] in <3f469290027b4f4f9b9cce6b6c47604d>:0 
+  at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[TResult].Start[TStateMachine] (TStateMachine& stateMachine) [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at MissionPlanner.MAVLinkInterface.doCommandAsync (System.Byte sysid, System.Byte compid, MAVLink+MAV_CMD actionid, System.Single p1, System.Single p2, System.Single p3, System.Single p4, System.Single p5, System.Single p6, System.Single p7, System.Boolean requireack, System.Action uicallback) [0x00000] in <3f469290027b4f4f9b9cce6b6c47604d>:0 
+  at MissionPlanner.ArduPilot.Mavlink.CameraProtocol.RequestCameraInformationAsync () [0x00000] in <3f469290027b4f4f9b9cce6b6c47604d>:0 
+  at System.Runtime.CompilerServices.AsyncTaskMethodBuilder.Start[TStateMachine] (TStateMachine& stateMachine) [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at MissionPlanner.ArduPilot.Mavlink.CameraProtocol.RequestCameraInformationAsync () [0x00000] in <3f469290027b4f4f9b9cce6b6c47604d>:0 
+  at MissionPlanner.ArduPilot.Mavlink.CameraProtocol.StartID (MissionPlanner.MAVState mavState) [0x00000] in <3f469290027b4f4f9b9cce6b6c47604d>:0 
+  at MissionPlanner.MAVLinkInterface+<>c__DisplayClass144_0.<OnMAVDetected>b__0 () [0x00000] in <3f469290027b4f4f9b9cce6b6c47604d>:0 
+  at System.Runtime.CompilerServices.AsyncMethodBuilderCore+MoveNextRunner.InvokeMoveNext (System.Object stateMachine) [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Threading.ExecutionContext.RunInternal (System.Threading.ExecutionContext executionContext, System.Threading.ContextCallback callback, System.Object state, System.Boolean preserveSyncCtx) [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Threading.ExecutionContext.Run (System.Threading.ExecutionContext executionContext, System.Threading.ContextCallback callback, System.Object state, System.Boolean preserveSyncCtx) [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Runtime.CompilerServices.AsyncMethodBuilderCore+MoveNextRunner.Run () [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Threading.Tasks.AwaitTaskContinuation.RunOrScheduleAction (System.Action action, System.Boolean allowInlining, System.Threading.Tasks.Task& currentTask) [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Threading.Tasks.Task.FinishContinuations () [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Threading.Tasks.Task.FinishStageThree () [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Threading.Tasks.Task`1[TResult].TrySetResult (TResult result) [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Threading.Tasks.Task+DelayPromise.Complete () [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Threading.Tasks.Task.<Delay>m__1 (System.Object state) [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Threading.Timer+Scheduler.TimerCB (System.Object o) [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Threading.QueueUserWorkItemCallback.System.Threading.IThreadPoolWorkItem.ExecuteWorkItem () [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Threading.ThreadPoolWorkQueue.Dispatch () [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Threading._ThreadPoolWaitCallback.PerformWaitCallback () [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+bps 49 loss 0 left 0 mem 52.384765625 mav2 True sign False mav1 0 mav2 3 signed 0      
+HUD 1 hz drawtime 37 gl True
+bps 21 loss 0 left 0 mem 53.9794921875 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - ID sys 1 comp 1 ver3 type FIXED_WING name GENERIC
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new False
+INFO MissionPlanner.MAVLinkInterface - ID sys 1 comp 1 ver3 type FIXED_WING name GENERIC
+INFO MissionPlanner.MAVLinkInterface - HB Selection 1-1 seen 2
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new True
+INFO MissionPlanner.Utilities.Airports - getAirports - regen list
+INFO MissionPlanner.Utilities.Airports - getAirports done 0.034716 sec
+HUD 1 hz drawtime 26 gl True
+bps 21 loss 0 left 0 mem 55.185546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - doCommand Retry 3
+HUD 1 hz drawtime 31 gl True
+bps 35 loss 0 left 0 mem 56.0859375 mav2 True sign False mav1 0 mav2 2 signed 0      
+HUD 1 hz drawtime 32 gl True
+INFO MissionPlanner.MainV2 - Loaded 4855 airports
+bps 21 loss 0 left 0 mem 56.9638671875 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - ID sys 1 comp 1 ver3 type FIXED_WING name GENERIC
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 148 0 0 0 0 0 0
+PARAM_FLOAT, MAVLINK2
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand Retry 2
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_AUTOPILOT_CAPABILITIES 0 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd resp REQUEST_MESSAGE - ACCEPTED
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new False
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 269 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType AUTOPILOT_VERSION System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+PARAM_FLOAT, MAVLINK2
+PARAM_FLOAT, MAVLINK2
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd DO_SEND_BANNER 0 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new False
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new False
+INFO MissionPlanner.MAVLinkInterface - Done open 1 1
+INFO MissionPlanner.Controls.ProgressReporterDialogue - DoWork Done
+INFO MissionPlanner.MAVLinkInterface - 11/22/2026 20:05:55 6 Ateryx scripted peer (synthetic, not firmware)
+HUD 1 hz drawtime 62 gl True
+bps 246 loss 0 left 0 mem 57.59765625 mav2 True sign False mav1 0 mav2 10 signed 0      
+HUD 1 hz drawtime 112 gl True
+HUD 1 hz drawtime 62 gl True
+INFO MissionPlanner.MAVLinkInterface - getParamList 1 1
+bps 21 loss 0 left 0 mem 58.1796875 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.Controls.ProgressReporterDialogue - RunBackgroundOperation
+INFO MissionPlanner.Utilities.Airports - getAirports - regen list
+INFO MissionPlanner.Utilities.Airports - getAirports done 0.055398 sec
+bps 21 loss 0 left 0 mem 58.4462890625 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.Controls.ProgressReporterDialogue - Focus ctl 
+INFO MissionPlanner.Controls.ProgressReporterDialogue - in focus invoke
+INFO MissionPlanner.Controls.ProgressReporterDialogue - DoWork
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType STATUSTEXT System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd DO_SEND_BANNER 0 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new False
+INFO MissionPlanner.MAVLinkInterface - 11/22/2026 20:05:58 6 Ateryx scripted peer (synthetic, not firmware)
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType STATUSTEXT System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+HUD 1 hz drawtime 75 gl True
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType PARAM_VALUE System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.MAVLinkInterface - 689 got param 0 of 48 name: THR_FS_VALUE 950
+INFO MissionPlanner.MAVLinkInterface - 705 got param 1 of 48 name: THR_MAX 100
+INFO MissionPlanner.MAVLinkInterface - 720 got param 3 of 48 name: TRIM_THROTTLE 45
+INFO MissionPlanner.MAVLinkInterface - 705 got param 2 of 48 name: THR_MIN 0
+INFO MissionPlanner.MAVLinkInterface - 728 got param 4 of 48 name: ROLL_INT_LIM 10
+INFO MissionPlanner.MAVLinkInterface - 734 got param 5 of 48 name: ROLL_LIM 45
+INFO MissionPlanner.MAVLinkInterface - 737 got param 6 of 48 name: ROLL_RATE_KP 0.5
+INFO MissionPlanner.MAVLinkInterface - 740 got param 7 of 48 name: ROLL_KI 0.05
+INFO MissionPlanner.MAVLinkInterface - 750 got param 8 of 48 name: ROLL_KP 0.5
+INFO MissionPlanner.MAVLinkInterface - 751 got param 9 of 48 name: PITCH_INT_LIM 10
+INFO MissionPlanner.MAVLinkInterface - 759 got param 10 of 48 name: PITCH_LIM 20
+INFO MissionPlanner.MAVLinkInterface - 776 got param 12 of 48 name: PITCH_KI 0.05
+INFO MissionPlanner.MAVLinkInterface - 767 got param 11 of 48 name: PITCH_RATE_KP 0.5
+INFO MissionPlanner.MAVLinkInterface - 789 got param 13 of 48 name: PITCH_KP 0.5
+INFO MissionPlanner.MAVLinkInterface - 793 got param 14 of 48 name: EH_RANGE 50
+INFO MissionPlanner.MAVLinkInterface - 798 got param 15 of 48 name: EH_INT_LIM 10
+INFO MissionPlanner.MAVLinkInterface - 802 got param 16 of 48 name: EH_LIM 15
+INFO MissionPlanner.MAVLinkInterface - 820 got param 18 of 48 name: EH_KI 0.05
+INFO MissionPlanner.MAVLinkInterface - 815 got param 17 of 48 name: EH_KD 0.01
+INFO MissionPlanner.MAVLinkInterface - 836 got param 19 of 48 name: EH_KP 0.5
+INFO MissionPlanner.MAVLinkInterface - 860 got param 21 of 48 name: HDG_LIM 45
+INFO MissionPlanner.MAVLinkInterface - 847 got param 20 of 48 name: HDG_INT_LIM 10
+INFO MissionPlanner.MAVLinkInterface - 866 got param 22 of 48 name: HDG_KD 0.01
+INFO MissionPlanner.MAVLinkInterface - 879 got param 23 of 48 name: HDG_KI 0.05
+INFO MissionPlanner.MAVLinkInterface - 909 got param 25 of 48 name: ARSPD_INT_LIM 10
+INFO MissionPlanner.MAVLinkInterface - 895 got param 24 of 48 name: HDG_KP 0.5
+INFO MissionPlanner.MAVLinkInterface - 914 got param 26 of 48 name: ARSPD_LIM 20
+INFO MissionPlanner.MAVLinkInterface - 928 got param 27 of 48 name: ARSPD_KD 0.01
+INFO MissionPlanner.MAVLinkInterface - 932 got param 28 of 48 name: ARSPD_KI 0.05
+INFO MissionPlanner.MAVLinkInterface - 936 got param 29 of 48 name: ARSPD_KP 0.5
+INFO MissionPlanner.MAVLinkInterface - 949 got param 30 of 48 name: YAW_RATE_LIM 30
+INFO MissionPlanner.MAVLinkInterface - 971 got param 31 of 48 name: YAW_RATE_KP 0.5
+INFO MissionPlanner.MAVLinkInterface - 971 got param 32 of 48 name: LOITER_RD 60
+INFO MissionPlanner.MAVLinkInterface - 976 got param 33 of 48 name: ORBIT_GAIN 1
+INFO MissionPlanner.MAVLinkInterface - 990 got param 34 of 48 name: ENTRY_ANGLE 45
+INFO MissionPlanner.MAVLinkInterface - 7 got param 35 of 48 name: XTRACK_GAIN 1
+bps 1463 loss 0 left 370 mem 59.0400390625 mav2 True sign False mav1 0 mav2 40 signed 0      
+INFO MissionPlanner.MAVLinkInterface - 13 got param 37 of 48 name: PITCH_U_LIM 25
+INFO MissionPlanner.MAVLinkInterface - 29 got param 38 of 48 name: ROLL_L_LIM -45
+INFO MissionPlanner.MAVLinkInterface - 15 got param 36 of 48 name: PITCH_L_LIM -25
+INFO MissionPlanner.MAVLinkInterface - 45 got param 39 of 48 name: ROLL_U_LIM 45
+HUD 1 hz drawtime 66 gl True
+INFO MissionPlanner.MAVLinkInterface - 62 got param 41 of 48 name: FLD_ELEV 100
+INFO MissionPlanner.MAVLinkInterface - 51 got param 40 of 48 name: FLD_ATM_PRESS 1013
+INFO MissionPlanner.MAVLinkInterface - 91 got param 42 of 48 name: LND_APCH_SPD 14
+INFO MissionPlanner.MAVLinkInterface - 106 got param 43 of 48 name: T_OFF_PITCH 10
+INFO MissionPlanner.MAVLinkInterface - 121 got param 45 of 48 name: ARSPD_L_LIM 12
+INFO MissionPlanner.MAVLinkInterface - 115 got param 44 of 48 name: ARSPD_U_LIM 28
+INFO MissionPlanner.MAVLinkInterface - 126 got param 46 of 48 name: CRUISE_ARSPD 18
+INFO MissionPlanner.MAVLinkInterface - 130 got param 47 of 48 name: ROLL_TO_ELEV 0.2
+INFO MissionPlanner.MAVLinkInterface - list count 48, rcvd total 48 indexseen count 48
+INFO MissionPlanner.Controls.ProgressReporterDialogue - DoWork Done
+bps 428 loss 0 left 0 mem 59.623046875 mav2 True sign False mav1 0 mav2 12 signed 0      
+HUD 2 hz drawtime 103 gl True
+bps 21 loss 0 left 0 mem 60.34375 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 77 gl True
+INFO MissionPlanner.ArduPilot.APFirmware - https://firmware.ardupilot.org/manifest.json.gz
+ERROR MissionPlanner.ArduPilot.APFirmware - System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e6b20 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b3a430 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x7684a40327a0 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x56bc82b1dbf0 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b08530 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x56bc82b54780 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.GetByteArrayAsyncCore (System.Threading.Tasks.Task`1[TResult] getTask) <0x76849c0c9590 + 0x000c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.ArduPilot.APFirmware.GetList (System.String url, System.Boolean force) <0x56bc86a68a18 + 0x000ba> in <3f469290027b4f4f9b9cce6b6c47604d>:0 
+INFO MissionPlanner.ArduPilot.APFirmware - https://firmware.ardupilot.org/manifest.json.gz
+ERROR MissionPlanner.ArduPilot.APFirmware - System.Net.Http.HttpRequestException: No such host is known ---> System.Net.Sockets.SocketException: No such host is known
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x001c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.ConnectHelper.ConnectAsync (System.String host, System.Int32 port, System.Threading.CancellationToken cancellationToken) <0x56bc82b41328 + 0x002c0> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e6b20 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.CreateConnectionAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b3a430 + 0x00200> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.WaitForCreatedConnectionAsync (System.Threading.Tasks.ValueTask`1[TResult] creationTask) <0x7684a40327a0 + 0x00134> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Threading.Tasks.ValueTask`1[TResult].get_Result () <0x7684a40e7578 + 0x0003c> in <12b418a7818c4ca0893feeaaf67f1e7f>:0 
+  at System.Net.Http.HttpConnectionPool.SendWithRetryAsync (System.Net.Http.HttpRequestMessage request, System.Boolean doRequestAuth, System.Threading.CancellationToken cancellationToken) <0x56bc82b1dbf0 + 0x000cc> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.RedirectHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) <0x56bc82b08530 + 0x00114> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.FinishSendAsyncUnbuffered (System.Threading.Tasks.Task`1[TResult] sendTask, System.Net.Http.HttpRequestMessage request, System.Threading.CancellationTokenSource cts, System.Boolean disposeCts) <0x56bc82b54780 + 0x00138> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at System.Net.Http.HttpClient.GetByteArrayAsyncCore (System.Threading.Tasks.Task`1[TResult] getTask) <0x76849c0c9590 + 0x000c2> in <3588d5c507ec48a6b5d13a6d5ae64da2>:0 
+  at MissionPlanner.ArduPilot.APFirmware.GetList (System.String url, System.Boolean force) <0x56bc86a68a18 + 0x000ba> in <3f469290027b4f4f9b9cce6b6c47604d>:0 
+ERROR MissionPlanner.MainV2 - System.NullReferenceException: Object reference not set to an instance of an object.
+  at MissionPlanner.ArduPilot.APFirmware.GetRelease (MissionPlanner.ArduPilot.APFirmware+RELEASE_TYPES reltype) <0x56bc86a69108 + 0x0002c> in <3f469290027b4f4f9b9cce6b6c47604d>:0 
+  at MissionPlanner.ArduPilot.APFirmware.GetReleaseNewest (MissionPlanner.ArduPilot.APFirmware+RELEASE_TYPES reltype) <0x7684ac0aa1c8 + 0x00006> in <3f469290027b4f4f9b9cce6b6c47604d>:0 
+  at MissionPlanner.MainV2+<>c__DisplayClass124_0.<doConnect>b__3 () <0x768470024ea0 + 0x0003a> in <b0e70e19ad564dc7bb0b8e33a4ca21c0>:0 
+bps 21 loss 0 left 0 mem 60.546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 35 gl True
+HUD 1 hz drawtime 95 gl True
+bps 21 loss 0 left 0 mem 61.146484375 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 53 gl True
+bps 21 loss 0 left 0 mem 61.400390625 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 51 gl True
+bps 21 loss 0 left 0 mem 62.3759765625 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 61 gl True
+bps 42 loss 0 left 0 mem 63.212890625 mav2 True sign False mav1 0 mav2 2 signed 0      
+HUD 2 hz drawtime 55 gl True
+bps 21 loss 0 left 0 mem 36.6259765625 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 2 hz drawtime 25 gl True
+bps 21 loss 0 left 0 mem 37.5087890625 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 2 hz drawtime 34 gl True
+bps 21 loss 0 left 0 mem 38.423828125 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 24 gl True
+bps 21 loss 0 left 0 mem 39.103515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 38 gl True
+bps 21 loss 0 left 0 mem 40.25 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 41.8759765625 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 3 hz drawtime 22 gl True
+HUD 2 hz drawtime 22 gl True
+bps 21 loss 0 left 0 mem 44.8779296875 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 51 gl True
+bps 21 loss 0 left 0 mem 46.37109375 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 46 gl True
+bps 42 loss 0 left 0 mem 49.98828125 mav2 True sign False mav1 0 mav2 2 signed 0      
+HUD 2 hz drawtime 44 gl True
+HUD 1 hz drawtime 88 gl True
+bps 21 loss 0 left 0 mem 50.5107421875 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 41 gl True
+bps 21 loss 0 left 0 mem 50.62890625 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 2 hz drawtime 43 gl True
+bps 21 loss 0 left 0 mem 52.140625 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 34 gl True
+bps 42 loss 0 left 0 mem 44.3994140625 mav2 True sign False mav1 0 mav2 2 signed 0      
+HUD 2 hz drawtime 48 gl True
+bps 21 loss 0 left 0 mem 44.666015625 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 2 hz drawtime 56 gl True
+bps 21 loss 0 left 0 mem 46.4853515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 2 hz drawtime 68 gl True
+bps 21 loss 0 left 0 mem 46.5322265625 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 53 gl True
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTENDED_STATUS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream POSITION at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA1 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA2 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA3 at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RAW_SENSORS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RC_CHANNELS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 259 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new True
+bps 21 loss 0 left 14 mem 48.3662109375 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd SET_MESSAGE_INTERVAL 271 500000 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd resp REQUEST_MESSAGE - ACCEPTED
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 280 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 269 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Base Thread current False new False
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+HUD 1 hz drawtime 36 gl True
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize doing
+HUD resize 5 5
+bps 77 loss 0 left 0 mem 48.9375 mav2 True sign False mav1 0 mav2 5 signed 0      
+HUD 1 hz drawtime 198 gl True
+Open MissionPlanner.GCSViews.SoftwareConfig SWConfig
+INFO MissionPlanner.GCSViews.SoftwareConfig - TotalReceived 48 TotalReported 48
+INFO MissionPlanner.GCSViews.SoftwareConfig - TotalReceived 48 TotalReported 48
+INFO MissionPlanner.GCSViews.SoftwareConfig - TotalReceived 48 TotalReported 48
+Open MissionPlanner.GCSViews.ConfigurationView.ConfigFlightModes Flight Modes
+bps 21 loss 0 left 0 mem 53.36328125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 55.2666015625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 57.53515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 58.8359375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 60.66796875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 60.94921875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 61.8271484375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 63.0556640625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 48.5849609375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 50.2060546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 50.48828125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.5888671875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.490234375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 53.9140625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 53.9765625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 56.478515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 57.93359375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 58.0439453125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 60.513671875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 62.546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 65.140625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 67.6806640625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 54.6416015625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 57.03125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 59.3056640625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 61.767578125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 66.9208984375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 67.6767578125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 68.6865234375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 69.775390625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 72.1484375 mav2 True sign False mav1 0 mav2 1 signed 0      
+Open MissionPlanner.GCSViews.ConfigurationView.ConfigAteryx Ateryx Pids
+bps 21 loss 0 left 0 mem 73.263671875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 74.4716796875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 75.1787109375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 41.6513671875 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTENDED_STATUS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream POSITION at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA1 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA2 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA3 at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RAW_SENSORS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RC_CHANNELS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 259 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 280 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd SET_MESSAGE_INTERVAL 271 500000 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new True
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+bps 21 loss 0 left 28 mem 42.4873046875 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd resp SET_MESSAGE_INTERVAL - ACCEPTED - Commands dont match
+bps 63 loss 0 left 0 mem 42.4873046875 mav2 True sign False mav1 0 mav2 4 signed 0      
+bps 21 loss 0 left 0 mem 43.142578125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 44.0390625 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - doCommand Retry 3
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd resp REQUEST_MESSAGE - ACCEPTED
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 269 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+bps 49 loss 0 left 0 mem 44.0390625 mav2 True sign False mav1 0 mav2 3 signed 0      
+bps 21 loss 0 left 0 mem 44.759765625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 45.5625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 45.5625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 46.630859375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 46.630859375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 47.6513671875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 47.75 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 48.515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 49.439453125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 49.5048828125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 50.228515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 50.228515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 50.228515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 50.228515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 50.228515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 50.244140625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.650390625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.650390625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 42 loss 0 left 0 mem 51.69921875 mav2 True sign False mav1 0 mav2 2 signed 0      
+bps 21 loss 0 left 0 mem 51.69921875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.69921875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.69921875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.69921875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.7216796875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.7216796875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.7216796875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.7216796875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.7216796875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.7216796875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.7353515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 42 loss 0 left 0 mem 51.7353515625 mav2 True sign False mav1 0 mav2 2 signed 0      
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTENDED_STATUS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream POSITION at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA1 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA2 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA3 at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RAW_SENSORS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RC_CHANNELS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 280 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 259 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd SET_MESSAGE_INTERVAL 271 500000 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new True
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd resp REQUEST_MESSAGE - ACCEPTED
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 269 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+bps 77 loss 0 left 0 mem 51.7353515625 mav2 True sign False mav1 0 mav2 5 signed 0      
+bps 21 loss 0 left 0 mem 51.7353515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.7607421875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.7607421875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.79296875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.79296875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.79296875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8076171875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8076171875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8076171875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8232421875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8232421875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8232421875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8232421875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8408203125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8408203125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8408203125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8408203125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8408203125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.853515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.853515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.853515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.853515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.853515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8681640625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8681640625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8681640625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8837890625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8837890625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8837890625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.8837890625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.900390625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.900390625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.900390625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.900390625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 42 loss 0 left 0 mem 51.916015625 mav2 True sign False mav1 0 mav2 2 signed 0      
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTENDED_STATUS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream POSITION at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA1 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA2 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA3 at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RAW_SENSORS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RC_CHANNELS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 280 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 259 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd SET_MESSAGE_INTERVAL 271 500000 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new True
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd resp SET_MESSAGE_INTERVAL - ACCEPTED - Commands dont match
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd resp REQUEST_MESSAGE - ACCEPTED
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 269 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+bps 77 loss 0 left 0 mem 51.916015625 mav2 True sign False mav1 0 mav2 5 signed 0      
+MainV2_KeyDown System.Windows.Forms.KeyEventArgs
+MainV2_KeyDown System.Windows.Forms.KeyEventArgs
+bps 21 loss 0 left 0 mem 51.916015625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.9296875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.9296875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.9296875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.9453125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.9453125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.9453125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.9580078125 mav2 True sign False mav1 0 mav2 1 signed 0      
+MainV2_KeyDown System.Windows.Forms.KeyEventArgs
+MainV2_KeyDown System.Windows.Forms.KeyEventArgs
+MainV2_KeyDown System.Windows.Forms.KeyEventArgs
+MainV2_KeyDown System.Windows.Forms.KeyEventArgs
+bps 21 loss 0 left 0 mem 51.9580078125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.9580078125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.9580078125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.9736328125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.9736328125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.9736328125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.990234375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.990234375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.990234375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 51.990234375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.005859375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.005859375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.005859375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.005859375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.0185546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.0185546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.0341796875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.0341796875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.0341796875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.048828125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.048828125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.0634765625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.0634765625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.0634765625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.0791015625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.0791015625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.09375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.09375 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTENDED_STATUS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream POSITION at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA1 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA2 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA3 at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RAW_SENSORS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RC_CHANNELS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 280 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd SET_MESSAGE_INTERVAL 271 500000 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 259 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+bps 21 loss 0 left 14 mem 52.09375 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new True
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd resp SET_MESSAGE_INTERVAL - ACCEPTED - Commands dont match
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd resp REQUEST_MESSAGE - ACCEPTED
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 269 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+bps 77 loss 0 left 0 mem 52.1083984375 mav2 True sign False mav1 0 mav2 5 signed 0      
+bps 21 loss 0 left 0 mem 52.1083984375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.1083984375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.1279296875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.1279296875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.1279296875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.1279296875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.1416015625 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - set giveComport Base Thread current False new True
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType PARAM_VALUE System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.MAVLinkInterface - setParam 'ROLL_KI' = '0.0500000007450581' sysid 1 compid 1
+INFO MissionPlanner.MAVLinkInterface - setParam gotback ROLL_KI : 0.05
+INFO MissionPlanner.MAVLinkInterface - set giveComport Base Thread current True new False
+INFO MissionPlanner.MAVLinkInterface - set giveComport Base Thread current False new True
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType PARAM_VALUE System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.MAVLinkInterface - setParam 'ROLL_KP' = '0.649999976158142' sysid 1 compid 1
+INFO MissionPlanner.MAVLinkInterface - setParam gotback ROLL_KP : 0.65
+INFO MissionPlanner.MAVLinkInterface - set giveComport Base Thread current True new False
+bps 95 loss 0 left 0 mem 52.1416015625 mav2 True sign False mav1 0 mav2 3 signed 0      
+bps 21 loss 0 left 0 mem 52.1416015625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.1962890625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.1962890625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.2109375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.2109375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.2109375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.224609375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.224609375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.224609375 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd PREFLIGHT_STORAGE 1 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+bps 34 loss 0 left 0 mem 52.224609375 mav2 True sign False mav1 0 mav2 2 signed 0      
+bps 21 loss 0 left 0 mem 52.2421875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.2421875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.2421875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.2568359375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.2568359375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.2568359375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.2705078125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.2705078125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.2890625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.2890625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.3037109375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.322265625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.322265625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.322265625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.3369140625 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - Instance HUD ctor
+INFO MissionPlanner.Controls.HUD - OnResize start
+Open MissionPlanner.GCSViews.ConfigurationView.ConfigAteryxSensors Ateryx Zero Sensors
+INFO MissionPlanner.Controls.HUD - OnHandleCreated Start
+INFO MissionPlanner.Controls.HUD - OnLoad Start
+INFO MissionPlanner.Controls.HUD - Vendor: Mesa
+INFO MissionPlanner.Controls.HUD - Version: 4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.5
+INFO MissionPlanner.Controls.HUD - Device: llvmpipe (LLVM 20.1.2, 256 bits)
+bps 21 loss 0 left 0 mem 52.3828125 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.Controls.HUD - OnLoad Done
+HUD 1 hz drawtime 190 gl True
+bps 21 loss 0 left 0 mem 52.4658203125 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 3 hz drawtime 15 gl True
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTENDED_STATUS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream POSITION at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA1 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA2 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA3 at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RAW_SENSORS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RC_CHANNELS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 280 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 259 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd SET_MESSAGE_INTERVAL 271 500000 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new True
+bps 21 loss 0 left 14 mem 52.4658203125 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd resp REQUEST_MESSAGE - ACCEPTED
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 269 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+bps 77 loss 0 left 0 mem 52.501953125 mav2 True sign False mav1 0 mav2 5 signed 0      
+HUD 2 hz drawtime 31 gl True
+bps 21 loss 0 left 0 mem 52.501953125 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 28 gl True
+bps 21 loss 0 left 0 mem 52.5185546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 28 gl True
+bps 21 loss 0 left 0 mem 52.5185546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.5185546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.5185546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.53515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 2 hz drawtime 37 gl True
+bps 21 loss 0 left 0 mem 52.53515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 19 gl True
+bps 21 loss 0 left 0 mem 52.53515625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.5517578125 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 31 gl True
+bps 21 loss 0 left 0 mem 52.5517578125 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 22 gl True
+bps 21 loss 0 left 0 mem 52.5517578125 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 13 gl True
+bps 21 loss 0 left 0 mem 52.5625 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 1 hz drawtime 15 gl True
+bps 21 loss 0 left 0 mem 52.5771484375 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 2 hz drawtime 9 gl True
+bps 21 loss 0 left 0 mem 52.5771484375 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 2 hz drawtime 28 gl True
+bps 21 loss 0 left 0 mem 52.5927734375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.5927734375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.5927734375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.5927734375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.5927734375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.5927734375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.5927734375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.611328125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.611328125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.611328125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.611328125 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd PREFLIGHT_CALIBRATION 1 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Base Thread current False new True
+bps 21 loss 0 left 0 mem 52.611328125 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd resp PREFLIGHT_CALIBRATION - ACCEPTED
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new False
+HUD 1 hz drawtime 35 gl True
+bps 34 loss 0 left 0 mem 52.6259765625 mav2 True sign False mav1 0 mav2 2 signed 0      
+bps 21 loss 0 left 0 mem 52.6259765625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.6259765625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.6259765625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.6259765625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.6435546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.6435546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.6435546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.6435546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTENDED_STATUS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream POSITION at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA1 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA2 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA3 at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RAW_SENSORS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RC_CHANNELS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 259 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new True
+bps 21 loss 0 left 0 mem 52.6435546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 280 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd SET_MESSAGE_INTERVAL 271 500000 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new False
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd resp REQUEST_MESSAGE - ACCEPTED
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 269 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+bps 98 loss 0 left 0 mem 52.6591796875 mav2 True sign False mav1 0 mav2 6 signed 0      
+bps 21 loss 0 left 0 mem 52.6591796875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.6591796875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.6591796875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.6591796875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 42 loss 0 left 0 mem 52.6767578125 mav2 True sign False mav1 0 mav2 2 signed 0      
+bps 21 loss 0 left 0 mem 52.6767578125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.6767578125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.6767578125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.6767578125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.6767578125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.6767578125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.69140625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.69140625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.69140625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.69140625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.69140625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.7060546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.7060546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.7060546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+HUD 2 hz drawtime 41 gl True
+bps 21 loss 0 left 0 mem 52.7060546875 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.7265625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.7265625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.7265625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.7265625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.7265625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.7265625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.7265625 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.74609375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.74609375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.74609375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.74609375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.74609375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.74609375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.7626953125 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTENDED_STATUS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream POSITION at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA1 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA2 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA3 at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RAW_SENSORS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RC_CHANNELS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 280 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 259 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd SET_MESSAGE_INTERVAL 271 500000 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new True
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+bps 21 loss 0 left 28 mem 52.7626953125 mav2 True sign False mav1 0 mav2 1 signed 0      
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd resp REQUEST_MESSAGE - ACCEPTED
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 269 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+bps 77 loss 0 left 0 mem 52.7626953125 mav2 True sign False mav1 0 mav2 5 signed 0      
+bps 21 loss 0 left 0 mem 52.7626953125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.7626953125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.7626953125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.7626953125 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.77734375 mav2 True sign False mav1 0 mav2 1 signed 0      
+bps 21 loss 0 left 0 mem 52.77734375 mav2 True sign False mav1 0 mav2 1 signed 0      

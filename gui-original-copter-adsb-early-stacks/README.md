@@ -1,0 +1,16 @@
+# Two early debugger connections to Mission Planner
+
+Both Mono debugger clients received a VMStart event from the original Mission Planner 1.3.83 process, resumed it and recorded a connection. Across the two runs, the retained output contains two handshakes, two explicit startup sampling requests, and zero completed stack samples or managed frames. The second run requested samples before reaching SETUP. [First reader output](stacks.tsv) · [Second reader output](startup-sampling/stacks.tsv) · [Second observation log](startup-sampling/observation.log)
+
+| Run on November 22, 2026 | VMStart, UTC | Reader logged connection after resume, UTC | Startup requests logged after capture, UTC |
+| --- | --- | --- | --- |
+| First | 10:56:02.6478780 | 10:56:02.6975820 | None |
+| Second | 11:03:46.0850160 | 11:03:46.1058200 | 11:04:14.036435977 and 11:04:26.092016180 |
+
+All four saved 1,280 × 800 framebuffers have identical RGB pixels. Each shows the centered MissionPlanner splash on a black background. The window trees include the named 594 × 350 splash at (340, 213). The second run's watcher recorded the two request timestamps after saving the corresponding window trees and framebuffer copies. Those timestamps identify the observer's requests. Neither was followed by a recorded stack result. [First splash](screen-startup.png) · [Second early capture](startup-sampling/screen-startup-early.png) · [Second later capture](startup-sampling/screen-startup-later.png) · [Second startup capture](startup-sampling/screen-startup.png) · [Watcher](startup-sampling/capture.sh)
+
+The release logs reached `start AutoConnect`. The capture scripts waited for `appload time` before their connection and page-navigation steps. Neither log contains that marker, a completed parameter download or an opening of Mandatory Hardware or ADS-B. Both simulator logs end with “Waiting for connection ....”. There is no retained telemetry, named UI-thread identity or method stack in either run. The point at which stack sampling stopped is unresolved. [First release log](release.log) · [Second release log](startup-sampling/release.log) · [First simulator log](copter.log) · [Second simulator log](startup-sampling/copter.log)
+
+Each independent extraction matched all 1,317 files in the portable release archive. The only two added files in each comparison were application logs. The observation files identify Mono 6.8.0.105, the original executable digest, the Copter simulator digest and a loopback-only network interface. The debugger used an opt-in loopback connection and began with the process suspended. These runs concern debugger startup. The separate ordinary stock GUI capture already shows the ADS-B page at 90 seconds. [First archive comparison](archive-comparison.json) · [Second archive comparison](startup-sampling/archive-comparison.json) · [Ordinary GUI observation](../gui-original-copter-adsb-thread-samples/long-window/)
+
+Run `python -B gui-original-copter-adsb-early-stacks/verify.py` to check the archive, both generated shell scripts and readers byte for byte against their respective `prepare()` outputs, all four images, timestamps and missing results. The verifier reads retained files only. [Verifier](verify.py) · [Capture generator](run.py)

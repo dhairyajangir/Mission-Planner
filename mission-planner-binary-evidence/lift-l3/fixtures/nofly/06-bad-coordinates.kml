@@ -1,0 +1,1 @@
+<?xml version="1.0"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document><Placemark><Polygon id="badcoords"><outerBoundaryIs><LinearRing><coordinates>abc,def,0 999,999,0 1,1</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark></Document></kml>

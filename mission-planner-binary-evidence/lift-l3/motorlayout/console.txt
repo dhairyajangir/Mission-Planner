@@ -1,0 +1,8 @@
+proxy 127.0.0.1:62418 (all HTTP/HTTPS forced through it; external hosts refused)
+ConfigMotorTest constructed; motor_layout field type MissionPlanner.GCSViews.ConfigurationView.ConfigMotorTest+_layouts (value type: True)
+independent lookups written to page-lookup.csv
+INVALID INPUT sequence without reset (as the page does across Activate calls):
+  lookup_frame_layout(1,1) -> class=1 type=1 motors=4 order(number:rotation)=1:CCW 4:CW 2:CCW 3:CW
+  lookup_frame_layout(1,99) -> class=1 type=1 motors=4 order(number:rotation)=1:CCW 4:CW 2:CCW 3:CW
+  lookup_frame_layout(99,0) -> class=1 type=1 motors=4 order(number:rotation)=1:CCW 4:CW 2:CCW 3:CW
+  lookup_frame_layout(-1,-1) -> class=1 type=1 motors=4 order(number:rotation)=1:CCW 4:CW 2:CCW 3:CW

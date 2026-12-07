@@ -1,0 +1,10 @@
+proxy 127.0.0.1:53020 (all HTTP/HTTPS forced through it; external hosts refused)
+Firmware.getUrl("http://h/a/b.xml","c.apj") = http://h/a/c.apj
+Firmware.getUrl("unknownhash","c.apj") = ''
+  software name='ArduCopter V9.9.9-fixture' desc='ArduCopter Quad (fixture)' urlfmuv3='http://127.0.0.1:53020/fw/copter/fmuv3/arducopter.apj' urlpx4v2='' k_format_version=1
+  software name='ArduPlane (fixture, no APMVERSION line)' desc='fixture plane' urlfmuv3='http://127.0.0.1:53020/fw/plane/fmuv3/missing.apj' urlpx4v2='http://127.0.0.1:53020/fw/plane/px4v2/arduplane.px4' k_format_version=1
+  software name='Rover (fixture, no urls)' desc='fixture rover' urlfmuv3='' urlpx4v2='' k_format_version=1
+FAULT malformed XML:
+  getFWList(malformed) EXCEPTION System.InvalidOperationException: There is an error in XML document (2, 52).
+FAULT both mirrors fail (404 then refused external host):
+  getFWList(404;external) EXCEPTION System.Net.Http.HttpRequestException: An error occurred while sending the request.

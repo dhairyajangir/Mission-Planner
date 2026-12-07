@@ -1,0 +1,17 @@
+{
+  "complete": {
+    "exit": 0,
+    "quiet_intervals": 0,
+    "output": "vehicle: copter, frame class 1 (FRAME_CLASS), type 0 (FRAME_TYPE), 1431 parameters"
+  },
+  "recorded_twelve": {
+    "exit": 0,
+    "quiet_intervals": 8,
+    "output": "vehicle: copter, frame class None (FRAME_CLASS), type None (FRAME_TYPE), 12 parameters"
+  },
+  "only_type_withheld": {
+    "exit": 0,
+    "quiet_intervals": 8,
+    "output": "vehicle: copter, frame class 1 (FRAME_CLASS), type None (FRAME_TYPE), 1430 parameters"
+  }
+}

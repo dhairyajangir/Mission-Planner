@@ -1,0 +1,34 @@
+/ConfigHWCompass2	ConfigHWCompass2	True	True			
+/ConfigHWCompass2/but_missing	MyButton	True	True			
+/ConfigHWCompass2/label5	Label	True	True			
+/ConfigHWCompass2/but_reboot	MyButton	True	True			
+/ConfigHWCompass2/mavlinkCheckBoxUseCompass3	MavlinkCheckBox	True	True	Checked	COMPASS_USE3	Use Compass 3
+/ConfigHWCompass2/mavlinkCheckBoxUseCompass2	MavlinkCheckBox	True	True	Checked	COMPASS_USE2	Use Compass 2
+/ConfigHWCompass2/CHK_compass_learn	MavlinkCheckBox	True	True	Unchecked	COMPASS_LEARN	Automatically learn offsets
+/ConfigHWCompass2/label4	Label	True	True			
+/ConfigHWCompass2/but_largemagcal	MyButton	True	True			
+/ConfigHWCompass2/label3	Label	True	True			
+/ConfigHWCompass2/groupBoxonboardcalib	GroupBox	True	True			
+/ConfigHWCompass2/groupBoxonboardcalib/pictureBox3	PictureBox	True	True			
+/ConfigHWCompass2/groupBoxonboardcalib/pictureBox2	PictureBox	True	True			
+/ConfigHWCompass2/groupBoxonboardcalib/pictureBox1	PictureBox	True	True			
+/ConfigHWCompass2/groupBoxonboardcalib/label2	Label	True	True			
+/ConfigHWCompass2/groupBoxonboardcalib/label10	Label	True	True			
+/ConfigHWCompass2/groupBoxonboardcalib/COMPASS_CAL_FIT	MavlinkComboBox	True	False			
+/ConfigHWCompass2/groupBoxonboardcalib/label9	Label	True	True			
+/ConfigHWCompass2/groupBoxonboardcalib/label8	Label	True	True			
+/ConfigHWCompass2/groupBoxonboardcalib/label7	Label	True	True			
+/ConfigHWCompass2/groupBoxonboardcalib/horizontalProgressBar3	HorizontalProgressBar	True	True			
+/ConfigHWCompass2/groupBoxonboardcalib/horizontalProgressBar2	HorizontalProgressBar	True	True			
+/ConfigHWCompass2/groupBoxonboardcalib/horizontalProgressBar1	HorizontalProgressBar	True	True			
+/ConfigHWCompass2/groupBoxonboardcalib/lbl_obmagresult	TextBox	True	True			
+/ConfigHWCompass2/groupBoxonboardcalib/BUT_OBmagcalaccept	MyButton	True	False			
+/ConfigHWCompass2/groupBoxonboardcalib/BUT_OBmagcalcancel	MyButton	True	False			
+/ConfigHWCompass2/groupBoxonboardcalib/BUT_OBmagcalstart	MyButton	True	True			
+/ConfigHWCompass2/label6	Label	True	True			
+/ConfigHWCompass2/groupBox5	GroupBox	True	True			
+/ConfigHWCompass2/mavlinkCheckBoxUseCompass1	MavlinkCheckBox	True	True	Checked	COMPASS_USE	Use Compass 1
+/ConfigHWCompass2/label1	Label	True	True			
+/ConfigHWCompass2/myDataGridView1	MyDataGridView	True	True			
+/ConfigHWCompass2/myDataGridView1/	HScrollBar	True	True			
+/ConfigHWCompass2/myDataGridView1/	VScrollBar	False	False			

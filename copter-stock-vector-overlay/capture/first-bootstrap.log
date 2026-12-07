@@ -1,0 +1,1 @@
+Fresh prefix initialized and stock Mission Planner started. The first staged instruction had a Windows CRLF ending. The coordinate-only harness rejected the trailing CR before dispatching its first click. The next attempt cloned this initialized private prefix.

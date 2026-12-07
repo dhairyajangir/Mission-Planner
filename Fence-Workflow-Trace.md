@@ -20,6 +20,10 @@ Two representation details matter. In these runs the simulator returned normal m
 
 The first probe attempt stopped at an incorrect assumption that normal mission item 0 would retain its uploaded coordinates. Its failed assertion and capture remain in `sitl-evidence/command-ack-fence_roundtrip/`; it never reached fence upload. `research-tools/summarize-fence-roundtrip.py` independently decodes all four attempts.
 
+## Field-by-field readback
+
+On the stable ordinary transfer, all four fence items matched the sent list in 12 of the 13 decoded item fields. Each transmitted autocontinue flag was 1 and each returned flag was 0. A separate client then read the rebooted copy of the same storage: all 13 returned fields matched the stored run's **readback** for each item. In the separate four-item failed replacement, 12 fields matched the *sent baseline*, and the same flag differed. That case has no pre-attempt vehicle download. The two-item rejection case has before and after reads, but its client report retains only six fields per item. [Field comparison, provenance and incomplete reboot](copter-fence-readback-fields/README.md)
+
 ## Copied-storage reboot
 
 A standalone MAVLink client restarted a copy of the first successful simulator's storage. The simulator returned normal mission count two and item zero, then returned a mission error rather than item one. The client did not reach fence readback. This incomplete attempt is retained in `sitl-evidence/fence-mission-reboot/`.
@@ -56,6 +60,9 @@ Two further packet-pumped runs began with the same baseline and replacement. In 
 
 The middle-chunk relay was intended to drop both later writes, but its length check missed the final short MAVLink 2 frame. Two initial attempts to drop the final acknowledgment also dropped nothing: first because of the same trailing-zero truncation, then because the relay used the wrong FTP header index. Their full captures are retained as `command-ack-fence_mavftp_partial/`, `command-ack-fence_mavftp_last_ack/` and `command-ack-fence_mavftp_last_ack_fixed/`. The corrected acknowledgment-loss run is `command-ack-fence_mavftp_last_ack_retry/`. `research-tools/summarize-fence-mavftp-loss.py` decodes all four. These are simulator and library observations; planner UI behavior and real radio links remain untested.
 
+## Rally point readback
+
+The prototype's ordinary Copter run accepted two points, returned both within its ten-field comparison tolerances, then returned an empty list after a clear. A separate telemetry log contains six rally downloads with counts of 2, 2, 2, 2, 1 and 1. The first four matched all 13 fields of both original sent items. The final two preserved all 13 fields of point 0. In a different client report a rejected replacement preserved the count of two while the first point's latitude changed. The fence and mission restart captures contain no rally readback. [Rally point captures and comparisons](copter-rally-readback-fields/README.md)
 ## Stock PLAN typed fence read
 
 Mission Planner 1.3.83 under Mono showed three inclusion-polygon rows and one 25 m exclusion circle from a disposable copy of the archived Copter fence storage. The connect-time read and the later confirmed **Read** each returned all four typed items. The 13 compared fields matched the independent read from the same simulator. No stock fence or parameter write occurred. [Stock screenshots and readback comparison](copter-stock-fence-readback/README.md)

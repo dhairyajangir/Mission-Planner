@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>lift fixture</name><Snippet/>
+<Placemark><name>zone A</name><Polygon id="zoneA"><outerBoundaryIs><LinearRing><coordinates>
+149.160,-35.360,0 149.170,-35.360,0 149.170,-35.370,0 149.160,-35.370,0 149.160,-35.360,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+<Placemark><name>route</name><LineString><coordinates>149.10,-35.30,0 149.11,-35.31,0 149.12,-35.32,0</coordinates></LineString></Placemark>
+<Placemark><name>multi</name><MultiGeometry>
+<Polygon id="multi1"><outerBoundaryIs><LinearRing><coordinates>1,1,0 1,2,0 2,2,0 1,1,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+<Polygon id="multi2"><outerBoundaryIs><LinearRing><coordinates>3,3,0 3,4,0 4,4,0 3,3,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</MultiGeometry></Placemark>
+</Document></kml>

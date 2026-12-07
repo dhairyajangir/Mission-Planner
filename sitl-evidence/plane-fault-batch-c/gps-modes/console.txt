@@ -1,0 +1,118 @@
+[Errno 111] Connection refused sleeping
+{'t': 0.04, 'phase': 'boot', 'event': 'heartbeat', 'mode': 'INITIALISING', 'armed': False}
+{'t': 0.76, 'phase': 'boot', 'event': 'heartbeat', 'mode': 'MANUAL', 'armed': False}
+{'t': 0.76, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 1 calibration complete', 'severity': 6}
+{'t': 0.76, 'phase': 'boot', 'event': 'text', 'text': 'Barometer 2 calibration complete', 'severity': 6}
+{'t': 0.76, 'phase': 'boot', 'event': 'text', 'text': 'Airspeed 1 calibration started', 'severity': 6}
+{'t': 0.76, 'phase': 'boot', 'event': 'text', 'text': 'ArduPilot Ready', 'severity': 6}
+{'t': 0.77, 'phase': 'boot', 'event': 'text', 'text': 'Throttle failsafe off', 'severity': 4}
+{'t': 2.42, 'phase': 'boot', 'event': 'text', 'text': 'Airspeed 1 calibrated', 'severity': 6}
+{'t': 8.07, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: probing for u-blox at 230400 baud', 'severity': 6}
+{'t': 8.09, 'phase': 'boot', 'event': 'text', 'text': 'GPS 1: detected u-blox', 'severity': 6}
+{'t': 8.53, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 MAG0 initial yaw alignment complete', 'severity': 6}
+{'t': 8.53, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 MAG0 initial yaw alignment complete', 'severity': 6}
+{'t': 9.3, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 initialised', 'severity': 6}
+{'t': 9.3, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 initialised', 'severity': 6}
+{'t': 11.17, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 tilt alignment complete', 'severity': 6}
+{'t': 11.17, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 tilt alignment complete', 'severity': 6}
+{'t': 11.25, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete', 'severity': 6}
+{'t': 11.25, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete', 'severity': 6}
+{'t': 13.76, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 tilt alignment complete', 'severity': 6}
+{'t': 13.76, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 tilt alignment complete', 'severity': 6}
+{'t': 18.49, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU0 origin set', 'severity': 6}
+{'t': 18.49, 'phase': 'boot', 'event': 'text', 'text': 'EKF2 IMU1 origin set', 'severity': 6}
+{'t': 18.49, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 origin set', 'severity': 6}
+{'t': 18.49, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 origin set', 'severity': 6}
+{'t': 18.53, 'phase': 'boot', 'event': 'text', 'text': 'Field Elevation Set: 584m', 'severity': 6}
+{'t': 19.51, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU0 is using GPS', 'severity': 6}
+{'t': 19.51, 'phase': 'boot', 'event': 'text', 'text': 'EKF3 IMU1 is using GPS', 'severity': 6}
+{'t': 19.51, 'phase': 'boot', 'event': 'text', 'text': 'AHRS: EKF3 active', 'severity': 6}
+{'t': 40.13, 'phase': 'boot', 'event': 'mission_upload', 'ack': 0}
+{'t': 40.13, 'phase': 'MANUAL before arming', 'event': 'text', 'text': 'Flight plan received', 'severity': 6}
+{'t': 40.16, 'phase': 'MANUAL before arming', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 43.16, 'phase': 'MANUAL before arming', 'event': 'mode_request', 'requested': 0, 'base_mode': 1, 'mode_before': 'MANUAL', 'acks': [0], 'texts': ['Flight plan received'], 'mode_after': 'MANUAL', 'armed_after': False, 'alt_after': -0.0}
+{'t': 43.2, 'phase': 'arm', 'event': 'command_ack', 'command': 400, 'result': 0}
+{'t': 43.22, 'phase': 'arm', 'event': 'text', 'text': 'Throttle armed', 'severity': 6}
+{'t': 44.05, 'phase': 'arm', 'event': 'heartbeat', 'mode': 'MANUAL', 'armed': True}
+{'t': 44.08, 'phase': 'AUTO takeoff', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 44.08, 'phase': 'AUTO takeoff', 'event': 'heartbeat', 'mode': 'AUTO', 'armed': True}
+{'t': 44.08, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'Mission: 1 Takeoff', 'severity': 6}
+{'t': 44.1, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'Armed AUTO, xaccel = 0.0 m/s/s, waiting 0.2 sec', 'severity': 6}
+{'t': 44.3, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'Triggered AUTO. GPS speed = 0.0', 'severity': 6}
+{'t': 44.57, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'EKF2 IMU0 is using GPS', 'severity': 6}
+{'t': 44.57, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'EKF2 IMU1 is using GPS', 'severity': 6}
+{'t': 45.5, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'Autoland direction= 0', 'severity': 6}
+{'t': 45.56, 'phase': 'AUTO takeoff', 'event': 'text', 'text': 'Holding course 35999 at 5.4m/s (0.0)', 'severity': 6}
+{'t': 47.06, 'phase': 'AUTO takeoff', 'event': 'mode_request', 'requested': 10, 'base_mode': 1, 'mode_before': 'MANUAL', 'acks': [0], 'texts': ['Mission: 1 Takeoff', 'Armed AUTO, xaccel = 0.0 m/s/s, waiting 0.2 sec', 'Triggered AUTO. GPS speed = 0.0', 'EKF2 IMU0 is using GPS', 'EKF2 IMU1 is using GPS', 'Autoland direction= 0', 'Holding course 35999 at 5.4m/s (0.0)'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 0.1}
+{'t': 51.76, 'phase': 'climb', 'event': 'text', 'text': 'Takeoff level-off starting at 20m', 'severity': 6}
+{'t': 53.76, 'phase': 'climb', 'event': 'text', 'text': 'Takeoff complete at 60.03m', 'severity': 6}
+{'t': 53.76, 'phase': 'climb', 'event': 'text', 'text': 'Mission: 2 LoitUnlim', 'severity': 6}
+{'t': 55.3, 'phase': 'climb', 'event': 'climb', 'reached_70m': True, 'alt': 70.5}
+{'t': 85.4, 'phase': 'invalid mode 9', 'event': 'command_ack', 'command': 176, 'result': 4}
+{'t': 85.4, 'phase': 'invalid mode 9', 'event': 'text', 'text': 'No such mode 9', 'severity': 4}
+{'t': 88.42, 'phase': 'invalid mode 9', 'event': 'mode_request', 'requested': 9, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [4], 'texts': ['No such mode 9'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 80.0}
+{'t': 88.43, 'phase': 'invalid mode 16', 'event': 'command_ack', 'command': 176, 'result': 4}
+{'t': 88.43, 'phase': 'invalid mode 16', 'event': 'text', 'text': 'Flight mode change failed', 'severity': 4}
+{'t': 91.44, 'phase': 'invalid mode 16', 'event': 'mode_request', 'requested': 16, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [4], 'texts': ['Flight mode change failed'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 80.0}
+{'t': 91.45, 'phase': 'invalid mode 17', 'event': 'command_ack', 'command': 176, 'result': 4}
+{'t': 91.45, 'phase': 'invalid mode 17', 'event': 'text', 'text': 'Q_ENABLE 0', 'severity': 6}
+{'t': 94.48, 'phase': 'invalid mode 17', 'event': 'mode_request', 'requested': 17, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [4], 'texts': ['Q_ENABLE 0'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 80.0}
+{'t': 94.5, 'phase': 'invalid mode 20', 'event': 'command_ack', 'command': 176, 'result': 4}
+{'t': 94.5, 'phase': 'invalid mode 20', 'event': 'text', 'text': 'Q_ENABLE 0', 'severity': 6}
+{'t': 97.54, 'phase': 'invalid mode 20', 'event': 'mode_request', 'requested': 20, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [4], 'texts': ['Q_ENABLE 0'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 80.0}
+{'t': 97.56, 'phase': 'invalid mode 22', 'event': 'command_ack', 'command': 176, 'result': 4}
+{'t': 97.56, 'phase': 'invalid mode 22', 'event': 'text', 'text': 'Q_ENABLE 0', 'severity': 6}
+{'t': 100.56, 'phase': 'invalid mode 22', 'event': 'mode_request', 'requested': 22, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [4], 'texts': ['Q_ENABLE 0'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 80.0}
+{'t': 100.56, 'phase': 'invalid mode 24', 'event': 'command_ack', 'command': 176, 'result': 4}
+{'t': 100.56, 'phase': 'invalid mode 24', 'event': 'text', 'text': 'Flight mode change failed', 'severity': 4}
+{'t': 103.67, 'phase': 'invalid mode 24', 'event': 'mode_request', 'requested': 24, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [4], 'texts': ['Flight mode change failed'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 80.0}
+{'t': 104.26, 'phase': 'invalid mode 26', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 104.26, 'phase': 'invalid mode 26', 'event': 'heartbeat', 'mode': 'AUTOLAND', 'armed': True}
+{'t': 106.74, 'phase': 'invalid mode 26', 'event': 'mode_request', 'requested': 26, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [0], 'texts': [], 'mode_after': 'AUTOLAND', 'armed_after': True, 'alt_after': 79.5}
+{'t': 106.77, 'phase': 'back to AUTO after 26', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 106.77, 'phase': 'back to AUTO after 26', 'event': 'heartbeat', 'mode': 'AUTO', 'armed': True}
+{'t': 106.77, 'phase': 'back to AUTO after 26', 'event': 'text', 'text': 'Mission: 2 LoitUnlim', 'severity': 6}
+{'t': 109.87, 'phase': 'back to AUTO after 26', 'event': 'mode_request', 'requested': 10, 'base_mode': 1, 'mode_before': 'AUTOLAND', 'acks': [0], 'texts': ['Mission: 2 LoitUnlim'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 79.5}
+{'t': 110.19, 'phase': 'invalid mode 27', 'event': 'command_ack', 'command': 176, 'result': 4}
+{'t': 110.19, 'phase': 'invalid mode 27', 'event': 'text', 'text': 'No such mode 27', 'severity': 4}
+{'t': 112.99, 'phase': 'invalid mode 27', 'event': 'mode_request', 'requested': 27, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [4], 'texts': ['No such mode 27'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 81.0}
+{'t': 113.82, 'phase': 'invalid mode 99', 'event': 'command_ack', 'command': 176, 'result': 4}
+{'t': 113.82, 'phase': 'invalid mode 99', 'event': 'text', 'text': 'No such mode 99', 'severity': 4}
+{'t': 116.02, 'phase': 'invalid mode 99', 'event': 'mode_request', 'requested': 99, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [4], 'texts': ['No such mode 99'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 79.0}
+{'t': 116.03, 'phase': 'invalid mode 255', 'event': 'command_ack', 'command': 176, 'result': 4}
+{'t': 116.03, 'phase': 'invalid mode 255', 'event': 'text', 'text': 'No such mode 255', 'severity': 4}
+{'t': 119.07, 'phase': 'invalid mode 255', 'event': 'mode_request', 'requested': 255, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [4], 'texts': ['No such mode 255'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 77.8}
+{'t': 119.3, 'phase': 'invalid mode -1', 'event': 'command_ack', 'command': 176, 'result': 4}
+{'t': 119.47, 'phase': 'invalid mode -1', 'event': 'text', 'text': 'No such mode 255', 'severity': 4}
+{'t': 122.09, 'phase': 'invalid mode -1', 'event': 'mode_request', 'requested': -1, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [4], 'texts': ['No such mode 255'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 78.6}
+{'t': 122.23, 'phase': 'invalid mode 10.7', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 125.09, 'phase': 'invalid mode 10.7', 'event': 'mode_request', 'requested': 10.7, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [0], 'texts': [], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 79.7}
+{'t': 125.46, 'phase': 'invalid mode 10000000000.0', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 125.46, 'phase': 'invalid mode 10000000000.0', 'event': 'heartbeat', 'mode': 'MANUAL', 'armed': True}
+{'t': 128.1, 'phase': 'invalid mode 10000000000.0', 'event': 'mode_request', 'requested': 10000000000.0, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [0], 'texts': [], 'mode_after': 'MANUAL', 'armed_after': True, 'alt_after': 73.3}
+{'t': 128.28, 'phase': 'back to AUTO after 10000000000.0', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 128.28, 'phase': 'back to AUTO after 10000000000.0', 'event': 'heartbeat', 'mode': 'AUTO', 'armed': True}
+{'t': 128.28, 'phase': 'back to AUTO after 10000000000.0', 'event': 'text', 'text': 'Mission: 2 LoitUnlim', 'severity': 6}
+{'t': 131.12, 'phase': 'back to AUTO after 10000000000.0', 'event': 'mode_request', 'requested': 10, 'base_mode': 1, 'mode_before': 'MANUAL', 'acks': [0], 'texts': ['Mission: 2 LoitUnlim'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 68.4}
+{'t': 131.18, 'phase': 'RTL with base_mode 0 (no custom-mode flag)', 'event': 'command_ack', 'command': 176, 'result': 2}
+{'t': 134.13, 'phase': 'RTL with base_mode 0 (no custom-mode flag)', 'event': 'mode_request', 'requested': 11, 'base_mode': 0, 'mode_before': 'AUTO', 'acks': [2], 'texts': [], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 73.7}
+{'t': 134.14, 'phase': 'legacy SET_MODE custom 99', 'event': 'text', 'text': 'No such mode 99', 'severity': 4}
+{'t': 137.14, 'phase': 'legacy SET_MODE custom 99', 'event': 'legacy_set_mode', 'custom': 99, 'mode_after': 'AUTO'}
+{'t': 137.18, 'phase': 'legacy SET_MODE custom 99', 'event': 'param', 'name': 'SIM_GPS1_ENABLE', 'sent': '0', 'readback': 0.0}
+{'t': 157.24, 'phase': 'GPS lost: request LOITER', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 157.24, 'phase': 'GPS lost: request LOITER', 'event': 'heartbeat', 'mode': 'LOITER', 'armed': True}
+{'t': 169.27, 'phase': 'GPS lost: request LOITER', 'event': 'mode_request', 'requested': 12, 'base_mode': 1, 'mode_before': 'AUTO', 'acks': [0], 'texts': [], 'mode_after': 'LOITER', 'armed_after': True, 'alt_after': 77.7}
+{'t': 169.87, 'phase': 'GPS lost: request GUIDED', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 169.87, 'phase': 'GPS lost: request GUIDED', 'event': 'heartbeat', 'mode': 'GUIDED', 'armed': True}
+{'t': 181.42, 'phase': 'GPS lost: request GUIDED', 'event': 'mode_request', 'requested': 15, 'base_mode': 1, 'mode_before': 'LOITER', 'acks': [0], 'texts': [], 'mode_after': 'GUIDED', 'armed_after': True, 'alt_after': 75.9}
+{'t': 181.66, 'phase': 'GPS lost: request RTL', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 181.66, 'phase': 'GPS lost: request RTL', 'event': 'heartbeat', 'mode': 'RTL', 'armed': True}
+{'t': 193.6, 'phase': 'GPS lost: request RTL', 'event': 'mode_request', 'requested': 11, 'base_mode': 1, 'mode_before': 'GUIDED', 'acks': [0], 'texts': [], 'mode_after': 'RTL', 'armed_after': True, 'alt_after': 99.2}
+{'t': 193.62, 'phase': 'GPS lost: request CRUISE', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 193.62, 'phase': 'GPS lost: request CRUISE', 'event': 'heartbeat', 'mode': 'CRUISE', 'armed': True}
+{'t': 205.65, 'phase': 'GPS lost: request CRUISE', 'event': 'mode_request', 'requested': 7, 'base_mode': 1, 'mode_before': 'RTL', 'acks': [0], 'texts': [], 'mode_after': 'CRUISE', 'armed_after': True, 'alt_after': 99.4}
+{'t': 205.67, 'phase': 'GPS lost: request AUTO', 'event': 'command_ack', 'command': 176, 'result': 0}
+{'t': 205.67, 'phase': 'GPS lost: request AUTO', 'event': 'heartbeat', 'mode': 'AUTO', 'armed': True}
+{'t': 205.68, 'phase': 'GPS lost: request AUTO', 'event': 'text', 'text': 'Mission: 2 LoitUnlim', 'severity': 6}
+{'t': 217.76, 'phase': 'GPS lost: request AUTO', 'event': 'mode_request', 'requested': 10, 'base_mode': 1, 'mode_before': 'CRUISE', 'acks': [0], 'texts': ['Mission: 2 LoitUnlim'], 'mode_after': 'AUTO', 'armed_after': True, 'alt_after': 92.9}
+{'t': 218.16, 'phase': 'GPS lost: request AUTO', 'event': 'param', 'name': 'SIM_GPS1_ENABLE', 'sent': '1', 'readback': 1.0}

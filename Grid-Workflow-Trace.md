@@ -39,3 +39,7 @@ Degenerate inputs (`coverage/golden/grid-edge-cases.csv`; the elapsed times are 
 ## Not established
 
 Camera footprint and overlap calculations, the corridor and spiral generators, the exact waypoints the dialog writes (only read), terrain or altitude-frame handling when the plan is uploaded, flight behaviour of any generated plan in simulation or on a vehicle, and all GUI behaviour. The golden files record what the compiled library returned for the listed inputs; they do not show the plans are suitable for flight.
+
+## Polygon area and degenerate input
+
+The release area routine measured zero for a two-vertex line, while the grid generator returned 20 points. A rectangle produced 40 points. The area calculation removed the repeated endpoint of an explicitly closed input list. [Matched controls and offline replay](copter-survey-area-validation/README.md)

@@ -1,0 +1,12 @@
+OK   parameters set {} (rejected [])
+upload ack 0
+OK   armed   [armed (ack result 0)]
+OK   AUTO   [AUTO active]
+t=  0.0 vehicle: Mission: 1 VTOLTakeoff
+t=  1.0 mode AUTO
+t=  6.0 fault injected {'SIM_ENGINE_FAIL': 16} (rejected [])
+t=  8.5 vehicle: SIM Hit ground at 11.50004 m/s
+t= 10.6 vehicle: Potential VTOL Thrust Loss (1)
+OK   no simulator ground contact before the fault was injected
+OK   mode recorded after the fault (no configured action for this fault)   [AUTO]
+RESULT passed

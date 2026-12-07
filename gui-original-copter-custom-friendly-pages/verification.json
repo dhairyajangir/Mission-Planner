@@ -1,0 +1,99 @@
+{
+  "offline_combo_crops": {
+    "planner": "f5059cf1cfe74232fb606f86a2b9360b629e14985c64ce9e6955655c31fa34ad",
+    "choices": "ba7233de697d55188b641980e42ec842faa4932bd8c34e262937df5170702f12",
+    "custom": "6092a008d05d99a6342dc48c696058dbacbffcb1b9cd0702c757d2d8a92e9832"
+  },
+  "connected_combo_crops": {
+    "planner": "f5059cf1cfe74232fb606f86a2b9360b629e14985c64ce9e6955655c31fa34ad",
+    "choices": "2888c9f686818ae26db4dc1ec9403780cd3b410406982369c629a72b362ecdff",
+    "custom": "2e9327ea23d8adf2fc06e12c93bd3372be601cdbb292ba6853ec4b6f3b1756b7"
+  },
+  "menu_before": [
+    "GeoFence",
+    "Basic Tuning",
+    "Extended Tuning",
+    "MAVFtp",
+    "User Params",
+    "Full Parameter List",
+    "Planner"
+  ],
+  "menu_after": [
+    "GeoFence",
+    "Basic Tuning",
+    "Extended Tuning",
+    "Standard Params",
+    "Advanced Params",
+    "MAVFtp",
+    "User Params",
+    "Full Parameter List",
+    "Planner"
+  ],
+  "wire": {
+    "disarmed_heartbeats": 381,
+    "outbound_ids": {
+      "66": 82,
+      "76": 48,
+      "183": 2,
+      "0": 366,
+      "253": 3,
+      "111": 38,
+      "110": 3
+    },
+    "command_ids": {
+      "512": 35,
+      "520": 2,
+      "42428": 2,
+      "511": 9
+    },
+    "ftp_opcodes": {
+      "2": 1,
+      "4": 1,
+      "15": 1
+    }
+  },
+  "pages": {
+    "standard": {
+      "standard-early": {
+        "timestamp": 1795340315,
+        "content_crop": "49194573d3d251b9bfd1fcd613f1404592a683a97035739db6e177b7f0b6d6e3",
+        "tree_has_write_button": true,
+        "tree_has_refresh_button": true
+      },
+      "standard": {
+        "timestamp": 1795340356,
+        "content_crop": "255bacb40239658a0cd8c8ddaac4dd348920e4149875628111bf47cdf0585e58",
+        "tree_has_write_button": true,
+        "tree_has_refresh_button": true
+      },
+      "standard-final": {
+        "timestamp": 1795340411,
+        "content_crop": "255bacb40239658a0cd8c8ddaac4dd348920e4149875628111bf47cdf0585e58",
+        "tree_has_write_button": true,
+        "tree_has_refresh_button": true
+      },
+      "final_body_light_pixels": 5380
+    },
+    "advanced": {
+      "advanced-early": {
+        "timestamp": 1795340419,
+        "content_crop": "255bacb40239658a0cd8c8ddaac4dd348920e4149875628111bf47cdf0585e58",
+        "tree_has_write_button": true,
+        "tree_has_refresh_button": true
+      },
+      "advanced": {
+        "timestamp": 1795340460,
+        "content_crop": "49194573d3d251b9bfd1fcd613f1404592a683a97035739db6e177b7f0b6d6e3",
+        "tree_has_write_button": true,
+        "tree_has_refresh_button": true
+      },
+      "advanced-final": {
+        "timestamp": 1795340518,
+        "content_crop": "636b45e998215d4b6287ab67ded99378bb314527acffd447879bea1a6bf7f033",
+        "tree_has_write_button": true,
+        "tree_has_refresh_button": true
+      },
+      "final_body_light_pixels": 5654
+    }
+  }
+}

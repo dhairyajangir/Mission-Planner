@@ -2,6 +2,12 @@
 
 These observations refer to Mission Planner 1.3.83 source and the selected 4.7.2 SITL tests. They do not establish behavior for every transport, firmware release or interface.
 
+## Stock Copter DATA captures
+
+In the auto-connected session, the HUD showed 12.60 V and 0.0 A. A separate receiver on the same simulator later recorded 12,600 mV and 0 cA. It started more than five minutes after the startup screenshot. The values agree at the displayed precision. [Startup frame and second-port sample](gui-original-mono-evidence-20261122/connected/README.md)
+
+In the manual reconnect session, the stale and closed DATA frames both showed 18:57:15. The relay recorded 77 vehicle time messages spanning 38 seconds during the interruption. After the operator reconnected, both captured HUD times matched the guest clock to the displayed second. The relay retained no guest arrival time per packet, so these images cannot date the last packet the GUI received. [Five frames and vehicle time samples](gui-original-copter-link-recovery/README.md)
+
 ## Source path
 
 1. `mission-planner-1.3.83-source/MainV2.cs:1432` chooses a transport for a connection. The branches at `:1458` onward include TCP, UDP, WebSocket and UDP-client variants. `doDisconnect` is at `:1373`.
@@ -37,9 +43,15 @@ The raw parser tests did not invoke `Open()`. A second test invoked the distribu
 
 These are synthetic in-memory tests, not an active network, vehicle or UI. They do not establish normal transport behavior, complete version negotiation, real component discovery, stale-vehicle handling, concurrent packet behavior, or screen behavior.
 
+## Stock DATA during link loss and reconnection
+
+The original Linux/Mono DATA screen displayed 100% link quality, then a crossed-out 0% while telemetry was withheld. Its toolbar still showed DISCONNECT. After the GUI socket closed it showed CONNECT. The operator reopened TCP to the same simulator. The final two captures showed 100%, DISARMED and an advancing HUD clock. [Stock screens and relay timeline](gui-original-copter-link-recovery/README.md) The relay interrupted one GUI connection and kept its simulator socket. The capture records 16 disarmed vehicle heartbeats before the interruption, 38 during the combined gap and 22 after the operator reconnected. Automatic recovery and physical links remain open.
+
+The retained observer times put 10.971 seconds between the relay accepting new connections again and the operator clicking the toolbar. The relay accepted its second session 5.172 seconds after the click. The full application log records `TCP Close` during the toolbar handler's cleanup and contains neither of the two TCP retry messages identified in the released assemblies. The compiled outbound AutoConnect branch opens a default TCP client and hands it to the application on receipt of a heartbeat. This pins down the observed route for this session. Longer unattended waits and recovery after other kinds of loss remain unmeasured. [Stock log](gui-original-copter-link-recovery/visible-hud/full-release.log.gz) · [Compiled methods](gui-original-copter-link-recovery/recovery-methods.il.txt) · [Timing check](gui-original-copter-link-recovery/verify-recovery-attribution.py)
+
 ## Still untested
 
-Mission Planner's on-screen indicators and controls, serial/UDP/WebSocket connections, reconnect behavior, stale telemetry, packet loss and connection failure handling need further direct tests. Later sections record bounded local multi-vehicle and signed SITL connection experiments. A successful localhost TCP exchange or an in-memory parser test does not prove physical-link or full-application behavior.
+Serial, UDP and WebSocket connections, automatic reconnection and other loss patterns need their own display observations. Later sections record bounded local multi-vehicle and signed SITL connection experiments. A successful localhost TCP exchange or an in-memory parser test does not prove physical-link or full-application behavior.
 # Two simulated vehicles through a local relay
 
 The distributed Mission Planner library connected over localhost to a frame-aware relay serving two source-built Copter SITL processes. The simulators reported system/component IDs 1:1 and 2:1. The library discovered both and initially selected 1:1. Explicit requests for `LOG_DISARMED` returned 0 and 1 respectively; requests after changing the library's selected system returned the same values. Both cached values matched. A write addressed to 2:1 changed that simulator's value back to 0, confirmed by a subsequent read. The independently decoded capture contains heartbeats from both system IDs, requests addressed to both, and the write and responses from system 2.
@@ -51,6 +63,10 @@ In the matching-version source checkout, `ExtLibs/ArduPilot/Mavlink/MAVList.cs` 
 One UI selection path is `GCSViews/FlightData.cs:6028`: on map mouse-up, a marker tagged with a vehicle state can select its parent port, system ID and component ID when `ClickSwapMAV` is enabled and the recorded start and end positions match. The library's two ID property setters each raise `MavChanged` when their value changes (`MAVLinkInterface.cs:291` and `:305`). In a separate property-only harness, changing 1:100 to 2:1 in that order emitted events for 2:100 and then 2:1 (`sitl-evidence/multivehicle-parser-probe/selection-events.log`). The source's main-window subscriber (`MainV2.cs:1099`) reads the current `MAV` and assigns its current-state object to HUD, warning and checklist sources. In a second synthetic run, a subscriber that read `MAV` during each event left 2:100 present as hidden and absent from the visible list (`selection-events-state.log`). This observes an intermediate event state; it does not establish a user-visible error. Neither test exercised the map handler or its actual subscribers.
 
 The matching source's `MAVList.Clear()` clears `masterlist` but not `hiddenlist`; the `logplaybackfile` setter calls `Clear()` (`MAVLinkInterface.cs:400`). In-memory runs confirmed that the hidden 2:100 entry remained detectable after `Clear()` and after setting `logplaybackfile` to null (`selection-events-clear.log` and `selection-events-playback.log`). No log file was loaded and the test does not establish whether the retained state causes a fault.
+
+## Status histories on the two-Copter relay
+
+The release parser kept all 19 system-1 and 16 system-2 status texts in separate vehicle histories. With the same interleaved frames, nine of the last 15 texts in the prototype web snapshot came from system 2 while system 1 was selected. Replaying system 1 alone preserved its original Mission Planner history. [Comparison and reproducible fixtures](copter-status-message-sources/README.md)
 
 # TCP transport close and explicit reconnect
 

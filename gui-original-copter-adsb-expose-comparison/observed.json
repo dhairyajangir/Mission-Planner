@@ -1,0 +1,329 @@
+{
+  "pilot_uncovered": {
+    "untouched-start": {
+      "colors": 1,
+      "rgb_sha256": "d15576b3015223f7ca3330b9c05cb4441d6dfa0f64091b7137d8bebbe214810f"
+    },
+    "before": {
+      "colors": 980,
+      "rgb_sha256": "29424a102ffd9395e0a2930a27d6bee4ff583907026009f1333182fc949b59aa"
+    }
+  },
+  "release_files": 1317,
+  "sort_interval_s": "9.084",
+  "cover_area": [
+    0,
+    0,
+    1278,
+    798
+  ],
+  "cover_up_utc": "2026-11-22T11:41:04.696587659Z",
+  "cover_dismiss_utc": "2026-11-22T11:41:06.767943983Z",
+  "covered_pixels": [
+    {
+      "x": "100",
+      "y": "110",
+      "rgb": "52b99a"
+    },
+    {
+      "x": "350",
+      "y": "180",
+      "rgb": "52b99a"
+    },
+    {
+      "x": "700",
+      "y": "260",
+      "rgb": "52b99a"
+    },
+    {
+      "x": "1140",
+      "y": "620",
+      "rgb": "52b99a"
+    },
+    {
+      "x": "1230",
+      "y": "720",
+      "rgb": "52b99a"
+    }
+  ],
+  "phases": {
+    "untouched-start": {
+      "utc": "2026-11-22T11:40:46.976227770Z",
+      "pane": {
+        "colors": 1,
+        "rgb_sha256": "d15576b3015223f7ca3330b9c05cb4441d6dfa0f64091b7137d8bebbe214810f"
+      },
+      "root_pane": {
+        "colors": 1,
+        "rgb_sha256": "d15576b3015223f7ca3330b9c05cb4441d6dfa0f64091b7137d8bebbe214810f"
+      },
+      "root_agrees": true,
+      "clients": {
+        "id": {
+          "xid": "0x200c15",
+          "bounds": [
+            275,
+            189,
+            112,
+            17
+          ],
+          "direct": {
+            "colors": 202,
+            "rgb_sha256": "6755c3d81b51acfe05e39b29447b5b6349336b41d30dcc64152ab32abe51c4c5"
+          },
+          "framebuffer_region": {
+            "colors": 1,
+            "rgb_sha256": "83a86c3eb74ad367586288f5933d9d39700d3572be0d09c6f8b5fab8b552a0ad"
+          }
+        },
+        "registration": {
+          "xid": "0x200c1b",
+          "bounds": [
+            580,
+            190,
+            114,
+            17
+          ],
+          "direct": {
+            "colors": 228,
+            "rgb_sha256": "1055d9357379808cf08cfc0c437edb7cd5e37e87468401fc75a70349cfb67009"
+          },
+          "framebuffer_region": {
+            "colors": 1,
+            "rgb_sha256": "0c6b8d241637e191284a129d16b0017e6ff27aa8eee615dc56fd93d95188edfb"
+          }
+        }
+      }
+    },
+    "before": {
+      "utc": "2026-11-22T11:41:00.211076780Z",
+      "pane": {
+        "colors": 980,
+        "rgb_sha256": "29424a102ffd9395e0a2930a27d6bee4ff583907026009f1333182fc949b59aa"
+      },
+      "root_pane": {
+        "colors": 980,
+        "rgb_sha256": "29424a102ffd9395e0a2930a27d6bee4ff583907026009f1333182fc949b59aa"
+      },
+      "root_agrees": true,
+      "clients": {
+        "id": {
+          "xid": "0x200c15",
+          "bounds": [
+            275,
+            189,
+            112,
+            17
+          ],
+          "direct": {
+            "colors": 202,
+            "rgb_sha256": "6755c3d81b51acfe05e39b29447b5b6349336b41d30dcc64152ab32abe51c4c5"
+          },
+          "framebuffer_region": {
+            "colors": 202,
+            "rgb_sha256": "6755c3d81b51acfe05e39b29447b5b6349336b41d30dcc64152ab32abe51c4c5"
+          }
+        },
+        "registration": {
+          "xid": "0x200c1b",
+          "bounds": [
+            580,
+            190,
+            114,
+            17
+          ],
+          "direct": {
+            "colors": 228,
+            "rgb_sha256": "1055d9357379808cf08cfc0c437edb7cd5e37e87468401fc75a70349cfb67009"
+          },
+          "framebuffer_region": {
+            "colors": 228,
+            "rgb_sha256": "6fe76d2465c6dcd08835fd54596e75898571dce11634869461843b6399603fbc"
+          }
+        }
+      }
+    },
+    "after": {
+      "utc": "2026-11-22T11:41:07.203335451Z",
+      "pane": {
+        "colors": 980,
+        "rgb_sha256": "29424a102ffd9395e0a2930a27d6bee4ff583907026009f1333182fc949b59aa"
+      },
+      "root_pane": {
+        "colors": 980,
+        "rgb_sha256": "29424a102ffd9395e0a2930a27d6bee4ff583907026009f1333182fc949b59aa"
+      },
+      "root_agrees": true,
+      "clients": {
+        "id": {
+          "xid": "0x200c15",
+          "bounds": [
+            275,
+            189,
+            112,
+            17
+          ],
+          "direct": {
+            "colors": 202,
+            "rgb_sha256": "6755c3d81b51acfe05e39b29447b5b6349336b41d30dcc64152ab32abe51c4c5"
+          },
+          "framebuffer_region": {
+            "colors": 202,
+            "rgb_sha256": "6755c3d81b51acfe05e39b29447b5b6349336b41d30dcc64152ab32abe51c4c5"
+          }
+        },
+        "registration": {
+          "xid": "0x200c1b",
+          "bounds": [
+            580,
+            190,
+            114,
+            17
+          ],
+          "direct": {
+            "colors": 228,
+            "rgb_sha256": "1055d9357379808cf08cfc0c437edb7cd5e37e87468401fc75a70349cfb67009"
+          },
+          "framebuffer_region": {
+            "colors": 228,
+            "rgb_sha256": "6fe76d2465c6dcd08835fd54596e75898571dce11634869461843b6399603fbc"
+          }
+        }
+      }
+    },
+    "after-12": {
+      "utc": "2026-11-22T11:41:20.208617300Z",
+      "pane": {
+        "colors": 980,
+        "rgb_sha256": "29424a102ffd9395e0a2930a27d6bee4ff583907026009f1333182fc949b59aa"
+      },
+      "root_pane": {
+        "colors": 980,
+        "rgb_sha256": "29424a102ffd9395e0a2930a27d6bee4ff583907026009f1333182fc949b59aa"
+      },
+      "root_agrees": true,
+      "clients": {
+        "id": {
+          "xid": "0x200c15",
+          "bounds": [
+            275,
+            189,
+            112,
+            17
+          ],
+          "direct": {
+            "colors": 202,
+            "rgb_sha256": "6755c3d81b51acfe05e39b29447b5b6349336b41d30dcc64152ab32abe51c4c5"
+          },
+          "framebuffer_region": {
+            "colors": 202,
+            "rgb_sha256": "6755c3d81b51acfe05e39b29447b5b6349336b41d30dcc64152ab32abe51c4c5"
+          }
+        },
+        "registration": {
+          "xid": "0x200c1b",
+          "bounds": [
+            580,
+            190,
+            114,
+            17
+          ],
+          "direct": {
+            "colors": 228,
+            "rgb_sha256": "1055d9357379808cf08cfc0c437edb7cd5e37e87468401fc75a70349cfb67009"
+          },
+          "framebuffer_region": {
+            "colors": 228,
+            "rgb_sha256": "6fe76d2465c6dcd08835fd54596e75898571dce11634869461843b6399603fbc"
+          }
+        }
+      }
+    },
+    "after-42": {
+      "utc": "2026-11-22T11:41:51.775787678Z",
+      "pane": {
+        "colors": 980,
+        "rgb_sha256": "29424a102ffd9395e0a2930a27d6bee4ff583907026009f1333182fc949b59aa"
+      },
+      "root_pane": {
+        "colors": 980,
+        "rgb_sha256": "29424a102ffd9395e0a2930a27d6bee4ff583907026009f1333182fc949b59aa"
+      },
+      "root_agrees": true,
+      "clients": {
+        "id": {
+          "xid": "0x200c15",
+          "bounds": [
+            275,
+            189,
+            112,
+            17
+          ],
+          "direct": {
+            "colors": 202,
+            "rgb_sha256": "6755c3d81b51acfe05e39b29447b5b6349336b41d30dcc64152ab32abe51c4c5"
+          },
+          "framebuffer_region": {
+            "colors": 202,
+            "rgb_sha256": "6755c3d81b51acfe05e39b29447b5b6349336b41d30dcc64152ab32abe51c4c5"
+          }
+        },
+        "registration": {
+          "xid": "0x200c1b",
+          "bounds": [
+            580,
+            190,
+            114,
+            17
+          ],
+          "direct": {
+            "colors": 228,
+            "rgb_sha256": "1055d9357379808cf08cfc0c437edb7cd5e37e87468401fc75a70349cfb67009"
+          },
+          "framebuffer_region": {
+            "colors": 228,
+            "rgb_sha256": "6fe76d2465c6dcd08835fd54596e75898571dce11634869461843b6399603fbc"
+          }
+        }
+      }
+    }
+  },
+  "ordinary_prior": {
+    "15": {
+      "colors": 1,
+      "rgb_sha256": "d15576b3015223f7ca3330b9c05cb4441d6dfa0f64091b7137d8bebbe214810f"
+    },
+    "45": {
+      "colors": 1,
+      "rgb_sha256": "d15576b3015223f7ca3330b9c05cb4441d6dfa0f64091b7137d8bebbe214810f"
+    },
+    "90": {
+      "colors": 980,
+      "rgb_sha256": "29424a102ffd9395e0a2930a27d6bee4ff583907026009f1333182fc949b59aa"
+    }
+  },
+  "wire": {
+    "records": 8244,
+    "disarmed_heartbeats": 105,
+    "outbound": {
+      "HEARTBEAT": 105,
+      "REQUEST_DATA_STREAM": 32,
+      "STATUSTEXT": 3,
+      "COMMAND_LONG": 16,
+      "AUTOPILOT_VERSION_REQUEST": 1,
+      "FILE_TRANSFER_PROTOCOL": 3,
+      "TIMESYNC": 10
+    },
+    "command_long": {
+      "512": 11,
+      "520": 1,
+      "42428": 2,
+      "511": 2
+    },
+    "ftp_opcodes": {
+      "2": 1,
+      "4": 1,
+      "15": 1
+    }
+  }
+}

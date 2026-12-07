@@ -1,0 +1,3 @@
+first call: ['BAD_DATA', 'BAD_DATA', 'HEARTBEAT', 'HEARTBEAT']
+after 30 empty drain calls: HEARTBEAT=2 BAD_DATA=2 buffered_bytes=12
+parser buffer len: 0

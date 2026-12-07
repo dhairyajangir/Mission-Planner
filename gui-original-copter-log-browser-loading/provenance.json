@@ -1,0 +1,23 @@
+{
+  "session": "logbrowse-n5mo4s3u",
+  "source_directory": "/tmp/mission-planner-original-gui-nov21/results/logbrowse-n5mo4s3u",
+  "source_sha256": {
+    "observation.log": "67c0d99e2f066e5a52a90707153107d2b9eaec4462f22cda30c138af13c0a9d8",
+    "archive-comparison.json": "caea4c9d3a844f7b7b6ff6beaa895429ae0acc6acefd8dc961808e9e975cce5e",
+    "screen-open-log.xwd": "61db0dba876d829a2692c3d4e8bfc5576f41e832f50b56da0b53ea506db7b952",
+    "release.log": "11bdd353bfbb52f67c26cd63f1b0650a9f29b77136d116ecaf2ba72d3d28b117",
+    "windows-open-log.txt": "4cbe1dc3f321416cb61c99ec2945d99d0ea6471d5d75f9a603c431d8e5cbac4d"
+  },
+  "line_ranges": {
+    "load-excerpt.log": [
+      "release.log",
+      682,
+      799
+    ],
+    "opening-windows.txt": [
+      "windows-open-log.txt",
+      1,
+      20
+    ]
+  }
+}

@@ -1,0 +1,626 @@
+[
+ {
+  "case": "baseline seq1 pct10 2s",
+  "seq": 1,
+  "type": 0,
+  "throttle": 10,
+  "timeout": 2,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1100,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "starting motor test",
+   "finished motor test"
+  ]
+ },
+ {
+  "case": "seq 0",
+  "seq": 0,
+  "type": 0,
+  "throttle": 10,
+  "timeout": 2,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "starting motor test",
+   "finished motor test"
+  ]
+ },
+ {
+  "case": "seq 5 on quad (4 motors)",
+  "seq": 5,
+  "type": 0,
+  "throttle": 10,
+  "timeout": 2,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "starting motor test",
+   "finished motor test"
+  ]
+ },
+ {
+  "case": "seq 255",
+  "seq": 255,
+  "type": 0,
+  "throttle": 10,
+  "timeout": 2,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "starting motor test",
+   "finished motor test"
+  ]
+ },
+ {
+  "case": "seq 300.0 (uint8 cast of float)",
+  "seq": 300,
+  "type": 0,
+  "throttle": 10,
+  "timeout": 2,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "starting motor test",
+   "finished motor test"
+  ]
+ },
+ {
+  "case": "seq -1.0",
+  "seq": -1,
+  "type": 0,
+  "throttle": 10,
+  "timeout": 2,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "starting motor test",
+   "finished motor test"
+  ]
+ },
+ {
+  "case": "pct 150",
+  "seq": 1,
+  "type": 0,
+  "throttle": 150,
+  "timeout": 2,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "starting motor test",
+   "finished motor test"
+  ]
+ },
+ {
+  "case": "pct -20",
+  "seq": 1,
+  "type": 0,
+  "throttle": -20,
+  "timeout": 2,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "starting motor test",
+   "finished motor test"
+  ]
+ },
+ {
+  "case": "pwm 2300",
+  "seq": 1,
+  "type": 1,
+  "throttle": 2300,
+  "timeout": 2,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "starting motor test",
+   "finished motor test"
+  ]
+ },
+ {
+  "case": "pwm 799",
+  "seq": 1,
+  "type": 1,
+  "throttle": 799,
+  "timeout": 2,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "starting motor test",
+   "finished motor test"
+  ]
+ },
+ {
+  "case": "pwm 800",
+  "seq": 1,
+  "type": 1,
+  "throttle": 800,
+  "timeout": 2,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "starting motor test",
+   "finished motor test"
+  ]
+ },
+ {
+  "case": "pwm 2200",
+  "seq": 1,
+  "type": 1,
+  "throttle": 2200,
+  "timeout": 2,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 2200,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "starting motor test",
+   "finished motor test"
+  ]
+ },
+ {
+  "case": "throttle type 9",
+  "seq": 1,
+  "type": 9,
+  "throttle": 10,
+  "timeout": 2,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "starting motor test",
+   "finished motor test"
+  ]
+ },
+ {
+  "case": "timeout 0",
+  "seq": 1,
+  "type": 0,
+  "throttle": 10,
+  "timeout": 0,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "starting motor test",
+   "finished motor test"
+  ]
+ },
+ {
+  "case": "timeout -5 (uint32 of negative)",
+  "seq": 1,
+  "type": 0,
+  "throttle": 10,
+  "timeout": -5,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1100,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1100,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "starting motor test"
+  ]
+ },
+ {
+  "case": "stop by re-sending timeout 1",
+  "seq": 1,
+  "type": 0,
+  "throttle": 0,
+  "timeout": 1,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "finished motor test"
+  ]
+ },
+ {
+  "case": "timeout 100000 (capped 600 s)",
+  "seq": 2,
+  "type": 0,
+  "throttle": 10,
+  "timeout": 100000,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1100,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1100,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "starting motor test"
+  ]
+ },
+ {
+  "case": "stop by re-sending timeout 1",
+  "seq": 2,
+  "type": 0,
+  "throttle": 0,
+  "timeout": 1,
+  "count": 0,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "finished motor test",
+   "finished motor test"
+  ]
+ },
+ {
+  "case": "count 8 on quad from seq 1, 1 s",
+  "seq": 1,
+  "type": 0,
+  "throttle": 10,
+  "timeout": 1,
+  "count": 8,
+  "ack": 0,
+  "peak_pwm": {
+   "s1": 1100,
+   "s2": 1100,
+   "s3": 1100,
+   "s4": 1100,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "last_pwm": {
+   "s1": 1000,
+   "s2": 1000,
+   "s3": 1000,
+   "s4": 1000,
+   "s5": 0,
+   "s6": 0,
+   "s7": 0,
+   "s8": 0
+  },
+  "texts": [
+   "starting motor test",
+   "finished motor test"
+  ]
+ }
+]

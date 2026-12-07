@@ -1,0 +1,135 @@
+{
+ "case": "mission-pause-nan-no-fpe-trap",
+ "instance": 14,
+ "tcp": 5900,
+ "rc_udp": 5641,
+ "cmd": [
+  "/home/think/ap-snapshot/build/sitl/bin/arducopter",
+  "-w",
+  "--model",
+  "+",
+  "-I",
+  "14",
+  "-s",
+  "1",
+  "--home",
+  "-35.363261,149.16523,584.0,0",
+  "--defaults",
+  "/mnt/e/DroneProject/The Drone Project/mission-planner-rea-upload/sitl-evidence/copter-fault-batch-a/mission-pause-nan-no-fpe-trap-defaults.parm"
+ ],
+ "pid": 1395,
+ "defaults": {
+  "FLTMODE_CH": 0,
+  "SIM_FLOAT_EXCEPT": 0
+ },
+ "readback": {
+  "FLTMODE_CH": 0.0,
+  "FS_THR_ENABLE": 1.0,
+  "FS_THR_VALUE": 975.0,
+  "RC_FS_TIMEOUT": 1.0,
+  "FS_EKF_ACTION": 1.0,
+  "FS_EKF_THRESH": 0.800000011920929,
+  "FS_GCS_ENABLE": 0.0,
+  "FS_GCS_TIMEOUT": 5.0,
+  "FS_OPTIONS": 16.0,
+  "AVOID_ENABLE": 3.0,
+  "FENCE_ENABLE": 0.0,
+  "FENCE_TYPE": 7.0,
+  "FENCE_RADIUS": 150.0,
+  "FENCE_ACTION": 1.0,
+  "FENCE_MARGIN": 2.0,
+  "ZIGZ_AUTO_ENABLE": 0.0,
+  "ZIGZ_SIDE_DIST": null,
+  "RC8_OPTION": 0.0,
+  "RC9_OPTION": 0.0,
+  "SIM_GPS1_ENABLE": 1.0,
+  "SIM_RC_FAIL": 0.0,
+  "MIS_RESTART": 0.0,
+  "AUTOTUNE_AXES": 7.0,
+  "FLIP_RATE": 400.0,
+  "EK3_ENABLE": 1.0,
+  "AHRS_EKF_TYPE": 3.0
+ },
+ "upload_ack": 0,
+ "cruise_speed": 9.15,
+ "pause": [
+  {
+   "label": "param1=NaN",
+   "param1": "nan",
+   "ack": 0,
+   "speed_before": 9.15,
+   "speed_5s_after": 0.12,
+   "mode": "AUTO",
+   "mission_seq": 2,
+   "texts": []
+  }
+ ],
+ "after_nan": {
+  "mode": "AUTO",
+  "speed": 0.05,
+  "armed": true
+ },
+ "sitl_exit_code": 0,
+ "acks": [
+  [
+   16.00080919265747,
+   511,
+   0
+  ],
+  [
+   16.005072355270386,
+   511,
+   0
+  ],
+  [
+   16.010998010635376,
+   511,
+   0
+  ],
+  [
+   16.01772117614746,
+   511,
+   0
+  ],
+  [
+   16.022263526916504,
+   511,
+   0
+  ],
+  [
+   16.02456784248352,
+   511,
+   0
+  ],
+  [
+   16.02765703201294,
+   511,
+   0
+  ],
+  [
+   16.033336639404297,
+   511,
+   0
+  ],
+  [
+   40.02921199798584,
+   22,
+   0
+  ],
+  [
+   56.47159504890442,
+   176,
+   0
+  ],
+  [
+   63.05722975730896,
+   193,
+   0
+  ],
+  [
+   253.1421980857849,
+   176,
+   0
+  ]
+ ]
+}

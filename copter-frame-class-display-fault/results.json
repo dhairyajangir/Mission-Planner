@@ -1,0 +1,70 @@
+{
+  "runtime": {
+    "archive_sha256": "ff3694f7a9038caf756545049dd7aef74e3d0d8fe3586e87aa881045704dd6f9",
+    "mission_planner_exe_sha256": "a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a",
+    "rows": [
+      {
+        "case": "baseline",
+        "frame_class": "1",
+        "frame_type": "0",
+        "visible": "True",
+        "enabled": "True",
+        "visible_radios": "15",
+        "enabled_radios": "14",
+        "checked": "radioButton_Plus,radioButtonQuad",
+        "packets_sent_cumulative": "0"
+      },
+      {
+        "case": "missing_class",
+        "frame_class": "absent",
+        "frame_type": "0",
+        "visible": "True",
+        "enabled": "False",
+        "visible_radios": "15",
+        "enabled_radios": "0",
+        "checked": "radio_type_other",
+        "packets_sent_cumulative": "0"
+      },
+      {
+        "case": "restored_same_instance",
+        "frame_class": "1",
+        "frame_type": "0",
+        "visible": "True",
+        "enabled": "False",
+        "visible_radios": "15",
+        "enabled_radios": "0",
+        "checked": "radioButton_Plus,radioButtonQuad",
+        "packets_sent_cumulative": "0"
+      },
+      {
+        "case": "missing_type",
+        "frame_class": "1",
+        "frame_type": "absent",
+        "visible": "True",
+        "enabled": "False",
+        "visible_radios": "15",
+        "enabled_radios": "0",
+        "checked": "radio_type_other",
+        "packets_sent_cumulative": "0"
+      },
+      {
+        "case": "restored_fresh",
+        "frame_class": "1",
+        "frame_type": "0",
+        "visible": "True",
+        "enabled": "True",
+        "visible_radios": "15",
+        "enabled_radios": "14",
+        "checked": "radioButton_Plus,radioButtonQuad",
+        "packets_sent_cumulative": "0"
+      }
+    ]
+  },
+  "images": {
+    "baseline.png": "cc2093b5dac9120d1362d8a6f05fba7706850a6ca66e8b68a6614d943a7568ab",
+    "missing_class.png": "fadaa5321369a3c98f9c7e6017cb304f1cf4337ca74b7f85e692ddbaaa3bbb19",
+    "restored_same_instance.png": "3af6642ad0b01e585a91a3d2e927e7522783d5c47d9486d4e411b5657170fdfd",
+    "missing_type.png": "fadaa5321369a3c98f9c7e6017cb304f1cf4337ca74b7f85e692ddbaaa3bbb19",
+    "restored_fresh.png": "cc2093b5dac9120d1362d8a6f05fba7706850a6ca66e8b68a6614d943a7568ab"
+  }
+}

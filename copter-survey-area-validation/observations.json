@@ -1,0 +1,53 @@
+{
+  "rows": {
+    "line_open": {
+      "input_count": 2,
+      "after_count": 2,
+      "area_m2": 0.0,
+      "repeat_area_m2": 0.0,
+      "enumerator_invalidated": true,
+      "prefix_objects_retained": true,
+      "grid_count_before": 20,
+      "grid_count_after": 20,
+      "repeat_count": 2
+    },
+    "line_closed": {
+      "input_count": 3,
+      "after_count": 2,
+      "area_m2": 0.0,
+      "repeat_area_m2": 0.0,
+      "enumerator_invalidated": true,
+      "prefix_objects_retained": true,
+      "grid_count_before": 20,
+      "grid_count_after": 20,
+      "repeat_count": 2
+    },
+    "rectangle_open": {
+      "input_count": 4,
+      "after_count": 4,
+      "area_m2": 31755.35125732422,
+      "repeat_area_m2": 31755.35125732422,
+      "enumerator_invalidated": true,
+      "prefix_objects_retained": true,
+      "grid_count_before": 40,
+      "grid_count_after": 40,
+      "repeat_count": 4
+    },
+    "rectangle_closed": {
+      "input_count": 5,
+      "after_count": 4,
+      "area_m2": 31755.35125732422,
+      "repeat_area_m2": 31755.35125732422,
+      "enumerator_invalidated": true,
+      "prefix_objects_retained": true,
+      "grid_count_before": 40,
+      "grid_count_after": 40,
+      "repeat_count": 4
+    }
+  },
+  "assemblies": {
+    "MissionPlanner.exe": "a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a",
+    "MissionPlanner.Utilities.dll": "0ca12a6f602ec54f7ed087cd16f125db33b6f64b57a7108fbb151851c3168a71",
+    "GMap.NET.Core.dll": "c3fc6cc387a0e3c2bb756847d1c5826f76c4a93a7976868e3ef8f5fde0715431"
+  }
+}

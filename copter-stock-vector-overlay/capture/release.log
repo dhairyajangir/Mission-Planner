@@ -1,0 +1,718 @@
+0134:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+0134:warn:mscoree:ConfigStream_QueryInterface Not supported iface {2933bf81-7b36-11d2-b20e-00c04f983e60}
+0134:warn:mscoree:ConfigStream_QueryInterface Not supported iface {0c733a30-2a1c-11ce-ade5-00aa0044773d}
+0134:fixme:mscoree:parse_startup useLegacyV2RuntimeActivationPolicy=L"true" not implemented
+0134:fixme:mscoree:parse_supported_runtime sku=L".NETFramework,Version=v4.7.2" not implemented
+0134:warn:mscoree:ConfigStream_QueryInterface Not supported iface {2933bf81-7b36-11d2-b20e-00c04f983e60}
+0134:warn:mscoree:ConfigStream_QueryInterface Not supported iface {0c733a30-2a1c-11ce-ade5-00aa0044773d}
+0134:fixme:mscoree:parse_startup useLegacyV2RuntimeActivationPolicy=L"true" not implemented
+0134:fixme:mscoree:parse_supported_runtime sku=L".NETFramework,Version=v4.7.2" not implemented
+0134:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_PERFORMANCE_INFORMATION
+If your error is about Microsoft.DirectX.DirectInput, please install the latest directx redist from here http://www.microsoft.com/en-us/download/details.aspx?id=35 
+
+
+Debug under mono    MONO_LOG_LEVEL=debug mono MissionPlanner.exe
+To fix any filename case issues under mono use    export MONO_IOMAP=drive:case
+for pinvoke      MONO_LOG_LEVEL=debug MONO_LOG_MASK=dll mono MissionPlanner.exe
+watch -n 1 ls -l /proc/$(pidof mono)/fd
+watch -n 1 lsof -p $(pidof mono)
+Data Dir C:\users\test\Documents\Mission Planner\
+Log Dir C:\users\test\Documents\Mission Planner\logs
+Running Dir Z:\opt\mp\
+User Data Dir C:\users\test\Documents\Mission Planner\
+PlacesRecentDocuments Dir C:\users\test\AppData\Roaming\Microsoft\Windows\Recent
+PlacesDesktop Dir C:\users\test\Desktop
+PlacesPersonal Dir C:\users\test\Documents
+PlacesMyComputer Dir 
+0134:fixme:nls:GetFileMUIPath stub: 0x10, L"C:\\windows\\system32\\tzres.dll", (null), 00007FFFFE1FD9A0, 00007FFFFF233880, 00007FFFFE1FD9A8, 00007FFFFE1FD998
+0134:fixme:nls:GetFileMUIPath stub: 0x10, L"C:\\windows\\system32\\tzres.dll", (null), 00007FFFFE1FD9A0, 00007FFFFF233880, 00007FFFFE1FD9A8, 00007FFFFE1FD998
+0134:fixme:nls:GetFileMUIPath stub: 0x10, L"C:\\windows\\system32\\tzres.dll", (null), 00007FFFFE1FD9A0, 00007FFFFF233880, 00007FFFFE1FD9A8, 00007FFFFE1FD998
+INFO MissionPlanner.Program - ******************* Logging Configured *******************
+INFO MissionPlanner.Program - Z:\opt\mp\x64\libSkiaSharp
+ERROR MissionPlanner.Program - System.DllNotFoundException: libdl.so assembly:<unknown assembly> type:<unknown type> member:(null)
+  at (wrapper managed-to-native) MissionPlanner.Utilities.NativeLibrary.dlopen(string,int)
+  at MissionPlanner.Program.Start (System.String[] args) [0x003c7] in <b0e70e19ad564dc7bb0b8e33a4ca21c0>:0 
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+4.0.0.0
+Splash .ctor
+IconFile
+Splash.Show()
+Debugger.IsAttached False
+Application.DoEvents
+Application.DoEvents
+Setup GMaps 1
+Setup GMaps 2
+Setup GoogleMapProvider API
+Setup Tracking.productName
+Setup Tracking.primaryScreenBitsPerPixel
+Setup Settings.Instance.UserAgent
+Setup check gdal dir
+Setup gdal
+INFO GDAL.GDAL - GDAL static ctor
+0134:err:winediag:ntlm_check_version ntlm_auth was not found. Make sure that ntlm_auth >= 3.0.25 is in your path. Usually, you can find it in the winbind package of your distribution.
+0134:err:ntlm:ntlm_LsaApInitializePackage no NTLM support, expect problems
+0134:err:winediag:load_odbc failed to open library "libodbc.so.2": libodbc.so.2: cannot open shared object file: No such file or directory
+INFO GDAL.GDAL - GDAL static ctor - SpatialReference
+Setup proxy
+Setup proxy
+Setup CleanupFiles
+INFO MissionPlanner.Program - 64bit os True, 64bit process True, OS Arch X64, OS Desc Microsoft Windows NT 10.0.19043.0, FW Desc Mono 6.13.0 (tarball)
+INFO MissionPlanner.Program - Runtime Version v4.0.30319
+INFO MissionPlanner.Program - 6.13.0 (tarball)
+Application.Run(new MainV2())
+INFO MissionPlanner.MainV2 - Mainv2 ctor
+INFO MissionPlanner.MainV2 - Loading config
+INFO MissionPlanner.MAVLinkInterface - Subscribed .ctor at offset 0 in file:line:column <filename unknown>:0:0 adsb_UpdatePlanePosition MainV2 System.EventHandler`1[MissionPlanner.Utilities.adsb+PointLatLngAltHdg]
+INFO MissionPlanner.MAVLinkInterface - Subscribed .ctor at offset 0 in file:line:column <filename unknown>:0:0 <.ctor>b__106_0 MainV2 System.EventHandler`1[System.ValueTuple`2[System.String,MAVLink+MAV_COLLISION_THREAT_LEVEL]]
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+Background to Color [A=255, R=38, G=39, B=40]
+Control Background to Color [A=255, R=67, G=68, B=69]
+Text to Color [White]
+TextBox Background to Color [A=255, R=67, G=68, B=69]
+Button Text to Color [A=255, R=64, G=87, B=4]
+Button Background top to Color [A=255, R=148, G=193, B=31]
+Button Background bottom to Color [A=255, R=205, G=226, B=150]
+ProgressBar Top to Color [A=255, R=102, G=139, B=26]
+ProgressBar Bottom to Color [A=255, R=124, G=164, B=40]
+ProgressBar Outline to Color [A=255, R=150, G=174, B=112]
+BannerColor1 to Color [A=255, R=64, G=87, B=4]
+BannerColor2 to Color [A=255, R=148, G=193, B=31]
+Disabled Button to Color [A=150, R=43, G=58, B=3]
+Button Mouseover to Color [A=73, R=43, G=58, B=3]
+Button Mousedown to Color [A=73, R=43, G=58, B=3]
+CurrentPPM Background to Color [Green]
+Graph Chart Fill to Color [A=255, R=31, G=31, B=32]
+Graph Pane Fill to Color [A=255, R=55, G=55, B=56]
+Graph Legend Fill to Color [A=255, R=133, G=132, B=131]
+Rich Text Box text to Color [WhiteSmoke]
+BackStageView Button Area to Color [Black]
+BSV Unselected Text to Color [WhiteSmoke]
+Horizontal ProgressBar to Color [A=255, R=148, G=193, B=31]
+HUD text and drawings to Color [LightGray]
+HUD Ground top to Color [A=255, R=155, G=184, B=36]
+HUD Ground bottom to Color [A=255, R=65, G=79, B=7]
+HUD Sky top to Color [Blue]
+HUD Sky bottom to Color [LightBlue]
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+BurntKermit.mpsystheme theme is loading
+0134:fixme:ver:GetCurrentPackageId (00007FFFFE1FE230 0000000000000000): stub
+0170:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+0180:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+0170:warn:mscoree:get_runtime_info failed to parse config file L"Z:\\usr\\share\\wine\\mono\\wine-mono-8.1.0\\lib\\mono\\4.5\\mcs.exe.config", hr=80070002
+0170:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_PERFORMANCE_INFORMATION
+Background to Color [A=255, R=38, G=39, B=40]
+Control Background to Color [A=255, R=67, G=68, B=69]
+Text to Color [White]
+TextBox Background to Color [A=255, R=67, G=68, B=69]
+Button Text to Color [A=255, R=64, G=87, B=4]
+Button Background top to Color [A=255, R=148, G=193, B=31]
+Button Background bottom to Color [A=255, R=205, G=226, B=150]
+ProgressBar Top to Color [A=255, R=102, G=139, B=26]
+ProgressBar Bottom to Color [A=255, R=124, G=164, B=40]
+ProgressBar Outline to Color [A=255, R=150, G=174, B=112]
+BannerColor1 to Color [A=255, R=64, G=87, B=4]
+BannerColor2 to Color [A=255, R=148, G=193, B=31]
+Disabled Button to Color [A=150, R=43, G=58, B=3]
+Button Mouseover to Color [A=73, R=43, G=58, B=3]
+Button Mousedown to Color [A=73, R=43, G=58, B=3]
+CurrentPPM Background to Color [Green]
+Graph Chart Fill to Color [A=255, R=31, G=31, B=32]
+Graph Pane Fill to Color [A=255, R=55, G=55, B=56]
+Graph Legend Fill to Color [A=255, R=133, G=132, B=131]
+Rich Text Box text to Color [WhiteSmoke]
+BackStageView Button Area to Color [Black]
+BSV Unselected Text to Color [WhiteSmoke]
+Horizontal ProgressBar to Color [A=255, R=148, G=193, B=31]
+HUD text and drawings to Color [LightGray]
+HUD Ground top to Color [A=255, R=155, G=184, B=36]
+HUD Ground bottom to Color [A=255, R=65, G=79, B=7]
+HUD Sky top to Color [Blue]
+HUD Sky bottom to Color [LightBlue]
+INFO MissionPlanner.Utilities.srtm - .cctor
+INFO MissionPlanner.Utilities.srtm - requestRunner start
+INFO MissionPlanner.Utilities.srtm - C:\users\test\Documents\Mission Planner\srtm
+INFO MissionPlanner.Utilities.Speech - TTS: init, mono = True
+INFO MissionPlanner.MainV2 - Create FD
+INFO MissionPlanner.GCSViews.FlightData - Ctor Start
+INFO MissionPlanner.Controls.HUD - Static HUD ctor
+INFO MissionPlanner.Controls.HUD - Instance HUD ctor
+0134:fixme:gdiplus:GdipGetLineSpacing ignoring style
+0134:fixme:gdiplus:GdipGetLineSpacing ignoring style
+0134:fixme:gdiplus:GdipGetLineSpacing ignoring style
+0134:fixme:gdiplus:GdipGetLineSpacing ignoring style
+0134:fixme:gdiplus:GdipGetLineSpacing ignoring style
+0134:fixme:gdiplus:GdipGetLineSpacing ignoring style
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/SITL/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/AP_Periph/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/ArduSub/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/Rover/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/ArduCopter/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/ArduPlane/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/AntennaTracker/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/Blimp/apm.pdef.xml.gz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/Heli/apm.pdef.xml.gz
+Using backup param data
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: An error occurred while sending the request ---> System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) [0x000f8] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) [0x00020] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Threading.Tasks.TaskFactory`1[TResult].FromAsyncCoreLogic (System.IAsyncResult iar, System.Func`2[T,TResult] endFunction, System.Action`1[T] endAction, System.Threading.Tasks.Task`1[TResult] promise, System.Boolean requiresSynchronization) [0x0000f] in <de4d51d88e3b4eea89a8d6a3a9854818>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x0041b] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x00476] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.SendAsyncWorker (System.Net.Http.HttpRequestMessage request, System.Net.Http.HttpCompletionOption completionOption, System.Threading.CancellationToken cancellationToken) [0x000e8] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) [0x000c4] in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: An error occurred while sending the request ---> System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) [0x000f8] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) [0x00020] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Threading.Tasks.TaskFactory`1[TResult].FromAsyncCoreLogic (System.IAsyncResult iar, System.Func`2[T,TResult] endFunction, System.Action`1[T] endAction, System.Threading.Tasks.Task`1[TResult] promise, System.Boolean requiresSynchronization) [0x0000f] in <de4d51d88e3b4eea89a8d6a3a9854818>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x0041b] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x00476] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.SendAsyncWorker (System.Net.Http.HttpRequestMessage request, System.Net.Http.HttpCompletionOption completionOption, System.Threading.CancellationToken cancellationToken) [0x000e8] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) [0x000c4] in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: An error occurred while sending the request ---> System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) [0x000f8] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) [0x00020] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Threading.Tasks.TaskFactory`1[TResult].FromAsyncCoreLogic (System.IAsyncResult iar, System.Func`2[T,TResult] endFunction, System.Action`1[T] endAction, System.Threading.Tasks.Task`1[TResult] promise, System.Boolean requiresSynchronization) [0x0000f] in <de4d51d88e3b4eea89a8d6a3a9854818>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x0041b] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x00476] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.SendAsyncWorker (System.Net.Http.HttpRequestMessage request, System.Net.Http.HttpCompletionOption completionOption, System.Threading.CancellationToken cancellationToken) [0x000e8] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) [0x000c4] in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: An error occurred while sending the request ---> System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) [0x000f8] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) [0x00020] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Threading.Tasks.TaskFactory`1[TResult].FromAsyncCoreLogic (System.IAsyncResult iar, System.Func`2[T,TResult] endFunction, System.Action`1[T] endAction, System.Threading.Tasks.Task`1[TResult] promise, System.Boolean requiresSynchronization) [0x0000f] in <de4d51d88e3b4eea89a8d6a3a9854818>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x0041b] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x00476] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.SendAsyncWorker (System.Net.Http.HttpRequestMessage request, System.Net.Http.HttpCompletionOption completionOption, System.Threading.CancellationToken cancellationToken) [0x000e8] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) [0x000c4] in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: An error occurred while sending the request ---> System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) [0x000f8] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) [0x00020] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Threading.Tasks.TaskFactory`1[TResult].FromAsyncCoreLogic (System.IAsyncResult iar, System.Func`2[T,TResult] endFunction, System.Action`1[T] endAction, System.Threading.Tasks.Task`1[TResult] promise, System.Boolean requiresSynchronization) [0x0000f] in <de4d51d88e3b4eea89a8d6a3a9854818>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x0041b] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x00476] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.SendAsyncWorker (System.Net.Http.HttpRequestMessage request, System.Net.Http.HttpCompletionOption completionOption, System.Threading.CancellationToken cancellationToken) [0x000e8] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) [0x000c4] in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: An error occurred while sending the request ---> System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) [0x000f8] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) [0x00020] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Threading.Tasks.TaskFactory`1[TResult].FromAsyncCoreLogic (System.IAsyncResult iar, System.Func`2[T,TResult] endFunction, System.Action`1[T] endAction, System.Threading.Tasks.Task`1[TResult] promise, System.Boolean requiresSynchronization) [0x0000f] in <de4d51d88e3b4eea89a8d6a3a9854818>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x0041b] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x00476] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.SendAsyncWorker (System.Net.Http.HttpRequestMessage request, System.Net.Http.HttpCompletionOption completionOption, System.Threading.CancellationToken cancellationToken) [0x000e8] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) [0x000c4] in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: An error occurred while sending the request ---> System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) [0x000f8] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) [0x00020] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Threading.Tasks.TaskFactory`1[TResult].FromAsyncCoreLogic (System.IAsyncResult iar, System.Func`2[T,TResult] endFunction, System.Action`1[T] endAction, System.Threading.Tasks.Task`1[TResult] promise, System.Boolean requiresSynchronization) [0x0000f] in <de4d51d88e3b4eea89a8d6a3a9854818>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x0041b] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x00476] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.SendAsyncWorker (System.Net.Http.HttpRequestMessage request, System.Net.Http.HttpCompletionOption completionOption, System.Threading.CancellationToken cancellationToken) [0x000e8] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) [0x000c4] in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: An error occurred while sending the request ---> System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) [0x000f8] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) [0x00020] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Threading.Tasks.TaskFactory`1[TResult].FromAsyncCoreLogic (System.IAsyncResult iar, System.Func`2[T,TResult] endFunction, System.Action`1[T] endAction, System.Threading.Tasks.Task`1[TResult] promise, System.Boolean requiresSynchronization) [0x0000f] in <de4d51d88e3b4eea89a8d6a3a9854818>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x0041b] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x00476] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.SendAsyncWorker (System.Net.Http.HttpRequestMessage request, System.Net.Http.HttpCompletionOption completionOption, System.Threading.CancellationToken cancellationToken) [0x000e8] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) [0x000c4] in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: An error occurred while sending the request ---> System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) [0x000f8] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) [0x00020] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Threading.Tasks.TaskFactory`1[TResult].FromAsyncCoreLogic (System.IAsyncResult iar, System.Func`2[T,TResult] endFunction, System.Action`1[T] endAction, System.Threading.Tasks.Task`1[TResult] promise, System.Boolean requiresSynchronization) [0x0000f] in <de4d51d88e3b4eea89a8d6a3a9854818>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x0041b] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x00476] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.SendAsyncWorker (System.Net.Http.HttpRequestMessage request, System.Net.Http.HttpCompletionOption completionOption, System.Threading.CancellationToken cancellationToken) [0x000e8] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) [0x000c4] in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+0134:fixme:gdiplus:GdipGetLineSpacing ignoring style
+0134:fixme:gdiplus:GdipGetLineSpacing ignoring style
+INFO MissionPlanner.GCSViews.FlightData - Components Done
+INFO MissionPlanner.GCSViews.FlightData - Tunning Graph Settings
+INFO MissionPlanner.GCSViews.FlightData - HUD Settings
+INFO MissionPlanner.GCSViews.FlightData - Graph Setup
+INFO MissionPlanner.GCSViews.FlightData - Map Setup
+INFO MissionPlanner.MainV2 - Create FP
+INFO MissionPlanner.GCSViews.FlightPlanner - Loading wp params
+INFO MissionPlanner.GCSViews.FlightPlanner - param WP_RADIUS 30
+INFO MissionPlanner.GCSViews.FlightPlanner - param LOITER_RADIUS 45
+INFO MissionPlanner.GCSViews.FlightPlanner - Reading MAV_CMD for ArduPlane
+INFO MissionPlanner.GCSViews.FlightPlanner - Command item count 55 orig list 55
+INFO MissionPlanner.GCSViews.FlightPlanner - Reading MAV_CMD for ArduPlane
+INFO MissionPlanner.GCSViews.FlightPlanner - Command item count 55 orig list 55
+INFO MissionPlanner.GCSViews.FlightPlanner - updateMapType invoke req? False
+INFO MissionPlanner.MainV2 - Create SIM
+INFO MissionPlanner.Controls.HUD - OnResize start
+0134:fixme:gdiplus:GdipGetLineSpacing ignoring style
+0134:fixme:gdiplus:GdipGetLineSpacing ignoring style
+INFO MissionPlanner.MAVLinkInterface - Subscribed .ctor at offset 0 in file:line:column <filename unknown>:0:0 comPort_MavChanged MainV2 System.EventHandler
+INFO MissionPlanner.MainV2 - Saving config
+INFO MissionPlanner.MainV2 - Load Pluggins
+INFO MissionPlanner.Plugin.PluginLoader - Plugin path: Z:\opt\mp\plugins\
+INFO MissionPlanner.Plugin.PluginLoader - Plugin AltitudeAngelWings.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin AltitudeAngelWings.Plugin.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Bulb.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin FaceMap.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example-watchbutton.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Markdig.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example-watchbutton.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin MavlinkMessagePlugin.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example10-canlogfile.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example10-canlogfile.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example11-trace.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example11-trace.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example12-forwarding.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example12-forwarding.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example13-herelink2.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example13-herelink2.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example14-mass.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example14-mass.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example15-leds.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example15-leds.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example16-donate.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example16-donate.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example17-menuremove.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example17-menuremove.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin MissionPlanner.Gridv2.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example18-externalapi.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example18-externalapi.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example19-multiforward.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example19-multiforward.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example2-menu.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example2-menu.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin MissionPlanner.SimpleGrid.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example2.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example2.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example20-multiplepositions.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example20-multiplepositions.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example21-persistentsimple.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin MissionPlanner.Stats.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example21-persistentsimple.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example22-payloadconfig.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin NodaTime.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example22-payloadconfig.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example23-switch.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example23-switch.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example3-fencedist.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example3-fencedist.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example3.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example3.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example4-herelink.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example4-herelink.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example4.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example4.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example5-latencytracker.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example5-latencytracker.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example5.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example5.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example6-mapicondesc.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example6-mapicondesc.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example6.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example6.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example7-canrtcm.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin NodaTime.Serialization.JsonNet.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example7-canrtcm.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example7.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example7.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example8-modechange.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example8-modechange.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example8.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example8.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\example9-hudonoff.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin opendroneid.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin example9-hudonoff.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Polly.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: Z:\opt\mp\plugins\generator.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin generator.cs is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin TerrainMakerPlugin.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin TrackerHome.dll is disabled in config.xml
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init Grid 1.3.9384.38250 by Michael Oborne
+INFO MissionPlanner.MainV2 - Load Pluggins... Done
+INFO MissionPlanner.MainV2 - show FlightData
+Open MissionPlanner.GCSViews.FlightData FlightData
+INFO MissionPlanner.GCSViews.FlightData - Activate Called
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize start
+0134:fixme:gdiplus:GdipGetLineSpacing ignoring style
+0134:fixme:gdiplus:GdipGetLineSpacing ignoring style
+INFO MissionPlanner.Controls.HUD - OnHandleCreated Start
+INFO MissionPlanner.Controls.HUD - OnLoad Start
+INFO MissionPlanner.Controls.HUD - Vendor: Mesa
+INFO MissionPlanner.Controls.HUD - Version: 4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.5
+INFO MissionPlanner.Controls.HUD - Device: llvmpipe (LLVM 20.1.2, 256 bits)
+INFO MissionPlanner.Controls.HUD - OnLoad Done
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize doing
+HUD resize 298 236
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize doing
+HUD resize 298 223
+0134:fixme:gdiplus:widen_joint should add a clipped corner
+HUD 1 hz drawtime 3349 gl True
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize doing
+HUD resize 298 221
+INFO MissionPlanner.MainV2 - Saving config
+INFO MissionPlanner.MainV2 - show FlightData... Done
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+INFO MissionPlanner.MainV2 - start http
+INFO MissionPlanner.MainV2 - start joystick
+ERROR MissionPlanner.MainV2 - Mono: closing joystick thread
+INFO MissionPlanner.MainV2 - start serialreader
+INFO MissionPlanner.Utilities.httpserver - Listening for client
+INFO MissionPlanner.MainV2 - start adsbsender
+INFO MissionPlanner.MainV2 - start plugin thread
+INFO MissionPlanner.MainV2 - start AutoConnect
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/LogMessages/Copter/LogMessages.xml.xz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/LogMessages/Plane/LogMessages.xml.xz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/LogMessages/Rover/LogMessages.xml.xz
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/LogMessages/Tracker/LogMessages.xml.xz
+INFO MissionPlanner.ArduPilot.APFirmware - https://firmware.oborne.me/manifest.json.gz
+INFO MissionPlanner.MainV2 - Loaded 4855 airports
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: An error occurred while sending the request ---> System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) [0x000f8] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) [0x00020] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Threading.Tasks.TaskFactory`1[TResult].FromAsyncCoreLogic (System.IAsyncResult iar, System.Func`2[T,TResult] endFunction, System.Action`1[T] endAction, System.Threading.Tasks.Task`1[TResult] promise, System.Boolean requiresSynchronization) [0x0000f] in <de4d51d88e3b4eea89a8d6a3a9854818>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x0041b] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x00476] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.SendAsyncWorker (System.Net.Http.HttpRequestMessage request, System.Net.Http.HttpCompletionOption completionOption, System.Threading.CancellationToken cancellationToken) [0x000e8] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) [0x000c4] in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+ERROR MissionPlanner.ArduPilot.APFirmware - System.Net.Http.HttpRequestException: An error occurred while sending the request ---> System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) [0x000f8] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) [0x00020] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Threading.Tasks.TaskFactory`1[TResult].FromAsyncCoreLogic (System.IAsyncResult iar, System.Func`2[T,TResult] endFunction, System.Action`1[T] endAction, System.Threading.Tasks.Task`1[TResult] promise, System.Boolean requiresSynchronization) [0x0000f] in <de4d51d88e3b4eea89a8d6a3a9854818>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x0041b] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x00476] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.SendAsyncWorker (System.Net.Http.HttpRequestMessage request, System.Net.Http.HttpCompletionOption completionOption, System.Threading.CancellationToken cancellationToken) [0x000e8] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.GetByteArrayAsync (System.String requestUri) [0x0007d] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at MissionPlanner.ArduPilot.APFirmware.GetList (System.String url, System.Boolean force) [0x0006a] in <3f469290027b4f4f9b9cce6b6c47604d>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: An error occurred while sending the request ---> System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) [0x000f8] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) [0x00020] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Threading.Tasks.TaskFactory`1[TResult].FromAsyncCoreLogic (System.IAsyncResult iar, System.Func`2[T,TResult] endFunction, System.Action`1[T] endAction, System.Threading.Tasks.Task`1[TResult] promise, System.Boolean requiresSynchronization) [0x0000f] in <de4d51d88e3b4eea89a8d6a3a9854818>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x0041b] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x00476] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.SendAsyncWorker (System.Net.Http.HttpRequestMessage request, System.Net.Http.HttpCompletionOption completionOption, System.Threading.CancellationToken cancellationToken) [0x000e8] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) [0x000c4] in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+ERROR MissionPlanner.Utilities.KIndex - System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) [0x000f8] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) [0x00020] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at MissionPlanner.Utilities.KIndex.kindexcallback (System.IAsyncResult ar) [0x0000c] in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.ArduPilot.APFirmware - https://firmware.ardupilot.org/manifest.json.gz
+ERROR MissionPlanner.ArduPilot.APFirmware - System.Net.Http.HttpRequestException: An error occurred while sending the request ---> System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) [0x000f8] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) [0x00020] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Threading.Tasks.TaskFactory`1[TResult].FromAsyncCoreLogic (System.IAsyncResult iar, System.Func`2[T,TResult] endFunction, System.Action`1[T] endAction, System.Threading.Tasks.Task`1[TResult] promise, System.Boolean requiresSynchronization) [0x0000f] in <de4d51d88e3b4eea89a8d6a3a9854818>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x0041b] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x00476] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.SendAsyncWorker (System.Net.Http.HttpRequestMessage request, System.Net.Http.HttpCompletionOption completionOption, System.Threading.CancellationToken cancellationToken) [0x000e8] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.GetByteArrayAsync (System.String requestUri) [0x0007d] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at MissionPlanner.ArduPilot.APFirmware.GetList (System.String url, System.Boolean force) [0x0006a] in <3f469290027b4f4f9b9cce6b6c47604d>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: An error occurred while sending the request ---> System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) [0x000f8] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) [0x00020] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Threading.Tasks.TaskFactory`1[TResult].FromAsyncCoreLogic (System.IAsyncResult iar, System.Func`2[T,TResult] endFunction, System.Action`1[T] endAction, System.Threading.Tasks.Task`1[TResult] promise, System.Boolean requiresSynchronization) [0x0000f] in <de4d51d88e3b4eea89a8d6a3a9854818>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x0041b] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x00476] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.SendAsyncWorker (System.Net.Http.HttpRequestMessage request, System.Net.Http.HttpCompletionOption completionOption, System.Threading.CancellationToken cancellationToken) [0x000e8] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) [0x000c4] in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.Download - getFilefromNetAsync(): System.Net.Http.HttpRequestException: An error occurred while sending the request ---> System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) [0x000f8] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) [0x00020] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Threading.Tasks.TaskFactory`1[TResult].FromAsyncCoreLogic (System.IAsyncResult iar, System.Func`2[T,TResult] endFunction, System.Action`1[T] endAction, System.Threading.Tasks.Task`1[TResult] promise, System.Boolean requiresSynchronization) [0x0000f] in <de4d51d88e3b4eea89a8d6a3a9854818>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x0041b] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x00476] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.SendAsyncWorker (System.Net.Http.HttpRequestMessage request, System.Net.Http.HttpCompletionOption completionOption, System.Threading.CancellationToken cancellationToken) [0x000e8] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at MissionPlanner.Utilities.Download.getFilefromNetAsync (System.String url, System.String saveto, System.Action`2[T1,T2] status) [0x000c4] in <c7cb5fd349cd49ffbca279b7c11182d1>:0 
+INFO MissionPlanner.Utilities.AutoConnect - {
+  "Label": "Mavlink default port",
+  "Enabled": true,
+  "Port": 14550,
+  "Protocol": "Udp",
+  "Format": "MAVLink",
+  "Direction": "Inbound",
+  "ConfigString": ""
+}
+INFO MissionPlanner.Utilities.AutoConnect - {
+  "Label": "Mavlink alt port",
+  "Enabled": true,
+  "Port": 14551,
+  "Protocol": "Udp",
+  "Format": "MAVLink",
+  "Direction": "Inbound",
+  "ConfigString": ""
+}
+INFO MissionPlanner.Utilities.AutoConnect - {
+  "Label": "Video udp 5000 h264",
+  "Enabled": true,
+  "Port": 5000,
+  "Protocol": "Udp",
+  "Format": "Video",
+  "Direction": "Inbound",
+  "ConfigString": "udpsrc port=5000 buffer-size=90000 ! application/x-rtp,media=(string)video,clock-rate=(int)90000,encoding-name=(string)H264 ! decodebin3 ! queue max-size-buffers=1 leaky=2 ! videoconvert ! video/x-raw,format=BGRA ! appsink name=outsink sync=false"
+}
+INFO MissionPlanner.Utilities.AutoConnect - {
+  "Label": "Video udp 5100 h264",
+  "Enabled": true,
+  "Port": 5100,
+  "Protocol": "Udp",
+  "Format": "Video",
+  "Direction": "Inbound",
+  "ConfigString": "udpsrc port=5100 buffer-size=90000 ! application/x-rtp,media=(string)video,clock-rate=(int)90000,encoding-name=(string)H264 ! decodebin3 ! queue max-size-buffers=1 leaky=2 ! videoconvert ! video/x-raw,format=BGRA ! appsink name=outsink sync=false"
+}
+INFO MissionPlanner.Utilities.AutoConnect - {
+  "Label": "Video udp 5600 h264",
+  "Enabled": true,
+  "Port": 5600,
+  "Protocol": "Udp",
+  "Format": "Video",
+  "Direction": "Inbound",
+  "ConfigString": "udpsrc port=5600 buffer-size=90000 ! application/x-rtp,media=(string)video,clock-rate=(int)90000,encoding-name=(string)H264 ! decodebin3 ! queue max-size-buffers=1 leaky=2 ! videoconvert ! video/x-raw,format=BGRA ! appsink name=outsink sync=false"
+}
+INFO MissionPlanner.Utilities.AutoConnect - {
+  "Label": "Video udp 5601 h265",
+  "Enabled": true,
+  "Port": 5601,
+  "Protocol": "Udp",
+  "Format": "Video",
+  "Direction": "Inbound",
+  "ConfigString": "udpsrc port=5601 buffer-size=90000 ! application/x-rtp,media=(string)video,clock-rate=(int)90000,encoding-name=(string)H265 ! decodebin3 ! queue max-size-buffers=1 leaky=2 ! videoconvert ! video/x-raw,format=BGRA ! appsink name=outsink sync=false"
+}
+0134:fixme:combase:RoGetActivationFactory (L"Windows.Devices.Radios.Radio", {5fb6a12e-67cb-46ae-aae9-65919f86eff4}, 00007FFFFE1FCF70): semi-stub
+0134:err:combase:RoGetActivationFactory Failed to find library for L"Windows.Devices.Radios.Radio"
+0134:fixme:combase:GetRestrictedErrorInfo (00007FFFFE1FCF30)
+0134:fixme:combase:RoOriginateLanguageException 0x80040154, L"", 0000000000000000: stub
+0134:fixme:combase:GetRestrictedErrorInfo (00007FFFFE1FCF30)
+0134:fixme:event:wait_for_withdrawn_state window 0x20050/800003 wait timed out
+0134:fixme:uiautomation:UiaReturnRawElementProvider UIA-to-MSAA bridge not implemented, no provider map to free.
+0134:fixme:uiautomation:UiaReturnRawElementProvider UIA-to-MSAA bridge not implemented, no provider map to free.
+INFO MissionPlanner.MainV2 - appload time
+INFO MissionPlanner.Utilities.Update - Checking for update at: https://firmware.oborne.me/MissionPlanner/upgrade/version.txt
+ERROR MissionPlanner.MainV2 - Update check failed
+System.Net.Http.HttpRequestException: An error occurred while sending the request ---> System.Net.WebException: Error: NameResolutionFailure
+  at System.Net.WebConnection.Connect (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x00044] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebConnection.InitConnection (System.Net.WebOperation operation, System.Threading.CancellationToken cancellationToken) [0x000cc] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebOperation.Run () [0x0009a] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.WebCompletionSource`1[T].WaitForCompletion () [0x00094] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.RunWithTimeoutWorker[T] (System.Threading.Tasks.Task`1[TResult] workerTask, System.Int32 timeout, System.Action abort, System.Func`1[TResult] aborted, System.Threading.CancellationTokenSource cts) [0x000f8] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Net.HttpWebRequest.EndGetResponse (System.IAsyncResult asyncResult) [0x00020] in <8952465fb96e46a5814cafa7e731ff3a>:0 
+  at System.Threading.Tasks.TaskFactory`1[TResult].FromAsyncCoreLogic (System.IAsyncResult iar, System.Func`2[T,TResult] endFunction, System.Action`1[T] endAction, System.Threading.Tasks.Task`1[TResult] promise, System.Boolean requiresSynchronization) [0x0000f] in <de4d51d88e3b4eea89a8d6a3a9854818>:0 
+--- End of stack trace from previous location where exception was thrown ---
+
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x0041b] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+   --- End of inner exception stack trace ---
+  at System.Net.Http.MonoWebRequestHandler.SendAsync (System.Net.Http.HttpRequestMessage request, System.Threading.CancellationToken cancellationToken) [0x00476] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at System.Net.Http.HttpClient.SendAsyncWorker (System.Net.Http.HttpRequestMessage request, System.Net.Http.HttpCompletionOption completionOption, System.Threading.CancellationToken cancellationToken) [0x000e8] in <d1653ba422ad4de4b1395b6b6d5f9db8>:0 
+  at MissionPlanner.Utilities.Update.CheckForUpdate (System.Boolean NotifyNoUpdate) [0x000b2] in <b0e70e19ad564dc7bb0b8e33a4ca21c0>:0 
+  at MissionPlanner.MainV2.checkupdate (System.Object stuff) [0x00009] in <b0e70e19ad564dc7bb0b8e33a4ca21c0>:0 
+INFO MissionPlanner.Utilities.Airports - getAirports - regen list
+INFO MissionPlanner.Utilities.Airports - getAirports done 0.0178194 sec
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+0134:fixme:wincodecs:jpeg_decoder_get_metadata_blocks stub
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize doing
+HUD resize 298 223
+HUD 2 hz drawtime 248 gl False
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize doing
+HUD resize 5 5
+Open MissionPlanner.GCSViews.FlightPlanner FlightPlanner
+INFO MissionPlanner.GCSViews.FlightPlanner - Loading wp params
+INFO MissionPlanner.GCSViews.FlightPlanner - param WP_RADIUS 30
+INFO MissionPlanner.GCSViews.FlightPlanner - param LOITER_RADIUS 45
+INFO MissionPlanner.GCSViews.FlightPlanner - Reading MAV_CMD for ArduPlane
+INFO MissionPlanner.GCSViews.FlightPlanner - Command item count 55 orig list 55
+INFO MissionPlanner.GCSViews.FlightPlanner - Reading MAV_CMD for ArduPlane
+INFO MissionPlanner.GCSViews.FlightPlanner - Command item count 55 orig list 55
+INFO MissionPlanner.MainV2 - Saving config
+0134:fixme:commdlg:IServiceProvider_fnQueryService Interface {e07010ec-bc17-44c0-97b0-46c7c95b9edc} requested from unknown service {e07010ec-bc17-44c0-97b0-46c7c95b9edc}
+0134:fixme:shell:IShellBrowser_fnSendControlMsg stub, 00007B7AA6C49B20 (2, 1026, a003, 0, 00007FFFFE1FC498)
+0134:fixme:shell:IShellBrowser_fnSendControlMsg stub, 00007B7AA6C49B20 (2, 1026, a004, 1, 00007FFFFE1FC498)
+0134:fixme:shell:IShellBrowser_fnSendControlMsg stub, 00007B7AA6C49B20 (2, 1025, a003, 1, 00007FFFFE1FC498)
+0134:fixme:shell:IShellBrowser_fnSendControlMsg stub, 00007B7AA6C49B20 (2, 1025, a004, 1, 00007FFFFE1FC498)
+0134:fixme:nstc:NSTC2_fnSetControlStyle2 mask & style (0x00000004) contains unsupported style(s): 0x00000004
+0134:fixme:shell:IShellBrowser_fnOnViewWindowActive stub, 00007B7AA6C49B20 (00007B79CF937FC0)
+0134:fixme:event:wait_for_withdrawn_state window 0x201c6/800028 wait timed out
+0134:fixme:file:NtLockFile I/O completion on lock not implemented yet
+Using driver GPKG
+Layer name: samples
+Feature Count: 0
+Extent: 0,0,0,0
+Layer SRS WKT: GEOGCS["WGS 84",
+    DATUM["WGS_1984",
+        SPHEROID["WGS 84",6378137,298.257223563]],
+    PRIMEM["Greenwich",0],
+    UNIT["degree",0.0174532925199433]]
+Field definition:
+
+0134:fixme:commdlg:IServiceProvider_fnQueryService Interface {e07010ec-bc17-44c0-97b0-46c7c95b9edc} requested from unknown service {e07010ec-bc17-44c0-97b0-46c7c95b9edc}
+0134:fixme:shell:IShellBrowser_fnSendControlMsg stub, 00007B7AA6C49B20 (2, 1026, a003, 0, 00007FFFFE1FC498)
+0134:fixme:shell:IShellBrowser_fnSendControlMsg stub, 00007B7AA6C49B20 (2, 1026, a004, 1, 00007FFFFE1FC498)
+0134:fixme:shell:IShellBrowser_fnSendControlMsg stub, 00007B7AA6C49B20 (2, 1025, a003, 1, 00007FFFFE1FC498)
+0134:fixme:shell:IShellBrowser_fnSendControlMsg stub, 00007B7AA6C49B20 (2, 1025, a004, 1, 00007FFFFE1FC498)
+0134:fixme:nstc:NSTC2_fnSetControlStyle2 mask & style (0x00000004) contains unsupported style(s): 0x00000004
+0134:fixme:event:wait_for_withdrawn_state window 0xd01f2/80002e wait timed out
+Using driver GPKG
+Layer name: samples
+Feature Count: 1
+Extent: 12.5,12.5,-7.25,-7.25
+Layer SRS WKT: GEOGCS["WGS 84",
+    DATUM["WGS_1984",
+        SPHEROID["WGS 84",6378137,298.257223563]],
+    PRIMEM["Greenwich",0],
+    UNIT["degree",0.0174532925199433]]
+Field definition:
+
+Feature(samples): 1
+  POINT(wkbPoint)
+   ENVELOPE: 12.5,12.5,-7.25,-7.25
+  POINT (12.5 -7.25)
+
+0134:fixme:commdlg:IServiceProvider_fnQueryService Interface {e07010ec-bc17-44c0-97b0-46c7c95b9edc} requested from unknown service {e07010ec-bc17-44c0-97b0-46c7c95b9edc}
+0134:fixme:shell:IShellBrowser_fnSendControlMsg stub, 00007B7AA6C49B20 (2, 1026, a003, 0, 00007FFFFE1FC498)
+0134:fixme:shell:IShellBrowser_fnSendControlMsg stub, 00007B7AA6C49B20 (2, 1026, a004, 1, 00007FFFFE1FC498)
+0134:fixme:shell:IShellBrowser_fnSendControlMsg stub, 00007B7AA6C49B20 (2, 1025, a003, 1, 00007FFFFE1FC498)
+0134:fixme:shell:IShellBrowser_fnSendControlMsg stub, 00007B7AA6C49B20 (2, 1025, a004, 1, 00007FFFFE1FC498)
+0134:fixme:nstc:NSTC2_fnSetControlStyle2 mask & style (0x00000004) contains unsupported style(s): 0x00000004
+0134:fixme:event:wait_for_withdrawn_state window 0x401ca/800033 wait timed out
+Using driver GPKG
+Layer name: samples
+Feature Count: 0
+Extent: 0,0,0,0
+Layer SRS WKT: GEOGCS["WGS 84",
+    DATUM["WGS_1984",
+        SPHEROID["WGS 84",6378137,298.257223563]],
+    PRIMEM["Greenwich",0],
+    UNIT["degree",0.0174532925199433]]
+Field definition:
+

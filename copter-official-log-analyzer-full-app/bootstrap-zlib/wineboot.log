@@ -1,0 +1,15 @@
+0024:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+002c:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+002c:fixme:actctx:parse_depend_manifests Could not find dependent assembly L"Microsoft.Windows.Common-Controls" (6.0.0.0)
+0034:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+0044:fixme:ntdll:init_cpu_info Failed to get logical processor information, status 0xc0000002.
+0044:err:module:import_dll Library zlib1.dll (which is needed by L"C:\\windows\\system32\\user32.dll") not found
+002c:err:module:import_dll Library zlib1.dll (which is needed by L"C:\\windows\\system32\\user32.dll") not found
+0044:err:module:import_dll Library user32.dll (which is needed by L"C:\\windows\\system32\\rundll32.exe") not found
+0044:err:module:loader_init Importing dlls for L"C:\\windows\\system32\\rundll32.exe" failed, status c0000135
+002c:err:module:DelayLoadFailureHook failed to delay load user32.dll.CreateDialogParamW
+wine: Call from 00006FFFFF483F07 to unimplemented function user32.dll.CreateDialogParamW, aborting
+wine: Unimplemented function user32.dll.CreateDialogParamW called at address 00006FFFFF483F07 (thread 002c), starting debugger...
+002c:err:seh:start_debugger Couldn't start debugger L"winedbg --auto 40 44" (2)
+Read the Wine Developers Guide on how to set up winedbg or another debugger
+wine: could not load kernel32.dll, status c0000135

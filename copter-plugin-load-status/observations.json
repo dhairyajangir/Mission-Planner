@@ -1,0 +1,38 @@
+{
+  "release_sha256": {
+    "MissionPlanner.exe": "a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a",
+    "MissionPlanner.Utilities.dll": "0ca12a6f602ec54f7ed087cd16f125db33b6f64b57a7108fbb151851c3168a71",
+    "log4net.dll": "deee8b348c2a730186da5308d381e5aba82f87dd5c55f1afa0b8e67fae79273d"
+  },
+  "cases": {
+    "disabled_missing": [
+      "STATE pending=0",
+      "STATE active=",
+      "STATE loaded=False",
+      "STATE errorInfo=0",
+      "LOG INFO Plugin StatusFixture.dll is disabled in config.xml"
+    ],
+    "enabled_missing": [
+      "STATE pending=0",
+      "STATE active=",
+      "STATE loaded=True",
+      "STATE errorInfo=0",
+      "LOG INFO Plugin Load <fixture>",
+      "LOG INFO LoadFromSameFolder StatusFixture, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null-> StatusLabels, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "LOG ERROR Failed to load plugin StatusFixture, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null | ReflectionTypeLoadException: Unable to load one or more of the requested types. Retrieve the LoaderExceptions property for more information.",
+      "LOG ERROR Failed to load plugin StatusFixture, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null | FileNotFoundException: Could not load file or assembly 'StatusLabels, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies. The system cannot find the file specified.",
+      "LOG INFO Plugin Load <fixture> time <elapsed>"
+    ],
+    "enabled_complete": [
+      "CALL Init",
+      "STATE pending=1",
+      "CALL Loaded",
+      "STATE active=Status fixture",
+      "STATE loaded=True",
+      "STATE errorInfo=0",
+      "LOG INFO Plugin Load <fixture>",
+      "LOG INFO Plugin Init Status fixture 1 by Local test",
+      "LOG INFO Plugin Load <fixture> time <elapsed>"
+    ]
+  }
+}

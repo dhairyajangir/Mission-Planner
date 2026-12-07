@@ -1,0 +1,122 @@
+{
+  "source": {
+    "commit": "72b238201f5ea3b556e3809b2ec704fcf701474a",
+    "format": "QBBIHBcLLeffffB",
+    "columns": "TimeUS,I,Status,GMS,GWk,NSats,HDop,Lat,Lng,Alt,Spd,GCrs,VZ,Yaw,U",
+    "unit_ids": "s#-s-S-DUmnhnh-",
+    "mult_ids": "F--C-0BGGB000--",
+    "fields": {
+      "GMS": {
+        "format": "I",
+        "unit_id": "s",
+        "mult_id": "C",
+        "unit": "s",
+        "multiplier": 0.001
+      },
+      "Alt": {
+        "format": "e",
+        "unit_id": "m",
+        "mult_id": "B",
+        "unit": "m",
+        "multiplier": 0.01
+      }
+    },
+    "source_lf_sha256": {
+      "AP_GPS/LogStructure.h": "352eec3d2e0ebc3673d5efde21667e44eef4002941f71f35c68ca5045d7b70c1",
+      "AP_GPS/AP_GPS.cpp": "a14d68112d5b2eb834252786fd16ab24385d880b38cdbc6fa007665880f02930",
+      "AP_Logger/LogStructure.h": "738986b6ae67344ace8ae6e518e8021b7c89d86ad50a4d5bd0881fbcaec848a1",
+      "AP_Logger/LoggerMessageWriter.cpp": "ecb942b757e77d42fdc096fa8d8133dab65a108136895f9ab20dc3a7d8ba72ee",
+      "AP_Logger/LogFile.cpp": "d925d5e53bed44b1317da220a814ede856d72490bd557b8f72f9f95b0bbbd627"
+    }
+  },
+  "runs": {
+    "sitl-evidence/nonempty-log-probe/downloaded.bin": {
+      "sha256": "80f2d22edb979b0e9fc219da3c2dbc3a0ff4b86a7d8611728276bc5732041d6d",
+      "bytes": 5660672,
+      "firmware_messages": [
+        "ArduCopter V4.8.0-dev (72b23820)"
+      ],
+      "GPS_type": 95,
+      "GPS_FMT_offset": 720,
+      "GPS_FMTU_offset": 70665,
+      "fields": {
+        "GMS": {
+          "unit": "s",
+          "multiplier": 0.0010000000474974513,
+          "UNIT_offset": 68929,
+          "MULT_offset": 70285
+        },
+        "Alt": {
+          "unit": "m",
+          "multiplier": 0.009999999776482582,
+          "UNIT_offset": 68473,
+          "MULT_offset": 70265
+        }
+      },
+      "GPS_count": 391,
+      "first_GPS": {
+        "offset": 473714,
+        "TimeUS": 9829400,
+        "I": 0,
+        "GMS": 278555600,
+        "Alt_raw": 57812
+      },
+      "last_GPS": {
+        "offset": 5658444,
+        "TimeUS": 87809029,
+        "I": 0,
+        "GMS": 278633600,
+        "Alt_raw": 58409
+      },
+      "incomplete_tail": {
+        "record": "MAG",
+        "available": 31,
+        "declared": 35
+      }
+    },
+    "sitl-evidence/archive-copter-flight-3/logs/00000001.BIN": {
+      "sha256": "90eab719cd208bb936b498a3e87db3c83f9b5ed96a1d583c74383cc70289e181",
+      "bytes": 2707456,
+      "firmware_messages": [
+        "ArduCopter V4.8.0-dev (72b23820)"
+      ],
+      "GPS_type": 95,
+      "GPS_FMT_offset": 445,
+      "GPS_FMTU_offset": 70479,
+      "fields": {
+        "GMS": {
+          "unit": "s",
+          "multiplier": 0.0010000000474974513,
+          "UNIT_offset": 68743,
+          "MULT_offset": 70099
+        },
+        "Alt": {
+          "unit": "m",
+          "multiplier": 0.009999999776482582,
+          "UNIT_offset": 68287,
+          "MULT_offset": 70079
+        }
+      },
+      "GPS_count": 182,
+      "first_GPS": {
+        "offset": 85608,
+        "TimeUS": 27609785,
+        "I": 0,
+        "GMS": 281275400,
+        "Alt_raw": 58409
+      },
+      "last_GPS": {
+        "offset": 2694365,
+        "TimeUS": 63809466,
+        "I": 0,
+        "GMS": 281311600,
+        "Alt_raw": 58409
+      },
+      "incomplete_tail": {
+        "record": "SIM2",
+        "available": 21,
+        "declared": 59
+      }
+    }
+  }
+}

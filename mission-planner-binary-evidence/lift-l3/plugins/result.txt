@@ -1,0 +1,40 @@
+proxy 127.0.0.1:56888 (all HTTP/HTTPS forced through it; external hosts refused)
+assemblies loaded before compile: 205
+BuildCode(example-watchbutton.cs) -> assembly example-watchbutton types=1
+BuildCode(example.cs) -> assembly example types=1
+BuildCode(example10-canlogfile.cs) -> assembly example10-canlogfile types=3
+BuildCode(example11-trace.cs) -> assembly example11-trace types=1
+BuildCode(example12-forwarding.cs) -> assembly example12-forwarding types=1
+BuildCode(example13-herelink2.cs) -> assembly example13-herelink2 types=1
+BuildCode(example14-mass.cs) -> assembly example14-mass types=2
+BuildCode(example15-leds.cs) -> assembly example15-leds types=4
+BuildCode(example17-menuremove.cs) -> assembly example17-menuremove types=3
+BuildCode(example16-donate.cs) -> assembly example16-donate types=2
+BuildCode(example18-externalapi.cs) -> assembly example18-externalapi types=7
+BuildCode(example2-menu.cs) -> assembly example2-menu types=1
+BuildCode(example19-multiforward.cs) -> assembly example19-multiforward types=5
+BuildCode(example2.cs) -> assembly example2 types=0
+BuildCode(example20-multiplepositions.cs) -> assembly example20-multiplepositions types=3
+BuildCode(example21-persistentsimple.cs) -> assembly example21-persistentsimple types=1
+BuildCode(example22-payloadconfig.cs) -> assembly example22-payloadconfig types=2
+BuildCode(example23-switch.cs) -> assembly example23-switch types=14
+BuildCode(example3-fencedist.cs) -> assembly example3-fencedist types=5
+BuildCode(example3.cs) -> assembly example2 types=0
+BuildCode(example4.cs) -> assembly example2 types=0
+BuildCode(example4-herelink.cs) -> assembly example4-herelink types=2
+BuildCode(example5-latencytracker.cs) -> assembly example5-latencytracker types=3
+BuildCode(example5.cs) -> assembly example2 types=0
+BuildCode(example6-mapicondesc.cs) -> assembly example6-mapicondesc types=1
+BuildCode(example7-canrtcm.cs) -> assembly example7-canrtcm types=3
+BuildCode(example6.cs) -> assembly example2 types=0
+BuildCode(example7.cs) -> assembly example2 types=0
+BuildCode(example8-modechange.cs) -> assembly example8-modechange types=1
+BuildCode(example8.cs) -> assembly example2 types=0
+BuildCode(example9-hudonoff.cs) -> assembly example9-hudonoff types=3
+BuildCode(generator.cs) -> assembly generator types=5
+BuildCode(zz-broken-plugin.cs) -> null; 7 error lines; first: E:\DroneProject\The Drone Project\mission-planner-rea-upload\mission-planner-binary-evidence\lift-l3\fixtures\plugins\zz-broken-plugin.cs(2,132): error CS1519: Invalid token '}' in class, record, struct, or interface member declaration
+compiled 32 of 33 (1 failed)
+InitPlugin(example.cs) returned; LoadingPlugins +0
+InitPlugin(example3-fencedist.cs) returned; LoadingPlugins +1
+  loading: FenceDist.Plugin Name=FenceDist Version=0.10
+PluginLoader.ErrorInfo entries=0

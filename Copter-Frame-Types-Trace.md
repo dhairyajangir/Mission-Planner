@@ -94,7 +94,9 @@ The original `ConfigMotorTest` page (`GCSViews/ConfigurationView/ConfigMotorTest
 - 3 combinations exist in the source but not in the JSON: quad type 19 (Y4) and octa-quad types 20 and 21 (co-rotating X8). For these the page would use the vehicle-type guess: 4 buttons for Y4 and 8 for the octa-quad ones, matching the real motor counts, but with no "Motor Number" labels. Observed in section 6.
 - The JSON has no entries for deca types other than 0, 1 and 14, no helicopter, single, coax or scripting classes. From the source, a coax or single copter would get the default eight buttons although the vehicle has six test sequences, and a helicopter gets none. Not observed in the page.
 
-So the labels the page shows for the layouts it knows are consistent with the firmware's tables. Static comparison only: the page itself was not run against these frames.
+The 56 shared layouts and 19 tricopter entries were compared using the static tables. In a separate stock Quad/Plus window, all four visible labels match the layout selected by the recorded frame parameters. Component runs cover the three fallback layouts. [Display audit](copter-motor-layout-display-audit/README.md)
+
+In a disconnected Quad/Plus release-component test, removing the layout file erased the four number and rotation labels. The class and type captions and the four button controls remained. Restoring the same file reproduced the baseline framebuffer pixel for pixel. [File removal and recovery](copter-motor-layout-file-fault/README.md)
 
 Parser notes (kept because they changed results): my first version of the comparison reported 4 differences (quad V, V-tail, A-tail, octa-quad V) that were parser mistakes: V frames use numeric yaw factors, and V-tail/A-tail are written with `add_motor(...)` calls rather than a table, so a stale label list gave them the PLUSREV table. After fixing the parser there are no differences. `sitl-frame-motor-sweep.py` has the same stale-label weakness for V-tail and A-tail, but none of the frames I swept use those types, so the swept results are not affected.
 
@@ -106,7 +108,7 @@ Result of the complete run (`Helicopter-rerun2.log.gz`): 36 passed, 1 failed (`R
 
 - Passed, among others: `AVCMission`, `PosHoldTakeOff`, `StabilizeTakeOff`, `SplineWaypoint`, `AutorotationPreArm`, `Autorotation`, `ManAutorotation`, `governortest`, `GovernorNotEngagedManualThrottle`, `TurbineStart`, `TurbineCoolDown`, `NastyMission`, `PIDNotches`, `AutoTune`, `DDFPTail`, `DDVPTail`, `HeliQuad`, `HeliQuadFlip`, `HeliQuadInvertedFlight`, `HeliSingleInvertedFlight`, `MountFailsafeAction`, `StickArmingRequiresZeroThrottle`.
 - `FlyEachFrame` passed: for each of the seven internal helicopter frames (heli, heli-blade360, heli-ddfptail, heli-ddvptail, heli-dual, heli-gas, heli-quad) it restarts the simulator with that model, takes off to 10 m and does an RTL. That is flight of every internal helicopter frame in the simulator, by the vehicle's own test, not a test of mixing quality.
-- The autorotation tests pass. They fly in POSHOLD and other modes with the helicopter parameters; I did not establish that any of them enters flight mode 26 (AUTOROTATE) itself, so the earlier "mode 26 not entered" observation in the mode ledger stays open.
+- The Autorotation test requested mode 26 and the simulator reported AUTOROTATE. Lines 7429 through 7432 of the [helicopter suite log](sitl-evidence/autotest-helicopter/Helicopter-rerun2.log.gz) record the request, entry-phase message and mode confirmation.
 - Not covered by this suite: the motor test page and `DO_MOTOR_TEST` for helicopters (the page reports 0 motors for a helicopter, from its source).
 
 ### `RotorRunup` failure (explained: a 1 s wall-clock wait against an 11 s simulator-time runup)
@@ -331,3 +333,5 @@ So this page writes a parameter immediately when the box is pressed (no save but
 - Flying any of these frames. The motor test checks the output mapping, not mixing, yaw direction, motor direction (`SERVO_BLH_RVMASK` and similar) or flight behaviour. I did not check which autotests set a frame other than quad plus.
 - Scripting matrix frames (class 15 to 17) and the 32-motor frame.
 - Helicopter frames in the motor test page and in the frame-class page's pictures (the page probe only read the helicopter state); `RotorRunup` is explained in section 5 (timing margin of the test).
+
+The disconnected Hexa/Plus and Octa/Plus component kept all button controls when one layout entry was omitted. Only the affected frame lost its six or eight labels. Restoring the entry recovered the original image for each frame. [Cross-frame comparison](copter-cross-frame-layout-display/README.md)

@@ -1,0 +1,24 @@
+2026-11-22T15:29:54Z
+Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+core
+fd
+full
+null
+ptmx
+pts
+random
+shm
+stderr
+stdin
+stdout
+tty
+urandom
+zero
+Mono JIT compiler version 6.8.0.105 (Debian 6.8.0.105+dfsg-3.6ubuntu2 Sun Mar 31 02:55:28 UTC 2024)
+13bf4e2d3723e24dcbb0384b10a64ecd5a17886a576de70c65935cb100d1ef6e  /home/test/.local/share/Mission Planner/warnings.xml
+a49e30e2cd635836cd737f112f419da2d3c46c59716ee08122e2986013b79f2a  /opt/mp/MissionPlanner.exe
+xwininfo: can not set locale properly
+2026-11-22T15:30:31Z
+2026-11-22T15:30:34Z

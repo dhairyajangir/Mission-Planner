@@ -1,0 +1,109 @@
+[Errno 111] Connection refused sleeping
+{'t': 1795351796.68, 'phase': 'start', 'event': 'mode', 'custom_mode': 16, 'name': 'INITIALISING'}
+{'t': 1795351797.86, 'phase': 'start', 'event': 'statustext', 'text': 'Barometer 1 calibration complete'}
+{'t': 1795351797.86, 'phase': 'start', 'event': 'statustext', 'text': 'Barometer 2 calibration complete'}
+{'t': 1795351798.86, 'phase': 'start', 'event': 'mode', 'custom_mode': 10, 'name': 'AUTO'}
+{'t': 1795351798.86, 'phase': 'start', 'event': 'statustext', 'text': 'ArduPilot Ready'}
+{'t': 1795351798.86, 'phase': 'start', 'event': 'statustext', 'text': 'RCInput: decoding UDP (Pulses)'}
+{'t': 1795351800.88, 'phase': 'start', 'event': 'statustext', 'text': 'EKF3 IMU0 initialised'}
+{'t': 1795351800.88, 'phase': 'start', 'event': 'statustext', 'text': 'EKF3 IMU1 initialised'}
+{'t': 1795351801.88, 'phase': 'start', 'event': 'statustext', 'text': 'AHRS: EKF3 active'}
+{'t': 1795351802.48, 'phase': 'start', 'event': 'statustext', 'text': 'EKF3 IMU0 tilt alignment complete'}
+{'t': 1795351802.48, 'phase': 'start', 'event': 'statustext', 'text': 'EKF3 IMU1 tilt alignment complete'}
+{'t': 1795351802.56, 'phase': 'start', 'event': 'statustext', 'text': 'EKF3 IMU0 MAG0 initial yaw alignment complete'}
+{'t': 1795351802.56, 'phase': 'start', 'event': 'statustext', 'text': 'EKF3 IMU1 MAG0 initial yaw alignment complete'}
+{'t': 1795351806.84, 'phase': 'start', 'event': 'statustext', 'text': 'GPS 1: probing for u-blox at 230400 baud'}
+{'t': 1795351806.94, 'phase': 'start', 'event': 'statustext', 'text': 'GPS 1: detected u-blox'}
+initial {'mode': 10, 'armed': True, 'nav_pitch': 0.0, 'nav_bearing': 90, 'wp_dist': 0, 'alt_error': 0.0, 'servo1': 0, 'servo2': 0, 'trk_lat': -353632610, 'trk_lon': 1491652299, 'trk_alt': 584000, 'gps_fix': 6, 'sim_us': 17121482, 'trk_yaw': 2.8, 'trk_pitch': 0.0}
+{'t': 1795351812.98, 'phase': 'param ALT_SOURCE', 'event': 'param_set', 'name': 'ALT_SOURCE', 'sent': 1, 'readback': 1.0}
+{'t': 1795351813.0, 'phase': 'param ALT_SOURCE', 'event': 'command_ack', 'msg': {'mavpackettype': 'COMMAND_ACK', 'command': 176, 'result': 0, 'progress': 0, 'result_param2': 0, 'target_system': 255, 'target_component': 0}}
+== phase A01 baseline brg90 500m +100m {'lat': -353632609, 'lon': 1491707439, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+{'t': 1795351817.26, 'phase': 'A01 baseline brg90 500m +100m', 'event': 'statustext', 'text': 'EKF3 IMU0 origin set'}
+{'t': 1795351817.26, 'phase': 'A01 baseline brg90 500m +100m', 'event': 'statustext', 'text': 'EKF3 IMU1 origin set'}
+{'t': 1795351825.86, 'phase': 'A01 baseline brg90 500m +100m', 'event': 'statustext', 'text': 'PreArm: 3D Accel calibration needed'}
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': 11.3, 'wp_dist': 500, 'servo1': 1900, 'servo2': 1882, 'trk_yaw': 48.5, 'trk_pitch': 14.6, 'gps_fix': 6}
+== phase A02 lost target (no heartbeat ever sent) None
+{'t': 1795351839.09, 'phase': 'A02 lost target (no heartbeat ever sent)', 'event': 'statustext', 'text': 'EKF3 IMU0 is using GPS'}
+{'t': 1795351839.09, 'phase': 'A02 lost target (no heartbeat ever sent)', 'event': 'statustext', 'text': 'EKF3 IMU1 is using GPS'}
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': 11.3, 'wp_dist': 500, 'servo1': 1900, 'servo2': 1433, 'trk_yaw': 46.8, 'trk_pitch': 5.5, 'gps_fix': 6}
+== phase A03 resume brg0 500m +100m {'lat': -353587644, 'lon': 1491652300, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+{'t': 1795351856.88, 'phase': 'A03 resume brg0 500m +100m', 'event': 'statustext', 'text': 'PreArm: 3D Accel calibration needed'}
+   end {'mode': 'AUTO', 'nav_bearing': 360, 'nav_pitch': 11.3, 'wp_dist': 500, 'servo1': 1759, 'servo2': 1435, 'trk_yaw': -1.2, 'trk_pitch': 17.7, 'gps_fix': 6}
+== phase A04 moving target vy=+50m/s (brg90 500m) {'lat': -353632609, 'lon': 1491707439, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 5000, 'vz': 0}
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': 11.17, 'wp_dist': 506, 'servo1': 1900, 'servo2': 1370, 'trk_yaw': 36.8, 'trk_pitch': 12.2, 'gps_fix': 6}
+== phase A05 lost while moving (velocity projection) None
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': 7.59, 'wp_dist': 750, 'servo1': 1900, 'servo2': 1374, 'trk_yaw': 47.4, 'trk_pitch': -0.1, 'gps_fix': 6}
+== phase A06 resume brg90 500m +100m {'lat': -353632609, 'lon': 1491707439, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+{'t': 1795351887.89, 'phase': 'A06 resume brg90 500m +100m', 'event': 'statustext', 'text': 'PreArm: 3D Accel calibration needed'}
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': 11.3, 'wp_dist': 500, 'servo1': 1900, 'servo2': 1898, 'trk_yaw': 47.5, 'trk_pitch': 11.8, 'gps_fix': 6}
+== phase A07 teleport brg270 500m +100m {'lat': -353632609, 'lon': 1491597161, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+   end {'mode': 'AUTO', 'nav_bearing': 270, 'nav_pitch': 11.3, 'wp_dist': 500, 'servo1': 1103, 'servo2': 1379, 'trk_yaw': -92.9, 'trk_pitch': 19.7, 'gps_fix': 6}
+== phase A08 teleport brg180 100km +100m (wp_dist > 65535) {'lat': -362625814, 'lon': 1491652300, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+   end {'mode': 'AUTO', 'nav_bearing': 180, 'nav_pitch': 0.06, 'wp_dist': 65535, 'servo1': 1259, 'servo2': 1100, 'trk_yaw': 173.8, 'trk_pitch': 3.9, 'gps_fix': 6}
+== phase A09 resume brg90 500m +100m {'lat': -353632609, 'lon': 1491707439, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+{'t': 1795351918.98, 'phase': 'A09 resume brg90 500m +100m', 'event': 'statustext', 'text': 'PreArm: 3D Accel calibration needed'}
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': 11.3, 'wp_dist': 500, 'servo1': 1100, 'servo2': 1900, 'trk_yaw': 135.4, 'trk_pitch': 10.4, 'gps_fix': 6}
+== phase A10 lat 95deg (out of range) {'lat': 950000000, 'lon': 1491707439, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+   end {'mode': 'AUTO', 'nav_bearing': 0, 'nav_pitch': 0.0, 'wp_dist': 65535, 'servo1': 1100, 'servo2': 1100, 'trk_yaw': 135.4, 'trk_pitch': 4.9, 'gps_fix': 6}
+== phase A11 lat lon int32 max (214.7deg) {'lat': 2147483647, 'lon': 2147483647, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+{'t': 1795351948.96, 'phase': 'A11 lat lon int32 max (214.7deg)', 'event': 'statustext', 'text': 'PreArm: 3D Accel calibration needed'}
+   end {'mode': 'AUTO', 'nav_bearing': 89, 'nav_pitch': 0.0, 'wp_dist': 65535, 'servo1': 1100, 'servo2': 1702, 'trk_yaw': 135.4, 'trk_pitch': -2.7, 'gps_fix': 6}
+== phase A12 lon 200deg (out of range) {'lat': -353632609, 'lon': 2000000000, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': 0.0, 'wp_dist': 65535, 'servo1': 1100, 'servo2': 1100, 'trk_yaw': 135.4, 'trk_pitch': 2.8, 'gps_fix': 6}
+== phase A13 resume brg90 500m +100m {'lat': -353632609, 'lon': 1491707439, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': 11.3, 'wp_dist': 500, 'servo1': 1100, 'servo2': 1900, 'trk_yaw': 135.3, 'trk_pitch': 9.4, 'gps_fix': 6}
+== phase A14 lat 0 lon 0 (rejected by source) {'lat': 0, 'lon': 0, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+{'t': 1795351979.97, 'phase': 'A14 lat 0 lon 0 (rejected by source)', 'event': 'statustext', 'text': 'PreArm: 3D Accel calibration needed'}
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': 11.3, 'wp_dist': 500, 'servo1': 1100, 'servo2': 1793, 'trk_yaw': 135.2, 'trk_pitch': 21.6, 'gps_fix': 6}
+== phase A15 resume brg90 500m +100m {'lat': -353632609, 'lon': 1491707439, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': 11.3, 'wp_dist': 500, 'servo1': 1100, 'servo2': 1100, 'trk_yaw': 135.0, 'trk_pitch': 12.0, 'gps_fix': 6}
+== phase A16 alt int32 max {'lat': -353632609, 'lon': 1491707439, 'alt': 2147483647, 'rel': 2147483647, 'vx': 0, 'vy': 0, 'vz': 0}
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': 89.99, 'wp_dist': 500, 'servo1': 1100, 'servo2': 1900, 'trk_yaw': 135.0, 'trk_pitch': 22.5, 'gps_fix': 6}
+== phase A17 alt int32 min {'lat': -353632609, 'lon': 1491707439, 'alt': -2147483648, 'rel': -2147483648, 'vx': 0, 'vy': 0, 'vz': 0}
+{'t': 1795352010.98, 'phase': 'A17 alt int32 min', 'event': 'statustext', 'text': 'PreArm: 3D Accel calibration needed'}
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': -89.99, 'wp_dist': 500, 'servo1': 1100, 'servo2': 1100, 'trk_yaw': 134.9, 'trk_pitch': 10.6, 'gps_fix': 6}
+== phase A18 velocity int16 max (all axes) {'lat': -353632609, 'lon': 1491707439, 'alt': 684000, 'rel': 100000, 'vx': 32767, 'vy': 32767, 'vz': 32767}
+   end {'mode': 'AUTO', 'nav_bearing': 85, 'nav_pitch': 14.9, 'wp_dist': 548, 'servo1': 1100, 'servo2': 1873, 'trk_yaw': 135.0, 'trk_pitch': 18.3, 'gps_fix': 6}
+== phase A19 lost after int16-max velocity None
+   end {'mode': 'AUTO', 'nav_bearing': 52, 'nav_pitch': 32.82, 'wp_dist': 2685, 'servo1': 1100, 'servo2': 1900, 'trk_yaw': 134.9, 'trk_pitch': 28.3, 'gps_fix': 6}
+== phase A20 resume brg90 500m +100m {'lat': -353632609, 'lon': 1491707439, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+{'t': 1795352041.99, 'phase': 'A20 resume brg90 500m +100m', 'event': 'statustext', 'text': 'PreArm: 3D Accel calibration needed'}
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': 11.3, 'wp_dist': 500, 'servo1': 1100, 'servo2': 1100, 'trk_yaw': 134.8, 'trk_pitch': 18.5, 'gps_fix': 6}
+== phase A21 target overhead +100m {'lat': -353632610, 'lon': 1491652300, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': 89.98, 'wp_dist': 0, 'servo1': 1100, 'servo2': 1100, 'trk_yaw': 134.8, 'trk_pitch': 3.3, 'gps_fix': 6}
+== phase A22 target at tracker position, same alt {'lat': -353632610, 'lon': 1491652300, 'alt': 584000, 'rel': 0, 'vx': 0, 'vy': 0, 'vz': 0}
+{'t': 1795352072.99, 'phase': 'A22 target at tracker position, same alt', 'event': 'statustext', 'text': 'PreArm: 3D Accel calibration needed'}
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': 68.74, 'wp_dist': 0, 'servo1': 1100, 'servo2': 1100, 'trk_yaw': 135.0, 'trk_pitch': -11.7, 'gps_fix': 6}
+== phase A23 target 1m east +100m {'lat': -353632610, 'lon': 1491652410, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': 89.41, 'wp_dist': 1, 'servo1': 1100, 'servo2': 1100, 'trk_yaw': 135.1, 'trk_pitch': -24.0, 'gps_fix': 6}
+== phase A24 resume brg90 500m +100m {'lat': -353632609, 'lon': 1491707439, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': 11.3, 'wp_dist': 500, 'servo1': 1100, 'servo2': 1900, 'trk_yaw': 135.1, 'trk_pitch': -14.3, 'gps_fix': 6}
+{'t': 1795352102.72, 'phase': 'param ALT_SOURCE', 'event': 'param_set', 'name': 'ALT_SOURCE', 'sent': 0, 'readback': 0.0}
+{'t': 1795352102.86, 'phase': 'param ALT_SOURCE', 'event': 'tracker_pressure_hpa', 'value': 945.0291748046875}
+== phase A25 baro valid (+100m) {'lat': -353632609, 'lon': 1491707439, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+{'t': 1795352104.0, 'phase': 'A25 baro valid (+100m)', 'event': 'statustext', 'text': 'PreArm: 3D Accel calibration needed'}
+   end {'mode': 'AUTO', 'nav_bearing': 90, 'nav_pitch': 11.16, 'wp_dist': 500, 'servo1': 1100, 'servo2': 1900, 'trk_yaw': 134.9, 'trk_pitch': -4.1, 'gps_fix': 6}
+== phase A26 baro press_abs NaN {'lat': -353632609, 'lon': 1491707439, 'alt': 684000, 'rel': 100000, 'vx': 0, 'vy': 0, 'vz': 0}
+Connection reset or closed by peer on TCP socket
+Traceback (most recent call last):
+  File "/mnt/e/DroneProject/The Drone Project/mission-planner-rea-upload/research-tools/sitl-tracker-fault.py", line 292, in <module>
+    main()
+  File "/mnt/e/DroneProject/The Drone Project/mission-planner-rea-upload/research-tools/sitl-tracker-fault.py", line 270, in main
+    session_a(r)
+  File "/mnt/e/DroneProject/The Drone Project/mission-planner-rea-upload/research-tools/sitl-tracker-fault.py", line 195, in session_a
+    r.feed('A26 baro press_abs ' + label, 10, tgt(90, 500, 100), pressure=p)
+  File "/mnt/e/DroneProject/The Drone Project/mission-planner-rea-upload/research-tools/sitl-tracker-fault.py", line 128, in feed
+    self.pump(0.2)
+  File "/mnt/e/DroneProject/The Drone Project/mission-planner-rea-upload/research-tools/sitl-tracker-fault.py", line 104, in pump
+    msg = self.m.recv_match(blocking=True, timeout=0.1)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/think/venv-ap/lib/python3.12/site-packages/pymavlink/mavutil.py", line 510, in recv_match
+    m = self.recv_msg()
+        ^^^^^^^^^^^^^^^
+  File "/home/think/venv-ap/lib/python3.12/site-packages/pymavlink/mavutil.py", line 473, in recv_msg
+    s = self.recv(n)
+        ^^^^^^^^^^^^
+  File "/home/think/venv-ap/lib/python3.12/site-packages/pymavlink/mavutil.py", line 1229, in recv
+    data = self.port.recv(n)
+           ^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer

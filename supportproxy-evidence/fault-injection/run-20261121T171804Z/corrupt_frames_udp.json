@@ -1,0 +1,109 @@
+{
+ "auth": true,
+ "sent": [
+  {
+   "label": "valid",
+   "marker": 1,
+   "len": 21
+  },
+  {
+   "label": "garbage64",
+   "marker": null,
+   "len": 64
+  },
+  {
+   "label": "valid",
+   "marker": 2,
+   "len": 21
+  },
+  {
+   "label": "bad_crc",
+   "marker": 3,
+   "len": 21
+  },
+  {
+   "label": "valid",
+   "marker": 4,
+   "len": 21
+  },
+  {
+   "label": "truncated_first10",
+   "marker": 5,
+   "len": 10
+  },
+  {
+   "label": "valid",
+   "marker": 6,
+   "len": 21
+  },
+  {
+   "label": "len255_bad_crc",
+   "marker": null,
+   "len": 267
+  },
+  {
+   "label": "valid",
+   "marker": 7,
+   "len": 21
+  },
+  {
+   "label": "zero_bytes32",
+   "marker": null,
+   "len": 32
+  },
+  {
+   "label": "valid",
+   "marker": 8,
+   "len": 21
+  },
+  {
+   "label": "mavlink1_valid",
+   "marker": 9,
+   "len": 20
+  },
+  {
+   "label": "valid",
+   "marker": 10,
+   "len": 21
+  }
+ ],
+ "engineer": {
+  "label": "good",
+  "connect_at": 358.006,
+  "connect_error": null,
+  "eof": null,
+  "counts": {
+   "SYSTEM_TIME": 7
+  },
+  "markers": [
+   1,
+   2,
+   4,
+   7,
+   8,
+   9,
+   10
+  ],
+  "statustext": [],
+  "signed_frames_rx": 0
+ },
+ "proxy_alive": true,
+ "session_end": {
+  "child_exit_seen": true,
+  "tcp_listen_user": [
+   "tcp:0100007F"
+  ],
+  "tcp_listen_eng": [
+   "tcp:0100007F"
+  ]
+ },
+ "log": [
+  "[24553] New child 872",
+  "[24553] 2026-11-21 17:24:03 have UDP conn1 for from 127.0.0.1",
+  "[24553] 2026-11-21 17:24:03 have TCP conn2[1] for from 127.0.0.1",
+  "[24553] Got good signature",
+  "[24553] 2026-11-21 17:24:15 Closed connection count1=14 count2=5",
+  "[24553] Child 872 exited"
+ ],
+ "elapsed_s": 14.15
+}

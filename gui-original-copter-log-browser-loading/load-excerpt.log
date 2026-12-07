@@ -1,0 +1,118 @@
+INFO MissionPlanner.Controls.Loading - /evidence/downloaded.bin
+INFO MissionPlanner.Controls.Loading - Create Instance
+INFO MissionPlanner.Log.LogBrowse - LogBrowse_Load Done
+INFO MissionPlanner.Controls.Loading - Scanning File
+INFO MissionPlanner.Log.LogBrowse - before read 32.6372451782227
+Binary: True
+HUD 3 hz drawtime 3 gl False
+Seen FMT count 195
+Seen FMTU count 198
+Seen MAVC count 6
+Seen UNIT count 39
+Seen MULT count 15
+Seen PARM count 1436
+Seen GPS count 391
+Seen GPA count 391
+Seen MSG count 26
+Seen RCIN count 854
+Seen RCI2 count 854
+Seen RCOU count 853
+Seen RCO2 count 853
+Seen BARO count 1706
+Seen BAT count 854
+Seen MAG count 2565
+Seen MODE count 1
+Seen RTC count 7
+Seen PM count 8
+Seen SRTL count 1
+Seen SIM count 853
+Seen TERR count 78
+Seen ESC count 32736
+Seen PIDR count 853
+Seen PIDP count 853
+Seen PIDY count 853
+Seen PIDA count 853
+Seen IMU count 4268
+Seen VIBE count 1706
+Seen XKF1 count 1686
+Seen XKF2 count 1686
+Seen XKF3 count 1686
+Seen XKF4 count 1686
+Seen XKF5 count 843
+Seen XKFM count 826
+Seen XKFS count 1686
+Seen XKQ count 1686
+Seen XKT count 34
+Seen XKTV count 329
+Seen XKV1 count 169
+Seen XKV2 count 169
+Seen AHR2 count 833
+Seen ATT count 853
+Seen ORGN count 3
+Seen POS count 778
+Seen UART count 170
+Seen DSF count 85
+Seen MAV count 85
+Seen EV count 3
+Seen ERR count 1
+Seen RATE count 853
+Seen ANG count 853
+Seen VER count 1
+Seen MOTB count 853
+Seen CTUN count 853
+Seen DU32 count 85
+Seen SIM2 count 34156
+Seen DCM count 853
+Seen AUXF count 1
+Seen ESCX count 32736
+Seen TSYN count 1
+80545
+HUD 1 hz drawtime 3 gl False
+99573
+HUD 1 hz drawtime 4 gl False
+17503
+HUD 1 hz drawtime 4 gl False
+5542
+HUD 1 hz drawtime 4 gl False
+8626
+HUD 1 hz drawtime 4 gl False
+21368
+HUD 1 hz drawtime 4 gl False
+4403
+HUD 1 hz drawtime 2 gl False
+58816
+HUD 1 hz drawtime 2 gl False
+55644
+HUD 1 hz drawtime 1 gl False
+104419
+HUD 1 hz drawtime 1 gl False
+127882
+HUD 1 hz drawtime 3 gl False
+11576
+HUD 1 hz drawtime 2 gl False
+793
+HUD 1 hz drawtime 4 gl False
+1431
+HUD 1 hz drawtime 3 gl False
+DFLogBuffer-linecount: 140848 time(ms): 14810.442
+INFO MissionPlanner.Log.LogBrowse - got log lines 45.0376129150391
+INFO MissionPlanner.Log.LogBrowse - process to datagrid 45.0376129150391
+INFO MissionPlanner.Controls.Loading - Scanning coloum widths
+INFO MissionPlanner.Log.LogBrowse - Done 45.0376129150391
+INFO MissionPlanner.Log.LogBrowse - LoadLog Done
+INFO MissionPlanner.Controls.Loading - Loading.Close()
+INFO MissionPlanner.Utilities.mavgraph - readmavgraphsxml from /opt/mp//graphs
+INFO MissionPlanner.Utilities.mavgraph - readmavgraphsxml file /opt/mp//graphs/ekfGraphs.xml
+INFO MissionPlanner.Utilities.mavgraph - readmavgraphsxml file /opt/mp//graphs/mavgraphs2.xml
+INFO MissionPlanner.Utilities.mavgraph - readmavgraphsxml file /opt/mp//graphs/mavgraphsMP.xml
+INFO MissionPlanner.Utilities.mavgraph - readmavgraphsxml file /opt/mp//graphs/ekf3Graphs.xml
+INFO MissionPlanner.Utilities.mavgraph - readmavgraphsxml file /opt/mp//graphs/mavgraphs.xml
+INFO MissionPlanner.Log.LogBrowse - Start DrawErrors
+INFO MissionPlanner.Log.LogBrowse - Start DrawEV
+INFO MissionPlanner.Log.LogBrowse - LoadLog2 Done
+INFO MissionPlanner.Log.LogBrowse - Start DrawMSG
+INFO MissionPlanner.Log.LogBrowse - End DrawErrors
+INFO MissionPlanner.Log.LogBrowse - Start DrawModes
+INFO MissionPlanner.Log.LogBrowse - End DrawEV
+INFO MissionPlanner.Log.LogBrowse - End DrawModes
+INFO MissionPlanner.Log.LogBrowse - End DrawMSG

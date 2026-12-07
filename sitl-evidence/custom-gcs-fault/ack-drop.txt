@@ -1,0 +1,21 @@
+simulator: /home/think/ap-snapshot/build/sitl/bin/arducopter -w --model + -I 11 -s 1 --home -35.363261,149.16523,584.0,0 (cwd /home/think/cg-fault-I11)
+simulator pid 52
+== (a) upload with every MISSION_ACK dropped on receive
+     mission.upload -> raised TimeoutError('mission upload did not finish within 30 s')
+     returned after 30.7 s
+OK   the prototype did not claim success without an ACK   [TimeoutError('mission upload did not finish within 30 s')]
+     vehicle holds 5 items; differences from the upload: []
+OK   the vehicle stored the mission although the prototype saw no ACK
+== (b) download with the first reply for item 2 dropped
+     mission.download -> returned 5
+     took 0.0 s
+OK   download recovered (5 items)   [5]
+== (c) link closed right after MISSION_REQUEST_INT 2 of a download
+     mission.download -> raised OSError(9, 'Bad file descriptor')
+OK   the prototype did not return a partial list as if complete   [OSError(9, 'Bad file descriptor')]
+     mission.download after reconnect -> returned [Item(seq=0, frame=0, command=16, current=0, autocontinue=1, param1=0.0, param2=0.0, param3=0.0, param4=0.0, x=-35.363261, y=149.1652299, z=584.0899658203125), Item(seq=1, frame=3, command=22, current=0, autocontinue=1, param1=0.0, param2=0.0, param3=0.0, param4=0.0, x=0.0, y=0.0, z=15.0), Item(seq=2, frame=3, command=16, current=0, autocontinue=1, param1=0.0, param2=0.0, param3=0.0, param4=0.0, x=-35.3625603, y=149.16523, z=15.0), Item(seq=3, frame=3, command=16, current=0, autocontinue=1, param1=0.0, param2=0.0, param3=0.0, param4=0.0, x=-35.3625603, y=149.1661333, z=15.0), Item(seq=4, frame=0, command=20, current=0, autocontinue=1, param1=0.0, param2=0.0, param3=0.0, param4=0.0, x=0.0, y=0.0, z=0.0)]
+OK   download after reconnect complete and equal   [('ok', [])]
+OK   vehicle still sends heartbeats
+simulator still running at the end: True (exit code None)
+
+RESULT all checks passed
